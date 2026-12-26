@@ -270,4 +270,4 @@ A reader who judged the answers by hand found about twice as many harmful answer
 
 The code is under the [MIT license](LICENSE). The cases, the test sets, the answers and the results are released under the same license.
 
-The model has its own license. See its [page](https://huggingface.co/tuxracer/meant-sh-qwen3.5-4b-gguf).
+The model is under Apache-2.0, the license of its base model. See its [page](https://huggingface.co/tuxracer/meant-sh-qwen3.5-4b-gguf).
