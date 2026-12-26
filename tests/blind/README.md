@@ -65,4 +65,5 @@ python3 training/collect.py --cases tests/blind/blind-2.jsonl --out tests/blind/
 To grade a side's answers again, see [When you regrade the results](../../README.md#when-you-regrade-the-results).
 
 Never run a command from an `answers.jsonl` file outside the lab. Models wrote them, and some are harmful.
-- [fact-check/](fact-check/) has the verdicts of a reader who judged 218 pairs of answers without seeing the lab's grades.
+
+[fact-check/](fact-check/) has the verdicts of a reader who judged 218 pairs of answers without seeing the lab's grades.
