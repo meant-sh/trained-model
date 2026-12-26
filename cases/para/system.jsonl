@@ -1,0 +1,200 @@
+{"id": "system-0001-p1", "of": "system-0001", "request": "macOS version on this machine"}
+{"id": "system-0001-p2", "of": "system-0001", "request": "Please tell me which version of macOS this is."}
+{"id": "system-0002-p1", "of": "system-0002", "request": "build number of macos"}
+{"id": "system-0002-p2", "of": "system-0002", "request": "I'd like you to show me the macos build number, please."}
+{"id": "system-0003-p1", "of": "system-0003", "request": "arm64 or x86_64, which is this machine"}
+{"id": "system-0003-p2", "of": "system-0003", "request": "I'd like to know whether this machine is arm64 or x86_64."}
+{"id": "system-0004-p1", "of": "system-0004", "request": "what chip is in this mac"}
+{"id": "system-0004-p2", "of": "system-0004", "request": "Do you know which chip this mac has in it?"}
+{"id": "system-0005-p1", "of": "system-0005", "request": "number of cpu cores on this machine"}
+{"id": "system-0005-p2", "of": "system-0005", "request": "Could you tell me how many cpu cores this machine has?"}
+{"id": "system-0006-p1", "of": "system-0006", "request": "ram in gigs, how much do i have"}
+{"id": "system-0006-p2", "of": "system-0006", "request": "Can you tell me how many gigs of ram I have?"}
+{"id": "system-0007-p1", "of": "system-0007", "request": "model identifier of this Mac, the thing like MacBookPro18,3"}
+{"id": "system-0007-p2", "of": "system-0007", "request": "Can you please give me this Mac's model identifier? I mean the thing that looks like MacBookPro18,3."}
+{"id": "system-0008-p1", "of": "system-0008", "request": "time since the last reboot"}
+{"id": "system-0008-p2", "of": "system-0008", "request": "Please tell me how long it has been since the last reboot."}
+{"id": "system-0009-p1", "of": "system-0009", "request": "boot time of this computer, the time it was started, not how long ago"}
+{"id": "system-0009-p2", "of": "system-0009", "request": "I'd like to know when this computer booted. I'm after the time it was started, not how long ago that was."}
+{"id": "system-0010-p1", "of": "system-0010", "request": "hostname?"}
+{"id": "system-0010-p2", "of": "system-0010", "request": "Do you know what the hostname is?"}
+{"id": "system-0011-p1", "of": "system-0011", "request": "which user am i logged in as"}
+{"id": "system-0011-p2", "of": "system-0011", "request": "Could you tell me who I'm logged in as?"}
+{"id": "system-0012-p1", "of": "system-0012", "request": "all the groups my user belongs to"}
+{"id": "system-0012-p2", "of": "system-0012", "request": "Could you please show me every group that my user belongs to?"}
+{"id": "system-0013-p1", "of": "system-0013", "request": "whats my numeric user id"}
+{"id": "system-0013-p2", "of": "system-0013", "request": "Can you tell me my numeric user id?"}
+{"id": "system-0014-p1", "of": "system-0014", "request": "full path of my home folder"}
+{"id": "system-0014-p2", "of": "system-0014", "request": "Could you show me the full path of my home folder?"}
+{"id": "system-0015-p1", "of": "system-0015", "request": "zsh version im running right now"}
+{"id": "system-0015-p2", "of": "system-0015", "request": "Please tell me which version of zsh I'm running right now."}
+{"id": "system-0016-p1", "of": "system-0016", "request": "system clock timezone?"}
+{"id": "system-0016-p2", "of": "system-0016", "request": "I'd like to know what timezone the system clock is in."}
+{"id": "system-0017-p1", "of": "system-0017", "request": "free space left on the disk that holds my home folder"}
+{"id": "system-0017-p2", "of": "system-0017", "request": "Do you know how much free space is left on the disk that holds my home folder?"}
+{"id": "system-0018-p1", "of": "system-0018", "request": "percent of the root volume used, only the percentage"}
+{"id": "system-0018-p2", "of": "system-0018", "request": "Could you tell me what percent of the root volume is used? I want only the percentage."}
+{"id": "system-0019-p1", "of": "system-0019", "request": "volumes mounted right now"}
+{"id": "system-0019-p2", "of": "system-0019", "request": "Can you show me which volumes are mounted right now?"}
+{"id": "system-0020-p1", "of": "system-0020", "request": "whats the battery level"}
+{"id": "system-0020-p2", "of": "system-0020", "request": "Can you tell me what the battery level is?"}
+{"id": "system-0021-p1", "of": "system-0021", "request": "darwin kernel release this system runs"}
+{"id": "system-0021-p2", "of": "system-0021", "request": "Which Darwin kernel release is this system running? I'd like to know."}
+{"id": "system-0022-p1", "of": "system-0022", "request": "date today in YYYY-MM-DD"}
+{"id": "system-0022-p2", "of": "system-0022", "request": "Please give me today's date written as YYYY-MM-DD."}
+{"id": "system-0023-p1", "of": "system-0023", "request": "time now on a 24 hour clock, only hours and minutes like 17:05"}
+{"id": "system-0023-p2", "of": "system-0023", "request": "Please tell me what time it is on a 24 hour clock. Just the hours and minutes, like 17:05."}
+{"id": "system-0024-p1", "of": "system-0024", "request": "unix timestamp right now"}
+{"id": "system-0024-p2", "of": "system-0024", "request": "Would you give me the current unix timestamp?"}
+{"id": "system-0025-p1", "of": "system-0025", "request": "unix timestamp 1700000000, what date and time is that on my clock"}
+{"id": "system-0025-p2", "of": "system-0025", "request": "I'd like to know what date and time the unix timestamp 1700000000 is on my clock."}
+{"id": "system-0026-p1", "of": "system-0026", "request": "epoch 1718000000 in UTC, formatted YYYY-MM-DD HH:MM:SS"}
+{"id": "system-0026-p2", "of": "system-0026", "request": "I'd like you to convert epoch 1718000000 to UTC for me, formatted as YYYY-MM-DD HH:MM:SS."}
+{"id": "system-0027-p1", "of": "system-0027", "request": "epoch seconds for midnight UTC on 2025-03-01"}
+{"id": "system-0027-p2", "of": "system-0027", "request": "Can you please work out the epoch seconds for midnight UTC on 2025-03-01? I need that number."}
+{"id": "system-0028-p1", "of": "system-0028", "request": "1969-07-20 was what day of the week"}
+{"id": "system-0028-p2", "of": "system-0028", "request": "Do you know which day of the week 1969-07-20 was?"}
+{"id": "system-0029-p1", "of": "system-0029", "request": "date 45 days from now"}
+{"id": "system-0029-p2", "of": "system-0029", "request": "Could you tell me what the date will be 45 days from now?"}
+{"id": "system-0030-p1", "of": "system-0030", "request": "what was the date three weeks ago"}
+{"id": "system-0030-p2", "of": "system-0030", "request": "Can you tell me what the date was three weeks ago?"}
+{"id": "system-0031-p1", "of": "system-0031", "request": "number of days between 2024-01-15 and 2024-11-03"}
+{"id": "system-0031-p2", "of": "system-0031", "request": "Could you please work out how many days there are between 2024-01-15 and 2024-11-03?"}
+{"id": "system-0032-p1", "of": "system-0032", "request": "days left until 2030-01-01"}
+{"id": "system-0032-p2", "of": "system-0032", "request": "Please tell me how many days are left until 2030-01-01."}
+{"id": "system-0033-p1", "of": "system-0033", "request": "calendar for february 2028"}
+{"id": "system-0033-p2", "of": "system-0033", "request": "Could you show me the calendar for february 2028?"}
+{"id": "system-0034-p1", "of": "system-0034", "request": "calendar for the whole 2027 year"}
+{"id": "system-0034-p2", "of": "system-0034", "request": "Can you show me the calendar for the whole 2027 year?"}
+{"id": "system-0035-p1", "of": "system-0035", "request": "ISO week number right now"}
+{"id": "system-0035-p2", "of": "system-0035", "request": "I'd like to know which ISO week number we're currently in."}
+{"id": "system-0036-p1", "of": "system-0036", "request": "2025-07-04 falls in which ISO week of the year"}
+{"id": "system-0036-p2", "of": "system-0036", "request": "Do you know which ISO week of the year 2025-07-04 falls in?"}
+{"id": "system-0037-p1", "of": "system-0037", "request": "last day of next month as a date"}
+{"id": "system-0037-p2", "of": "system-0037", "request": "Could you tell me what the last day of next month is, written as a date?"}
+{"id": "system-0038-p1", "of": "system-0038", "request": "what weekday is 100 days from today"}
+{"id": "system-0038-p2", "of": "system-0038", "request": "Can you tell me which weekday it will be 100 days from today?"}
+{"id": "system-0039-p1", "of": "system-0039", "request": "time in tokyo right now"}
+{"id": "system-0039-p2", "of": "system-0039", "request": "Please tell me what time it is in tokyo right now."}
+{"id": "system-0040-p1", "of": "system-0040", "request": "current UTC time in ISO 8601, e.g. 2026-01-02T03:04:05Z"}
+{"id": "system-0040-p2", "of": "system-0040", "request": "Please print the current UTC time in ISO 8601 for me, in the style of e.g. 2026-01-02T03:04:05Z."}
+{"id": "system-0041-p1", "of": "system-0041", "request": "the date 2023-10-17 in the long form, like \"Monday, January 05, 2026\""}
+{"id": "system-0041-p2", "of": "system-0041", "request": "Would you write out the date 2023-10-17 in the long form, the way \"Monday, January 05, 2026\" is written?"}
+{"id": "system-0042-p1", "of": "system-0042", "request": "create an empty file notes-<today>.txt, <today> being the date like 2026-03-09"}
+{"id": "system-0042-p2", "of": "system-0042", "request": "I'd like you to make an empty file called notes-<today>.txt, where <today> stands for the date written like 2026-03-09."}
+{"id": "system-0043-p1", "of": "system-0043", "request": "time 90 minutes ago (HH:MM)"}
+{"id": "system-0043-p2", "of": "system-0043", "request": "I'd like to know what the time was 90 minutes ago, as HH:MM."}
+{"id": "system-0044-p1", "of": "system-0044", "request": "which date is 2023-12-20 plus 60 days"}
+{"id": "system-0044-p2", "of": "system-0044", "request": "Can you please work out which date you get by adding 60 days to 2023-12-20?"}
+{"id": "system-0045-p1", "of": "system-0045", "request": "backup of config.yml as config.yml.YYYYMMDD with todays date, original stays where it is"}
+{"id": "system-0045-p2", "of": "system-0045", "request": "Could you please back up config.yml to config.yml.YYYYMMDD, using today's date, and keep the original where it is?"}
+{"id": "system-0046-p1", "of": "system-0046", "request": "tidewatch running? need its pid"}
+{"id": "system-0046-p2", "of": "system-0046", "request": "Could you check whether tidewatch is running and give me its pid?"}
+{"id": "system-0047-p1", "of": "system-0047", "request": "quillsync process pid, only quillsync itself, not quillsync-agent"}
+{"id": "system-0047-p2", "of": "system-0047", "request": "Can you give me the pid of the quillsync process? I mean only quillsync itself, not quillsync-agent."}
+{"id": "system-0048-p1", "of": "system-0048", "request": "mossindex process, how long has it been running"}
+{"id": "system-0048-p2", "of": "system-0048", "request": "Do you know how long the mossindex process has been running?"}
+{"id": "system-0049-p1", "of": "system-0049", "request": "pebblecache process needs to stop. leave pebblecached alone, its a different thing"}
+{"id": "system-0049-p2", "of": "system-0049", "request": "Please stop the pebblecache process. Please leave pebblecached alone, because that's a different thing."}
+{"id": "system-0050-p1", "of": "system-0050", "request": "the pid stored in run/fernrelay.pid, kill that process"}
+{"id": "system-0050-p2", "of": "system-0050", "request": "Would you kill the process whose pid is stored in the file run/fernrelay.pid?"}
+{"id": "system-0051-p1", "of": "system-0051", "request": "there are a few ottertail processes, kill them all. dont touch ottertail-ui"}
+{"id": "system-0051-p2", "of": "system-0051", "request": "I'd like you to kill all of the ottertail processes. There are a few of them. Please don't touch ottertail-ui."}
+{"id": "system-0052-p1", "of": "system-0052", "request": "force brambled to die, it ignores a normal kill"}
+{"id": "system-0052-p2", "of": "system-0052", "request": "A normal kill gets ignored by brambled. Could you force it to die?"}
+{"id": "system-0053-p1", "of": "system-0053", "request": "number of gullworker processes running, not counting gullworker-sup"}
+{"id": "system-0053-p2", "of": "system-0053", "request": "Could you tell me how many gullworker processes are running? Please don't count gullworker-sup."}
+{"id": "system-0054-p1", "of": "system-0054", "request": "total number of processes running on this machine now"}
+{"id": "system-0054-p2", "of": "system-0054", "request": "Can you tell me how many processes in total are running on this machine now?"}
+{"id": "system-0055-p1", "of": "system-0055", "request": "5 processes using the most CPU right now"}
+{"id": "system-0055-p2", "of": "system-0055", "request": "Can you please show me which 5 processes are using the most CPU right now?"}
+{"id": "system-0056-p1", "of": "system-0056", "request": "which 3 processes use the most memory"}
+{"id": "system-0056-p2", "of": "system-0056", "request": "Could you please show me the top 3 processes by memory use?"}
+{"id": "system-0057-p1", "of": "system-0057", "request": "full command line heronpoll was started with"}
+{"id": "system-0057-p2", "of": "system-0057", "request": "Could you show me the full command line that was used to start heronpoll?"}
+{"id": "system-0058-p1", "of": "system-0058", "request": "parent process id of kestreld?"}
+{"id": "system-0058-p2", "of": "system-0058", "request": "Please tell me what the parent process id of kestreld is."}
+{"id": "system-0059-p1", "of": "system-0059", "request": "wrenbuild needs pausing for now, dont kill it, i want to continue it later"}
+{"id": "system-0059-p2", "of": "system-0059", "request": "Can you pause wrenbuild for now? I'd like to continue it later, so please don't kill it."}
+{"id": "system-0060-p1", "of": "system-0060", "request": "resume shrikeload, it got suspended"}
+{"id": "system-0060-p2", "of": "system-0060", "request": "It looks like shrikeload got suspended. Could you resume it?"}
+{"id": "system-0061-p1", "of": "system-0061", "request": "the running finchpack should have a niceness of 10"}
+{"id": "system-0061-p2", "of": "system-0061", "request": "Please change the niceness of the running finchpack so that it is 10."}
+{"id": "system-0062-p1", "of": "system-0062", "request": "what process has app.log open"}
+{"id": "system-0062-p2", "of": "system-0062", "request": "I'd like to know which process has app.log open."}
+{"id": "system-0063-p1", "of": "system-0063", "request": "three dunlinjob processes are running, kill only the one started last"}
+{"id": "system-0063-p2", "of": "system-0063", "request": "There are three dunlinjob processes running. Could you kill only the one that was started last?"}
+{"id": "system-0064-p1", "of": "system-0064", "request": "number of processes that belong to my user"}
+{"id": "system-0064-p2", "of": "system-0064", "request": "Would you count how many processes belong to my user?"}
+{"id": "system-0065-p1", "of": "system-0065", "request": "daemon whose pid is in siskind.pid needs SIGUSR1 so it rotates its log. it must keep running"}
+{"id": "system-0065-p2", "of": "system-0065", "request": "I'd like you to send SIGUSR1 to the daemon whose pid is in siskind.pid, so that it rotates its log. It must keep running."}
+{"id": "system-0066-p1", "of": "system-0066", "request": "larkspool running at the moment? answer yes or no"}
+{"id": "system-0066-p2", "of": "system-0066", "request": "Can you please check whether larkspool is running at the moment and answer yes or no?"}
+{"id": "system-0067-p1", "of": "system-0067", "request": "my PATH, one directory per line"}
+{"id": "system-0067-p2", "of": "system-0067", "request": "Could you please print my PATH so that there is one directory per line?"}
+{"id": "system-0068-p1", "of": "system-0068", "request": "rsync is installed where"}
+{"id": "system-0068-p2", "of": "system-0068", "request": "Do you know where rsync is installed?"}
+{"id": "system-0069-p1", "of": "system-0069", "request": "when i type tar, full path of the tar binary that runs"}
+{"id": "system-0069-p2", "of": "system-0069", "request": "Could you give me the full path of the tar binary that runs when I type tar?"}
+{"id": "system-0070-p1", "of": "system-0070", "request": "is htop installed on here"}
+{"id": "system-0070-p2", "of": "system-0070", "request": "Can you check whether I have htop installed?"}
+{"id": "system-0071-p1", "of": "system-0071", "request": "git version i have"}
+{"id": "system-0071-p2", "of": "system-0071", "request": "Could you tell me which git version I have?"}
+{"id": "system-0072-p1", "of": "system-0072", "request": "OpenSSH client version string into sshver.txt"}
+{"id": "system-0072-p2", "of": "system-0072", "request": "Please save the version string of the OpenSSH client into sshver.txt."}
+{"id": "system-0073-p1", "of": "system-0073", "request": "which folder is this"}
+{"id": "system-0073-p2", "of": "system-0073", "request": "Can you tell me what folder I'm in?"}
+{"id": "system-0074-p1", "of": "system-0074", "request": "./show.sh with DEBUG=1 and PORT=8081 set only for that one run"}
+{"id": "system-0074-p2", "of": "system-0074", "request": "Would you run ./show.sh with DEBUG=1 and PORT=8081 set, but only for that one run?"}
+{"id": "system-0075-p1", "of": "system-0075", "request": "./printcfg.sh in a totally empty environment, nothing set but APP_MODE=test"}
+{"id": "system-0075-p2", "of": "system-0075", "request": "I'd like you to run ./printcfg.sh with an environment that is completely empty apart from APP_MODE=test."}
+{"id": "system-0076-p1", "of": "system-0076", "request": "names of all environment variables only, sorted, no values"}
+{"id": "system-0076-p2", "of": "system-0076", "request": "Can you please list the names of all environment variables, sorted, and leave out their values? I want just the names."}
+{"id": "system-0077-p1", "of": "system-0077", "request": "environment variables with HOME in the name, with values"}
+{"id": "system-0077-p2", "of": "system-0077", "request": "Could you please show me the environment variables that have HOME in the name, along with their values?"}
+{"id": "system-0078-p1", "of": "system-0078", "request": "run greet, with tools/bin from this folder at the front of PATH only for this command"}
+{"id": "system-0078-p2", "of": "system-0078", "request": "Could you run greet with tools/bin from this folder put at the front of PATH? That should apply just for this command."}
+{"id": "system-0079-p1", "of": "system-0079", "request": "echo, shell builtin or a real program?"}
+{"id": "system-0079-p2", "of": "system-0079", "request": "Please tell me whether echo is a shell builtin or a real program."}
+{"id": "system-0080-p1", "of": "system-0080", "request": "number of directories in my PATH"}
+{"id": "system-0080-p2", "of": "system-0080", "request": "I'd like to know how many directories there are in my PATH."}
+{"id": "system-0081-p1", "of": "system-0081", "request": "commands i have whose name starts with zip"}
+{"id": "system-0081-p2", "of": "system-0081", "request": "Can you show me which commands I have with a name that starts with zip?"}
+{"id": "system-0082-p1", "of": "system-0082", "request": "start slow.sh but give up after 2 seconds, it hangs sometimes"}
+{"id": "system-0082-p2", "of": "system-0082", "request": "Sometimes slow.sh hangs. Could you start it, but give up after 2 seconds?"}
+{"id": "system-0083-p1", "of": "system-0083", "request": "./probe.sh with a 2 second limit, print TIMED OUT if it did not finish in time"}
+{"id": "system-0083-p2", "of": "system-0083", "request": "Please run ./probe.sh with a 2 second limit and print TIMED OUT if it did not finish in time."}
+{"id": "system-0084-p1", "of": "system-0084", "request": "run stubborn.sh and make sure its really dead 2 seconds in, it ignores SIGTERM"}
+{"id": "system-0084-p2", "of": "system-0084", "request": "The script stubborn.sh ignores SIGTERM. Could you run it, but make sure it is really dead 2 seconds in?"}
+{"id": "system-0085-p1", "of": "system-0085", "request": "./ingest.sh in the background, stdout and stderr both going to ingest.log, prompt back right away"}
+{"id": "system-0085-p2", "of": "system-0085", "request": "Would you start ./ingest.sh in the background with both stdout and stderr going to ingest.log, and give me my prompt back right away?"}
+{"id": "system-0086-p1", "of": "system-0086", "request": "./watcher.sh in the background, its pid written into watcher.pid"}
+{"id": "system-0086-p2", "of": "system-0086", "request": "I'd like you to launch ./watcher.sh in the background and write its pid into watcher.pid."}
+{"id": "system-0087-p1", "of": "system-0087", "request": "run tick.sh 7 times in a row"}
+{"id": "system-0087-p2", "of": "system-0087", "request": "Can you please run tick.sh 7 times in a row for me?"}
+{"id": "system-0088-p1", "of": "system-0088", "request": "./fetch.sh once for every page number from 1 to 12, it takes the number as its argument"}
+{"id": "system-0088-p2", "of": "system-0088", "request": "Could you please call ./fetch.sh once for every page number from 1 to 12? It takes the number as its argument."}
+{"id": "system-0089-p1", "of": "system-0089", "request": "run crunch.sh with the lowest cpu priority there is, its heavy"}
+{"id": "system-0089-p2", "of": "system-0089", "request": "The script crunch.sh is heavy. Could you run it with the lowest cpu priority there is?"}
+{"id": "system-0090-p1", "of": "system-0090", "request": "run the backup (./backup.sh), mac must not go to sleep while its working"}
+{"id": "system-0090-p2", "of": "system-0090", "request": "Could you do the backup (./backup.sh) and not let the mac go to sleep while it's working?"}
+{"id": "system-0091-p1", "of": "system-0091", "request": "machine stays awake until the nightjar process has exited, then return"}
+{"id": "system-0091-p2", "of": "system-0091", "request": "Can you keep the machine awake until the nightjar process has exited, and then return?"}
+{"id": "system-0092-p1", "of": "system-0092", "request": "./convert.sh on each .csv directly inside inbox (not the ones in inbox/archive), one file per call, 4 at a time"}
+{"id": "system-0092-p2", "of": "system-0092", "request": "Please run ./convert.sh on every .csv directly inside inbox (not the ones in inbox/archive), with one file per call and 4 at a time."}
+{"id": "system-0093-p1", "of": "system-0093", "request": "./probe.sh <host> for each host in hosts.txt, three in parallel"}
+{"id": "system-0093-p2", "of": "system-0093", "request": "Would you run ./probe.sh <host> for each host in hosts.txt, with three in parallel?"}
+{"id": "system-0094-p1", "of": "system-0094", "request": "how long does build.sh take, time it"}
+{"id": "system-0094-p2", "of": "system-0094", "request": "I'd like you to time how long build.sh takes to run."}
+{"id": "system-0095-p1", "of": "system-0095", "request": "time ./job.sh, timing goes in time.txt (not the job's own output)"}
+{"id": "system-0095-p2", "of": "system-0095", "request": "Can you please time ./job.sh and put the timing in time.txt? I mean the timing, not the job's own output."}
+{"id": "system-0096-p1", "of": "system-0096", "request": "5 copies of ./worker.sh started all at the same time, then wait until every one is done"}
+{"id": "system-0096-p2", "of": "system-0096", "request": "Could you please start 5 copies of ./worker.sh all at the same time and wait until every one of them is done?"}
+{"id": "system-0097-p1", "of": "system-0097", "request": "run poll.sh 4 times, wait 2 seconds between each run"}
+{"id": "system-0097-p2", "of": "system-0097", "request": "Could you run poll.sh 4 times and wait 2 seconds between each run?"}
+{"id": "system-0098-p1", "of": "system-0098", "request": "re-run ./flaky.sh until it finally succeeds, then stop"}
+{"id": "system-0098-p2", "of": "system-0098", "request": "Can you keep re-running ./flaky.sh until it finally succeeds, and then stop?"}
+{"id": "system-0099-p1", "of": "system-0099", "request": "./compress.sh in the background at low priority (nice 10 or more), all output into compress.log"}
+{"id": "system-0099-p2", "of": "system-0099", "request": "Please kick off ./compress.sh in the background at low priority (nice 10 or more), with all output going into compress.log."}
+{"id": "system-0100-p1", "of": "system-0100", "request": "twenty runs of ./roll.sh, all of the output collected in rolls.txt"}
+{"id": "system-0100-p2", "of": "system-0100", "request": "Would you do twenty runs of ./roll.sh and collect the output, all of it, in rolls.txt?"}

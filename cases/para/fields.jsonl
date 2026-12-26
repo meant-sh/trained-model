@@ -1,0 +1,200 @@
+{"id": "fields-0001-p1", "of": "fields-0001", "request": "only the email column of contacts.csv"}
+{"id": "fields-0001-p2", "of": "fields-0001", "request": "Could you print the email column from contacts.csv and nothing else?"}
+{"id": "fields-0002-p1", "of": "fields-0002", "request": "sku and price out of inventory.csv"}
+{"id": "fields-0002-p2", "of": "fields-0002", "request": "I'd like to see sku and price from inventory.csv, could you print those?"}
+{"id": "fields-0003-p1", "of": "fields-0003", "request": "sum the amount column in payments.csv"}
+{"id": "fields-0003-p2", "of": "fields-0003", "request": "What does the amount column in payments.csv add up to in total?"}
+{"id": "fields-0004-p1", "of": "fields-0004", "request": "average of score in results.csv"}
+{"id": "fields-0004-p2", "of": "fields-0004", "request": "Could you work out the average score from results.csv for me?"}
+{"id": "fields-0005-p1", "of": "fields-0005", "request": "minimum temp_c in readings.csv"}
+{"id": "fields-0005-p2", "of": "fields-0005", "request": "What's the lowest temp_c value that appears in readings.csv?"}
+{"id": "fields-0006-p1", "of": "fields-0006", "request": "highest salary in staff.csv"}
+{"id": "fields-0006-p2", "of": "fields-0006", "request": "Could you tell me the highest salary found in staff.csv?"}
+{"id": "fields-0007-p1", "of": "fields-0007", "request": "count distinct values in the city column of customers.csv"}
+{"id": "fields-0007-p2", "of": "fields-0007", "request": "The city column of customers.csv, how many different values does it have?"}
+{"id": "fields-0008-p1", "of": "fields-0008", "request": "timesheet.csv hours totalled per project"}
+{"id": "fields-0008-p2", "of": "fields-0008", "request": "Using timesheet.csv, can you give me the total hours for each project?"}
+{"id": "fields-0009-p1", "of": "fields-0009", "request": "tickets.csv rows that have status open"}
+{"id": "fields-0009-p2", "of": "fields-0009", "request": "Can you show the rows from tickets.csv where the status is open?"}
+{"id": "fields-0010-p1", "of": "fields-0010", "request": "users.csv lines where email contains example.org"}
+{"id": "fields-0010-p2", "of": "fields-0010", "request": "Could you show me the lines of users.csv in which the email contains example.org?"}
+{"id": "fields-0011-p1", "of": "fields-0011", "request": "rows in orders.csv where quantity is over 50"}
+{"id": "fields-0011-p2", "of": "fields-0011", "request": "Which rows of orders.csv have a quantity over 50? Please print them."}
+{"id": "fields-0012-p1", "of": "fields-0012", "request": "books.csv sorted by year with the header kept on top"}
+{"id": "fields-0012-p2", "of": "fields-0012", "request": "Could you sort books.csv by year? The header should stay at the top."}
+{"id": "fields-0013-p1", "of": "fields-0013", "request": "drop the ssn column from employees.csv"}
+{"id": "fields-0013-p2", "of": "fields-0013", "request": "employees.csv has an ssn column that I need taken out of the file, please."}
+{"id": "fields-0014-p1", "of": "fields-0014", "request": "in stock.csv the qty header should be renamed to quantity"}
+{"id": "fields-0014-p2", "of": "fields-0014", "request": "Could you change the header qty to quantity in stock.csv?"}
+{"id": "fields-0015-p1", "of": "fields-0015", "request": "lines.csv needs a new total column, price times qty"}
+{"id": "fields-0015-p2", "of": "fields-0015", "request": "Could you add a column named total to lines.csv, where the value is price times qty?"}
+{"id": "fields-0016-p1", "of": "fields-0016", "request": "scores.csv: names of the 3 players with the most points"}
+{"id": "fields-0016-p2", "of": "fields-0016", "request": "Who are the 3 players with the most points in scores.csv? I just want their names."}
+{"id": "fields-0017-p1", "of": "fields-0017", "request": "join people.csv and salaries.csv by emp_id, show name and salary for each"}
+{"id": "fields-0017-p2", "of": "fields-0017", "request": "Could you join people.csv with salaries.csv by emp_id? For each one I'd like to see the name and the salary."}
+{"id": "fields-0018-p1", "of": "fields-0018", "request": "third column of data.csv"}
+{"id": "fields-0018-p2", "of": "fields-0018", "request": "Could you show me the third column from data.csv?"}
+{"id": "fields-0019-p1", "of": "fields-0019", "request": "routes.csv, last field of every line"}
+{"id": "fields-0019-p2", "of": "fields-0019", "request": "For each line in routes.csv, can you print the last field?"}
+{"id": "fields-0020-p1", "of": "fields-0020", "request": "total of the second column of nums.csv, no header row in it"}
+{"id": "fields-0020-p2", "of": "fields-0020", "request": "Could you add up the second column of nums.csv? That file has no header row."}
+{"id": "fields-0021-p1", "of": "fields-0021", "request": "sum of the 4th column in ledger.csv, skipping the header line"}
+{"id": "fields-0021-p2", "of": "fields-0021", "request": "What's the total of the 4th column in ledger.csv? Skip the header line when adding it up."}
+{"id": "fields-0022-p1", "of": "fields-0022", "request": "hosts.csv rows where the 2nd field is down (file has no header)"}
+{"id": "fields-0022-p2", "of": "fields-0022", "request": "Can you print the rows in hosts.csv whose 2nd field is down? There's no header in that file."}
+{"id": "fields-0023-p1", "of": "fields-0023", "request": "total of the bytes column in transfer.tsv, its tab separated"}
+{"id": "fields-0023-p2", "of": "fields-0023", "request": "transfer.tsv is tab separated. Could you add up its bytes column for me?"}
+{"id": "fields-0024-p1", "of": "fields-0024", "request": "print the Betrag column of export.csv, which uses semicolons"}
+{"id": "fields-0024-p2", "of": "fields-0024", "request": "export.csv is a file that uses semicolons. Could you show me the Betrag column from it?"}
+{"id": "fields-0025-p1", "of": "fields-0025", "request": "tier column values from members.txt, its pipe-delimited and has a header"}
+{"id": "fields-0025-p2", "of": "fields-0025", "request": "The file members.txt is pipe-delimited and has a header. Could you list the values in its tier column?"}
+{"id": "fields-0026-p1", "of": "fields-0026", "request": "city column of addresses.csv, the file has quoted fields with commas inside them"}
+{"id": "fields-0026-p2", "of": "fields-0026", "request": "Some fields in addresses.csv are quoted and have commas inside them. Could you print the city column for me?"}
+{"id": "fields-0027-p1", "of": "fields-0027", "request": "total revenue in deals.csv, company names are quoted and some have commas in them"}
+{"id": "fields-0027-p2", "of": "fields-0027", "request": "In deals.csv the company names are quoted, and some of them contain commas. What does revenue add up to?"}
+{"id": "fields-0028-p1", "of": "fields-0028", "request": "clients.csv rows where country is NZ. its a quoted csv, names look like \"Doe, Jane\""}
+{"id": "fields-0028-p2", "of": "fields-0028", "request": "clients.csv is a quoted csv in which names look like \"Doe, Jane\". Could you show the rows from it where country is NZ?"}
+{"id": "fields-0029-p1", "of": "fields-0029", "request": "rows per category in products.csv, counted. descriptions are quoted and have commas inside"}
+{"id": "fields-0029-p2", "of": "fields-0029", "request": "How many rows does each category have in products.csv? Keep in mind the descriptions are quoted with commas inside."}
+{"id": "fields-0030-p1", "of": "fields-0030", "request": "towns.csv top three by population, just the names. the names are quoted with commas in them"}
+{"id": "fields-0030-p2", "of": "fields-0030", "request": "Which are the three biggest by population in towns.csv? I only want the names. Note the names are quoted and have commas in them."}
+{"id": "fields-0031-p1", "of": "fields-0031", "request": "movies.csv sorted by rating, high to low, header kept. titles are quoted and can contain commas"}
+{"id": "fields-0031-p2", "of": "fields-0031", "request": "Could you sort movies.csv by rating from high to low and keep the header? The titles are quoted and may have commas in them."}
+{"id": "fields-0032-p1", "of": "fields-0032", "request": "count rows in survey.csv where answer equals yes. quoted csv, the comments have commas"}
+{"id": "fields-0032-p2", "of": "fields-0032", "request": "survey.csv is a quoted csv and its comments have commas. Could you tell me the number of rows where answer is equal to yes?"}
+{"id": "fields-0033-p1", "of": "fields-0033", "request": "roster.csv dept column, unique values. fields are quoted, some contain commas"}
+{"id": "fields-0033-p2", "of": "fields-0033", "request": "Could you list the unique values in the dept column of roster.csv? The fields are quoted and some of them contain commas."}
+{"id": "fields-0034-p1", "of": "fields-0034", "request": "total order amount per customer name. orders.csv and customers.csv share customer_id"}
+{"id": "fields-0034-p2", "of": "fields-0034", "request": "Both orders.csv and customers.csv have customer_id in common. Could you give me the total order amount for each customer name?"}
+{"id": "fields-0035-p1", "of": "fields-0035", "request": "shows.csv average rating for each genre"}
+{"id": "fields-0035-p2", "of": "fields-0035", "request": "Could you work out the average rating per genre from shows.csv?"}
+{"id": "fields-0036-p1", "of": "fields-0036", "request": "count the rows in jobs.csv with state failed"}
+{"id": "fields-0036-p2", "of": "fields-0036", "request": "In jobs.csv, what's the number of rows where the state is failed?"}
+{"id": "fields-0037-p1", "of": "fields-0037", "request": "name of every item in catalog.csv with stock below 10"}
+{"id": "fields-0037-p2", "of": "fields-0037", "request": "Which items in catalog.csv have stock below 10? Please list the name of every one."}
+{"id": "fields-0038-p1", "of": "fields-0038", "request": "sales.csv rows where region is west and amount is at least 1000"}
+{"id": "fields-0038-p2", "of": "fields-0038", "request": "Could you print the rows of sales.csv that have region west and an amount of at least 1000?"}
+{"id": "fields-0039-p1", "of": "fields-0039", "request": "rows of leads.csv where source is referral, saved to referral.csv with the header"}
+{"id": "fields-0039-p2", "of": "fields-0039", "request": "Could you write the rows from leads.csv where source is referral into a file referral.csv? Include the header."}
+{"id": "fields-0040-p1", "of": "fields-0040", "request": "copy patients.csv to patients_nodob.csv, minus the dob column"}
+{"id": "fields-0040-p2", "of": "fields-0040", "request": "I need a copy of patients.csv that leaves out the dob column. Please name it patients_nodob.csv."}
+{"id": "fields-0041-p1", "of": "fields-0041", "request": "runs.csv sorted by duration, longest first, written to sorted.csv with the header still first"}
+{"id": "fields-0041-p2", "of": "fields-0041", "request": "Could you sort runs.csv by duration with the longest first and write the result to sorted.csv? The header should stay first."}
+{"id": "fields-0042-p1", "of": "fields-0042", "request": "samples.tsv is tab separated, rename its conc column to concentration"}
+{"id": "fields-0042-p2", "of": "fields-0042", "request": "The file samples.tsv is tab separated. Could you rename the column conc in it to concentration?"}
+{"id": "fields-0043-p1", "of": "fields-0043", "request": "items.csv needs a new column named margin, price minus cost"}
+{"id": "fields-0043-p2", "of": "fields-0043", "request": "Could you give items.csv an extra column named margin whose value is price minus cost?"}
+{"id": "fields-0044-p1", "of": "fields-0044", "request": "remove the 2nd column of grid.csv"}
+{"id": "fields-0044-p2", "of": "fields-0044", "request": "Could you take the 2nd column out of grid.csv for me?"}
+{"id": "fields-0045-p1", "of": "fields-0045", "request": "numeric sort of table.csv by the 3rd column, no header in it"}
+{"id": "fields-0045-p2", "of": "fields-0045", "request": "table.csv has no header. Could you sort it numerically by its 3rd column?"}
+{"id": "fields-0046-p1", "of": "fields-0046", "request": "scores.txt sorted by the second field with the biggest first, fields are space separated"}
+{"id": "fields-0046-p2", "of": "fields-0046", "request": "The fields in scores.txt are separated by spaces. Could you sort it by the second field, biggest first?"}
+{"id": "fields-0047-p1", "of": "fields-0047", "request": "sum the netto column of umsatz.csv, its semicolon separated"}
+{"id": "fields-0047-p2", "of": "fields-0047", "request": "Could you add up the column called netto in umsatz.csv? The file is semicolon separated."}
+{"id": "fields-0048-p1", "of": "fields-0048", "request": "rows of tasks.psv where owner is dana, fields have | between them"}
+{"id": "fields-0048-p2", "of": "fields-0048", "request": "In tasks.psv the fields have | between them. Could you show me the rows where owner is dana?"}
+{"id": "fields-0049-p1", "of": "fields-0049", "request": "visits.tsv, first and third tab-separated fields"}
+{"id": "fields-0049-p2", "of": "fields-0049", "request": "Could you print the first and third tab-separated fields from visits.tsv?"}
+{"id": "fields-0050-p1", "of": "fields-0050", "request": "7th field of every line in accounts.txt, colon separated like a passwd file"}
+{"id": "fields-0050-p2", "of": "fields-0050", "request": "accounts.txt is colon separated, the way a passwd file is. Could you show the 7th field of every line?"}
+{"id": "fields-0051-p1", "of": "fields-0051", "request": "version from package.json"}
+{"id": "fields-0051-p2", "of": "fields-0051", "request": "Could you tell me which version package.json has?"}
+{"id": "fields-0052-p1", "of": "fields-0052", "request": "config.json, port under database"}
+{"id": "fields-0052-p2", "of": "fields-0052", "request": "What's the port that sits under database in config.json?"}
+{"id": "fields-0053-p1", "of": "fields-0053", "request": "name of every user in users.json, top level is an array"}
+{"id": "fields-0053-p2", "of": "fields-0053", "request": "users.json has an array at the top level. Could you list the name of each user in it?"}
+{"id": "fields-0054-p1", "of": "fields-0054", "request": "inventory.json is a top-level array, give the names of items where in_stock is false"}
+{"id": "fields-0054-p2", "of": "fields-0054", "request": "Which items in inventory.json have in_stock set to false? The file is a top-level array, and I'd like their names."}
+{"id": "fields-0055-p1", "of": "fields-0055", "request": "number of entries in the tasks array of board.json"}
+{"id": "fields-0055-p2", "of": "fields-0055", "request": "Could you count the entries in board.json's tasks array for me?"}
+{"id": "fields-0056-p1", "of": "fields-0056", "request": "sum of the amount field in txns.json, which is an array of objects"}
+{"id": "fields-0056-p2", "of": "fields-0056", "request": "The file txns.json holds an array of objects. Could you add up the amount field?"}
+{"id": "fields-0057-p1", "of": "fields-0057", "request": "top-level keys of settings.json"}
+{"id": "fields-0057-p2", "of": "fields-0057", "request": "What are the top-level keys in settings.json? Please list them."}
+{"id": "fields-0058-p1", "of": "fields-0058", "request": "app.json: debug should be set to false"}
+{"id": "fields-0058-p2", "of": "fields-0058", "request": "Could you change debug so it's false in app.json?"}
+{"id": "fields-0059-p1", "of": "fields-0059", "request": "delete the apiKey key in client.json"}
+{"id": "fields-0059-p2", "of": "fields-0059", "request": "client.json has an apiKey key that I'd like removed from the file, please."}
+{"id": "fields-0060-p1", "of": "fields-0060", "request": "post.json tags array, second element"}
+{"id": "fields-0060-p2", "of": "fields-0060", "request": "What's the second element in the tags array of post.json?"}
+{"id": "fields-0061-p1", "of": "fields-0061", "request": "host with the highest load in servers.json (its an array), print only the host"}
+{"id": "fields-0061-p2", "of": "fields-0061", "request": "servers.json is an array. Could you find the host whose load is highest and print just that host?"}
+{"id": "fields-0062-p1", "of": "fields-0062", "request": "user field of each line in events.jsonl where level is error, one JSON object per line"}
+{"id": "fields-0062-p2", "of": "fields-0062", "request": "In events.jsonl every line is one JSON object. For each line where level is error, could you print the user field?"}
+{"id": "fields-0063-p1", "of": "fields-0063", "request": "response.json: value of content-type under headers"}
+{"id": "fields-0063-p2", "of": "fields-0063", "request": "Could you show me the value that content-type has under headers in response.json?"}
+{"id": "fields-0064-p1", "of": "fields-0064", "request": "unique country values across the records in data.json, which has a records array"}
+{"id": "fields-0064-p2", "of": "fields-0064", "request": "There's a records array in data.json. Could you list the unique values of country across those records?"}
+{"id": "fields-0065-p1", "of": "fields-0065", "request": "requests per status code in access.log, counted. status is the number right after the quoted request, some paths have spaces"}
+{"id": "fields-0065-p2", "of": "fields-0065", "request": "Could you count the requests for each status code in access.log? The status is the number that comes right after the quoted request, and note that some paths have spaces."}
+{"id": "fields-0066-p1", "of": "fields-0066", "request": "proxy.log unique client IPs, client IP is the first thing on each line"}
+{"id": "fields-0066-p2", "of": "fields-0066", "request": "In proxy.log the client IP is the first thing on each line. Could you list the unique client IPs?"}
+{"id": "fields-0067-p1", "of": "fields-0067", "request": "the 2 IPs with the most requests in web.log, each line starts with the IP"}
+{"id": "fields-0067-p2", "of": "fields-0067", "request": "Each line of web.log starts with the IP. Could you tell me the 2 IPs that made the most requests?"}
+{"id": "fields-0068-p1", "of": "fields-0068", "request": "users that show up in auth.log, name is after user="}
+{"id": "fields-0068-p2", "of": "fields-0068", "request": "Could you list which users appear in auth.log? The name is whatever comes after user=."}
+{"id": "fields-0069-p1", "of": "fields-0069", "request": "api.log lines with status 500, where status is the 3 digit number after the quoted request"}
+{"id": "fields-0069-p2", "of": "fields-0069", "request": "In api.log the status is the 3 digit number that follows the quoted request. Could you show me the lines whose status is 500?"}
+{"id": "fields-0070-p1", "of": "fields-0070", "request": "total of the bytes= values in transfer.log"}
+{"id": "fields-0070-p2", "of": "fields-0070", "request": "Could you sum up all the bytes= values found in transfer.log?"}
+{"id": "fields-0071-p1", "of": "fields-0071", "request": "count of 404s in site.log, status code comes after the quoted request"}
+{"id": "fields-0071-p2", "of": "fields-0071", "request": "The status code follows the quoted request in site.log. Could you tell me the number of 404s in there?"}
+{"id": "fields-0072-p1", "of": "fields-0072", "request": "nginx.log paths that returned 404. path is inside the quoted request, status is right after it"}
+{"id": "fields-0072-p2", "of": "fields-0072", "request": "Which paths gave back a 404 in nginx.log? The path is inside the quoted request, and the status comes right after it."}
+{"id": "fields-0073-p1", "of": "fields-0073", "request": "slowest request in timing.log, meaning print the line that has the largest duration_ms= value"}
+{"id": "fields-0073-p2", "of": "fields-0073", "request": "I'm after the slowest request in timing.log. In other words, could you print the line whose duration_ms= value is the largest?"}
+{"id": "fields-0074-p1", "of": "fields-0074", "request": "from every line of events.log pull out the timestamp inside the square brackets"}
+{"id": "fields-0074-p2", "of": "fields-0074", "request": "Every line of events.log has a timestamp inside square brackets. Could you extract that timestamp from each line?"}
+{"id": "fields-0075-p1", "of": "fields-0075", "request": "ERROR lines per component in service.log, counted. each line is timestamp, level, component, then the message"}
+{"id": "fields-0075-p2", "of": "fields-0075", "request": "Each line of service.log is: timestamp, level, component, then the message. Could you count the ERROR lines for each component?"}
+{"id": "fields-0076-p1", "of": "fields-0076", "request": "value of timeout in app.conf, the file is key=value lines"}
+{"id": "fields-0076-p2", "of": "fields-0076", "request": "app.conf is made of key=value lines. Could you tell me the value timeout is set to?"}
+{"id": "fields-0077-p1", "of": "fields-0077", "request": "server.properties: max_connections should be 200"}
+{"id": "fields-0077-p2", "of": "fields-0077", "request": "Could you change max_connections in server.properties so it's set to 200?"}
+{"id": "fields-0078-p1", "of": "fields-0078", "request": "value of DATABASE_URL in .env"}
+{"id": "fields-0078-p2", "of": "fields-0078", "request": "Could you show me the value that DATABASE_URL has in .env?"}
+{"id": "fields-0079-p1", "of": "fields-0079", "request": "config.ini, port from the [database] section"}
+{"id": "fields-0079-p2", "of": "fields-0079", "request": "What's the port given in the [database] section of config.ini?"}
+{"id": "fields-0080-p1", "of": "fields-0080", "request": "user under [smtp] in mail.ini, entries look like key = value"}
+{"id": "fields-0080-p2", "of": "fields-0080", "request": "The entries in mail.ini look like key = value. Could you tell me the user that's under [smtp]?"}
+{"id": "fields-0081-p1", "of": "fields-0081", "request": "key names in settings.env, its KEY=value per line, comments skipped"}
+{"id": "fields-0081-p2", "of": "fields-0081", "request": "settings.env has KEY=value per line. Could you list just the key names and skip the comments?"}
+{"id": "fields-0082-p1", "of": "fields-0082", "request": "delete the LEGACY_MODE line in flags.env"}
+{"id": "fields-0082-p2", "of": "fields-0082", "request": "There's a LEGACY_MODE line in flags.env. Could you take that line out?"}
+{"id": "fields-0083-p1", "of": "fields-0083", "request": "svc.ini [logging] section: level should become debug"}
+{"id": "fields-0083-p2", "of": "fields-0083", "request": "Could you set level to debug in svc.ini, in its [logging] section?"}
+{"id": "fields-0084-p1", "of": "fields-0084", "request": "sections in tox.ini"}
+{"id": "fields-0084-p2", "of": "fields-0084", "request": "Could you show me the sections that tox.ini has?"}
+{"id": "fields-0085-p1", "of": "fields-0085", "request": "CFBundleVersion from Info.plist"}
+{"id": "fields-0085-p2", "of": "fields-0085", "request": "Could you tell me the CFBundleVersion that Info.plist has?"}
+{"id": "fields-0086-p1", "of": "fields-0086", "request": "prefs.plist, the Width inside Window"}
+{"id": "fields-0086-p2", "of": "fields-0086", "request": "What is the value of Width inside Window in prefs.plist?"}
+{"id": "fields-0087-p1", "of": "fields-0087", "request": "server.plist: Port should be 9090"}
+{"id": "fields-0087-p2", "of": "fields-0087", "request": "Could you change Port in server.plist so that it's 9090?"}
+{"id": "fields-0088-p1", "of": "fields-0088", "request": "remove the DebugMenu key in app.plist"}
+{"id": "fields-0088-p2", "of": "fields-0088", "request": "app.plist has a DebugMenu key. Could you delete that key from it?"}
+{"id": "fields-0089-p1", "of": "fields-0089", "request": "meta.plist needs a new key Owner with the value Dana Lee"}
+{"id": "fields-0089-p2", "of": "fields-0089", "request": "Could you put a key Owner into meta.plist and give it the value Dana Lee?"}
+{"id": "fields-0090-p1", "of": "fields-0090", "request": "show sync.plist in a readable form, its a binary plist"}
+{"id": "fields-0090-p2", "of": "fields-0090", "request": "The file sync.plist is a binary plist. Could you print it out in a form I can read?"}
+{"id": "fields-0091-p1", "of": "fields-0091", "request": "count the items in the Hosts array of net.plist"}
+{"id": "fields-0091-p2", "of": "fields-0091", "request": "In net.plist there's a Hosts array. Could you tell me the number of items in it?"}
+{"id": "fields-0092-p1", "of": "fields-0092", "request": "AutoUpdate should be off in updater.plist"}
+{"id": "fields-0092-p2", "of": "fields-0092", "request": "Could you switch AutoUpdate off in updater.plist for me?"}
+{"id": "fields-0093-p1", "of": "fields-0093", "request": "total of the \"Unit Price\" column of invoice.csv"}
+{"id": "fields-0093-p2", "of": "fields-0093", "request": "Could you add up the \"Unit Price\" column in invoice.csv for me?"}
+{"id": "fields-0094-p1", "of": "fields-0094", "request": "results.tsv is a tab separated file, show the gene and pvalue columns"}
+{"id": "fields-0094-p2", "of": "fields-0094", "request": "Could you print the gene and pvalue columns from results.tsv? It's a tab separated file."}
+{"id": "fields-0095-p1", "of": "fields-0095", "request": "pairs.csv printed with its first two columns swapped"}
+{"id": "fields-0095-p2", "of": "fields-0095", "request": "Could you show pairs.csv, but with the first two columns swapped around?"}
+{"id": "fields-0096-p1", "of": "fields-0096", "request": "number of columns in wide.csv"}
+{"id": "fields-0096-p2", "of": "fields-0096", "request": "Could you tell me the count of columns that wide.csv has?"}
+{"id": "fields-0097-p1", "of": "fields-0097", "request": "which column number is email in signup.csv"}
+{"id": "fields-0097-p2", "of": "fields-0097", "request": "In signup.csv, email is which column, counting by number?"}
+{"id": "fields-0098-p1", "of": "fields-0098", "request": "column names of metrics.csv, one per line"}
+{"id": "fields-0098-p2", "of": "fields-0098", "request": "Could you print the names of the columns in metrics.csv, with one on each line?"}
+{"id": "fields-0099-p1", "of": "fields-0099", "request": "owner with the highest balance in accounts.csv"}
+{"id": "fields-0099-p2", "of": "fields-0099", "request": "Whose balance is the highest in accounts.csv? Please print the owner."}
+{"id": "fields-0100-p1", "of": "fields-0100", "request": "total hours per dept from hours.txt. three whitespace-separated fields per line, no header: name, dept, hours"}
+{"id": "fields-0100-p2", "of": "fields-0100", "request": "Each line of hours.txt has three whitespace-separated fields, and there's no header: name, dept, hours. Could you give me the total hours for each dept?"}

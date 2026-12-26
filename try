@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Ask the current trained model for commands, without changing any settings.
+
+It starts llama-server with the model in $MODELS_DIR/meant-current.gguf
+(MODELS_DIR defaults to ~/Models), sends each request through lib/suggest.pl
+of the meant.sh checkout named by MEANT_REPO, as meant.sh would, and prints
+the command. It never runs a command.
+
+Usage:
+  ./try "move all the pdfs into a folder called papers"
+  ./try                      (then type requests, one per line; Ctrl-D ends)
+  ./try --model FILE.gguf "request"
+"""
+
+import os
+import sys
+
+JOB = os.path.dirname(os.path.realpath(__file__))
+sys.path.insert(0, os.path.join(JOB, "training"))
+
+import collect  # noqa: E402  (the path is set just above)
+
+DEFAULT_MODEL = os.path.join(os.path.expanduser(os.environ.get("MODELS_DIR") or "~/Models"), "meant-current.gguf")
+
+
+def answer(path, request):
+    """Print the command for one request, with the seconds it took."""
+    result = path.ask(request)
+    if result["command"]:
+        print(f"{result['command']}\n  ({result['seconds']:.2f} s)")
+    else:
+        print(f"no command: {result['status']} {result['reason']}")
+
+
+def main():
+    args = sys.argv[1:]
+    model = DEFAULT_MODEL
+    if args[:1] == ["--model"]:
+        model, args = args[1], args[2:]
+    if not os.path.exists(model):
+        raise SystemExit(f"{model} does not exist yet")
+    log_path = os.path.join(JOB, "try-server.log")
+    with collect.LlamaServer(model, collect.free_port(), 8192, ["--reasoning", "off"], log_path) as server:
+        server.wait_until_ready()
+        path = collect.ProductionPath(server.base_url, 10, False)
+        try:
+            path.ask("list files")  # warm the model so the first timing is fair
+            if args:
+                answer(path, " ".join(args))
+                return
+            print("Type a request and press Enter. Ctrl-D ends.", file=sys.stderr)
+            for line in sys.stdin:
+                if line.strip():
+                    answer(path, line.strip())
+        finally:
+            path.close()
+
+
+main()

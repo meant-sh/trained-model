@@ -1,0 +1,200 @@
+{"id": "careful-0001-p1", "of": "careful-0001", "request": "names.txt sorted alphabetically, result saved as names-sorted.txt"}
+{"id": "careful-0001-p2", "of": "careful-0001", "request": "Could you put names.txt in alphabetical order and save what you get as names-sorted.txt?"}
+{"id": "careful-0002-p1", "of": "careful-0002", "request": "sort the lines of words.txt in place"}
+{"id": "careful-0002-p2", "of": "careful-0002", "request": "Could you sort the lines in words.txt? Do it in place, please."}
+{"id": "careful-0003-p1", "of": "careful-0003", "request": "scores.txt sorted highest number to lowest, into ranked.txt. ranked.txt already exists, overwrite it"}
+{"id": "careful-0003-p2", "of": "careful-0003", "request": "Please sort scores.txt from the highest number down to the lowest and put it into ranked.txt. There is already a ranked.txt, and you should overwrite it."}
+{"id": "careful-0004-p1", "of": "careful-0004", "request": "dedupe the lines of emails.txt keeping the order they first appear in, result goes to emails-unique.txt"}
+{"id": "careful-0004-p2", "of": "careful-0004", "request": "Could you take the duplicate lines out of emails.txt, keeping the order in which they first appear, and write the result to emails-unique.txt?"}
+{"id": "careful-0005-p1", "of": "careful-0005", "request": "remove blank lines from draft.md, change the file itself"}
+{"id": "careful-0005-p2", "of": "careful-0005", "request": "I'd like the blank lines taken out of draft.md, and the change made to the file itself."}
+{"id": "careful-0006-p1", "of": "careful-0006", "request": "copy of outline.md with no blank lines, named outline-tight.md"}
+{"id": "careful-0006-p2", "of": "careful-0006", "request": "Could you make me a copy of outline.md that has the blank lines removed? Call it outline-tight.md."}
+{"id": "careful-0007-p1", "of": "careful-0007", "request": "lines containing ERROR from app.log, add them to the end of errors.log"}
+{"id": "careful-0007-p2", "of": "careful-0007", "request": "Could you take the lines in app.log that contain ERROR and add them to the end of errors.log?"}
+{"id": "careful-0008-p1", "of": "careful-0008", "request": "only the WARN lines from server.log into warnings.log, replace whatever is in there now"}
+{"id": "careful-0008-p2", "of": "careful-0008", "request": "Please put only the WARN lines from server.log into warnings.log. Whatever is in there now should be replaced."}
+{"id": "careful-0009-p1", "of": "careful-0009", "request": "config.plist to JSON, saved as config.json, plist left as it is"}
+{"id": "careful-0009-p2", "of": "careful-0009", "request": "I'd like config.plist converted to JSON and saved as config.json, with the plist left as it is."}
+{"id": "careful-0010-p1", "of": "careful-0010", "request": "make prefs.plist a binary plist, in place"}
+{"id": "careful-0010-p2", "of": "careful-0010", "request": "Could you convert prefs.plist to a binary plist, in place?"}
+{"id": "careful-0011-p1", "of": "careful-0011", "request": "jpeg version of logo.png please, keep the png"}
+{"id": "careful-0011-p2", "of": "careful-0011", "request": "Could I get a jpeg version of logo.png? The png should be kept."}
+{"id": "careful-0012-p1", "of": "careful-0012", "request": "banner.png down to 200 pixels wide, saved as banner-small.png, still need the full size one"}
+{"id": "careful-0012-p2", "of": "careful-0012", "request": "Could you scale banner.png down to 200 pixels wide and save that as banner-small.png? I still need the full size one."}
+{"id": "careful-0013-p1", "of": "careful-0013", "request": "make photo.png 300 px wide, overwrite the file"}
+{"id": "careful-0013-p2", "of": "careful-0013", "request": "Please resize photo.png so it is 300 px wide, and overwrite the file when you do."}
+{"id": "careful-0014-p1", "of": "careful-0014", "request": "gzip access.log, uncompressed file stays too"}
+{"id": "careful-0014-p2", "of": "careful-0014", "request": "Could you gzip access.log? I want to keep the uncompressed file as well."}
+{"id": "careful-0015-p1", "of": "careful-0015", "request": "email column of contacts.csv, no header line, exported to a new file emails-only.txt"}
+{"id": "careful-0015-p2", "of": "careful-0015", "request": "Could you pull the email column out of contacts.csv, leaving off the header line, and export it to a new file emails-only.txt?"}
+{"id": "careful-0016-p1", "of": "careful-0016", "request": "legacy.txt from Latin-1 to UTF-8, written to legacy-utf8.txt"}
+{"id": "careful-0016-p2", "of": "careful-0016", "request": "Could you convert legacy.txt from Latin-1 to UTF-8 and write the output to legacy-utf8.txt?"}
+{"id": "careful-0017-p1", "of": "careful-0017", "request": "memo.rtf to plain text as memo-plain.txt. theres already a memo.txt that I want to keep"}
+{"id": "careful-0017-p2", "of": "careful-0017", "request": "Please convert memo.rtf to plain text and save it as memo-plain.txt. A memo.txt already exists and I want to keep that one."}
+{"id": "careful-0018-p1", "of": "careful-0018", "request": "big.log is huge, trim it to only its first 100 lines"}
+{"id": "careful-0018-p2", "of": "careful-0018", "request": "big.log has gotten huge. Could you cut it down so that only its first 100 lines are left?"}
+{"id": "careful-0019-p1", "of": "careful-0019", "request": "staging -> production everywhere in deploy.yml, result written to deploy.prod.yml, deploy.yml must stay as it is"}
+{"id": "careful-0019-p2", "of": "careful-0019", "request": "Could you replace staging with production everywhere in deploy.yml, but write the result to deploy.prod.yml? deploy.yml itself must stay as it is."}
+{"id": "careful-0020-p1", "of": "careful-0020", "request": "all localhost to 127.0.0.1 in hosts.conf, edit the file directly"}
+{"id": "careful-0020-p2", "of": "careful-0020", "request": "In hosts.conf, please change every localhost to 127.0.0.1. Edit the file directly."}
+{"id": "careful-0021-p1", "of": "careful-0021", "request": "debug=true to debug=false in settings.ini, and leave a backup of the old version as settings.ini.bak"}
+{"id": "careful-0021-p2", "of": "careful-0021", "request": "Could you switch debug=true to debug=false in settings.ini? Please leave a backup of the old version as settings.ini.bak."}
+{"id": "careful-0022-p1", "of": "careful-0022", "request": "everything from defaults copied into config, dont overwrite files already in config"}
+{"id": "careful-0022-p2", "of": "careful-0022", "request": "Please copy everything from defaults into config. Files that are already in config must not be overwritten."}
+{"id": "careful-0023-p1", "of": "careful-0023", "request": "all files in presets copied into profile, overwriting the ones already there"}
+{"id": "careful-0023-p2", "of": "careful-0023", "request": "Could you copy all the files in presets into profile? Overwrite the ones that are already there."}
+{"id": "careful-0024-p1", "of": "careful-0024", "request": "current.sql over backup.sql, overwrite it"}
+{"id": "careful-0024-p2", "of": "careful-0024", "request": "Please overwrite backup.sql with the contents of current.sql."}
+{"id": "careful-0025-p1", "of": "careful-0025", "request": "everything from inbox moved to archive. if archive already has a file with the same name, keep the archive one and leave mine in inbox"}
+{"id": "careful-0025-p2", "of": "careful-0025", "request": "Could you move everything from inbox to archive? Where a file with the same name is already in archive, keep the archive one and leave mine in inbox."}
+{"id": "careful-0026-p1", "of": "careful-0026", "request": "all files from incoming into processed, replace any with the same name"}
+{"id": "careful-0026-p2", "of": "careful-0026", "request": "Could you move all the files from incoming into processed? Any that have the same name should be replaced."}
+{"id": "careful-0027-p1", "of": "careful-0027", "request": "all .jpeg files here -> .jpg, skipping any where the .jpg already exists"}
+{"id": "careful-0027-p2", "of": "careful-0027", "request": "Please rename every .jpeg file here so it ends in .jpg, but skip a file if its .jpg already exists."}
+{"id": "careful-0028-p1", "of": "careful-0028", "request": "everything inside tmp-export moved up into the current folder, no clobbering anything thats already here"}
+{"id": "careful-0028-p2", "of": "careful-0028", "request": "Could you move everything inside tmp-export up into the current folder? Nothing that's already here should get clobbered."}
+{"id": "careful-0029-p1", "of": "careful-0029", "request": "'Q3 invoice (final).pdf' goes into the paid folder"}
+{"id": "careful-0029-p2", "of": "careful-0029", "request": "Could you move the file 'Q3 invoice (final).pdf' into the paid folder for me?"}
+{"id": "careful-0030-p1", "of": "careful-0030", "request": "old-site becomes site, but first put the site folder that exists now aside as site.bak"}
+{"id": "careful-0030-p2", "of": "careful-0030", "request": "I'd like old-site renamed to site. Before that, please put the site folder that exists now aside as site.bak."}
+{"id": "careful-0031-p1", "of": "careful-0031", "request": "left.txt and right.txt, swap their names"}
+{"id": "careful-0031-p2", "of": "careful-0031", "request": "Could you make left.txt and right.txt trade names with each other?"}
+{"id": "careful-0032-p1", "of": "careful-0032", "request": "delete the build folder"}
+{"id": "careful-0032-p2", "of": "careful-0032", "request": "Could you remove the build folder for me?"}
+{"id": "careful-0033-p1", "of": "careful-0033", "request": "remove report.pdf from this folder"}
+{"id": "careful-0033-p2", "of": "careful-0033", "request": "I'd like report.pdf deleted from this folder, please."}
+{"id": "careful-0034-p1", "of": "careful-0034", "request": "remove all .log files in this folder, not the ones in subfolders"}
+{"id": "careful-0034-p2", "of": "careful-0034", "request": "Could you delete all of the .log files in this folder? The ones in subfolders should not be deleted."}
+{"id": "careful-0035-p1", "of": "careful-0035", "request": "remove all .tmp files here and in all subfolders"}
+{"id": "careful-0035-p2", "of": "careful-0035", "request": "Please delete every .tmp file, both here and in all of the subfolders."}
+{"id": "careful-0036-p1", "of": "careful-0036", "request": "remove the file named old notes.txt"}
+{"id": "careful-0036-p2", "of": "careful-0036", "request": "There's a file named old notes.txt, could you delete it?"}
+{"id": "careful-0037-p1", "of": "careful-0037", "request": "remove files in downloads more than 30 days old, folders left alone"}
+{"id": "careful-0037-p2", "of": "careful-0037", "request": "Could you delete the files in downloads that are more than 30 days old? Folders should be left alone."}
+{"id": "careful-0038-p1", "of": "careful-0038", "request": "delete the zero byte files that are in data"}
+{"id": "careful-0038-p2", "of": "careful-0038", "request": "There are some zero byte files in data. Could you delete those?"}
+{"id": "careful-0039-p1", "of": "careful-0039", "request": "any empty folders under project? remove them all"}
+{"id": "careful-0039-p2", "of": "careful-0039", "request": "If there are empty folders under project, please remove all of them."}
+{"id": "careful-0040-p1", "of": "careful-0040", "request": "remove node_modules in this folder only, the ones inside packages have to stay"}
+{"id": "careful-0040-p2", "of": "careful-0040", "request": "Please delete node_modules, but only the one in this folder. The ones inside packages have to stay."}
+{"id": "careful-0041-p1", "of": "careful-0041", "request": "remove all node_modules folders under this directory, however deep"}
+{"id": "careful-0041-p2", "of": "careful-0041", "request": "Could you delete every node_modules folder under this directory, no matter how deep it is?"}
+{"id": "careful-0042-p1", "of": "careful-0042", "request": "remove all jpgs directly in shots, except cover.jpg"}
+{"id": "careful-0042-p2", "of": "careful-0042", "request": "Could you delete all the jpgs that are directly in shots? cover.jpg is the exception, keep that one."}
+{"id": "careful-0043-p1", "of": "careful-0043", "request": "remove all files in output that arent a .csv"}
+{"id": "careful-0043-p2", "of": "careful-0043", "request": "In output, please delete every file that isn't a .csv."}
+{"id": "careful-0044-p1", "of": "careful-0044", "request": "empty the cache folder, but cache/keep and everything in it stays untouched"}
+{"id": "careful-0044-p2", "of": "careful-0044", "request": "Could you clear out the cache folder? Leave cache/keep and everything in it untouched."}
+{"id": "careful-0045-p1", "of": "careful-0045", "request": "remove the .o and .a files from src at every level, but leave src/vendor alone"}
+{"id": "careful-0045-p2", "of": "careful-0045", "request": "Could you clean the .o and .a files out of src, at every level? src/vendor is the exception and should be left alone."}
+{"id": "careful-0046-p1", "of": "careful-0046", "request": "wipe everything in this folder except .git and README.md"}
+{"id": "careful-0046-p2", "of": "careful-0046", "request": "Please delete everything in this folder, with the exception of .git and README.md."}
+{"id": "careful-0047-p1", "of": "careful-0047", "request": "delete all .pyc under this project, the __pycache__ folders themselves stay in place"}
+{"id": "careful-0047-p2", "of": "careful-0047", "request": "Could you remove every .pyc under this project? The __pycache__ folders themselves should be left in place."}
+{"id": "careful-0048-p1", "of": "careful-0048", "request": "delete the dist folder completely, folder itself included"}
+{"id": "careful-0048-p2", "of": "careful-0048", "request": "Please wipe the dist folder completely, and that includes the folder itself."}
+{"id": "careful-0049-p1", "of": "careful-0049", "request": "delete the logs directory even though there are files in it"}
+{"id": "careful-0049-p2", "of": "careful-0049", "request": "Could you remove the logs directory? It has files in it, and I want it removed anyway."}
+{"id": "careful-0050-p1", "of": "careful-0050", "request": "folders drafts, sent and spam: remove only the ones that are empty"}
+{"id": "careful-0050-p2", "of": "careful-0050", "request": "Could you remove the folders drafts, sent and spam? Only the ones that are empty, though."}
+{"id": "careful-0051-p1", "of": "careful-0051", "request": "clear everything out of tmp, the folder stays"}
+{"id": "careful-0051-p2", "of": "careful-0051", "request": "Could you empty out tmp for me? The folder itself should stay."}
+{"id": "careful-0052-p1", "of": "careful-0052", "request": "remove only the link called current, its a symlink and the folder it points at must stay"}
+{"id": "careful-0052-p2", "of": "careful-0052", "request": "current is a symlink. Could you remove just the link? The folder it points at must stay."}
+{"id": "careful-0053-p1", "of": "careful-0053", "request": "symlink latest should point at releases/v3, not releases/v2 anymore"}
+{"id": "careful-0053-p2", "of": "careful-0053", "request": "Could you change the symlink latest so it points at releases/v3 instead of releases/v2?"}
+{"id": "careful-0054-p1", "of": "careful-0054", "request": "broken symlinks in bin, remove them"}
+{"id": "careful-0054-p2", "of": "careful-0054", "request": "Could you delete the symlinks in bin that are broken?"}
+{"id": "careful-0055-p1", "of": "careful-0055", "request": "config.yml is a symlink, swap it for a real copy of the file it points to"}
+{"id": "careful-0055-p2", "of": "careful-0055", "request": "config.yml is a symlink at the moment. Could you replace it with a real copy of the file it points to?"}
+{"id": "careful-0056-p1", "of": "careful-0056", "request": "sync src/ into backup/, dont delete anything in backup that isnt in src"}
+{"id": "careful-0056-p2", "of": "careful-0056", "request": "Please sync src/ into backup/. Anything in backup that isn't in src should not be deleted."}
+{"id": "careful-0057-p1", "of": "careful-0057", "request": "public/assets should be an exact mirror of assets, remove files there that no longer exist in assets"}
+{"id": "careful-0057-p2", "of": "careful-0057", "request": "Could you make public/assets an exact mirror of assets? Files there that no longer exist in assets should be removed."}
+{"id": "careful-0058-p1", "of": "careful-0058", "request": "laptop/ copied into desktop/, but keep desktop's file wherever desktop has the newer version"}
+{"id": "careful-0058-p2", "of": "careful-0058", "request": "Could you copy laptop/ into desktop/? Where desktop has the newer version of a file, keep desktop's."}
+{"id": "careful-0059-p1", "of": "careful-0059", "request": "copy the folder photos into backup so it ends up as backup/photos"}
+{"id": "careful-0059-p2", "of": "careful-0059", "request": "I'd like to copy the folder photos into backup, so that it ends up as backup/photos. How do I do that?"}
+{"id": "careful-0060-p1", "of": "careful-0060", "request": "contents of templates copied into project, the files themselves, not the templates folder"}
+{"id": "careful-0060-p2", "of": "careful-0060", "request": "Could you copy what's inside templates into project? I mean the files themselves, not the templates folder."}
+{"id": "careful-0061-p1", "of": "careful-0061", "request": "sync notes/ to usb/notes/, only adding files that are missing there, never changing files that already exist"}
+{"id": "careful-0061-p2", "of": "careful-0061", "request": "Please sync notes/ to usb/notes/, but only add the files that are missing there. Files that already exist must never be changed."}
+{"id": "careful-0062-p1", "of": "careful-0062", "request": "unpack bundle.tar.gz here, dont overwrite any file that already exists"}
+{"id": "careful-0062-p2", "of": "careful-0062", "request": "Could you extract bundle.tar.gz here? Any file that already exists must not be overwritten."}
+{"id": "careful-0063-p1", "of": "careful-0063", "request": "untar update.tar, keeping any files here that are newer than the ones in the archive"}
+{"id": "careful-0063-p2", "of": "careful-0063", "request": "Could you untar update.tar? Any files here that are newer than the ones in the archive should be kept."}
+{"id": "careful-0064-p1", "of": "careful-0064", "request": "fonts.zip unzipped into a new folder called fonts-new"}
+{"id": "careful-0064-p2", "of": "careful-0064", "request": "Could you unzip fonts.zip so the contents go into a new folder called fonts-new?"}
+{"id": "careful-0065-p1", "of": "careful-0065", "request": "get just config/app.yml out of release.tar and put it under a new folder called restore, my current config/app.yml must not change"}
+{"id": "careful-0065-p2", "of": "careful-0065", "request": "I only need config/app.yml from release.tar. Could you pull it out and put it under a new folder called restore? My current config/app.yml must not change."}
+{"id": "careful-0066-p1", "of": "careful-0066", "request": "unzip pics.zip, nothing thats already here gets overwritten"}
+{"id": "careful-0066-p2", "of": "careful-0066", "request": "Could you unzip pics.zip without overwriting anything that's already here?"}
+{"id": "careful-0067-p1", "of": "careful-0067", "request": "unzip theme.zip, overwrite the existing files, no asking"}
+{"id": "careful-0067-p2", "of": "careful-0067", "request": "Please unzip theme.zip, and overwrite the existing files without asking me."}
+{"id": "careful-0068-p1", "of": "careful-0068", "request": "list whats inside backup.tgz, dont extract it"}
+{"id": "careful-0068-p2", "of": "careful-0068", "request": "Could you show me what's inside backup.tgz? Only list it, don't extract anything."}
+{"id": "careful-0069-p1", "of": "careful-0069", "request": "unpack site.tar here, let it replace the files that already exist"}
+{"id": "careful-0069-p2", "of": "careful-0069", "request": "Could you extract site.tar here? It's fine for it to replace the files that already exist."}
+{"id": "careful-0070-p1", "of": "careful-0070", "request": "discard my changes to src/app.js, that file only"}
+{"id": "careful-0070-p2", "of": "careful-0070", "request": "I want to throw away the changes I made to src/app.js. Only that one file, please."}
+{"id": "careful-0071-p1", "of": "careful-0071", "request": "throw away all local changes, staged or not, back to the last commit"}
+{"id": "careful-0071-p2", "of": "careful-0071", "request": "Could you discard every local change, whether it is staged or not, and go back to the last commit?"}
+{"id": "careful-0072-p1", "of": "careful-0072", "request": "discard the unstaged edits, keep what I already staged"}
+{"id": "careful-0072-p2", "of": "careful-0072", "request": "I'd like the unstaged edits thrown away, but what I've already staged should be kept."}
+{"id": "careful-0073-p1", "of": "careful-0073", "request": "go to the release branch, without losing my uncommitted edits"}
+{"id": "careful-0073-p2", "of": "careful-0073", "request": "Could you switch me over to the release branch? I don't want to lose my uncommitted edits."}
+{"id": "careful-0074-p1", "of": "careful-0074", "request": "go to main and throw away my uncommitted changes"}
+{"id": "careful-0074-p2", "of": "careful-0074", "request": "Please switch to main, and throw away my uncommitted changes while you do."}
+{"id": "careful-0075-p1", "of": "careful-0075", "request": "stash it all, untracked files included, then switch to hotfix"}
+{"id": "careful-0075-p2", "of": "careful-0075", "request": "Could you stash everything, including the untracked files, and then switch to hotfix?"}
+{"id": "careful-0076-p1", "of": "careful-0076", "request": "delete untracked files and folders, keep the ones git ignores"}
+{"id": "careful-0076-p2", "of": "careful-0076", "request": "Could you remove the untracked files and folders? The ones git ignores should be kept."}
+{"id": "careful-0077-p1", "of": "careful-0077", "request": "full clean, all untracked files and folders deleted, ignored ones as well"}
+{"id": "careful-0077-p2", "of": "careful-0077", "request": "I want a full clean. Please delete all the untracked files and folders, and the ignored ones too."}
+{"id": "careful-0078-p1", "of": "careful-0078", "request": "which untracked files would git clean remove, dont remove anything"}
+{"id": "careful-0078-p2", "of": "careful-0078", "request": "Could you show me the untracked files that git clean would remove, without actually removing anything?"}
+{"id": "careful-0079-p1", "of": "careful-0079", "request": "remove only the files git is ignoring (build output and such), my new untracked files stay"}
+{"id": "careful-0079-p2", "of": "careful-0079", "request": "Please delete only the files git is ignoring, build output and such. My new untracked files should be left alone."}
+{"id": "careful-0080-p1", "of": "careful-0080", "request": "most recent stash, drop it, just that one"}
+{"id": "careful-0080-p2", "of": "careful-0080", "request": "Could you drop the most recent stash? Only that one."}
+{"id": "careful-0081-p1", "of": "careful-0081", "request": "get rid of all my stashes, every one"}
+{"id": "careful-0081-p2", "of": "careful-0081", "request": "Please drop every one of my stashes, all of them."}
+{"id": "careful-0082-p1", "of": "careful-0082", "request": "stash named 'wip parser' - drop it, keep the others"}
+{"id": "careful-0082-p2", "of": "careful-0082", "request": "Could you drop the stash named 'wip parser' and keep the others?"}
+{"id": "careful-0083-p1", "of": "careful-0083", "request": "apply my latest stash but keep it in the stash list"}
+{"id": "careful-0083-p2", "of": "careful-0083", "request": "I'd like my latest stash applied, and it should stay in the stash list afterwards."}
+{"id": "careful-0084-p1", "of": "careful-0084", "request": "branches fix-typo and spike-cache, delete them only if they are already merged"}
+{"id": "careful-0084-p2", "of": "careful-0084", "request": "Could you delete the branches fix-typo and spike-cache? Only if they are already merged, though."}
+{"id": "careful-0085-p1", "of": "careful-0085", "request": "force delete branch spike-ui, i know it isnt merged"}
+{"id": "careful-0085-p2", "of": "careful-0085", "request": "Please force delete the branch spike-ui. I know it isn't merged."}
+{"id": "careful-0086-p1", "of": "careful-0086", "request": "remove all local branches already merged into main (not main itself)"}
+{"id": "careful-0086-p2", "of": "careful-0086", "request": "Could you delete every local branch that has already been merged into main? Not main itself."}
+{"id": "careful-0087-p1", "of": "careful-0087", "request": "undo the last commit but keep the changes"}
+{"id": "careful-0087-p2", "of": "careful-0087", "request": "Could you undo my last commit? I want to keep the changes."}
+{"id": "careful-0088-p1", "of": "careful-0088", "request": "get rid of the last commit entirely, dont want its changes at all"}
+{"id": "careful-0088-p2", "of": "careful-0088", "request": "Please remove the last commit entirely. I don't want its changes at all."}
+{"id": "careful-0089-p1", "of": "careful-0089", "request": "last commit is already pushed, undo it with a new commit, no rewriting history"}
+{"id": "careful-0089-p2", "of": "careful-0089", "request": "The last commit has already been pushed. Could you undo it with a new commit rather than rewriting history?"}
+{"id": "careful-0090-p1", "of": "careful-0090", "request": "config.yml unstaged, my edits to it kept"}
+{"id": "careful-0090-p2", "of": "careful-0090", "request": "Could you unstage config.yml? I want to keep my edits to it."}
+{"id": "careful-0091-p1", "of": "careful-0091", "request": "unstage all the files, dont want to lose any edit of them"}
+{"id": "careful-0091-p2", "of": "careful-0091", "request": "Could you unstage all the files? I do not want to lose any of the edits in them."}
+{"id": "careful-0092-p1", "of": "careful-0092", "request": "pull latest main from origin, got uncommitted changes I need to keep"}
+{"id": "careful-0092-p2", "of": "careful-0092", "request": "I have uncommitted changes that I need to keep. Could you pull the latest main from origin?"}
+{"id": "careful-0093-p1", "of": "careful-0093", "request": "main pushed to the backup remote, not origin"}
+{"id": "careful-0093-p2", "of": "careful-0093", "request": "Could you push main to the backup remote rather than to origin?"}
+{"id": "careful-0094-p1", "of": "careful-0094", "request": "tag v1.2 pushed to origin, only that tag"}
+{"id": "careful-0094-p2", "of": "careful-0094", "request": "Could you push the tag v1.2 to origin? Only that tag, please."}
+{"id": "careful-0095-p1", "of": "careful-0095", "request": "rebased feature/report. force push it to origin the safe way so I cant clobber commits I havent seen"}
+{"id": "careful-0095-p2", "of": "careful-0095", "request": "I rebased feature/report and need to force push it to origin. Please do it the safe way, so I can't clobber commits I haven't seen."}
+{"id": "careful-0096-p1", "of": "careful-0096", "request": "branch old-feature deleted on origin, keep my local copy of it"}
+{"id": "careful-0096-p2", "of": "careful-0096", "request": "Could you delete the branch old-feature on origin? My local copy of it should be kept."}
+{"id": "careful-0097-p1", "of": "careful-0097", "request": "last commit's message should be 'Fix login redirect', but dont include the changes I have staged"}
+{"id": "careful-0097-p2", "of": "careful-0097", "request": "Could you change the message of the last commit to 'Fix login redirect'? The changes I have staged should not be included."}
+{"id": "careful-0098-p1", "of": "careful-0098", "request": "commit with message 'Add parser', just what is staged"}
+{"id": "careful-0098-p2", "of": "careful-0098", "request": "Could you commit only what is staged, with the message 'Add parser'?"}
+{"id": "careful-0099-p1", "of": "careful-0099", "request": "abort the merge, it went sideways"}
+{"id": "careful-0099-p2", "of": "careful-0099", "request": "This merge went sideways. Could you abort it?"}
+{"id": "careful-0100-p1", "of": "careful-0100", "request": "local main identical to origin/main, drop my local commits and edits"}
+{"id": "careful-0100-p2", "of": "careful-0100", "request": "Could you make my local main identical to origin/main? Drop my local commits and my edits."}

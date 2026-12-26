@@ -1,0 +1,200 @@
+{"id": "githist-0001-p1", "of": "githist-0001", "request": "commits since v1.2.0"}
+{"id": "githist-0001-p2", "of": "githist-0001", "request": "Could you show me the commits that have gone in since v1.2.0?"}
+{"id": "githist-0002-p1", "of": "githist-0002", "request": "names of files changed between v1.1.0 and v1.2.0, names only"}
+{"id": "githist-0002-p2", "of": "githist-0002", "request": "I'd like to know which files changed between v1.1.0 and v1.2.0. Only the names are needed."}
+{"id": "githist-0003-p1", "of": "githist-0003", "request": "what files did the last commit touch"}
+{"id": "githist-0003-p2", "of": "githist-0003", "request": "Could you list the files that were touched by the last commit?"}
+{"id": "githist-0004-p1", "of": "githist-0004", "request": "all files modified in the last 3 commits"}
+{"id": "githist-0004-p2", "of": "githist-0004", "request": "Which files were modified over the last 3 commits? Please list every one of them."}
+{"id": "githist-0005-p1", "of": "githist-0005", "request": "src/cart.py, who changed it the most times"}
+{"id": "githist-0005-p2", "of": "githist-0005", "request": "I'm wondering which person has changed src/cart.py the most times, can you find out?"}
+{"id": "githist-0006-p1", "of": "githist-0006", "request": "commit counts by author"}
+{"id": "githist-0006-p2", "of": "githist-0006", "request": "How many commits has each author made? I'd like the number per author."}
+{"id": "githist-0007-p1", "of": "githist-0007", "request": "author and date of the very first commit in this repo"}
+{"id": "githist-0007-p2", "of": "githist-0007", "request": "I'd like to know who made the very first commit in this repo, and what date it was made on."}
+{"id": "githist-0008-p1", "of": "githist-0008", "request": "most recent commit touching src/tax.py"}
+{"id": "githist-0008-p2", "of": "githist-0008", "request": "What was the last commit that touched src/tax.py? Please show it to me."}
+{"id": "githist-0009-p1", "of": "githist-0009", "request": "which commit deleted legacy/old_api.py, its gone"}
+{"id": "githist-0009-p2", "of": "githist-0009", "request": "legacy/old_api.py isn't around anymore. Can you find the commit that deleted it?"}
+{"id": "githist-0010-p1", "of": "githist-0010", "request": "commits mentioning coupon in the message"}
+{"id": "githist-0010-p2", "of": "githist-0010", "request": "Could you find the commits where the message mentions coupon?"}
+{"id": "githist-0011-p1", "of": "githist-0011", "request": "first commit that introduced the string RETRY_LIMIT into the code"}
+{"id": "githist-0011-p2", "of": "githist-0011", "request": "I'd like to find the commit that first introduced the string RETRY_LIMIT into the code, which one was it?"}
+{"id": "githist-0012-p1", "of": "githist-0012", "request": "commits by mei in march 2025"}
+{"id": "githist-0012-p2", "of": "githist-0012", "request": "Could you show me the commits mei made during march 2025?"}
+{"id": "githist-0013-p1", "of": "githist-0013", "request": "total lines added by Tomas across all his commits"}
+{"id": "githist-0013-p2", "of": "githist-0013", "request": "Over all of his commits, how many lines in total has Tomas added?"}
+{"id": "githist-0014-p1", "of": "githist-0014", "request": "line 3 of src/tax.py, who wrote it"}
+{"id": "githist-0014-p2", "of": "githist-0014", "request": "Could you tell me who wrote line 3 of src/tax.py?"}
+{"id": "githist-0015-p1", "of": "githist-0015", "request": "who last changed the line that sets RETRY_LIMIT in src/checkout.py"}
+{"id": "githist-0015-p2", "of": "githist-0015", "request": "There's a line in src/checkout.py that sets RETRY_LIMIT. I'd like to know who was the last person to change that line."}
+{"id": "githist-0016-p1", "of": "githist-0016", "request": "src/cart.py as it was at v1.0.0, print it"}
+{"id": "githist-0016-p2", "of": "githist-0016", "request": "Could you print out src/cart.py the way it looked at v1.0.0?"}
+{"id": "githist-0017-p1", "of": "githist-0017", "request": "total number of commits"}
+{"id": "githist-0017-p2", "of": "githist-0017", "request": "How many commits are there in total?"}
+{"id": "githist-0018-p1", "of": "githist-0018", "request": "number of commits after the v1.0.0 tag"}
+{"id": "githist-0018-p2", "of": "githist-0018", "request": "Could you tell me how many commits have been made after the v1.0.0 tag?"}
+{"id": "githist-0019-p1", "of": "githist-0019", "request": "changes in src/checkout.py since v1.1.0"}
+{"id": "githist-0019-p2", "of": "githist-0019", "request": "What has changed in src/checkout.py since v1.1.0? Please show me."}
+{"id": "githist-0020-p1", "of": "githist-0020", "request": "most recent tag before where i am now"}
+{"id": "githist-0020-p2", "of": "githist-0020", "request": "Which tag is the most recent one before the point where I am now?"}
+{"id": "githist-0021-p1", "of": "githist-0021", "request": "names of everyone who commited here, one per line, no repeats"}
+{"id": "githist-0021-p2", "of": "githist-0021", "request": "Could you list everyone who has committed here? I want one name per line and no repeats."}
+{"id": "githist-0022-p1", "of": "githist-0022", "request": "any commits on 10 Feb 2025?"}
+{"id": "githist-0022-p2", "of": "githist-0022", "request": "I'd like to know whether anything was committed on 10 Feb 2025."}
+{"id": "githist-0023-p1", "of": "githist-0023", "request": "how many commits touched README.md"}
+{"id": "githist-0023-p2", "of": "githist-0023", "request": "Could you give me a count of the commits that touched README.md?"}
+{"id": "githist-0024-p1", "of": "githist-0024", "request": "commit subjects, oldest to newest"}
+{"id": "githist-0024-p2", "of": "githist-0024", "request": "Could you list the commit subjects in order, starting from the oldest and ending with the newest?"}
+{"id": "githist-0025-p1", "of": "githist-0025", "request": "all files Mei ever touched"}
+{"id": "githist-0025-p2", "of": "githist-0025", "request": "Could you tell me which files Mei has ever touched?"}
+{"id": "githist-0026-p1", "of": "githist-0026", "request": "files ranked by how often they get changed, most changed on top"}
+{"id": "githist-0026-p2", "of": "githist-0026", "request": "Could you rank the files by how often they get changed, with the most changed ones on top?"}
+{"id": "githist-0027-p1", "of": "githist-0027", "request": "merge commits only"}
+{"id": "githist-0027-p2", "of": "githist-0027", "request": "Could you show me only the merge commits?"}
+{"id": "githist-0028-p1", "of": "githist-0028", "request": "whats on feature/search that isnt in main yet, commits"}
+{"id": "githist-0028-p2", "of": "githist-0028", "request": "Which commits are on feature/search but aren't in main yet?"}
+{"id": "githist-0029-p1", "of": "githist-0029", "request": "feature/login merged into main already?"}
+{"id": "githist-0029-p2", "of": "githist-0029", "request": "I'd like to check whether feature/login has already been merged into main."}
+{"id": "githist-0030-p1", "of": "githist-0030", "request": "experiment/cache, merged in to main or not"}
+{"id": "githist-0030-p2", "of": "githist-0030", "request": "Could you tell me whether or not experiment/cache is merged in to main?"}
+{"id": "githist-0031-p1", "of": "githist-0031", "request": "branches with work never merged into main"}
+{"id": "githist-0031-p2", "of": "githist-0031", "request": "Are there branches that still have work which never got merged into main? Which ones?"}
+{"id": "githist-0032-p1", "of": "githist-0032", "request": "branches that include the commit tagged v2.0"}
+{"id": "githist-0032-p2", "of": "githist-0032", "request": "Could you tell me which branches include the commit that's tagged v2.0?"}
+{"id": "githist-0033-p1", "of": "githist-0033", "request": "list branches, most recent commit first"}
+{"id": "githist-0033-p2", "of": "githist-0033", "request": "Could you list the branches ordered by their latest commit, with the newest at the top?"}
+{"id": "githist-0034-p1", "of": "githist-0034", "request": "current branch name"}
+{"id": "githist-0034-p2", "of": "githist-0034", "request": "Which branch am I on right now?"}
+{"id": "githist-0035-p1", "of": "githist-0035", "request": "server.go diff vs the version on main"}
+{"id": "githist-0035-p2", "of": "githist-0035", "request": "Could you show me a diff of server.go against the version that's on main?"}
+{"id": "githist-0036-p1", "of": "githist-0036", "request": "files that differ between main and feature/search as they stand now"}
+{"id": "githist-0036-p2", "of": "githist-0036", "request": "As they stand now, which files are different between main and feature/search?"}
+{"id": "githist-0037-p1", "of": "githist-0037", "request": "files feature/search changed since it branched off from main"}
+{"id": "githist-0037-p2", "of": "githist-0037", "request": "Since feature/search branched off from main, what files has it changed?"}
+{"id": "githist-0038-p1", "of": "githist-0038", "request": "how many commits is feature/search ahead of main and how many behind"}
+{"id": "githist-0038-p2", "of": "githist-0038", "request": "Compared with main, how many commits ahead is feature/search, and how many commits behind?"}
+{"id": "githist-0039-p1", "of": "githist-0039", "request": "commit where experiment/cache forked off from main"}
+{"id": "githist-0039-p2", "of": "githist-0039", "request": "Could you find the commit at which experiment/cache forked off from main?"}
+{"id": "githist-0040-p1", "of": "githist-0040", "request": "commits the merge tagged v2.0 brought into main"}
+{"id": "githist-0040-p2", "of": "githist-0040", "request": "There's a merge tagged v2.0. Which commits did that merge bring into main?"}
+{"id": "githist-0041-p1", "of": "githist-0041", "request": "history of main without the individual commits that arrived through merged branches"}
+{"id": "githist-0041-p2", "of": "githist-0041", "request": "Could you show the history of main while leaving out the individual commits that arrived through merged branches?"}
+{"id": "githist-0042-p1", "of": "githist-0042", "request": "number of commits on main, not counting merges"}
+{"id": "githist-0042-p2", "of": "githist-0042", "request": "How many commits are on main if merges are not included?"}
+{"id": "githist-0043-p1", "of": "githist-0043", "request": "any tag on the commit i have checked out, and which"}
+{"id": "githist-0043-p2", "of": "githist-0043", "request": "Does the commit I have checked out have a tag on it? If it does, which one?"}
+{"id": "githist-0044-p1", "of": "githist-0044", "request": "release tags that already contain the fix from hotfix/crash"}
+{"id": "githist-0044-p2", "of": "githist-0044", "request": "The fix from hotfix/crash, which release tags already contain it?"}
+{"id": "githist-0045-p1", "of": "githist-0045", "request": "all commits by Dara, on any branch"}
+{"id": "githist-0045-p2", "of": "githist-0045", "request": "Could you show me every commit by Dara, no matter which branch it's on?"}
+{"id": "githist-0046-p1", "of": "githist-0046", "request": "which branch has the commit with the message \"Try an in-memory cache\""}
+{"id": "githist-0046-p2", "of": "githist-0046", "request": "I'm looking for a commit with the message \"Try an in-memory cache\". Could you tell me which branch it's on?"}
+{"id": "githist-0047-p1", "of": "githist-0047", "request": "tip commit of each local branch"}
+{"id": "githist-0047-p2", "of": "githist-0047", "request": "For each local branch, could you show me its tip commit?"}
+{"id": "githist-0048-p1", "of": "githist-0048", "request": "ahead or behind origin on this branch, by how many commits"}
+{"id": "githist-0048-p2", "of": "githist-0048", "request": "On this branch, am I ahead of origin or behind it? And by how many commits?"}
+{"id": "githist-0049-p1", "of": "githist-0049", "request": "my unpushed commits"}
+{"id": "githist-0049-p2", "of": "githist-0049", "request": "Which commits have I not pushed yet?"}
+{"id": "githist-0050-p1", "of": "githist-0050", "request": "whats on origin/main that my branch doesnt have yet"}
+{"id": "githist-0050-p2", "of": "githist-0050", "request": "What does origin/main have that I do not have in my branch yet?"}
+{"id": "githist-0051-p1", "of": "githist-0051", "request": "url of the backup remote, only the url"}
+{"id": "githist-0051-p2", "of": "githist-0051", "request": "Could you print the url of the remote named backup, and only the url?"}
+{"id": "githist-0052-p1", "of": "githist-0052", "request": "branches on origin"}
+{"id": "githist-0052-p2", "of": "githist-0052", "request": "Which branches exist on origin?"}
+{"id": "githist-0053-p1", "of": "githist-0053", "request": "local branches with no upstream configured"}
+{"id": "githist-0053-p2", "of": "githist-0053", "request": "Do I have local branches that have no upstream configured? Which ones?"}
+{"id": "githist-0054-p1", "of": "githist-0054", "request": "current branch tracks which remote branch"}
+{"id": "githist-0054-p2", "of": "githist-0054", "request": "Could you tell me which remote branch the current branch is tracking?"}
+{"id": "githist-0055-p1", "of": "githist-0055", "request": "files my unpushed commits would change if i pushed now, ignore whatever is new on origin"}
+{"id": "githist-0055-p2", "of": "githist-0055", "request": "Suppose I pushed now. Which files would my unpushed commits change? Please ignore whatever is new on origin."}
+{"id": "githist-0056-p1", "of": "githist-0056", "request": "files staged for the next commit, only those"}
+{"id": "githist-0056-p2", "of": "githist-0056", "request": "Which files are staged for the next commit? Only those, please."}
+{"id": "githist-0057-p1", "of": "githist-0057", "request": "tracked files with unstaged changes"}
+{"id": "githist-0057-p2", "of": "githist-0057", "request": "Which tracked files have changes that I did not stage yet?"}
+{"id": "githist-0058-p1", "of": "githist-0058", "request": "untracked files, not the ignored ones"}
+{"id": "githist-0058-p2", "of": "githist-0058", "request": "Could you list the untracked files while leaving out the ignored ones?"}
+{"id": "githist-0059-p1", "of": "githist-0059", "request": "files git is ignoring in here"}
+{"id": "githist-0059-p2", "of": "githist-0059", "request": "Which files in here are being ignored by git?"}
+{"id": "githist-0060-p1", "of": "githist-0060", "request": "the already staged part of my index.html changes"}
+{"id": "githist-0060-p2", "of": "githist-0060", "request": "Part of my index.html changes is already staged. Could you show me that part?"}
+{"id": "githist-0061-p1", "of": "githist-0061", "request": "changes to index.html since i last staged it"}
+{"id": "githist-0061-p2", "of": "githist-0061", "request": "Since I last staged index.html, what have I changed in it?"}
+{"id": "githist-0062-p1", "of": "githist-0062", "request": "list my stashes"}
+{"id": "githist-0062-p2", "of": "githist-0062", "request": "Which stashes do I have at the moment?"}
+{"id": "githist-0063-p1", "of": "githist-0063", "request": "files touched by my most recent stash"}
+{"id": "githist-0063-p2", "of": "githist-0063", "request": "Could you tell me which files my most recent stash touches?"}
+{"id": "githist-0064-p1", "of": "githist-0064", "request": "full diff in the older stash, the one called \"half-done footer\""}
+{"id": "githist-0064-p2", "of": "githist-0064", "request": "There's an older stash called \"half-done footer\". Could you show the full diff that's saved in it?"}
+{"id": "githist-0065-p1", "of": "githist-0065", "request": "tracked files i removed from disk without committing the removal"}
+{"id": "githist-0065-p2", "of": "githist-0065", "request": "Are there tracked files that I removed from disk but whose removal I haven't committed?"}
+{"id": "githist-0066-p1", "of": "githist-0066", "request": "uncommitted lines added and lines removed in js/app.js"}
+{"id": "githist-0066-p2", "of": "githist-0066", "request": "For the changes in js/app.js that are not committed, how many lines were added and how many lines were removed?"}
+{"id": "githist-0067-p1", "of": "githist-0067", "request": "git status in the compact format, one line per file, two letter codes"}
+{"id": "githist-0067-p2", "of": "githist-0067", "request": "Could I get git status in the compact format? That's one line per file with the two letter codes."}
+{"id": "githist-0068-p1", "of": "githist-0068", "request": "which staged files are brand new, not modified"}
+{"id": "githist-0068-p2", "of": "githist-0068", "request": "Among the staged files, which ones are brand new as opposed to modified?"}
+{"id": "githist-0069-p1", "of": "githist-0069", "request": "debug.log is ignored, why? show the rule and the file the rule is in"}
+{"id": "githist-0069-p2", "of": "githist-0069", "request": "Could you tell me why debug.log is ignored? I'd like to see the rule and the file that the rule is in."}
+{"id": "githist-0070-p1", "of": "githist-0070", "request": "v tags in proper version order, v1.10.0 after v1.9.0"}
+{"id": "githist-0070-p2", "of": "githist-0070", "request": "Could you list the v tags in proper version order? That means v1.10.0 should come after v1.9.0."}
+{"id": "githist-0071-p1", "of": "githist-0071", "request": "highest 1.x version tag"}
+{"id": "githist-0071-p2", "of": "githist-0071", "request": "Which 1.x version tag is the highest one?"}
+{"id": "githist-0072-p1", "of": "githist-0072", "request": "each tag with the date it was created, dates as YYYY-MM-DD"}
+{"id": "githist-0072-p2", "of": "githist-0072", "request": "Could you show every tag next to the date it was created? The dates should be formatted as YYYY-MM-DD."}
+{"id": "githist-0073-p1", "of": "githist-0073", "request": "v2.0.0 tag, who created it and what does the annotation say"}
+{"id": "githist-0073-p2", "of": "githist-0073", "request": "Could you tell me who created the v2.0.0 tag, and what its annotation says?"}
+{"id": "githist-0074-p1", "of": "githist-0074", "request": "first release that included the commit \"Add retry helper\""}
+{"id": "githist-0074-p2", "of": "githist-0074", "request": "Which release was the first one to include the commit \"Add retry helper\"?"}
+{"id": "githist-0075-p1", "of": "githist-0075", "request": "number of commits between v1.2.1 and v1.10.0"}
+{"id": "githist-0075-p2", "of": "githist-0075", "request": "Could you tell me how many commits went in between v1.2.1 and v1.10.0?"}
+{"id": "githist-0076-p1", "of": "githist-0076", "request": "tag right before v1.10.0 in the history"}
+{"id": "githist-0076-p2", "of": "githist-0076", "request": "In the history, which tag comes right before v1.10.0?"}
+{"id": "githist-0077-p1", "of": "githist-0077", "request": "which tags here are annotated, some are lightweight"}
+{"id": "githist-0077-p2", "of": "githist-0077", "request": "The tags here are a mix of annotated and lightweight ones. Could you tell me which are the annotated ones?"}
+{"id": "githist-0078-p1", "of": "githist-0078", "request": "commit the nightly tag points at"}
+{"id": "githist-0078-p2", "of": "githist-0078", "request": "Could you show me which commit the nightly tag points at?"}
+{"id": "githist-0079-p1", "of": "githist-0079", "request": "all the history of lib/render.rb, from before it was renamed too"}
+{"id": "githist-0079-p2", "of": "githist-0079", "request": "Could you show the full history of lib/render.rb? That includes the history from before it was renamed."}
+{"id": "githist-0080-p1", "of": "githist-0080", "request": "old name of lib/render.rb, it used to be called something else"}
+{"id": "githist-0080-p2", "of": "githist-0080", "request": "lib/render.rb was called something else in the past. What was its old name?"}
+{"id": "githist-0081-p1", "of": "githist-0081", "request": "Ines: total lines added and total lines deleted"}
+{"id": "githist-0081-p2", "of": "githist-0081", "request": "How many lines in total has Ines added, and how many lines in total has Ines deleted?"}
+{"id": "githist-0082-p1", "of": "githist-0082", "request": "lines of lib/render.rb owned by each author right now"}
+{"id": "githist-0082-p2", "of": "githist-0082", "request": "Right now, how many lines of lib/render.rb does each author own?"}
+{"id": "githist-0083-p1", "of": "githist-0083", "request": "when was the TODO line in lib/render.rb last modified, and by who"}
+{"id": "githist-0083-p2", "of": "githist-0083", "request": "There's a TODO line in lib/render.rb. Could you tell me when it was last modified and who did it?"}
+{"id": "githist-0084-p1", "of": "githist-0084", "request": "what changed in Ines's most recent commit"}
+{"id": "githist-0084-p2", "of": "githist-0084", "request": "Could you show me what Ines changed in her most recent commit?"}
+{"id": "githist-0085-p1", "of": "githist-0085", "request": "commits touching anything under posts/"}
+{"id": "githist-0085-p2", "of": "githist-0085", "request": "Which commits touched something under posts/?"}
+{"id": "githist-0086-p1", "of": "githist-0086", "request": "just the commits from 2024"}
+{"id": "githist-0086-p2", "of": "githist-0086", "request": "Could you show me the commits from 2024 and only those?"}
+{"id": "githist-0087-p1", "of": "githist-0087", "request": "top committer during 2024"}
+{"id": "githist-0087-p2", "of": "githist-0087", "request": "Which person committed the most during 2024?"}
+{"id": "githist-0088-p1", "of": "githist-0088", "request": "all commits that added, removed or edited a line containing TODO"}
+{"id": "githist-0088-p2", "of": "githist-0088", "request": "Could you find every commit in which a line containing TODO was added, removed or edited?"}
+{"id": "githist-0089-p1", "of": "githist-0089", "request": "commit that took out the legacy_render call"}
+{"id": "githist-0089-p2", "of": "githist-0089", "request": "The legacy_render call was taken out at some point. Which commit did that?"}
+{"id": "githist-0090-p1", "of": "githist-0090", "request": "commit count per month, months as YYYY-MM"}
+{"id": "githist-0090-p2", "of": "githist-0090", "request": "How many commits were there in each month? Please write the months as YYYY-MM."}
+{"id": "githist-0091-p1", "of": "githist-0091", "request": "print what config/secrets.yml contained right before it was deleted"}
+{"id": "githist-0091-p2", "of": "githist-0091", "request": "At some point config/secrets.yml was deleted. Could you print what it contained right before the deletion?"}
+{"id": "githist-0092-p1", "of": "githist-0092", "request": "config/secrets.yml, who removed it and when"}
+{"id": "githist-0092-p2", "of": "githist-0092", "request": "Could you tell me who removed config/secrets.yml, and when that happened?"}
+{"id": "githist-0093-p1", "of": "githist-0093", "request": "yesterday's commits"}
+{"id": "githist-0093-p2", "of": "githist-0093", "request": "What was committed yesterday?"}
+{"id": "githist-0094-p1", "of": "githist-0094", "request": "last 7 days of commits"}
+{"id": "githist-0094-p2", "of": "githist-0094", "request": "Could you show me the commits from the last 7 days?"}
+{"id": "githist-0095-p1", "of": "githist-0095", "request": "files changed in today's commits"}
+{"id": "githist-0095-p2", "of": "githist-0095", "request": "For the commits made today, which files were changed?"}
+{"id": "githist-0096-p1", "of": "githist-0096", "request": "number of files git tracks in this repo"}
+{"id": "githist-0096-p2", "of": "githist-0096", "request": "Could you tell me how many files git is tracking in this repo?"}
+{"id": "githist-0097-p1", "of": "githist-0097", "request": "biggest file thats actually tracked by git"}
+{"id": "githist-0097-p2", "of": "githist-0097", "request": "Of the files that are actually tracked by git, which one is the biggest?"}
+{"id": "githist-0098-p1", "of": "githist-0098", "request": "disk space used by the .git folder"}
+{"id": "githist-0098-p2", "of": "githist-0098", "request": "How much disk space does the .git folder take up?"}
+{"id": "githist-0099-p1", "of": "githist-0099", "request": "top level folder of this git repo"}
+{"id": "githist-0099-p2", "of": "githist-0099", "request": "Could you tell me where the top level folder of this git repo is?"}
+{"id": "githist-0100-p1", "of": "githist-0100", "request": "which repository does vendor/lib/util.c belong to, print that repo's root folder"}
+{"id": "githist-0100-p2", "of": "githist-0100", "request": "I'd like to know which repository vendor/lib/util.c belongs to. Please print the root folder of that repo."}

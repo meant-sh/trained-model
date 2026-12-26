@@ -1,0 +1,200 @@
+{"id": "pdesign-0001-p1", "of": "pdesign-0001", "request": "@2x pngs in exports -> exports/2x, all of them"}
+{"id": "pdesign-0001-p2", "of": "pdesign-0001", "request": "Could you move all of the @2x png files that are in exports over into exports/2x?"}
+{"id": "pdesign-0002-p1", "of": "pdesign-0002", "request": "everything @3x in handoff goes to handoff/3x, any file type"}
+{"id": "pdesign-0002-p2", "of": "pdesign-0002", "request": "I'd like each @3x file sitting in handoff moved into handoff/3x, and it doesn't matter what type of file it is."}
+{"id": "pdesign-0003-p1", "of": "pdesign-0003", "request": "pngs and jpgs here need sorting by scale, @2x to a 2x folder, @3x to 3x, plain ones to 1x, nothing else moves"}
+{"id": "pdesign-0003-p2", "of": "pdesign-0003", "request": "Can you organize the pngs and jpgs in this folder by their scale? The @2x ones belong in a folder called 2x, the @3x ones in 3x and the plain ones in 1x. Everything else should stay right where it is."}
+{"id": "pdesign-0004-p1", "of": "pdesign-0004", "request": "pngs in new-exports go to assets, no overwriting whats already in assets"}
+{"id": "pdesign-0004-p2", "of": "pdesign-0004", "request": "Please move the pngs out of new-exports and into assets, but anything that already exists in assets must not be overwritten."}
+{"id": "pdesign-0005-p1", "of": "pdesign-0005", "request": "round3 pngs into site/img, replace the old ones there"}
+{"id": "pdesign-0005-p2", "of": "pdesign-0005", "request": "I want the pngs in round3 moved to site/img, and where an old one is already there it should be overwritten."}
+{"id": "pdesign-0006-p1", "of": "pdesign-0006", "request": "strip the leading 'Export - ' off every filename in this folder"}
+{"id": "pdesign-0006-p2", "of": "pdesign-0006", "request": "Every file name in this folder starts with 'Export - ' and I'd like that bit taken off the front of each one, please."}
+{"id": "pdesign-0007-p1", "of": "pdesign-0007", "request": "prefix every svg in icons with acme_"}
+{"id": "pdesign-0007-p2", "of": "pdesign-0007", "request": "Could each svg in icons get acme_ put at the start of its name?"}
+{"id": "pdesign-0008-p1", "of": "pdesign-0008", "request": "jpg files in selects: prefix with 01_ 02_ 03_ etc in name order, old name stays after the number"}
+{"id": "pdesign-0008-p2", "of": "pdesign-0008", "request": "I'd like the .jpg files in selects numbered by name order, so 01_, 02_, 03_ and so on go in front and the old name is kept after the number."}
+{"id": "pdesign-0009-p1", "of": "pdesign-0009", "request": "finals .jpg files -> wedding-001.jpg, wedding-002.jpg etc, oldest first, numbers zero padded to 3 digits"}
+{"id": "pdesign-0009-p2", "of": "pdesign-0009", "request": "Can you rename the .jpg files in finals so the oldest file becomes wedding-001.jpg, the next oldest wedding-002.jpg, and so on, always three digits with leading zeros?"}
+{"id": "pdesign-0010-p1", "of": "pdesign-0010", "request": "make every file name in assets lowercase (IMG_2031.JPG turns into img_2031.jpg for example)"}
+{"id": "pdesign-0010-p2", "of": "pdesign-0010", "request": "I want all of the file names in assets to be lowercase. So IMG_2031.JPG, for instance, would end up as img_2031.jpg."}
+{"id": "pdesign-0011-p1", "of": "pdesign-0011", "request": "scans has both .JPG and .jpg files, want lowercase .jpg extension on every one, rest of the name untouched"}
+{"id": "pdesign-0011-p2", "of": "pdesign-0011", "request": "In scans some files end in .JPG and some in .jpg. Could you give all of them the lowercase .jpg extension without changing the rest of the name?"}
+{"id": "pdesign-0012-p1", "of": "pdesign-0012", "request": "pngs in screens: spaces in the names become dashes"}
+{"id": "pdesign-0012-p2", "of": "pdesign-0012", "request": "For the pngs in screens, could you swap every space in the name for a dash?"}
+{"id": "pdesign-0013-p1", "of": "pdesign-0013", "request": "screenshots here look like 'Screenshot 2026-11-03 at 09.14.22.png', rename each to only date and time eg 2026-11-03_091422.png"}
+{"id": "pdesign-0013-p2", "of": "pdesign-0013", "request": "This folder has screenshots with names like 'Screenshot 2026-11-03 at 09.14.22.png'. I'd like each of them renamed so only the date and time are left, for example 2026-11-03_091422.png."}
+{"id": "pdesign-0014-p1", "of": "pdesign-0014", "request": "screenshots here are all named 'Screenshot YYYY-MM-DD at HH.MM.SS.png', put the november 2026 ones in a folder called 2026-11"}
+{"id": "pdesign-0014-p2", "of": "pdesign-0014", "request": "All my screenshots in this folder have names like 'Screenshot YYYY-MM-DD at HH.MM.SS.png'. Could the ones taken in november 2026 be moved into a folder called 2026-11?"}
+{"id": "pdesign-0015-p1", "of": "pdesign-0015", "request": "screenshots here are named 'Screenshot YYYY-MM-DD at HH.MM.SS.png', each one goes in a folder for its month (2026-08, 2026-09 ...)"}
+{"id": "pdesign-0015-p2", "of": "pdesign-0015", "request": "The screenshots in this folder are named 'Screenshot YYYY-MM-DD at HH.MM.SS.png'. Please put every one of them into a folder named after its month (2026-08, 2026-09 ...)."}
+{"id": "pdesign-0016-p1", "of": "pdesign-0016", "request": "shoot folder needs splitting, CR3 files to shoot/raw and JPG files to shoot/jpg"}
+{"id": "pdesign-0016-p2", "of": "pdesign-0016", "request": "Could you divide up the shoot folder for me? The CR3 files should end up in shoot/raw and the JPG files in shoot/jpg."}
+{"id": "pdesign-0017-p1", "of": "pdesign-0017", "request": "CR3 files in session go to session/raw along with each ones .xmp sidecar (same name), other xmp files dont move"}
+{"id": "pdesign-0017-p2", "of": "pdesign-0017", "request": "I want the CR3 files in session moved into session/raw. Each one's .xmp sidecar (the one with the same name) should go with it, while any other xmp files stay where they are."}
+{"id": "pdesign-0018-p1", "of": "pdesign-0018", "request": "jpgs of the rejects are already deleted, so remove every .ARW here that no longer has a .JPG with the same name"}
+{"id": "pdesign-0018-p2", "of": "pdesign-0018", "request": "I've already deleted the jpgs of the rejects. Could you now delete each .ARW in this folder that has no .JPG with the same name anymore?"}
+{"id": "pdesign-0019-p1", "of": "pdesign-0019", "request": "jpgs in picks without a .NEF next to them?"}
+{"id": "pdesign-0019-p2", "of": "pdesign-0019", "request": "Can you show me the jpgs in picks that don't have a .NEF next to them?"}
+{"id": "pdesign-0020-p1", "of": "pdesign-0020", "request": "every .RAF in this folder with no .jpg of the same name goes to the rejects folder, moved not deleted"}
+{"id": "pdesign-0020-p2", "of": "pdesign-0020", "request": "If a .RAF in this folder has no .jpg with the same name, please move it into the rejects folder instead of deleting it."}
+{"id": "pdesign-0021-p1", "of": "pdesign-0021", "request": "hero.png to 1200 pixels wide, proportions kept"}
+{"id": "pdesign-0021-p2", "of": "pdesign-0021", "request": "I need hero.png to be 1200 pixels wide, with the proportions kept the same. Can you do that?"}
+{"id": "pdesign-0022-p1", "of": "pdesign-0022", "request": "poster.png smaller, longest side 1000px"}
+{"id": "pdesign-0022-p2", "of": "pdesign-0022", "request": "Could you scale poster.png down so the longest side comes out at 1000px?"}
+{"id": "pdesign-0023-p1", "of": "pdesign-0023", "request": "banner.png to exactly 1200 by 630, strecthing is fine"}
+{"id": "pdesign-0023-p2", "of": "pdesign-0023", "request": "I want banner.png resized to exactly 1200 by 630. It will get stretched, I know, and that's okay."}
+{"id": "pdesign-0024-p1", "of": "pdesign-0024", "request": "logo.png as a jpg"}
+{"id": "pdesign-0024-p2", "of": "pdesign-0024", "request": "Can you convert logo.png into a jpg for me?"}
+{"id": "pdesign-0025-p1", "of": "pdesign-0025", "request": "jpg version of every png in exports, pngs stay"}
+{"id": "pdesign-0025-p2", "of": "pdesign-0025", "request": "For every png in exports I'd like a jpg as well. Please keep the pngs too."}
+{"id": "pdesign-0026-p1", "of": "pdesign-0026", "request": ".tif files in scans to jpgs, quality 80, jpgs go in scans/web"}
+{"id": "pdesign-0026-p2", "of": "pdesign-0026", "request": "Could you convert the .tif files in scans to jpgs at quality 80, and place the jpgs in scans/web?"}
+{"id": "pdesign-0027-p1", "of": "pdesign-0027", "request": "thumbnails 400px wide for every jpg in gallery, saved in gallery/thumbs under the same file names, originals untouched"}
+{"id": "pdesign-0027-p2", "of": "pdesign-0027", "request": "I'd like a 400px wide thumbnail of each jpg in gallery, saved into gallery/thumbs with the same file names. The originals should stay as they are."}
+{"id": "pdesign-0028-p1", "of": "pdesign-0028", "request": "every @2x png in ios needs a 1x version beside it, half the size, same name minus the @2x"}
+{"id": "pdesign-0028-p2", "of": "pdesign-0028", "request": "Can you create the 1x version of each @2x png in ios, right next to it? It should be half the size and have the same name without the @2x."}
+{"id": "pdesign-0029-p1", "of": "pdesign-0029", "request": "IMG_0412.jpg needs a 90 degree clockwise rotation"}
+{"id": "pdesign-0029-p2", "of": "pdesign-0029", "request": "Could you turn IMG_0412.jpg 90 degrees clockwise please?"}
+{"id": "pdesign-0030-p1", "of": "pdesign-0030", "request": "jpgs in portrait-batch are all sideways, quarter turn to the left on each"}
+{"id": "pdesign-0030-p2", "of": "pdesign-0030", "request": "Every jpg in portrait-batch came out sideways. Could you give all of them a quarter turn to the left?"}
+{"id": "pdesign-0031-p1", "of": "pdesign-0031", "request": "pixel size of cover.png"}
+{"id": "pdesign-0031-p2", "of": "pdesign-0031", "request": "Can you tell me what size cover.png is in pixels?"}
+{"id": "pdesign-0032-p1", "of": "pdesign-0032", "request": "pngs in assets and their dimensions, one line each, in this form: logo.png 512x512"}
+{"id": "pdesign-0032-p2", "of": "pdesign-0032", "request": "Please list the pngs in assets together with their dimensions. I want one line for each, looking like this: logo.png 512x512"}
+{"id": "pdesign-0033-p1", "of": "pdesign-0033", "request": "jpgs in gallery wider than 2000 pixels?"}
+{"id": "pdesign-0033-p2", "of": "pdesign-0033", "request": "I'd like to know which of the jpgs in gallery are wider than 2000 pixels."}
+{"id": "pdesign-0034-p1", "of": "pdesign-0034", "request": "jpgs in press that are portrait, ie taller than wide"}
+{"id": "pdesign-0034-p2", "of": "pdesign-0034", "request": "Can you show me which jpgs in press are portrait? By that I mean taller than they are wide."}
+{"id": "pdesign-0035-p1", "of": "pdesign-0035", "request": "app store needs every screenshot at 1242x2688, which pngs in appstore arent exactly that size"}
+{"id": "pdesign-0035-p2", "of": "pdesign-0035", "request": "Every screenshot has to be 1242x2688 for the app store. Which of the pngs in appstore are not exactly that size?"}
+{"id": "pdesign-0036-p1", "of": "pdesign-0036", "request": "mystery_file has no extension, what kind of file is it actualy"}
+{"id": "pdesign-0036-p2", "of": "pdesign-0036", "request": "There's no extension on mystery_file. Can you tell me what kind of file it really is?"}
+{"id": "pdesign-0037-p1", "of": "pdesign-0037", "request": "files in downloads named .png that are really jpegs (some downloads have the wrong extension)"}
+{"id": "pdesign-0037-p2", "of": "pdesign-0037", "request": "Some of the downloads have the wrong extension. Which files in downloads are named .png but are actually jpegs?"}
+{"id": "pdesign-0038-p1", "of": "pdesign-0038", "request": "some .png files in inbox are really jpegs inside, rename those to .jpg, true pngs keep their name"}
+{"id": "pdesign-0038-p2", "of": "pdesign-0038", "request": "In inbox there are a few .png files that are really jpegs inside. Could those ones be renamed to .jpg, while the true pngs keep their name?"}
+{"id": "pdesign-0039-p1", "of": "pdesign-0039", "request": "print-ad.tif to 300 dpi in both directions, no resizing"}
+{"id": "pdesign-0039-p2", "of": "pdesign-0039", "request": "I need print-ad.tif set to 300 dpi (both directions), and it should not be resized. Can you do that?"}
+{"id": "pdesign-0040-p1", "of": "pdesign-0040", "request": ".HEIC files in phone to jpg, and remove each heic after its jpg is made"}
+{"id": "pdesign-0040-p2", "of": "pdesign-0040", "request": "Could you turn the .HEIC files in phone into jpg, deleting each heic once its jpg has been made?"}
+{"id": "pdesign-0041-p1", "of": "pdesign-0041", "request": "copy of badge.png flipped left to right, named badge-flipped.png"}
+{"id": "pdesign-0041-p2", "of": "pdesign-0041", "request": "I'd like a copy of badge.png that is flipped left to right. Please call it badge-flipped.png."}
+{"id": "pdesign-0042-p1", "of": "pdesign-0042", "request": "square pngs from logo.png at 16, 32 and 180 pixels, named icon-16.png, icon-32.png and icon-180.png"}
+{"id": "pdesign-0042-p2", "of": "pdesign-0042", "request": "Starting from logo.png, could you make square pngs at 16, 32 and 180 pixels, and name them icon-16.png, icon-32.png and icon-180.png?"}
+{"id": "pdesign-0043-p1", "of": "pdesign-0043", "request": "jpgs in upload max 1600px on the long side, shrink only the bigger ones, dont touch the others at all"}
+{"id": "pdesign-0043-p2", "of": "pdesign-0043", "request": "The limit for jpgs in upload is 1600px on the long side. Could you shrink just the ones that are bigger than that, and leave the others completely untouched?"}
+{"id": "pdesign-0044-p1", "of": "pdesign-0044", "request": "delivery folder zipped into delivery.zip"}
+{"id": "pdesign-0044-p2", "of": "pdesign-0044", "request": "Could you zip the delivery folder up into delivery.zip?"}
+{"id": "pdesign-0045-p1", "of": "pdesign-0045", "request": "client-handoff zipped as handoff.zip, without the .DS_Store files"}
+{"id": "pdesign-0045-p2", "of": "pdesign-0045", "request": "I want client-handoff zipped up as handoff.zip, but the .DS_Store files should be left out of it."}
+{"id": "pdesign-0046-p1", "of": "pdesign-0046", "request": "final.zip from the Final Assets folder, no .DS_Store, no __MACOSX stuff, skip the .psd source files"}
+{"id": "pdesign-0046-p2", "of": "pdesign-0046", "request": "Can you make final.zip from the Final Assets folder? It should have no .DS_Store and no __MACOSX stuff in it, and the .psd source files should be skipped too."}
+{"id": "pdesign-0047-p1", "of": "pdesign-0047", "request": "icons-png.zip with only the pngs under icons, subfolders included, no svgs"}
+{"id": "pdesign-0047-p2", "of": "pdesign-0047", "request": "Please zip just the pngs under icons into icons-png.zip. The ones in subfolders should be included, and no svgs."}
+{"id": "pdesign-0048-p1", "of": "pdesign-0048", "request": "contents of brand-kit.zip, without unpacking it"}
+{"id": "pdesign-0048-p2", "of": "pdesign-0048", "request": "Can you show me what is inside brand-kit.zip? Please don't unpack it."}
+{"id": "pdesign-0049-p1", "of": "pdesign-0049", "request": "fonts-pack.zip unpacked into the fonts folder"}
+{"id": "pdesign-0049-p2", "of": "pdesign-0049", "request": "Could you unpack fonts-pack.zip into the fonts folder for me?"}
+{"id": "pdesign-0050-p1", "of": "pdesign-0050", "request": "extract only logo-dark.svg from assets-v3.zip, nothing else"}
+{"id": "pdesign-0050-p2", "of": "pdesign-0050", "request": "All I need out of assets-v3.zip is logo-dark.svg. Could you extract that one file and nothing else?"}
+{"id": "pdesign-0051-p1", "of": "pdesign-0051", "request": "updated style-guide.pdf goes into the existing brand.zip, replacing the old one in there"}
+{"id": "pdesign-0051-p2", "of": "pdesign-0051", "request": "There's an updated style-guide.pdf. Could you add it to the existing brand.zip so it takes the place of the old one inside?"}
+{"id": "pdesign-0052-p1", "of": "pdesign-0052", "request": "update.zip = every file in delivery changed after last-delivery.zip was made"}
+{"id": "pdesign-0052-p2", "of": "pdesign-0052", "request": "I need a new zip called update.zip that holds every file in delivery which changed after last-delivery.zip was made."}
+{"id": "pdesign-0053-p1", "of": "pdesign-0053", "request": "portfolio.tar.gz from the portfolio folder, node_modules left out"}
+{"id": "pdesign-0053-p2", "of": "pdesign-0053", "request": "Could you make portfolio.tar.gz out of the portfolio folder, just without node_modules in it?"}
+{"id": "pdesign-0054-p1", "of": "pdesign-0054", "request": "number of files in shoot-proofs.zip, files only, folders not counted"}
+{"id": "pdesign-0054-p2", "of": "pdesign-0054", "request": "Can you tell me how many files shoot-proofs.zip contains? I mean files only, so folders should not be counted."}
+{"id": "pdesign-0055-p1", "of": "pdesign-0055", "request": "biggest file in exports?"}
+{"id": "pdesign-0055-p2", "of": "pdesign-0055", "request": "Can you tell me which file in exports is the biggest one?"}
+{"id": "pdesign-0056-p1", "of": "pdesign-0056", "request": "biggest file anywhere under archive incl subfolders"}
+{"id": "pdesign-0056-p2", "of": "pdesign-0056", "request": "Looking anywhere under archive, with the subfolders included, which file is the biggest?"}
+{"id": "pdesign-0057-p1", "of": "pdesign-0057", "request": "5 largest files under renders, sizes shown, biggest first"}
+{"id": "pdesign-0057-p2", "of": "pdesign-0057", "request": "Could you show me the top 5 largest files under renders along with their sizes, starting with the biggest?"}
+{"id": "pdesign-0058-p1", "of": "pdesign-0058", "request": "whats the newest file in Desktop-dump"}
+{"id": "pdesign-0058-p2", "of": "pdesign-0058", "request": "Which file in Desktop-dump is the newest one?"}
+{"id": "pdesign-0059-p1", "of": "pdesign-0059", "request": "3 most recently changed pngs under exports, any subfolder"}
+{"id": "pdesign-0059-p2", "of": "pdesign-0059", "request": "Which are the 3 pngs under exports that were changed most recently? They can be in any subfolder."}
+{"id": "pdesign-0060-p1", "of": "pdesign-0060", "request": "files in renders bigger than 5 MB"}
+{"id": "pdesign-0060-p2", "of": "pdesign-0060", "request": "Which files in renders are bigger than 5 MB? Please list them."}
+{"id": "pdesign-0061-p1", "of": "pdesign-0061", "request": "psds over 200 megs in projects, subfolders too"}
+{"id": "pdesign-0061-p2", "of": "pdesign-0061", "request": "Is there any psd in projects that is over 200 megs? Please check the subfolders as well."}
+{"id": "pdesign-0062-p1", "of": "pdesign-0062", "request": "size of each folder here, biggest first, want to see whats eating the space"}
+{"id": "pdesign-0062-p2", "of": "pdesign-0062", "request": "Something is eating the space here. Can you show me the size of each folder, with the biggest first?"}
+{"id": "pdesign-0063-p1", "of": "pdesign-0063", "request": "size of the Raw Captures folder"}
+{"id": "pdesign-0063-p2", "of": "pdesign-0063", "request": "Can you tell me how big the Raw Captures folder is?"}
+{"id": "pdesign-0064-p1", "of": "pdesign-0064", "request": "screenshots in Desktop more than 30 days old, names all start with Screenshot"}
+{"id": "pdesign-0064-p2", "of": "pdesign-0064", "request": "The screenshots in Desktop all have names that start with Screenshot. Which of them are more than 30 days old?"}
+{"id": "pdesign-0065-p1", "of": "pdesign-0065", "request": "screenshots in Desk older than 2 weeks, delete them. all start with 'Screen Shot'"}
+{"id": "pdesign-0065-p2", "of": "pdesign-0065", "request": "The screenshots in Desk all start with 'Screen Shot'. Could you delete the ones that are older than 2 weeks?"}
+{"id": "pdesign-0066-p1", "of": "pdesign-0066", "request": "everything in Captures last modified before November 1, 2026"}
+{"id": "pdesign-0066-p2", "of": "pdesign-0066", "request": "Can you list for me everything in Captures whose last modification was before November 1, 2026?"}
+{"id": "pdesign-0067-p1", "of": "pdesign-0067", "request": "font files (otf or ttf) anywhere under Fonts modified in the last 7 days"}
+{"id": "pdesign-0067-p2", "of": "pdesign-0067", "request": "I'm looking for font files (otf or ttf) that were modified in the last 7 days, anywhere under Fonts. Which ones are there?"}
+{"id": "pdesign-0068-p1", "of": "pdesign-0068", "request": "count of .jpg files directly in shoot, not its subfolders"}
+{"id": "pdesign-0068-p2", "of": "pdesign-0068", "request": "Can you count the .jpg files that sit directly in shoot? The ones in its subfolders should not be included."}
+{"id": "pdesign-0069-p1", "of": "pdesign-0069", "request": "how many .CR3 files under 2026-shoots including every subfolder"}
+{"id": "pdesign-0069-p2", "of": "pdesign-0069", "request": "I'd like a count of all the .CR3 files under 2026-shoots, with every subfolder included."}
+{"id": "pdesign-0070-p1", "of": "pdesign-0070", "request": "file count per extension under assets, one line per type with the count"}
+{"id": "pdesign-0070-p2", "of": "pdesign-0070", "request": "Under assets, how many files are there of each extension? Please give me one line per type with the count."}
+{"id": "pdesign-0071-p1", "of": "pdesign-0071", "request": "get rid of every .DS_Store file under client-delivery"}
+{"id": "pdesign-0071-p2", "of": "pdesign-0071", "request": "Could you delete all of the .DS_Store files that are under client-delivery?"}
+{"id": "pdesign-0072-p1", "of": "pdesign-0072", "request": "usb-import has junk from the clients usb stick: delete the files starting with ._ and the Thumbs.db files, all subfolders"}
+{"id": "pdesign-0072-p2", "of": "pdesign-0072", "request": "The client's usb stick left some junk behind in usb-import. Could you delete the files whose names start with ._ and also the Thumbs.db files, in all subfolders?"}
+{"id": "pdesign-0073-p1", "of": "pdesign-0073", "request": "empty folders under exports, delete them"}
+{"id": "pdesign-0073-p2", "of": "pdesign-0073", "request": "Could you remove any folders under exports that are empty?"}
+{"id": "pdesign-0074-p1", "of": "pdesign-0074", "request": "delete the 0 byte pngs anywhere under exports, left by failed exports"}
+{"id": "pdesign-0074-p2", "of": "pdesign-0074", "request": "A few exports failed and left behind pngs of 0 bytes. Could you delete those empty pngs wherever they are under exports?"}
+{"id": "pdesign-0075-p1", "of": "pdesign-0075", "request": "duplicate files under stock, same content but different names"}
+{"id": "pdesign-0075-p2", "of": "pdesign-0075", "request": "Some files under stock are duplicates of each other, with the same content but different names. Can you find them?"}
+{"id": "pdesign-0076-p1", "of": "pdesign-0076", "request": "in brand there are copies like 'logo copy.png' and 'logo copy 2.png' beside logo.png, remove a copy only when its identical to its original, the ones that differ stay"}
+{"id": "pdesign-0076-p2", "of": "pdesign-0076", "request": "The brand folder has copies with names like 'logo copy.png' and 'logo copy 2.png' sitting next to logo.png. Could you delete a copy only when it is identical to its original, and keep any that differ?"}
+{"id": "pdesign-0077-p1", "of": "pdesign-0077", "request": "remove anything in brand-old with ' copy' in the name, thats a space then copy"}
+{"id": "pdesign-0077-p2", "of": "pdesign-0077", "request": "Could you delete everything in brand-old whose name contains ' copy' (a space and then copy)?"}
+{"id": "pdesign-0078-p1", "of": "pdesign-0078", "request": "@3x pngs in android-export can go, android doesnt need them"}
+{"id": "pdesign-0078-p2", "of": "pdesign-0078", "request": "Android has no use for the @3x pngs. Could you delete them from android-export?"}
+{"id": "pdesign-0079-p1", "of": "pdesign-0079", "request": "everything in Desktop thats not a png goes into Desktop/other, files only, folders stay put"}
+{"id": "pdesign-0079-p2", "of": "pdesign-0079", "request": "I'd like every file in Desktop that is not a png moved into Desktop/other. That means files only, so please leave the folders alone."}
+{"id": "pdesign-0080-p1", "of": "pdesign-0080", "request": "each shoot folder inside shoots has a previews folder in it, get rid of those previews folders"}
+{"id": "pdesign-0080-p2", "of": "pdesign-0080", "request": "Inside shoots, every shoot folder contains a previews folder. Could you delete those previews folders?"}
+{"id": "pdesign-0081-p1", "of": "pdesign-0081", "request": "clear everything out of tmp-exports, folder itself stays"}
+{"id": "pdesign-0081-p2", "of": "pdesign-0081", "request": "Could you remove everything that is in tmp-exports while keeping the folder itself?"}
+{"id": "pdesign-0082-p1", "of": "pdesign-0082", "request": "contact.txt, a text file with all the jpgs in proofs listed one per line"}
+{"id": "pdesign-0082-p2", "of": "pdesign-0082", "request": "I need a text file called contact.txt that lists all the jpgs in proofs, with one per line. Could you make it?"}
+{"id": "pdesign-0083-p1", "of": "pdesign-0083", "request": "manifest.csv for the delivery folder, one line per file in the form filename,size in bytes"}
+{"id": "pdesign-0083-p2", "of": "pdesign-0083", "request": "Could you write a manifest.csv for the delivery folder? It should have one line per file, as filename,size in bytes."}
+{"id": "pdesign-0084-p1", "of": "pdesign-0084", "request": "jpgs in selects, each with the day it was last modified in front like '2026-11-03 name.jpg', sorted by that date"}
+{"id": "pdesign-0084-p2", "of": "pdesign-0084", "request": "Can you list the jpgs in selects, putting the day each one was last modified in front, like '2026-11-03 name.jpg', and sort the list by that date?"}
+{"id": "pdesign-0085-p1", "of": "pdesign-0085", "request": "Fonts has otf and ttf of the same fonts, print only the font names without extension, sorted, each name once"}
+{"id": "pdesign-0085-p2", "of": "pdesign-0085", "request": "In Fonts I've got the same fonts as both otf and ttf. Could you print just the font names with no extension, sorted, and with each name appearing once?"}
+{"id": "pdesign-0086-p1", "of": "pdesign-0086", "request": "all folders under portfolio, folders only no files, skipping node_modules and anything inside it"}
+{"id": "pdesign-0086-p2", "of": "pdesign-0086", "request": "Can you list every folder under portfolio (folders only, no files), but skip node_modules and whatever is inside it?"}
+{"id": "pdesign-0087-p1", "of": "pdesign-0087", "request": "svgs in icons sorted by size, smallest first"}
+{"id": "pdesign-0087-p2", "of": "pdesign-0087", "request": "Can I see the svgs in icons ordered by size, with the smallest first?"}
+{"id": "pdesign-0088-p1", "of": "pdesign-0088", "request": "svgs live in icons/svg and pngs in icons/png, which icon names exist as svg with no png yet"}
+{"id": "pdesign-0088-p2", "of": "pdesign-0088", "request": "My svgs are in icons/svg and my pngs are in icons/png. Can you tell me which icon names exist as svg but don't have a png yet?"}
+{"id": "pdesign-0089-p1", "of": "pdesign-0089", "request": "files in site/img not mentioned anywhere in site/index.html"}
+{"id": "pdesign-0089-p2", "of": "pdesign-0089", "request": "Are there files in site/img that site/index.html doesn't mention anywhere? Show me which ones."}
+{"id": "pdesign-0090-p1", "of": "pdesign-0090", "request": "html and css files under site that mention logo-2019.png, need to know where the old logo is still used"}
+{"id": "pdesign-0090-p2", "of": "pdesign-0090", "request": "I want to know where the old logo is still in use. Can you list the html and css files under site that mention logo-2019.png?"}
+{"id": "pdesign-0091-p1", "of": "pdesign-0091", "request": "replace brandmark-old.png with brandmark.svg in every html file under www. html only, css and js stay as they are"}
+{"id": "pdesign-0091-p2", "of": "pdesign-0091", "request": "In every html file under www, could you replace brandmark-old.png with brandmark.svg? Only the html please, the css and js should be left as they are."}
+{"id": "pdesign-0092-p1", "of": "pdesign-0092", "request": "hex colours used in tokens.css, each once"}
+{"id": "pdesign-0092-p2", "of": "pdesign-0092", "request": "Which hex colours are used in tokens.css? Please list each one just once."}
+{"id": "pdesign-0093-p1", "of": "pdesign-0093", "request": "differences between delivery-v1 and delivery-v2, only which files, not the contents"}
+{"id": "pdesign-0093-p2", "of": "pdesign-0093", "request": "Can you tell me what differs between delivery-v1 and delivery-v2? I only want to know which files, not their contents."}
+{"id": "pdesign-0094-p1", "of": "pdesign-0094", "request": "files in round2 that werent in round1, new names only, dont care about ones that just changed"}
+{"id": "pdesign-0094-p2", "of": "pdesign-0094", "request": "Which files does round2 have that were not in round1? I only want the new names, the ones that just changed don't matter to me."}
+{"id": "pdesign-0095-p1", "of": "pdesign-0095", "request": "files under final changed after i sent delivery-2026-11-20.zip, use the date of that zip"}
+{"id": "pdesign-0095-p2", "of": "pdesign-0095", "request": "After I sent delivery-2026-11-20.zip, which files under final changed? Please go by the date of that zip and list them."}
+{"id": "pdesign-0096-p1", "of": "pdesign-0096", "request": "update sent from working: copy over whatever in working is new or changed, delete nothing from sent, files go directly in sent not into a sent/working folder"}
+{"id": "pdesign-0096-p2", "of": "pdesign-0096", "request": "I need sent brought up to date with working. Could you copy over everything from working that is new or changed? Nothing should be deleted from sent, and the files should land directly in sent, not in a sent/working folder."}
+{"id": "pdesign-0097-p1", "of": "pdesign-0097", "request": "files changed since the tag v1-delivered (this folder is my portfolio repo)"}
+{"id": "pdesign-0097-p2", "of": "pdesign-0097", "request": "This folder is my portfolio repo. Can you show me which files have changed since the tag v1-delivered?"}
+{"id": "pdesign-0098-p1", "of": "pdesign-0098", "request": "this folder is the git repo. export the site exactly as it was at the tag launch into launch.zip, no later work or untracked files in it"}
+{"id": "pdesign-0098-p2", "of": "pdesign-0098", "request": "This folder is the git repo. I'd like the site exported into launch.zip exactly as it was at the tag launch, so later work and untracked files must not be in it."}
+{"id": "pdesign-0099-p1", "of": "pdesign-0099", "request": "messed up img/hero.jpg in my site repo here, restore the committed version of only that file, my other edits have to stay"}
+{"id": "pdesign-0099-p2", "of": "pdesign-0099", "request": "I've wrecked img/hero.jpg in my site repo here. Could you bring back the committed version of just that one file? My other edits must stay."}
+{"id": "pdesign-0100-p1", "of": "pdesign-0100", "request": "commit just the new photos in img/gallery, message 'Add spring gallery', my half finished index.html edit isnt ready so keep it out of the commit"}
+{"id": "pdesign-0100-p2", "of": "pdesign-0100", "request": "Could you commit only the new photos in img/gallery with the message 'Add spring gallery'? My half finished edit to index.html is not ready, so it should be kept out of the commit."}

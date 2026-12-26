@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs from the lab, the collectors and llama-server
+*.log
+lab/logs/
+lab/.lock
+
+# Model files and the llama.cpp checkout used for conversion
+*.gguf
+*.safetensors
+training/llama.cpp/
+
+# Rebuilt by tools/build_v6.py snapin
+data/snapshot-input-v6.jsonl
+
+.DS_Store

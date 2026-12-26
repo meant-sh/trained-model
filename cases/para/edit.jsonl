@@ -1,0 +1,200 @@
+{"id": "edit-0001-p1", "of": "edit-0001", "request": "files under src that mention parseConfig"}
+{"id": "edit-0001-p2", "of": "edit-0001", "request": "Can you tell me which of the files under src have parseConfig in them?"}
+{"id": "edit-0002-p1", "of": "edit-0002", "request": "file names only: anything here or below containing todo, any case"}
+{"id": "edit-0002-p2", "of": "edit-0002", "request": "Is there any file in this folder or below it that says todo? It doesn't matter whether it's upper or lower case, and I only want the file names."}
+{"id": "edit-0003-p1", "of": "edit-0003", "request": "files in this folder with log as a whole word, not login, catalog or logger"}
+{"id": "edit-0003-p2", "of": "edit-0003", "request": "Which files in this folder contain the word log standing on its own? Things like login, catalog and logger shouldn't be counted."}
+{"id": "edit-0004-p1", "of": "edit-0004", "request": "exact calls to price[0].total( - file name and line number"}
+{"id": "edit-0004-p2", "of": "edit-0004", "request": "I'm looking for the places where we call price[0].total( exactly. Can you give me the file name and line number for each?"}
+{"id": "edit-0005-p1", "of": "edit-0005", "request": "TIMEOUT_MS in the python files only, whole tree, just file names"}
+{"id": "edit-0005-p2", "of": "edit-0005", "request": "Would you search the whole tree for TIMEOUT_MS, looking only in the python files? The file names are all I need."}
+{"id": "edit-0006-p1", "of": "edit-0006", "request": "lodash.merge in this project with line numbers, skip node_modules"}
+{"id": "edit-0006-p2", "of": "edit-0006", "request": "Where does lodash.merge appear in this project? Show line numbers, and leave node_modules out of the search please."}
+{"id": "edit-0007-p1", "of": "edit-0007", "request": "files with the string deadbeef, ignoring anything inside .git"}
+{"id": "edit-0007-p2", "of": "edit-0007", "request": "I want to know which files have the string deadbeef in them. Don't look at whatever is inside .git."}
+{"id": "edit-0008-p1", "of": "edit-0008", "request": "count of lines with WARN in each .log file here"}
+{"id": "edit-0008-p2", "of": "edit-0008", "request": "For each .log file in here, could you tell me how many lines have WARN in them?"}
+{"id": "edit-0009-p1", "of": "edit-0009", "request": ".sh scripts in bin that dont have 'set -e'"}
+{"id": "edit-0009-p2", "of": "edit-0009", "request": "Some of the .sh scripts in bin might be missing 'set -e'. Can you list the ones that are?"}
+{"id": "edit-0010-p1", "of": "edit-0010", "request": "markdown files anywhere under docs that mention \"rate limit\""}
+{"id": "edit-0010-p2", "of": "edit-0010", "request": "I need you to find the markdown files anywhere under docs that talk about \"rate limit\"."}
+{"id": "edit-0011-p1", "of": "edit-0011", "request": "total number of times ERROR appears in server.log, count every occurence not lines since some lines have it more than once"}
+{"id": "edit-0011-p2", "of": "edit-0011", "request": "I need the total number of times ERROR shows up in server.log. Some lines contain it more than once, so please don't just count the lines."}
+{"id": "edit-0012-p1", "of": "edit-0012", "request": "nginx.conf lines mentioning either listen or server_name, with line numbers"}
+{"id": "edit-0012-p2", "of": "edit-0012", "request": "Which lines of nginx.conf mention either listen or server_name? Please include their line numbers."}
+{"id": "edit-0013-p1", "of": "edit-0013", "request": "app.conf without the comment lines (the # ones) and without the blank lines"}
+{"id": "edit-0013-p2", "of": "edit-0013", "request": "I need to see app.conf with the comment lines (the # ones) and the blank lines left out."}
+{"id": "edit-0014-p1", "of": "edit-0014", "request": "the line with 'panic:' in crash.log plus 2 lines before and after"}
+{"id": "edit-0014-p2", "of": "edit-0014", "request": "Somewhere in crash.log there's a line with 'panic:'. Could you show that line together with the 2 lines before it and the 2 after it?"}
+{"id": "edit-0015-p1", "of": "edit-0015", "request": "files anywhere in this tree containing both 'import React' and 'useState', some names have spaces"}
+{"id": "edit-0015-p2", "of": "edit-0015", "request": "Which files anywhere in this tree have both 'import React' and 'useState' in them? Keep in mind that some of the names have spaces."}
+{"id": "edit-0016-p1", "of": "edit-0016", "request": "one number: how many lines have FIXME in total over all the .c and .h files under src"}
+{"id": "edit-0016-p2", "of": "edit-0016", "request": "Across all the .c and .h files under src, how many lines with FIXME are there in total? I just want one number."}
+{"id": "edit-0017-p1", "of": "edit-0017", "request": "Makefile lines that use -O2"}
+{"id": "edit-0017-p2", "of": "edit-0017", "request": "Can you show me the lines of the Makefile where -O2 is used?"}
+{"id": "edit-0018-p1", "of": "edit-0018", "request": "json files under data containing \"status\": \"failed\""}
+{"id": "edit-0018-p2", "of": "edit-0018", "request": "Can you list the json files under data that have \"status\": \"failed\" in them?"}
+{"id": "edit-0019-p1", "of": "edit-0019", "request": "which rotated logs (the .gz ones) mention OutOfMemory, if any"}
+{"id": "edit-0019-p2", "of": "edit-0019", "request": "Is OutOfMemory mentioned in any of the rotated logs (the .gz ones)? Tell me which ones."}
+{"id": "edit-0020-p1", "of": "edit-0020", "request": "every email address in contacts.txt, one per line, no duplicates"}
+{"id": "edit-0020-p2", "of": "edit-0020", "request": "Please extract all the email addresses that appear in contacts.txt and list them one per line with no repeats."}
+{"id": "edit-0021-p1", "of": "edit-0021", "request": "ERROR lines in app.log from 14:00 to 15:00 on march 4th 2026"}
+{"id": "edit-0021-p2", "of": "edit-0021", "request": "Can you pull the ERROR lines out of app.log for the hour between 14:00 and 15:00 on march 4th 2026?"}
+{"id": "edit-0022-p1", "of": "edit-0022", "request": "access.log: the 3 client IPs with the most requests"}
+{"id": "edit-0022-p2", "of": "edit-0022", "request": "Which 3 client IPs made the most requests according to access.log?"}
+{"id": "edit-0023-p1", "of": "edit-0023", "request": "count of requests per http status code in access.log"}
+{"id": "edit-0023-p2", "of": "edit-0023", "request": "Could you give me a breakdown of access.log by http status code, showing how many there are of each?"}
+{"id": "edit-0024-p1", "of": "edit-0024", "request": "deploy.log, last 5 lines mentioning rollback"}
+{"id": "edit-0024-p2", "of": "edit-0024", "request": "I'd like you to show me the last 5 lines of deploy.log that mention rollback."}
+{"id": "edit-0025-p1", "of": "edit-0025", "request": "lines in messages.txt longer than 80 characters"}
+{"id": "edit-0025-p2", "of": "edit-0025", "request": "Which lines of messages.txt are more than 80 characters long? Print them."}
+{"id": "edit-0026-p1", "of": "edit-0026", "request": "access.log requests per hour, hour and count (its all one day)"}
+{"id": "edit-0026-p2", "of": "edit-0026", "request": "Everything in access.log is from one day. Could you show how many requests came in during each hour, as hour and count?"}
+{"id": "edit-0027-p1", "of": "edit-0027", "request": "most common ERROR messages in app.log with counts, biggest first (each line starts with a date and a time then the level)"}
+{"id": "edit-0027-p2", "of": "edit-0027", "request": "Every line in app.log starts with a date and a time, followed by the level. Which ERROR messages come up most often? Give me the counts with the biggest first."}
+{"id": "edit-0028-p1", "of": "edit-0028", "request": "total bytes sent in access.log, thats the last column"}
+{"id": "edit-0028-p2", "of": "edit-0028", "request": "The last column of access.log is the bytes sent. Could you total it up for me?"}
+{"id": "edit-0029-p1", "of": "edit-0029", "request": "build.log from the line '=== TEST ===' through the line '=== END TEST ===', print all of it"}
+{"id": "edit-0029-p2", "of": "edit-0029", "request": "Would you show me everything in build.log starting at the line '=== TEST ===' and ending at the line '=== END TEST ==='?"}
+{"id": "edit-0030-p1", "of": "edit-0030", "request": "timings.log: the 5 slowest requests. last field on each line is the duration in ms"}
+{"id": "edit-0030-p2", "of": "edit-0030", "request": "Each line of timings.log ends with the duration in ms as its last field. Which are the 5 slowest requests?"}
+{"id": "edit-0031-p1", "of": "edit-0031", "request": "access.log requests that returned a 5xx status"}
+{"id": "edit-0031-p2", "of": "edit-0031", "request": "Which requests in access.log came back with a 5xx status? Show them please."}
+{"id": "edit-0032-p1", "of": "edit-0032", "request": "number of different IPs that requested /login in access.log, exactly /login and not /login/reset"}
+{"id": "edit-0032-p2", "of": "edit-0032", "request": "In access.log, how many different IPs requested /login? I mean exactly /login, so /login/reset shouldn't count."}
+{"id": "edit-0033-p1", "of": "edit-0033", "request": "server.log last 10 lines that arent DEBUG"}
+{"id": "edit-0033-p2", "of": "edit-0033", "request": "How would I show the last 10 lines of server.log, leaving out the DEBUG ones?"}
+{"id": "edit-0034-p1", "of": "edit-0034", "request": "main.py lines 40 to 45"}
+{"id": "edit-0034-p2", "of": "edit-0034", "request": "Can I see lines 40 to 45 of main.py?"}
+{"id": "edit-0035-p1", "of": "edit-0035", "request": "hosts.txt line 17 only"}
+{"id": "edit-0035-p2", "of": "edit-0035", "request": "Can you please print only line 17 of hosts.txt?"}
+{"id": "edit-0036-p1", "of": "edit-0036", "request": "results.tsv first 3 lines and last 3 lines"}
+{"id": "edit-0036-p2", "of": "edit-0036", "request": "Can you show me the first 3 lines of results.tsv and also its last 3 lines?"}
+{"id": "edit-0037-p1", "of": "edit-0037", "request": "lines 20-25 of main.py with line numbers, empty lines in the file count too"}
+{"id": "edit-0037-p2", "of": "edit-0037", "request": "I'd like to see lines 20-25 of main.py along with their line numbers. There are some empty lines in the file, and those count."}
+{"id": "edit-0038-p1", "of": "edit-0038", "request": "CHANGELOG.md from line 31 to the end"}
+{"id": "edit-0038-p2", "of": "edit-0038", "request": "Can you print CHANGELOG.md from line 31 onward, all the way to the end?"}
+{"id": "edit-0039-p1", "of": "edit-0039", "request": "unified diff of config.old.yml and config.new.yml, old first"}
+{"id": "edit-0039-p2", "of": "edit-0039", "request": "Please show me what changed between config.old.yml and config.new.yml as a unified diff, with the old file first."}
+{"id": "edit-0040-p1", "of": "edit-0040", "request": "diff a.txt against b.txt, ignoring differences that are only spacing"}
+{"id": "edit-0040-p2", "of": "edit-0040", "request": "How does a.txt differ from b.txt? Please ignore any differences that are just spacing."}
+{"id": "edit-0041-p1", "of": "edit-0041", "request": "utils.py: every foo_bar becomes fooBar"}
+{"id": "edit-0041-p2", "of": "edit-0041", "request": "Could you rename every foo_bar in utils.py to fooBar?"}
+{"id": "edit-0042-p1", "of": "edit-0042", "request": "all .yml files in deploy: http://staging.example.test -> https://api.example.test"}
+{"id": "edit-0042-p2", "of": "edit-0042", "request": "In all of the .yml files in deploy, could you swap http://staging.example.test for https://api.example.test?"}
+{"id": "edit-0043-p1", "of": "edit-0043", "request": "api/v1 to api/v2 in every .conf file here, originals kept as .bak files"}
+{"id": "edit-0043-p2", "of": "edit-0043", "request": "Every .conf file here needs api/v1 changed to api/v2. Could you do that and keep the originals as .bak files?"}
+{"id": "edit-0044-p1", "of": "edit-0044", "request": "hosts.cfg, enabled -> disabled only on lines starting with db-"}
+{"id": "edit-0044-p2", "of": "edit-0044", "request": "I'd like you to change enabled to disabled in hosts.cfg, but only on the lines that start with db-."}
+{"id": "edit-0045-p1", "of": "edit-0045", "request": "release-notes.md: put 2026-03-04 in place of the very first TBD only, leave the later ones"}
+{"id": "edit-0045-p2", "of": "edit-0045", "request": "In release-notes.md, I want only the very first TBD replaced with 2026-03-04. The later ones should stay as they are."}
+{"id": "edit-0046-p1", "of": "edit-0046", "request": "query.sql: column id renamed to user_id, whole word only, order_id idx and valid must stay the same"}
+{"id": "edit-0046-p2", "of": "edit-0046", "request": "The column id in query.sql should be renamed to user_id. Match the whole word only, since order_id idx and valid must not change."}
+{"id": "edit-0047-p1", "of": "edit-0047", "request": "swap /usr/local/bin for /opt/tools/bin everywhere in paths.env"}
+{"id": "edit-0047-p2", "of": "edit-0047", "request": "I want to replace /usr/local/bin with /opt/tools/bin every place it appears in paths.env."}
+{"id": "edit-0048-p1", "of": "edit-0048", "request": "'Tom and Jerry' -> 'Tom & Jerry' in credits.txt, its in a couple of places"}
+{"id": "edit-0048-p2", "of": "edit-0048", "request": "There are a couple of places in credits.txt that say 'Tom and Jerry'. Could you change them to 'Tom & Jerry'?"}
+{"id": "edit-0049-p1", "of": "edit-0049", "request": "package.json: \"version\": \"1.4.2\" becomes \"version\": \"1.5.0\". leave the dependency that is also pinned at 1.4.2"}
+{"id": "edit-0049-p2", "of": "edit-0049", "request": "I need you to update \"version\": \"1.4.2\" to \"version\": \"1.5.0\" in package.json. One dependency is pinned at 1.4.2 as well, and that one should be left alone."}
+{"id": "edit-0050-p1", "of": "edit-0050", "request": "faq.txt: don't -> do not"}
+{"id": "edit-0050-p2", "of": "edit-0050", "request": "Can you please replace don't with do not in faq.txt?"}
+{"id": "edit-0051-p1", "of": "edit-0051", "request": "getUser -> fetchUser in every .js file under src, including subfolders"}
+{"id": "edit-0051-p2", "of": "edit-0051", "request": "Is there a way to change getUser to fetchUser in all the .js files under src? That includes the ones in subfolders."}
+{"id": "edit-0052-p1", "of": "edit-0052", "request": "readme.txt has JAVASCRIPT, javascript and Javascript in different places, make them all JavaScript"}
+{"id": "edit-0052-p2", "of": "edit-0052", "request": "In readme.txt the word is written as JAVASCRIPT, javascript and Javascript in different places. Could you change every one of those to JavaScript?"}
+{"id": "edit-0053-p1", "of": "edit-0053", "request": "crontab.txt line 7 should read: 0 3 * * * /usr/local/bin/backup.sh"}
+{"id": "edit-0053-p2", "of": "edit-0053", "request": "Could you change line 7 of crontab.txt so that it reads: 0 3 * * * /usr/local/bin/backup.sh"}
+{"id": "edit-0054-p1", "of": "edit-0054", "request": "Q3 -> Q4 in the txt files directly inside the 'meeting notes' folder, dont touch its archive subfolder"}
+{"id": "edit-0054-p2", "of": "edit-0054", "request": "Please replace Q3 with Q4 in the txt files that sit directly inside the 'meeting notes' folder. Please leave its archive subfolder alone."}
+{"id": "edit-0055-p1", "of": "edit-0055", "request": "names.txt: one person per line as 'Last, First', change every line to 'First Last'"}
+{"id": "edit-0055-p2", "of": "edit-0055", "request": "Each line of names.txt is one person written as 'Last, First'. Could you rewrite every line as 'First Last'?"}
+{"id": "edit-0056-p1", "of": "edit-0056", "request": "update inventory.ini, the box at 10.0.1.15 is now 10.0.1.50. watch out, 10.0.1.155 and 10.0.1.150 are other machines"}
+{"id": "edit-0056-p2", "of": "edit-0056", "request": "The box that was at 10.0.1.15 has moved to 10.0.1.50, so inventory.ini needs updating. Be careful, because 10.0.1.155 and 10.0.1.150 are other machines."}
+{"id": "edit-0057-p1", "of": "edit-0057", "request": "template.html: {{NAME}} -> Acme, {{YEAR}} -> 2026"}
+{"id": "edit-0057-p2", "of": "edit-0057", "request": "Could you fill in template.html for me, so that {{NAME}} becomes Acme and {{YEAR}} becomes 2026?"}
+{"id": "edit-0058-p1", "of": "edit-0058", "request": "app.py: new line 'import logging' right after the line 'import os'"}
+{"id": "edit-0058-p2", "of": "edit-0058", "request": "I need to insert the line 'import logging' into app.py, right after the line 'import os'."}
+{"id": "edit-0059-p1", "of": "edit-0059", "request": "settings.ini: insert a line '# managed by ops' just above the [database] line"}
+{"id": "edit-0059-p2", "of": "edit-0059", "request": "In settings.ini, could you add a line '# managed by ops' just above the [database] line?"}
+{"id": "edit-0060-p1", "of": "edit-0060", "request": "put #!/bin/zsh as the first line of run.sh (it has no shebang), must stay executable"}
+{"id": "edit-0060-p2", "of": "edit-0060", "request": "There's no shebang in run.sh. Could you add #!/bin/zsh as its first line? The file must stay executable."}
+{"id": "edit-0061-p1", "of": "edit-0061", "request": "profile.sh: add export EDITOR=vim at the end"}
+{"id": "edit-0061-p2", "of": "edit-0061", "request": "Would you add export EDITOR=vim to the end of profile.sh?"}
+{"id": "edit-0062-p1", "of": "edit-0062", "request": "put '// SPDX-License-Identifier: MIT' as the first line of every .js file in src"}
+{"id": "edit-0062-p2", "of": "edit-0062", "request": "I need you to add '// SPDX-License-Identifier: MIT' as the first line of every .js file in src."}
+{"id": "edit-0063-p1", "of": "edit-0063", "request": "resolv.conf: 'nameserver 1.1.1.1' as the second line, the rest moves down"}
+{"id": "edit-0063-p2", "of": "edit-0063", "request": "I want 'nameserver 1.1.1.1' to be the second line of resolv.conf, with the rest pushed down. Could you add it?"}
+{"id": "edit-0064-p1", "of": "edit-0064", "request": ".gitignore needs node_modules/ added, unless a line that is exactly that is already there"}
+{"id": "edit-0064-p2", "of": "edit-0064", "request": "Help me add node_modules/ to .gitignore, but only if there isn't already a line that is exactly that."}
+{"id": "edit-0065-p1", "of": "edit-0065", "request": "every .env in services/*/ should have the line LOG_LEVEL=info, append it where that exact line is missing, no duplicates"}
+{"id": "edit-0065-p2", "of": "edit-0065", "request": "The line LOG_LEVEL=info should be in each .env in services/*/. Could you append it wherever that exact line is missing, without creating duplicates?"}
+{"id": "edit-0066-p1", "of": "edit-0066", "request": "fruits.txt: add cherry as a new last line. note the file doesnt end with a newline right now"}
+{"id": "edit-0066-p2", "of": "edit-0066", "request": "Can you add cherry as a new last line of fruits.txt? Be aware that the file does not end with a newline at the moment."}
+{"id": "edit-0067-p1", "of": "edit-0067", "request": "app.log: delete every line that contains DEBUG"}
+{"id": "edit-0067-p2", "of": "edit-0067", "request": "Please delete all the lines containing DEBUG from app.log."}
+{"id": "edit-0068-p1", "of": "edit-0068", "request": "remove empty lines from notes.txt, lines with only spaces or tabs count as empty too"}
+{"id": "edit-0068-p2", "of": "edit-0068", "request": "How would I take the empty lines out of notes.txt? A line that has only spaces or tabs counts as empty."}
+{"id": "edit-0069-p1", "of": "edit-0069", "request": "remove comment lines from sample.conf, i.e. lines whose first non-blank character is #. lines with a # further in stay"}
+{"id": "edit-0069-p2", "of": "edit-0069", "request": "I'd like you to remove the comment lines from sample.conf. By that I mean the lines whose first non-blank character is #. Any line with a # further in should stay."}
+{"id": "edit-0070-p1", "of": "edit-0070", "request": "data.csv: remove lines 10 through 20"}
+{"id": "edit-0070-p2", "of": "edit-0070", "request": "Would you take lines 10 through 20 out of data.csv?"}
+{"id": "edit-0071-p1", "of": "edit-0071", "request": "remove the last line of export.csv (it's a totals row)"}
+{"id": "edit-0071-p2", "of": "edit-0071", "request": "The last line of export.csv is a totals row. Could you remove it from the file?"}
+{"id": "edit-0072-p1", "of": "edit-0072", "request": "each csv in exports: drop the header row"}
+{"id": "edit-0072-p2", "of": "edit-0072", "request": "How do I take the header row off of each csv in exports?"}
+{"id": "edit-0073-p1", "of": "edit-0073", "request": "notes.md: remove everything from the '## Scratch' heading line to the end of the file"}
+{"id": "edit-0073-p2", "of": "edit-0073", "request": "Can you please cut notes.md off at the '## Scratch' heading line, deleting everything from that line to the end of the file?"}
+{"id": "edit-0074-p1", "of": "edit-0074", "request": "Makefile: delete the block between '# BEGIN legacy' and '# END legacy', including both marker lines"}
+{"id": "edit-0074-p2", "of": "edit-0074", "request": "Can you take the block between '# BEGIN legacy' and '# END legacy' out of the Makefile? Both marker lines should go too."}
+{"id": "edit-0075-p1", "of": "edit-0075", "request": "dedupe the repeated lines in hosts.txt, keep the first of each and keep the order"}
+{"id": "edit-0075-p2", "of": "edit-0075", "request": "There are repeated lines in hosts.txt. Could you get rid of the repeats, keeping the first of each and keeping the order?"}
+{"id": "edit-0076-p1", "of": "edit-0076", "request": "delete every line calling console.log( from the .js files under src at any depth, leave the ones in tests"}
+{"id": "edit-0076-p2", "of": "edit-0076", "request": "I want to remove every line that calls console.log( from the .js files under src, however deep they are. tests has its own ones and those should be left."}
+{"id": "edit-0077-p1", "of": "edit-0077", "request": "events.txt: keep only lines containing 2026, remove all other lines"}
+{"id": "edit-0077-p2", "of": "edit-0077", "request": "I only want the lines that have 2026 in them to remain in events.txt. Could you delete all the other lines?"}
+{"id": "edit-0078-p1", "of": "edit-0078", "request": "sshd_config (the one in this folder): comment out the active PermitRootLogin line"}
+{"id": "edit-0078-p2", "of": "edit-0078", "request": "Could you comment out the active PermitRootLogin line in sshd_config? I mean the file in this folder."}
+{"id": "edit-0079-p1", "of": "edit-0079", "request": "postgresql.conf: uncomment the line '#max_connections = 100'"}
+{"id": "edit-0079-p2", "of": "edit-0079", "request": "In postgresql.conf there's a line '#max_connections = 100'. Could you uncomment it?"}
+{"id": "edit-0080-p1", "of": "edit-0080", "request": ".env: PORT should be 8080"}
+{"id": "edit-0080-p2", "of": "edit-0080", "request": "I'd like you to change PORT to 8080 in .env."}
+{"id": "edit-0081-p1", "of": "edit-0081", "request": "config.ini: timeout = 90 in the [upload] section only, the timeout in [download] and [cache] stays at 30"}
+{"id": "edit-0081-p2", "of": "edit-0081", "request": "Is there a way to set timeout to 90 in config.ini, but in the [upload] section only? [download] and [cache] each have their own timeout, and those stay at 30."}
+{"id": "edit-0082-p1", "of": "edit-0082", "request": "deploy.yaml: replicas 2 -> 5 to scale to 5, dont touch min_replicas and max_replicas, those are separate settings"}
+{"id": "edit-0082-p2", "of": "edit-0082", "request": "We're scaling to 5, so could you change replicas from 2 to 5 in deploy.yaml? min_replicas and max_replicas are separate settings and shouldn't be touched."}
+{"id": "edit-0083-p1", "of": "edit-0083", "request": ".env: DATABASE_URL should be postgres://app:s3cret@db.internal:5432/prod, not the TEST_ one"}
+{"id": "edit-0083-p2", "of": "edit-0083", "request": "I need you to set DATABASE_URL in .env to postgres://app:s3cret@db.internal:5432/prod. I don't mean the TEST_ one."}
+{"id": "edit-0084-p1", "of": "edit-0084", "request": "nginx.conf: uncomment the commented out line '# gzip on;' to turn gzip on, keep its indentation, other commented lines stay commented"}
+{"id": "edit-0084-p2", "of": "edit-0084", "request": "I'd like gzip turned on in nginx.conf. The line '# gzip on;' is commented out, so please uncomment it while keeping its indentation. The other commented lines should stay commented."}
+{"id": "edit-0085-p1", "of": "edit-0085", "request": "docker-compose.yml lines 5 to 8: comment them out with a # at the start of each"}
+{"id": "edit-0085-p2", "of": "edit-0085", "request": "Can you please comment out lines 5 to 8 of docker-compose.yml by putting a # at the start of each one?"}
+{"id": "edit-0086-p1", "of": "edit-0086", "request": "delete the LEGACY_TOKEN entry in .env, keep LEGACY_TOKEN_V2 and USE_LEGACY_TOKEN, theyre still needed"}
+{"id": "edit-0086-p2", "of": "edit-0086", "request": "I need to take the LEGACY_TOKEN entry out of .env. We still need LEGACY_TOKEN_V2 and USE_LEGACY_TOKEN."}
+{"id": "edit-0087-p1", "of": "edit-0087", "request": "envs.yaml (dev, staging and production blocks, each with a url): set only the staging url to https://stg.example.test"}
+{"id": "edit-0087-p2", "of": "edit-0087", "request": "There are dev, staging and production blocks in envs.yaml, and each has a url. Could you change the staging url, and only that one, to https://stg.example.test?"}
+{"id": "edit-0088-p1", "of": "edit-0088", "request": "server.toml: rename the key log_dir to log_path, keep its value, leave backup_log_dir alone"}
+{"id": "edit-0088-p2", "of": "edit-0088", "request": "In server.toml the setting log_dir is now called log_path. Could you rename the key and keep its value? Please don't touch backup_log_dir."}
+{"id": "edit-0089-p1", "of": "edit-0089", "request": "main.c: remove trailing whitespace"}
+{"id": "edit-0089-p2", "of": "edit-0089", "request": "Please remove the trailing whitespace from main.c."}
+{"id": "edit-0090-p1", "of": "edit-0090", "request": "remove trailing spaces and tabs from all the .md files under docs, including nested folders, nothing else"}
+{"id": "edit-0090-p2", "of": "edit-0090", "request": "All the .md files under docs, nested folders included, have trailing spaces and tabs that need removing. Please change nothing else."}
+{"id": "edit-0091-p1", "of": "edit-0091", "request": "tabs to spaces in script.py, 4 per tab"}
+{"id": "edit-0091-p2", "of": "edit-0091", "request": "script.py uses tabs for indentation. Could you convert them to spaces, 4 per tab?"}
+{"id": "edit-0092-p1", "of": "edit-0092", "request": "outline.txt: 4 spaces per indent level -> one tab per level"}
+{"id": "edit-0092-p2", "of": "edit-0092", "request": "The indentation in outline.txt is 4 spaces per indent level. Could you change it to one tab per level instead?"}
+{"id": "edit-0093-p1", "of": "edit-0093", "request": "convert win.txt line endings to unix (it came from a windows machine)"}
+{"id": "edit-0093-p2", "of": "edit-0093", "request": "win.txt was made on a windows machine. Could you convert its line endings to unix?"}
+{"id": "edit-0094-p1", "of": "edit-0094", "request": "csv files in data: CRLF to LF. csvs only, theres a binary in there as well"}
+{"id": "edit-0094-p2", "of": "edit-0094", "request": "Could you convert the csv files in data from CRLF to LF? Only the csvs please, because there is a binary in there too."}
+{"id": "edit-0095-p1", "of": "edit-0095", "request": "report.txt from LF to CRLF, vendor wants windows line endings"}
+{"id": "edit-0095-p2", "of": "edit-0095", "request": "Our vendor wants windows line endings. Could you convert report.txt from LF to CRLF?"}
+{"id": "edit-0096-p1", "of": "edit-0096", "request": "essay.txt: collapse each run of several blank lines to a single blank line"}
+{"id": "edit-0096-p2", "of": "edit-0096", "request": "There are runs of several blank lines in essay.txt. Could you reduce each run to a single blank line?"}
+{"id": "edit-0097-p1", "of": "edit-0097", "request": "unified diff that turns server.conf.orig into server.conf, saved as fix.patch"}
+{"id": "edit-0097-p2", "of": "edit-0097", "request": "Help me create a unified diff that turns server.conf.orig into server.conf and save it as fix.patch."}
+{"id": "edit-0098-p1", "of": "edit-0098", "request": "hotfix.patch needs applying. made with git, so paths inside start with a/ and b/"}
+{"id": "edit-0098-p2", "of": "edit-0098", "request": "Would you apply hotfix.patch for me? It was made with git, so the paths inside it start with a/ and b/."}
+{"id": "edit-0099-p1", "of": "edit-0099", "request": "back out changes.patch, it was already applied in this folder and broke the cache config"}
+{"id": "edit-0099-p2", "of": "edit-0099", "request": "Somebody already applied changes.patch in this folder and it broke the cache config. Could you back it out again?"}
+{"id": "edit-0100-p1", "of": "edit-0100", "request": "differences between the folders v1 and v2, subfolders included, in unified format, saved to update.patch"}
+{"id": "edit-0100-p2", "of": "edit-0100", "request": "I need you to create update.patch with the differences between the folders v1 and v2 in unified format. Subfolders should be included."}

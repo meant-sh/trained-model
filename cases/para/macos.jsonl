@@ -1,0 +1,200 @@
+{"id": "macos-0001-p1", "of": "macos-0001", "request": "reports folder -> reports.zip"}
+{"id": "macos-0001-p2", "of": "macos-0001", "request": "Could you compress the reports folder into a zip file named reports.zip for me?"}
+{"id": "macos-0002-p1", "of": "macos-0002", "request": "site.zip from the contents of public, not the public folder itself. index.html at the top level of the zip"}
+{"id": "macos-0002-p2", "of": "macos-0002", "request": "Can you build site.zip out of everything inside the public folder? I don't want the public folder itself in there, so index.html should end up right at the top level of the zip."}
+{"id": "macos-0003-p1", "of": "macos-0003", "request": "Trip Photos folder into trip.zip, no .DS_Store files"}
+{"id": "macos-0003-p2", "of": "macos-0003", "request": "I'd like the Trip Photos folder zipped as trip.zip, please, and leave out every one of those .DS_Store junk files."}
+{"id": "macos-0004-p1", "of": "macos-0004", "request": "docs.zip with every pdf in this folder, top level only, nothing from subfolders"}
+{"id": "macos-0004-p2", "of": "macos-0004", "request": "Would you gather the pdfs sitting directly in this folder into docs.zip? The pdfs down in subfolders should stay out of it."}
+{"id": "macos-0005-p1", "of": "macos-0005", "request": "webapp dir into webapp.zip minus its node_modules and .git folder"}
+{"id": "macos-0005-p2", "of": "macos-0005", "request": "Please make webapp.zip from the webapp directory, but I don't want the node_modules or the .git folder that are inside it to be included."}
+{"id": "macos-0006-p1", "of": "macos-0006", "request": "CHANGELOG.md needs to go into release.zip, the zip is already there"}
+{"id": "macos-0006-p2", "of": "macos-0006", "request": "There's an existing release.zip here. Could you add CHANGELOG.md to it?"}
+{"id": "macos-0007-p1", "of": "macos-0007", "request": "list contents of theme-pack.zip, no extracting"}
+{"id": "macos-0007-p2", "of": "macos-0007", "request": "Can you tell me which files are in theme-pack.zip? Please don't unpack it."}
+{"id": "macos-0008-p1", "of": "macos-0008", "request": "assets.zip, extract to a folder named extracted"}
+{"id": "macos-0008-p2", "of": "macos-0008", "request": "Please unpack assets.zip so its contents land in a folder called extracted."}
+{"id": "macos-0009-p1", "of": "macos-0009", "request": "extract update.zip right here, never overwrite files that already exsit"}
+{"id": "macos-0009-p2", "of": "macos-0009", "request": "Could you unzip update.zip into this folder? Any file I already have must be left alone, do not overwrite it."}
+{"id": "macos-0010-p1", "of": "macos-0010", "request": "just docs/README.md from bundle.zip, no other files"}
+{"id": "macos-0010-p2", "of": "macos-0010", "request": "I want docs/README.md extracted from bundle.zip and nothing else taken out of it, please."}
+{"id": "macos-0011-p1", "of": "macos-0011", "request": "src directory into a gzipped tarball named src.tar.gz"}
+{"id": "macos-0011-p2", "of": "macos-0011", "request": "Could you pack the src directory into a gzipped tarball? Call it src.tar.gz."}
+{"id": "macos-0012-p1", "of": "macos-0012", "request": "logs folder to logs.tar.bz2, bzip2 not gzip"}
+{"id": "macos-0012-p2", "of": "macos-0012", "request": "I'd like an archive of the logs folder named logs.tar.bz2. It should be bzip2 compressed, please, not gzip."}
+{"id": "macos-0013-p1", "of": "macos-0013", "request": "list the files in etc-backup.tar.gz, dont extract anything"}
+{"id": "macos-0013-p2", "of": "macos-0013", "request": "What files are in etc-backup.tar.gz? I just want the listing, nothing should be extracted."}
+{"id": "macos-0014-p1", "of": "macos-0014", "request": "site-backup.tar.gz goes into a folder named restore, keep it seperate from the files here"}
+{"id": "macos-0014-p2", "of": "macos-0014", "request": "Can you unpack site-backup.tar.gz into a folder named restore? I'd rather its contents not get mixed in with the files that are here."}
+{"id": "macos-0015-p1", "of": "macos-0015", "request": "just db/schema.sql out of dump.tar.gz, that one file only"}
+{"id": "macos-0015-p2", "of": "macos-0015", "request": "Could you get db/schema.sql out of dump.tar.gz for me? That's the only file I need, so don't extract any of the others."}
+{"id": "macos-0016-p1", "of": "macos-0016", "request": "app folder into app.tgz, no *.log files in it"}
+{"id": "macos-0016-p2", "of": "macos-0016", "request": "Please make app.tgz from the app folder, and exclude the *.log files from the archive."}
+{"id": "macos-0017-p1", "of": "macos-0017", "request": "compress access.log with gzip, keep the original too"}
+{"id": "macos-0017-p2", "of": "macos-0017", "request": "Could you gzip access.log for me? I still want the uncompressed file to stay around afterwards."}
+{"id": "macos-0018-p1", "of": "macos-0018", "request": "data.csv.gz, decompress it but dont remove the .gz"}
+{"id": "macos-0018-p2", "of": "macos-0018", "request": "I need data.csv.gz decompressed, and the .gz should stay right where it is, please."}
+{"id": "macos-0019-p1", "of": "macos-0019", "request": "zip the My Project folder as My Project.zip, with a My Project folder inside the zip like Finder's compress does"}
+{"id": "macos-0019-p2", "of": "macos-0019", "request": "Could you turn the folder My Project into a zip called My Project.zip? Opening the zip should show a My Project folder inside, the same result I'd get compressing it from Finder."}
+{"id": "macos-0020-p1", "of": "macos-0020", "request": "copy all of Templates into Backups/Templates. it already exists with an old memo i want kept. merge not replace, and no Templates inside Templates"}
+{"id": "macos-0020-p2", "of": "macos-0020", "request": "Would you copy everything from Templates into Backups/Templates? That folder is already there and holds an old memo I want to keep, so this should be a merge and not a replacement, and I don't want to wind up with Templates nested inside Templates."}
+{"id": "macos-0021-p1", "of": "macos-0021", "request": "release-2.4.1.tar.gz into the app folder, dropping the top level release-2.4.1/ directory. want app/bin/run, not app/release-2.4.1/bin/run"}
+{"id": "macos-0021-p2", "of": "macos-0021", "request": "Can you unpack release-2.4.1.tar.gz into the app folder while leaving off the top level release-2.4.1/ directory? I should end up with app/bin/run and not app/release-2.4.1/bin/run."}
+{"id": "macos-0022-p1", "of": "macos-0022", "request": "fonts.tar.bz2, extract here"}
+{"id": "macos-0022-p2", "of": "macos-0022", "request": "Could you extract fonts.tar.bz2 into this folder, please?"}
+{"id": "macos-0023-p1", "of": "macos-0023", "request": "first 5 lines of server.log.gz, dont unzip it to disk"}
+{"id": "macos-0023-p2", "of": "macos-0023", "request": "Could you show me the first 5 lines of server.log.gz? I don't want it unzipped to disk in the process."}
+{"id": "macos-0024-p1", "of": "macos-0024", "request": "dist.zip with the src and docs folders and the LICENSE file, nothing else from this directory"}
+{"id": "macos-0024-p2", "of": "macos-0024", "request": "I need a dist.zip that holds the src and docs folders along with the LICENSE file. Please make sure nothing else from this directory ends up in it."}
+{"id": "macos-0025-p1", "of": "macos-0025", "request": "bring back whats missing from notes-backup.tar.gz into this directory. existing files here are newer, dont clobber them"}
+{"id": "macos-0025-p2", "of": "macos-0025", "request": "I want to restore from notes-backup.tar.gz into this directory. Whatever already exists here is newer, so please don't clobber any of it and only bring back the things that are missing."}
+{"id": "macos-0026-p1", "of": "macos-0026", "request": "deploy.sh needs to be executable"}
+{"id": "macos-0026-p2", "of": "macos-0026", "request": "Could you set deploy.sh up so that I can run it as an executable?"}
+{"id": "macos-0027-p1", "of": "macos-0027", "request": "final-report.pdf is finished, set it read-only so no one, me included, can edit it by accident"}
+{"id": "macos-0027-p2", "of": "macos-0027", "request": "I'm done with final-report.pdf. Could you turn it read-only so that nobody, and that includes me, changes it by mistake?"}
+{"id": "macos-0028-p1", "of": "macos-0028", "request": "secrets.env: read and write for my user only, nothing for group or anyone else"}
+{"id": "macos-0028-p2", "of": "macos-0028", "request": "Can you restrict secrets.env so that my user is the only one able to read or write it? The group and everybody else should get no access at all."}
+{"id": "macos-0029-p1", "of": "macos-0029", "request": "set all regular files under site to 644, dont touch directory permissions"}
+{"id": "macos-0029-p2", "of": "macos-0029", "request": "I'd like each regular file under site to have 644 permissions. Please leave the permissions of the directories as they are."}
+{"id": "macos-0030-p1", "of": "macos-0030", "request": "shared and the folders inside it are all 700, coworkers can't cd in. make only the directories 755, files stay 600"}
+{"id": "macos-0030-p2", "of": "macos-0030", "request": "My coworkers can't cd into shared or any of the folders inside it because they're all 700. Could you change just the directories to 755 and keep the files at 600?"}
+{"id": "macos-0031-p1", "of": "macos-0031", "request": "octal permissions of run.sh"}
+{"id": "macos-0031-p2", "of": "macos-0031", "request": "Can you tell me the permissions on run.sh, written as an octal number?"}
+{"id": "macos-0032-p1", "of": "macos-0032", "request": "group write on shared-docs and everything in it. not for everyone else, and leave private-docs alone"}
+{"id": "macos-0032-p2", "of": "macos-0032", "request": "I'd like the group to be able to write to shared-docs and all of its contents. It shouldn't be opened up to everyone else, and private-docs must not be touched."}
+{"id": "macos-0033-p1", "of": "macos-0033", "request": "copy the permissions of deploy-old.sh onto deploy-new.sh, exactly the same"}
+{"id": "macos-0033-p2", "of": "macos-0033", "request": "Could you make the permissions on deploy-new.sh exactly match whatever deploy-old.sh has?"}
+{"id": "macos-0034-p1", "of": "macos-0034", "request": "Installer.dmg keeps getting flagged by macos as from the internet, take the quarantine flag off it"}
+{"id": "macos-0034-p2", "of": "macos-0034", "request": "macOS keeps telling me Installer.dmg came from the internet. Could you get rid of the quarantine flag on it?"}
+{"id": "macos-0035-p1", "of": "macos-0035", "request": "remove the quarantine attribute on Handy Tool.app and all files inside the bundle"}
+{"id": "macos-0035-p2", "of": "macos-0035", "request": "Could you take the quarantine attribute off Handy Tool.app, and off every file inside the bundle as well?"}
+{"id": "macos-0036-p1", "of": "macos-0036", "request": "photo.jpg, remove every extended attribute"}
+{"id": "macos-0036-p2", "of": "macos-0036", "request": "Could you clear all of the extended attributes from photo.jpg, please?"}
+{"id": "macos-0037-p1", "of": "macos-0037", "request": "make the Drafts folder hidden in Finder, no renaming"}
+{"id": "macos-0037-p2", "of": "macos-0037", "request": "I don't want the Drafts folder showing up in Finder. Can you hide it without renaming it?"}
+{"id": "macos-0038-p1", "of": "macos-0038", "request": "Old Projects is hidden for some reason and missing from Finder, unhide it"}
+{"id": "macos-0038-p2", "of": "macos-0038", "request": "Somehow Old Projects ended up hidden and Finder no longer shows it. Could you make it visible again?"}
+{"id": "macos-0039-p1", "of": "macos-0039", "request": "contract-signed.pdf should be locked like the Locked checkbox in Get Info, so it cant be changed or deleted"}
+{"id": "macos-0039-p2", "of": "macos-0039", "request": "Can you lock contract-signed.pdf the same way ticking the Locked checkbox in Get Info would, so that nobody can change or delete it?"}
+{"id": "macos-0040-p1", "of": "macos-0040", "request": "unlock budget.xlsx, its locked and wont let me save over it. budget-2023.xlsx stays locked"}
+{"id": "macos-0040-p2", "of": "macos-0040", "request": "I can't save over budget.xlsx because it's locked. Could you unlock it for me? Please keep budget-2023.xlsx locked."}
+{"id": "macos-0041-p1", "of": "macos-0041", "request": "symlink named current pointing to releases/v2.3.1"}
+{"id": "macos-0041-p2", "of": "macos-0041", "request": "Could you create a symlink for me that's called current and points to releases/v2.3.1?"}
+{"id": "macos-0042-p1", "of": "macos-0042", "request": "master-list.csv in this folder as a hard link to data/master.csv, not a symlink and not a copy"}
+{"id": "macos-0042-p2", "of": "macos-0042", "request": "Could you set up master-list.csv in this folder as a hard link to data/master.csv? It shouldn't be a symlink and it shouldn't be a copy."}
+{"id": "macos-0043-p1", "of": "macos-0043", "request": "deploy link is stale, still points to releases/v2.3.1. make it point at releases/v2.4.0"}
+{"id": "macos-0043-p2", "of": "macos-0043", "request": "The deploy link is out of date and still goes to releases/v2.3.1. Could you repoint it so it goes to releases/v2.4.0?"}
+{"id": "macos-0044-p1", "of": "macos-0044", "request": "broken symlinks under this directory, at any depth"}
+{"id": "macos-0044-p2", "of": "macos-0044", "request": "Which symlinks under this directory are broken? Please list them, however deep they are."}
+{"id": "macos-0045-p1", "of": "macos-0045", "request": "remove dangling symlinks in here recursively. only links whose target is gone, working links and real files stay"}
+{"id": "macos-0045-p2", "of": "macos-0045", "request": "There are dangling symlinks in here that I'd like cleaned up, recursively. Please remove only the links whose target is gone and leave working links and real files where they are."}
+{"id": "macos-0046-p1", "of": "macos-0046", "request": "bin/tool is a symlink to a symlink to something, give me the full real path of the actual file at the end"}
+{"id": "macos-0046-p2", "of": "macos-0046", "request": "bin/tool is a symlink pointing at another symlink that points at something. What's the full real path of the actual file it finally lands on? Please print it."}
+{"id": "macos-0047-p1", "of": "macos-0047", "request": "target of the latest symlink"}
+{"id": "macos-0047-p2", "of": "macos-0047", "request": "Can you tell me where the latest symlink points to?"}
+{"id": "macos-0048-p1", "of": "macos-0048", "request": "symlink named deploy in ~/bin that runs scripts/deploy.sh from this project, has to work from any directory im in"}
+{"id": "macos-0048-p2", "of": "macos-0048", "request": "I'd like a symlink named deploy in ~/bin that runs this project's scripts/deploy.sh. It needs to keep working whatever directory I happen to be in."}
+{"id": "macos-0049-p1", "of": "macos-0049", "request": "all symlinks in this tree and where each one points"}
+{"id": "macos-0049-p2", "of": "macos-0049", "request": "Could you list every symlink in this tree along with the place each of them points to?"}
+{"id": "macos-0050-p1", "of": "macos-0050", "request": "config.yml here is only a symlink into shared/. swap the link for a real standalone copy of the file it points to, the one in shared/ stays as it is"}
+{"id": "macos-0050-p2", "of": "macos-0050", "request": "The config.yml here is just a symlink into shared/. Could you replace that link with a real, standalone copy of the file it points to, while keeping the one in shared/ as it is?"}
+{"id": "macos-0051-p1", "of": "macos-0051", "request": "logo.png to jpeg"}
+{"id": "macos-0051-p2", "of": "macos-0051", "request": "I need a jpeg version of logo.png. Could you convert it for me?"}
+{"id": "macos-0052-p1", "of": "macos-0052", "request": "banner.png is too large for the newsletter. need a copy called banner-small.png, longest side 300 pixels, same proportions, original stays"}
+{"id": "macos-0052-p2", "of": "macos-0052", "request": "For the newsletter banner.png is too big. Could you save a copy named banner-small.png whose longest side is 300 pixels, with the proportions unchanged, and keep the original as well?"}
+{"id": "macos-0053-p1", "of": "macos-0053", "request": "photo.jpg at 400px wide with the height following, saved as photo-400.jpg"}
+{"id": "macos-0053-p2", "of": "macos-0053", "request": "Could you resize photo.jpg so it's 400px wide and let the height follow along? The result should be written to photo-400.jpg."}
+{"id": "macos-0054-p1", "of": "macos-0054", "request": "scan.png is sideways, turn it 90 degrees clockwise. fix the file itself, dont make a copy"}
+{"id": "macos-0054-p2", "of": "macos-0054", "request": "My scan.png came out sideways. Could you rotate it 90 degrees clockwise? Just fix the file itself, I don't want a copy."}
+{"id": "macos-0055-p1", "of": "macos-0055", "request": "hero.png width and height in pixels"}
+{"id": "macos-0055-p2", "of": "macos-0055", "request": "What's the size of hero.png? I'd like to know how many pixels wide and how many pixels tall it is."}
+{"id": "macos-0056-p1", "of": "macos-0056", "request": "all pngs in icons converted to jpeg, jpegs go in a new folder icons-jpg. nothing in icons changes"}
+{"id": "macos-0056-p2", "of": "macos-0056", "request": "Could you convert each png in icons to jpeg and place the jpegs in a new folder named icons-jpg? Please don't change anything inside icons."}
+{"id": "macos-0057-p1", "of": "macos-0057", "request": "thumbnails for every jpg in photos, no side over 100px, saved in thumbs/ under the same file names. full-size ones in photos stay untouched"}
+{"id": "macos-0057-p2", "of": "macos-0057", "request": "I need thumbnails of all the jpgs in photos where no side is bigger than 100px. Save them into thumbs/ using the same file names, and the full-size ones in photos have to stay untouched."}
+{"id": "macos-0058-p1", "of": "macos-0058", "request": "Figure 3.png into Figure 3.tiff, the printer wants a tiff"}
+{"id": "macos-0058-p2", "of": "macos-0058", "request": "The printer is asking for a tiff. Could you convert Figure 3.png into Figure 3.tiff for me?"}
+{"id": "macos-0059-p1", "of": "macos-0059", "request": "avatar.png at exactly 128x128, ok if it stretches, save as avatar-128.png"}
+{"id": "macos-0059-p2", "of": "macos-0059", "request": "Could you make avatar.png exactly 128x128? I don't mind if it gets stretched. Please save the result as avatar-128.png."}
+{"id": "macos-0060-p1", "of": "macos-0060", "request": "big.png exported as preview.jpg, jpeg 40% quality so the file is small, pixel size the same"}
+{"id": "macos-0060-p2", "of": "macos-0060", "request": "Could you export big.png to preview.jpg as a jpeg at 40% quality? I want the file kept small but the pixel size should stay the same."}
+{"id": "macos-0061-p1", "of": "macos-0061", "request": "flip arrow.png left to right, save as arrow-flipped.png"}
+{"id": "macos-0061-p2", "of": "macos-0061", "request": "I'd like a mirrored version of arrow.png, flipped left to right, with the result saved as arrow-flipped.png."}
+{"id": "macos-0062-p1", "of": "macos-0062", "request": "cover.img has a wrong extension, is it really a png or a jpeg"}
+{"id": "macos-0062-p2", "of": "macos-0062", "request": "The extension on cover.img is wrong. Can you tell me whether the file is actually a png or a jpeg?"}
+{"id": "macos-0063-p1", "of": "macos-0063", "request": "crop a 300 by 300 square from the centre of wide.png, name it square.png. wide.png stays as it is"}
+{"id": "macos-0063-p2", "of": "macos-0063", "request": "Could you crop wide.png to a 300 by 300 square taken from the centre and name the result square.png? I still need wide.png left the way it is."}
+{"id": "macos-0064-p1", "of": "macos-0064", "request": "poster.png scaled to 300 pixels tall, aspect ratio kept, into poster-small.png"}
+{"id": "macos-0064-p2", "of": "macos-0064", "request": "Can you scale poster.png down so that it's 300 pixels tall while keeping the aspect ratio, and save that as poster-small.png?"}
+{"id": "macos-0065-p1", "of": "macos-0065", "request": "every .bmp in the Scans 2024 folder gets a png version beside it, same name. bmps stay"}
+{"id": "macos-0065-p2", "of": "macos-0065", "request": "Inside the Scans 2024 folder, could you create a png version of each .bmp right next to it with the same name? Please keep the bmps."}
+{"id": "macos-0066-p1", "of": "macos-0066", "request": "meeting notes.txt to an html file"}
+{"id": "macos-0066-p2", "of": "macos-0066", "request": "Could you convert meeting notes.txt into an html file for me?"}
+{"id": "macos-0067-p1", "of": "macos-0067", "request": "got letter.rtf, want just the plain text from it as letter.txt"}
+{"id": "macos-0067-p2", "of": "macos-0067", "request": "Someone sent me letter.rtf and all I'm after is the plain text. Could you pull it out as letter.txt?"}
+{"id": "macos-0068-p1", "of": "macos-0068", "request": "page.html into a Word document, page.docx"}
+{"id": "macos-0068-p2", "of": "macos-0068", "request": "I need page.html as a Word document. Could you convert it to page.docx?"}
+{"id": "macos-0069-p1", "of": "macos-0069", "request": "plain .txt version of Proposal Draft.docx please, cant open word files on this machine"}
+{"id": "macos-0069-p2", "of": "macos-0069", "request": "This machine can't open word files. Would you mind making me a plain .txt version of Proposal Draft.docx?"}
+{"id": "macos-0070-p1", "of": "macos-0070", "request": "settings.plist as json into settings.json. the plist itself must stay a plist"}
+{"id": "macos-0070-p2", "of": "macos-0070", "request": "Could you export settings.plist to settings.json in json form? The plist itself needs to remain a plist."}
+{"id": "macos-0071-p1", "of": "macos-0071", "request": "Info.plist is in binary format, cant read it in my editor. convert that file to XML format in place"}
+{"id": "macos-0071-p2", "of": "macos-0071", "request": "My editor can't read Info.plist because it's in the binary format. Could you convert that file to the XML format, in place?"}
+{"id": "macos-0072-p1", "of": "macos-0072", "request": "CFBundleShortVersionString from Notes.app/Contents/Info.plist, only the value"}
+{"id": "macos-0072-p2", "of": "macos-0072", "request": "Can you look up CFBundleShortVersionString in Notes.app/Contents/Info.plist and give me just the value?"}
+{"id": "macos-0073-p1", "of": "macos-0073", "request": "set ShowTips to off (boolean false) in prefs/com.example.testapp.plist, keep the other settings"}
+{"id": "macos-0073-p2", "of": "macos-0073", "request": "Could you switch ShowTips off, as a boolean false, in prefs/com.example.testapp.plist? The other settings in there must not be lost."}
+{"id": "macos-0074-p1", "of": "macos-0074", "request": "new key MaxRecent in prefs/com.example.testapp.plist, value 25, stored as an integer not a string"}
+{"id": "macos-0074-p2", "of": "macos-0074", "request": "I'd like a new key called MaxRecent added to prefs/com.example.testapp.plist with the value 25. Please make sure it's stored as an integer and not as a string."}
+{"id": "macos-0075-p1", "of": "macos-0075", "request": "beep.wav to an aac .m4a file"}
+{"id": "macos-0075-p2", "of": "macos-0075", "request": "Could you turn beep.wav into an aac .m4a file for me?"}
+{"id": "macos-0076-p1", "of": "macos-0076", "request": "chime.wav to a CAF file, chime.caf, uncompressed"}
+{"id": "macos-0076-p2", "of": "macos-0076", "request": "Could you convert chime.wav into an uncompressed CAF file for me? It should be called chime.caf."}
+{"id": "macos-0077-p1", "of": "macos-0077", "request": "WAV copy of voice-memo.aiff called voice-memo.wav, my recorder only does AIFF. aiff stays"}
+{"id": "macos-0077-p2", "of": "macos-0077", "request": "The recorder I use can only save AIFF. Could you create a WAV copy of voice-memo.aiff, name it voice-memo.wav, and leave the aiff in place?"}
+{"id": "macos-0078-p1", "of": "macos-0078", "request": "ding.wav converted to aiff as ding.aiff"}
+{"id": "macos-0078-p2", "of": "macos-0078", "request": "I've got ding.wav and I need it as an aiff. Could you make ding.aiff from it?"}
+{"id": "macos-0079-p1", "of": "macos-0079", "request": "installer.pkg sha256 hash"}
+{"id": "macos-0079-p2", "of": "macos-0079", "request": "Can you give me the sha256 of installer.pkg, please?"}
+{"id": "macos-0080-p1", "of": "macos-0080", "request": "md5 checksum of firmware.bin"}
+{"id": "macos-0080-p2", "of": "macos-0080", "request": "Could you work out the md5 checksum for firmware.bin and show it to me?"}
+{"id": "macos-0081-p1", "of": "macos-0081", "request": "does my download.iso match the sha256 from the download page? it should be a8f82adb076f71d8a55939d7ad30a852018e321159347dbc77d7d423195848d2"}
+{"id": "macos-0081-p2", "of": "macos-0081", "request": "According to the download page, download.iso should have the sha256 a8f82adb076f71d8a55939d7ad30a852018e321159347dbc77d7d423195848d2. Could you check if the copy I have matches that?"}
+{"id": "macos-0082-p1", "of": "macos-0082", "request": "is backup.tgz good or not against sha256 dcbe76646f884b16c72b56520fe7f58cd72bca10cf9cee58b392b3c8c3828a3e"}
+{"id": "macos-0082-p2", "of": "macos-0082", "request": "I have this sha256 for backup.tgz: dcbe76646f884b16c72b56520fe7f58cd72bca10cf9cee58b392b3c8c3828a3e. Could you verify the file against it and let me know whether it's good or not?"}
+{"id": "macos-0083-p1", "of": "macos-0083", "request": "SHA256SUMS file inside dist for every file in there, so someone can cd into dist and run shasum -c SHA256SUMS on it"}
+{"id": "macos-0083-p2", "of": "macos-0083", "request": "Could you generate a SHA256SUMS file inside dist that covers each file in there? The idea is that someone can cd into dist and run shasum -c SHA256SUMS on it."}
+{"id": "macos-0084-p1", "of": "macos-0084", "request": "which file in downloads has md5 93e66360738eada2a126648ca1ffde71"}
+{"id": "macos-0084-p2", "of": "macos-0084", "request": "The md5 93e66360738eada2a126648ca1ffde71 belongs to one of the files in downloads. Can you tell me which one it is?"}
+{"id": "macos-0085-p1", "of": "macos-0085", "request": "logo.png base64 encoded, output in logo.b64"}
+{"id": "macos-0085-p2", "of": "macos-0085", "request": "Could you encode logo.png as base64 and write the result to logo.b64?"}
+{"id": "macos-0086-p1", "of": "macos-0086", "request": "decode payload.b64 (a base64 encoded file) back to payload.bin"}
+{"id": "macos-0086-p2", "of": "macos-0086", "request": "I have payload.b64, which is a base64 encoded file. Could you decode it back into payload.bin for me?"}
+{"id": "macos-0087-p1", "of": "macos-0087", "request": "base64 of admin:s3cret for a Basic auth header, no trailing newline in whats encoded"}
+{"id": "macos-0087-p2", "of": "macos-0087", "request": "For a Basic auth header I need admin:s3cret in base64. Please be careful that a trailing newline doesn't sneak into the thing being encoded."}
+{"id": "macos-0088-p1", "of": "macos-0088", "request": "first 32 bytes of blob.bin as a hex dump, only those"}
+{"id": "macos-0088-p2", "of": "macos-0088", "request": "Could you show me a hex dump of blob.bin, but just the first 32 bytes of it?"}
+{"id": "macos-0089-p1", "of": "macos-0089", "request": "date 45 days from today in YYYY-MM-DD"}
+{"id": "macos-0089-p2", "of": "macos-0089", "request": "If I count 45 days from today, what date do I land on? Please give it as YYYY-MM-DD."}
+{"id": "macos-0090-p1", "of": "macos-0090", "request": "july 4 2019, which day of the week was it"}
+{"id": "macos-0090-p2", "of": "macos-0090", "request": "Can you tell me which day of the week july 4 2019 fell on?"}
+{"id": "macos-0091-p1", "of": "macos-0091", "request": "calendar for February 2028"}
+{"id": "macos-0091-p2", "of": "macos-0091", "request": "Could you print out a calendar of February 2028 for me?"}
+{"id": "macos-0092-p1", "of": "macos-0092", "request": "invoice.pdf modification time should be March 3 2021, 9:30 in the morning"}
+{"id": "macos-0092-p2", "of": "macos-0092", "request": "Could you change the modification time on invoice.pdf so it reads March 3 2021 at 9:30 in the morning?"}
+{"id": "macos-0093-p1", "of": "macos-0093", "request": "give edited.jpg the same modified timestamp as original.jpg. exported it today and it sorts wrong in my photo folder now. only the date, dont change the picture"}
+{"id": "macos-0093-p2", "of": "macos-0093", "request": "I exported edited.jpg today and now it sorts wrong in my photo folder. Could you give it the same modified timestamp that original.jpg has? Only the date should change, not the picture."}
+{"id": "macos-0094-p1", "of": "macos-0094", "request": "clip.mov size in bytes, exact"}
+{"id": "macos-0094-p2", "of": "macos-0094", "request": "How big is clip.mov? I need the exact size in bytes."}
+{"id": "macos-0095-p1", "of": "macos-0095", "request": "folder in here using the most disk space, print only that one"}
+{"id": "macos-0095-p2", "of": "macos-0095", "request": "Of the folders in here, which takes up the most disk space? I only want that one printed."}
+{"id": "macos-0096-p1", "of": "macos-0096", "request": "free space left on the disk this folder is on"}
+{"id": "macos-0096-p2", "of": "macos-0096", "request": "Can you tell me how much free space remains on the disk where this folder lives?"}
+{"id": "macos-0097-p1", "of": "macos-0097", "request": "big.csv into 1000 line pieces named part_aa, part_ab and so on"}
+{"id": "macos-0097-p2", "of": "macos-0097", "request": "Could you break big.csv up into pieces of 1000 lines each? They should be named part_aa, part_ab and so on."}
+{"id": "macos-0098-p1", "of": "macos-0098", "request": "pad.bin, exactly 5 megabytes (5242880 bytes) of zeros"}
+{"id": "macos-0098-p2", "of": "macos-0098", "request": "I need a file called pad.bin that's filled with zeros and is exactly 5 megabytes, meaning 5242880 bytes. Could you create it?"}
+{"id": "macos-0099-p1", "of": "macos-0099", "request": "macOS version on this machine, number only"}
+{"id": "macos-0099-p2", "of": "macos-0099", "request": "Can you tell me what macOS version I'm running? I just want the number."}
+{"id": "macos-0100-p1", "of": "macos-0100", "request": "run ./sync.sh, keep the Mac from sleeping untill its finished"}
+{"id": "macos-0100-p2", "of": "macos-0100", "request": "Could you run ./sync.sh for me and make sure the Mac doesn't go to sleep before it has finished?"}

@@ -1,0 +1,200 @@
+{"id": "gitgap-0001-p1", "of": "gitgap-0001", "request": "first push of my new branch coupon-codes to origin, make it track the remote branch"}
+{"id": "gitgap-0001-p2", "of": "gitgap-0001", "request": "I have a new branch called coupon-codes that has never been pushed. Could you push it to origin and set it up to track the remote branch?"}
+{"id": "gitgap-0002-p1", "of": "gitgap-0002", "request": "push the branch im on to origin for the first time, set up tracking so plain pull works after"}
+{"id": "gitgap-0002-p2", "of": "gitgap-0002", "request": "This is the first push of the branch I'm on. Please send it to origin with tracking set up, so that a plain pull works afterwards."}
+{"id": "gitgap-0003-p1", "of": "gitgap-0003", "request": "push branch csv-flag to the fork remote, upstream set to fork/csv-flag"}
+{"id": "gitgap-0003-p2", "of": "gitgap-0003", "request": "Could you publish the csv-flag branch to the fork remote, and have fork/csv-flag become its upstream?"}
+{"id": "gitgap-0004-p1", "of": "gitgap-0004", "request": "push new-aliases to gitlab and have it track gitlab/new-aliases. its not checked out and never been pushed"}
+{"id": "gitgap-0004-p2", "of": "gitgap-0004", "request": "The new-aliases branch was never pushed and I don't have it checked out. Please send it to gitlab and make it track gitlab/new-aliases."}
+{"id": "gitgap-0005-p1", "of": "gitgap-0005", "request": "push this branch to mirror, it doesnt exist there yet, and link it to follow mirror's copy"}
+{"id": "gitgap-0005-p2", "of": "gitgap-0005", "request": "mirror doesn't have this branch yet. Could you push it there and link it so that it follows mirror's copy?"}
+{"id": "gitgap-0006-p1", "of": "gitgap-0006", "request": "first upload of the pagination branch to origin, with its upstream configured too"}
+{"id": "gitgap-0006-p2", "of": "gitgap-0006", "request": "I need to upload the pagination branch to origin for the first time. What do I run so that its upstream gets configured as well?"}
+{"id": "gitgap-0007-p1", "of": "gitgap-0007", "request": "current branch to the remote called upstream (not origin), push and set it to track the branch there"}
+{"id": "gitgap-0007-p2", "of": "gitgap-0007", "request": "I want the current branch pushed to the remote called upstream, not to origin. It should also be set to track the branch there."}
+{"id": "gitgap-0008-p1", "of": "gitgap-0008", "request": "reset main to exactly what origin has right now, drop my local commits and every uncommitted edit, want none of it"}
+{"id": "gitgap-0008-p2", "of": "gitgap-0008", "request": "Please make main exactly match what origin has right now. My local commits and every uncommitted edit can be thrown away, I don't want any of it."}
+{"id": "gitgap-0009-p1", "of": "gitgap-0009", "request": "json-output is messed up, reset it to match origin/json-output exactly, discard my commits and my changes"}
+{"id": "gitgap-0009-p2", "of": "gitgap-0009", "request": "I've made a mess of json-output. Could you reset it so it matches origin/json-output exactly? My commits and my changes should be discarded."}
+{"id": "gitgap-0010-p1", "of": "gitgap-0010", "request": "make my main identical to main on the staging remote, by force. local commits and modified files can all go"}
+{"id": "gitgap-0010-p2", "of": "gitgap-0010", "request": "I want my main forced to be identical to main on the staging remote. It's fine to lose all of my local commits and modified files."}
+{"id": "gitgap-0011-p1", "of": "gitgap-0011", "request": "get latest main from origin, drop everything local, both commits and edits"}
+{"id": "gitgap-0011-p2", "of": "gitgap-0011", "request": "Please take the latest main from origin and get rid of everything local. That means both my commits and my edits."}
+{"id": "gitgap-0012-p1", "of": "gitgap-0012", "request": "get latest main from origin, keep everything local, edits in progress stay"}
+{"id": "gitgap-0012-p2", "of": "gitgap-0012", "request": "Please take the latest main from origin, but everything local should be kept. My edits in progress have to stay."}
+{"id": "gitgap-0013-p1", "of": "gitgap-0013", "request": "update feature/login from its remote branch. im on it, my edits in progress must survive"}
+{"id": "gitgap-0013-p2", "of": "gitgap-0013", "request": "I'm on feature/login and have edits in progress that must survive. Could you bring it up to date with its remote branch?"}
+{"id": "gitgap-0014-p1", "of": "gitgap-0014", "request": "bring the new commits from origin into this branch without losing my work in progress"}
+{"id": "gitgap-0014-p2", "of": "gitgap-0014", "request": "Could you get the new commits from origin into this branch? I have work in progress that I don't want to lose."}
+{"id": "gitgap-0015-p1", "of": "gitgap-0015", "request": "origin moved on and I have a local commit on main. update by replaying my commit on top of origin's, auto stash and restore my uncommitted edits"}
+{"id": "gitgap-0015-p2", "of": "gitgap-0015", "request": "origin has moved on and I have one local commit on main. Please update so that my commit is replayed on top of origin's, with my uncommitted edits stashed and restored automatically."}
+{"id": "gitgap-0016-p1", "of": "gitgap-0016", "request": "restore utils/currency.py as it was right before the commit that deleted it"}
+{"id": "gitgap-0016-p2", "of": "gitgap-0016", "request": "Could you bring utils/currency.py back? I want it the way it was right before the commit that deleted it."}
+{"id": "gitgap-0017-p1", "of": "gitgap-0017", "request": "restore the last version of \"old banner.html\" from history, I deleted it in some commit a while back"}
+{"id": "gitgap-0017-p2", "of": "gitgap-0017", "request": "A while back I deleted \"old banner.html\" in some commit. Could you restore the last version of it from the history?"}
+{"id": "gitgap-0018-p1", "of": "gitgap-0018", "request": "get internal/legacy.go back with the content it had just before removal, it was removed from the repo at some point"}
+{"id": "gitgap-0018-p2", "of": "gitgap-0018", "request": "internal/legacy.go was removed from the repo at some point. I'd like to recover it with the content it had just before it was removed."}
+{"id": "gitgap-0019-p1", "of": "gitgap-0019", "request": "restore bin/cleanup.sh as it was before it got deleted, that was a few commits ago, not sure how many"}
+{"id": "gitgap-0019-p2", "of": "gitgap-0019", "request": "A few commits ago, I'm not sure how many, bin/cleanup.sh got deleted. Please get it back the way it was before that."}
+{"id": "gitgap-0020-p1", "of": "gitgap-0020", "request": "restore data/regions.csv from the commit just before the one that removed it"}
+{"id": "gitgap-0020-p2", "of": "gitgap-0020", "request": "data/regions.csv was removed in some commit. I'd like it restored from the commit just before that one, please."}
+{"id": "gitgap-0021-p1", "of": "gitgap-0021", "request": "bring lib/cache.js back from git history, dont know which commit removed it"}
+{"id": "gitgap-0021-p2", "of": "gitgap-0021", "request": "I have no idea which commit removed lib/cache.js. Can you undelete it from the git history?"}
+{"id": "gitgap-0022-p1", "of": "gitgap-0022", "request": "utils/helpers.py back to its tag v1.0 version, every other file left alone"}
+{"id": "gitgap-0022-p2", "of": "gitgap-0022", "request": "Could you put utils/helpers.py back to the version that is in tag v1.0? Every other file should be left alone."}
+{"id": "gitgap-0023-p1", "of": "gitgap-0023", "request": "show js/menu.js as of the launch tag"}
+{"id": "gitgap-0023-p2", "of": "gitgap-0023", "request": "Could you print js/menu.js the way it was at the launch tag?"}
+{"id": "gitgap-0024-p1", "of": "gitgap-0024", "request": "write the v0.3.1 version of internal/parse.go to parse.old.go, dont change the real file"}
+{"id": "gitgap-0024-p2", "of": "gitgap-0024", "request": "I'd like the v0.3.1 version of internal/parse.go saved as parse.old.go. The real file should not be changed."}
+{"id": "gitgap-0025-p1", "of": "gitgap-0025", "request": "get bin/backup.sh from the laptop branch into my working copy, only that one file, staying on this branch"}
+{"id": "gitgap-0025-p2", "of": "gitgap-0025", "request": "I'm staying on this branch, but I want bin/backup.sh from the laptop branch in my working copy. Only that one file, please."}
+{"id": "gitgap-0026-p1", "of": "gitgap-0026", "request": "report.Rmd back to how it was two commits ago, change nothing else"}
+{"id": "gitgap-0026-p2", "of": "gitgap-0026", "request": "Could you get report.Rmd back to the way it was two commits ago? Nothing else should change."}
+{"id": "gitgap-0027-p1", "of": "gitgap-0027", "request": "swap my CHANGELOG.md for the one from staging/deps-bump, this file only"}
+{"id": "gitgap-0027-p2", "of": "gitgap-0027", "request": "I'd like my CHANGELOG.md replaced with the one from staging/deps-bump. Just this file, please."}
+{"id": "gitgap-0028-p1", "of": "gitgap-0028", "request": "show the Makefile as it was 2 commits back, dont change anything"}
+{"id": "gitgap-0028-p2", "of": "gitgap-0028", "request": "I'd like to see what the Makefile looked like 2 commits back. Just show it, and do not change anything."}
+{"id": "gitgap-0029-p1", "of": "gitgap-0029", "request": "squash last 3 commits into one, message \"Add coupon support\""}
+{"id": "gitgap-0029-p2", "of": "gitgap-0029", "request": "Could you squash my last 3 commits into one commit? The message should be \"Add coupon support\"."}
+{"id": "gitgap-0030-p1", "of": "gitgap-0030", "request": "last two commits into a single one called 'Rework footer'"}
+{"id": "gitgap-0030-p2", "of": "gitgap-0030", "request": "I'd like the last two commits combined into a single commit, and it should be called 'Rework footer'."}
+{"id": "gitgap-0031-p1", "of": "gitgap-0031", "request": "squash the last 4 commits on this branch into one commit with the message: Add JSON output flag"}
+{"id": "gitgap-0031-p2", "of": "gitgap-0031", "request": "Could you turn the last 4 commits on this branch into one commit? The message should be: Add JSON output flag"}
+{"id": "gitgap-0032-p1", "of": "gitgap-0032", "request": "2 most recent commits folded into one, new message Tidy backup script"}
+{"id": "gitgap-0032-p2", "of": "gitgap-0032", "request": "Please fold the 2 most recent commits together into one. The new message should be Tidy backup script"}
+{"id": "gitgap-0033-p1", "of": "gitgap-0033", "request": "five latest commits squashed into one, message \"Clean regional data\""}
+{"id": "gitgap-0033-p2", "of": "gitgap-0033", "request": "I want the five latest commits squashed into one. Could you do that and use the message \"Clean regional data\"?"}
+{"id": "gitgap-0034-p1", "of": "gitgap-0034", "request": "my 3 newest commits squashed in to 1 commit, message 'Bump deps and fix lint'"}
+{"id": "gitgap-0034-p2", "of": "gitgap-0034", "request": "Could you turn my 3 newest commits into 1 commit, using the message 'Bump deps and fix lint'?"}
+{"id": "gitgap-0035-p1", "of": "gitgap-0035", "request": "commits that added or removed the name apply_discount in the code"}
+{"id": "gitgap-0035-p2", "of": "gitgap-0035", "request": "Can you show me which commits added or removed the name apply_discount in the code?"}
+{"id": "gitgap-0036-p1", "of": "gitgap-0036", "request": "commits that mention navToggle in the commit message"}
+{"id": "gitgap-0036-p2", "of": "gitgap-0036", "request": "Can you show me which commits have navToggle mentioned in their commit message?"}
+{"id": "gitgap-0037-p1", "of": "gitgap-0037", "request": "tracked files using ParseFlags right now, show the lines with line numbers"}
+{"id": "gitgap-0037-p2", "of": "gitgap-0037", "request": "Which of the tracked files use ParseFlags right now? Please show the lines along with their line numbers."}
+{"id": "gitgap-0038-p1", "of": "gitgap-0038", "request": "all commits whose diff touches a line matching the regex RSYNC_[A-Z]+"}
+{"id": "gitgap-0038-p2", "of": "gitgap-0038", "request": "Please list every commit where the diff touches a line that matches the regex RSYNC_[A-Z]+"}
+{"id": "gitgap-0039-p1", "of": "gitgap-0039", "request": "commits where the string winsorize entered or left the code"}
+{"id": "gitgap-0039-p2", "of": "gitgap-0039", "request": "I want to know when the string winsorize entered or left the code. Could you show those commits?"}
+{"id": "gitgap-0040-p1", "of": "gitgap-0040", "request": "commits that changed any line containing poolSize, including when the line was only edited and the name stayed"}
+{"id": "gitgap-0040-p2", "of": "gitgap-0040", "request": "Please show the commits that changed any line containing poolSize. That should also include commits where the line was only edited and the name stayed."}
+{"id": "gitgap-0041-p1", "of": "gitgap-0041", "request": "look for outlier in the commit messages, ignore upper and lower case"}
+{"id": "gitgap-0041-p2", "of": "gitgap-0041", "request": "Could you search the commit messages for outlier? Upper and lower case should be ignored."}
+{"id": "gitgap-0042-p1", "of": "gitgap-0042", "request": "commits on any branch where the text stickyHeader was added or deleted"}
+{"id": "gitgap-0042-p2", "of": "gitgap-0042", "request": "Which commits, on any branch, added or deleted the text stickyHeader?"}
+{"id": "gitgap-0043-p1", "of": "gitgap-0043", "request": "tracked files containing DATABASE_URL, names only"}
+{"id": "gitgap-0043-p2", "of": "gitgap-0043", "request": "Which tracked files contain DATABASE_URL? I only want the names of the files."}
+{"id": "gitgap-0044-p1", "of": "gitgap-0044", "request": "commits that have the word clipboard in the commit message"}
+{"id": "gitgap-0044-p2", "of": "gitgap-0044", "request": "Which commits have the word clipboard in their commit message? Please show them."}
+{"id": "gitgap-0045-p1", "of": "gitgap-0045", "request": "look through the tracked files as they are now for todo, any letter case, show matching lines with their numbers"}
+{"id": "gitgap-0045-p2", "of": "gitgap-0045", "request": "Please search the tracked files as they are now for todo, in any letter case. Show the matching lines with their numbers."}
+{"id": "gitgap-0046-p1", "of": "gitgap-0046", "request": "undo last commit"}
+{"id": "gitgap-0046-p2", "of": "gitgap-0046", "request": "Could you undo my last commit, please?"}
+{"id": "gitgap-0047-p1", "of": "gitgap-0047", "request": "commited too early, take back the last commit but keep everything it had ready to commit again"}
+{"id": "gitgap-0047-p2", "of": "gitgap-0047", "request": "Oops, I committed too early. Could you take back the last commit, but keep everything it had ready to be committed again?"}
+{"id": "gitgap-0048-p1", "of": "gitgap-0048", "request": "undo the last commit, its changes stay in the working tree, not staged"}
+{"id": "gitgap-0048-p2", "of": "gitgap-0048", "request": "Could you undo the last commit? Its changes should be left in the working tree and not staged."}
+{"id": "gitgap-0049-p1", "of": "gitgap-0049", "request": "delete the last commit completely, also wipe my uncommitted edits to tracked files, want none of it"}
+{"id": "gitgap-0049-p2", "of": "gitgap-0049", "request": "I want none of it. Please delete the last commit completely and wipe my uncommitted edits to tracked files as well."}
+{"id": "gitgap-0050-p1", "of": "gitgap-0050", "request": "uncommit last two commits"}
+{"id": "gitgap-0050-p2", "of": "gitgap-0050", "request": "Could you uncommit the last two commits for me?"}
+{"id": "gitgap-0051-p1", "of": "gitgap-0051", "request": "undo most recent commit, its changes should show up as unstaged modifications"}
+{"id": "gitgap-0051-p2", "of": "gitgap-0051", "request": "Could you undo the most recent commit in a way that leaves its changes showing as unstaged modifications?"}
+{"id": "gitgap-0052-p1", "of": "gitgap-0052", "request": "drop the last commit on this branch and discard all changes, both the ones in it and the uncommitted ones"}
+{"id": "gitgap-0052-p2", "of": "gitgap-0052", "request": "Please get rid of the last commit on this branch. All changes should be discarded, the ones in that commit as well as the uncommitted ones."}
+{"id": "gitgap-0053-p1", "of": "gitgap-0053", "request": "un-commit the last commit, want to redo it"}
+{"id": "gitgap-0053-p2", "of": "gitgap-0053", "request": "Could you un-commit the last commit for me? I'd like to redo it."}
+{"id": "gitgap-0054-p1", "of": "gitgap-0054", "request": "last commit's message should be \"Fix cart rounding\". other stuff I have staged must not go into it"}
+{"id": "gitgap-0054-p2", "of": "gitgap-0054", "request": "Could you change the message of the last commit to \"Fix cart rounding\"? I have other things staged, and they must not end up in that commit."}
+{"id": "gitgap-0055-p1", "of": "gitgap-0055", "request": "put what I have staged into the last commit, message stays as is"}
+{"id": "gitgap-0055-p2", "of": "gitgap-0055", "request": "Could you add what I have staged to the last commit? Its message should be kept as it is."}
+{"id": "gitgap-0056-p1", "of": "gitgap-0056", "request": "last commit message, reword to: Parse flags before config"}
+{"id": "gitgap-0056-p2", "of": "gitgap-0056", "request": "Could you reword the last commit so that its message is: Parse flags before config"}
+{"id": "gitgap-0057-p1", "of": "gitgap-0057", "request": "staged a change I forgot, add it to the previous commit, dont touch the message"}
+{"id": "gitgap-0057-p2", "of": "gitgap-0057", "request": "I forgot a change and have staged it now. Could you put it into the previous commit without touching the message?"}
+{"id": "gitgap-0058-p1", "of": "gitgap-0058", "request": "amend last commit with my staged changes, message set to 'Winsorize sales outliers'"}
+{"id": "gitgap-0058-p2", "of": "gitgap-0058", "request": "Please amend the last commit so it includes my staged changes, and set its message to 'Winsorize sales outliers'."}
+{"id": "gitgap-0059-p1", "of": "gitgap-0059", "request": "last commit message has a typo, should read \"Add users route\". change the message only, nothing else goes in"}
+{"id": "gitgap-0059-p2", "of": "gitgap-0059", "request": "There's a typo in the last commit message. It should read \"Add users route\". Only the message should change, and nothing else should go into the commit."}
+{"id": "gitgap-0060-p1", "of": "gitgap-0060", "request": "staged changes into the last commit, same commit message"}
+{"id": "gitgap-0060-p2", "of": "gitgap-0060", "request": "Could you fold the staged changes into the last commit and keep the same commit message?"}
+{"id": "gitgap-0061-p1", "of": "gitgap-0061", "request": "take app.py out of the staging area, keep my edits to it"}
+{"id": "gitgap-0061-p2", "of": "gitgap-0061", "request": "Could you unstage app.py? My edits to it should be kept."}
+{"id": "gitgap-0062-p1", "of": "gitgap-0062", "request": "discard my uncommitted changes to css/site.css"}
+{"id": "gitgap-0062-p2", "of": "gitgap-0062", "request": "I don't want my uncommitted changes to css/site.css anymore. Could you throw them away?"}
+{"id": "gitgap-0063-p1", "of": "gitgap-0063", "request": "unstage everything, dont lose any edits"}
+{"id": "gitgap-0063-p2", "of": "gitgap-0063", "request": "Could you take everything out of the staging area? I don't want to lose any edits."}
+{"id": "gitgap-0064-p1", "of": "gitgap-0064", "request": "drop all unstaged modifications, what is already staged stays"}
+{"id": "gitgap-0064-p2", "of": "gitgap-0064", "request": "Please discard all of the unstaged modifications. What is already staged should be kept."}
+{"id": "gitgap-0065-p1", "of": "gitgap-0065", "request": "R/clean.R back to the last commit, drop both the staged and unstaged changes to it"}
+{"id": "gitgap-0065-p2", "of": "gitgap-0065", "request": "Could you revert R/clean.R to the last commit? Both the staged and the unstaged changes to it should be dropped."}
+{"id": "gitgap-0066-p1", "of": "gitgap-0066", "request": "un-add lib/db.js, I git added it by mistake. changes should stay in the file"}
+{"id": "gitgap-0066-p2", "of": "gitgap-0066", "request": "I git added lib/db.js by mistake. Could you un-add it? The changes should stay in the file."}
+{"id": "gitgap-0067-p1", "of": "gitgap-0067", "request": "js/menu.js: staged changes with newer edits on top. drop only the newer unstaged edits, keep the staged version"}
+{"id": "gitgap-0067-p2", "of": "gitgap-0067", "request": "js/menu.js has staged changes and then newer edits on top of those. Please drop just the newer unstaged edits and keep the staged version."}
+{"id": "gitgap-0068-p1", "of": "gitgap-0068", "request": "whats staged for the next commit, show it"}
+{"id": "gitgap-0068-p2", "of": "gitgap-0068", "request": "Could you show me what is staged for the next commit?"}
+{"id": "gitgap-0069-p1", "of": "gitgap-0069", "request": "changes I havent staged yet"}
+{"id": "gitgap-0069-p2", "of": "gitgap-0069", "request": "Could you show me the changes that I haven't staged yet?"}
+{"id": "gitgap-0070-p1", "of": "gitgap-0070", "request": "everything that differs from the last commit, staged or not"}
+{"id": "gitgap-0070-p2", "of": "gitgap-0070", "request": "Please show me everything that is different from the last commit, whether it is staged or not."}
+{"id": "gitgap-0071-p1", "of": "gitgap-0071", "request": "diff my working files (uncommitted edits included) against the laptop branch"}
+{"id": "gitgap-0071-p2", "of": "gitgap-0071", "request": "Could you diff my working files against the laptop branch? My uncommitted edits should be included."}
+{"id": "gitgap-0072-p1", "of": "gitgap-0072", "request": "committed state of main vs q3-report, ignoring my uncommitted edits"}
+{"id": "gitgap-0072-p2", "of": "gitgap-0072", "request": "Could you compare the committed state of main with q3-report? My uncommitted edits should be ignored."}
+{"id": "gitgap-0073-p1", "of": "gitgap-0073", "request": "diff of what rate-limit changed since it branched off main"}
+{"id": "gitgap-0073-p2", "of": "gitgap-0073", "request": "Since rate-limit branched off main, what has it changed? Please show the diff."}
+{"id": "gitgap-0074-p1", "of": "gitgap-0074", "request": "what exactly would go in if I commited right now"}
+{"id": "gitgap-0074-p2", "of": "gitgap-0074", "request": "If I were to commit right now, what exactly would go into the commit?"}
+{"id": "gitgap-0075-p1", "of": "gitgap-0075", "request": "all my uncommitted work diffed against HEAD"}
+{"id": "gitgap-0075-p2", "of": "gitgap-0075", "request": "Could you show a diff of all of my uncommitted work against HEAD?"}
+{"id": "gitgap-0076-p1", "of": "gitgap-0076", "request": "changes to README.md in the commit tagged v1.0, only that file"}
+{"id": "gitgap-0076-p2", "of": "gitgap-0076", "request": "In the commit tagged v1.0, what changed in README.md? I only want to see that file."}
+{"id": "gitgap-0077-p1", "of": "gitgap-0077", "request": "changes made to js/menu.js by the commit before the last one"}
+{"id": "gitgap-0077-p2", "of": "gitgap-0077", "request": "What changes did the commit before the last one make to js/menu.js? Please show them."}
+{"id": "gitgap-0078-p1", "of": "gitgap-0078", "request": "what the latest commit changed in cmd/root.go specifically"}
+{"id": "gitgap-0078-p2", "of": "gitgap-0078", "request": "Could you show me specifically what changed in cmd/root.go in the latest commit?"}
+{"id": "gitgap-0079-p1", "of": "gitgap-0079", "request": "diff for \"bin/sync photos.sh\" from the tip commit of laptop"}
+{"id": "gitgap-0079-p2", "of": "gitgap-0079", "request": "From the tip commit of laptop, could you show me the diff for \"bin/sync photos.sh\"?"}
+{"id": "gitgap-0080-p1", "of": "gitgap-0080", "request": "what the last commit on deps-bump did to CHANGELOG.md"}
+{"id": "gitgap-0080-p2", "of": "gitgap-0080", "request": "Can you show me what the last commit on deps-bump did to CHANGELOG.md?"}
+{"id": "gitgap-0081-p1", "of": "gitgap-0081", "request": "commits on feature/login that are not on main"}
+{"id": "gitgap-0081-p2", "of": "gitgap-0081", "request": "Which commits are on feature/login but not on main? Please list them."}
+{"id": "gitgap-0082-p1", "of": "gitgap-0082", "request": "commits main has that redesign doesnt"}
+{"id": "gitgap-0082-p2", "of": "gitgap-0082", "request": "Can you show me the commits that main has and redesign doesn't have?"}
+{"id": "gitgap-0083-p1", "of": "gitgap-0083", "request": "commits on main not pushed to origin/main yet"}
+{"id": "gitgap-0083-p2", "of": "gitgap-0083", "request": "Which commits on main have I not pushed to origin/main yet? Please show them."}
+{"id": "gitgap-0084-p1", "of": "gitgap-0084", "request": "commits in gitlab/experiment missing from my main"}
+{"id": "gitgap-0084-p2", "of": "gitgap-0084", "request": "Which commits are in gitlab/experiment but missing from my main?"}
+{"id": "gitgap-0085-p1", "of": "gitgap-0085", "request": "commits in fix-units that q3-report lacks"}
+{"id": "gitgap-0085-p2", "of": "gitgap-0085", "request": "Can you show me which commits are in fix-units that q3-report lacks?"}
+{"id": "gitgap-0086-p1", "of": "gitgap-0086", "request": "commits reachable from rate-limit and not from main, one per line"}
+{"id": "gitgap-0086-p2", "of": "gitgap-0086", "request": "Could you list, one per line, the commits that are reachable from rate-limit and not from main?"}
+{"id": "gitgap-0087-p1", "of": "gitgap-0087", "request": "branch feature/login becomes feature/sign-in, rename it both locally and on origin"}
+{"id": "gitgap-0087-p2", "of": "gitgap-0087", "request": "Could you rename the branch feature/login to feature/sign-in? It should be renamed both locally and on origin."}
+{"id": "gitgap-0088-p1", "of": "gitgap-0088", "request": "my local branch redesign becomes redesign-2025, rename it, leave the remotes alone"}
+{"id": "gitgap-0088-p2", "of": "gitgap-0088", "request": "Could you rename my local branch redesign to redesign-2025? The remotes should be left alone."}
+{"id": "gitgap-0089-p1", "of": "gitgap-0089", "request": "im on json-output, rename it to output-formats here and on origin: new name pushed with tracking, old name deleted there"}
+{"id": "gitgap-0089-p2", "of": "gitgap-0089", "request": "I'm on json-output and want it renamed to output-formats, both here and on origin. The new name should be pushed with tracking, and the old name deleted there."}
+{"id": "gitgap-0090-p1", "of": "gitgap-0090", "request": "rename the branch im on to work-laptop, local only"}
+{"id": "gitgap-0090-p2", "of": "gitgap-0090", "request": "Could you rename the branch I'm on to work-laptop? Local only, please."}
+{"id": "gitgap-0091-p1", "of": "gitgap-0091", "request": "rename branch rate-limit to throttling everywhere, in my repo and on origin"}
+{"id": "gitgap-0091-p2", "of": "gitgap-0091", "request": "The branch rate-limit ought to be called throttling everywhere, meaning in my repo and on origin too. Could you rename it?"}
+{"id": "gitgap-0092-p1", "of": "gitgap-0092", "request": "this branch should track upstream/main instead of origin/main, dont push anything"}
+{"id": "gitgap-0092-p2", "of": "gitgap-0092", "request": "Could you make this branch track upstream/main rather than origin/main? Nothing should be pushed."}
+{"id": "gitgap-0093-p1", "of": "gitgap-0093", "request": "upstream of typo-fixes should be backup/typo-fixes, im on a different branch"}
+{"id": "gitgap-0093-p2", "of": "gitgap-0093", "request": "I'm on a different branch, but could you set the upstream of typo-fixes to backup/typo-fixes?"}
+{"id": "gitgap-0094-p1", "of": "gitgap-0094", "request": "current branch should stop tracking any remote branch"}
+{"id": "gitgap-0094-p2", "of": "gitgap-0094", "request": "Could you make the current branch stop tracking any remote branch?"}
+{"id": "gitgap-0095-p1", "of": "gitgap-0095", "request": "upstream of the branch I have checked out should be gitlab/laptop, no pushing"}
+{"id": "gitgap-0095-p2", "of": "gitgap-0095", "request": "Could you change the upstream of the branch I have checked out so that it is gitlab/laptop? No pushing, please."}
+{"id": "gitgap-0096-p1", "of": "gitgap-0096", "request": "point fix-units at mirror/fix-units as its upstream, none is configured. its not the checked out branch"}
+{"id": "gitgap-0096-p2", "of": "gitgap-0096", "request": "fix-units is not the checked out branch and has no upstream configured. Could you point it at mirror/fix-units?"}
+{"id": "gitgap-0097-p1", "of": "gitgap-0097", "request": "fetch origin and drop remote-tracking branches that were deleted there, leave the other remote alone"}
+{"id": "gitgap-0097-p2", "of": "gitgap-0097", "request": "Could you fetch from origin and drop the remote-tracking branches that have been deleted there? The other remote should not be touched."}
+{"id": "gitgap-0098-p1", "of": "gitgap-0098", "request": "update from backup only and prune stale backup/* branches"}
+{"id": "gitgap-0098-p2", "of": "gitgap-0098", "request": "Could you update from backup only, and prune the stale backup/* branches while doing it?"}
+{"id": "gitgap-0099-p1", "of": "gitgap-0099", "request": "fetch all remotes and prune dead tracking branches on every one"}
+{"id": "gitgap-0099-p2", "of": "gitgap-0099", "request": "Could you fetch every remote, and prune the dead tracking branches on all of them?"}
+{"id": "gitgap-0100-p1", "of": "gitgap-0100", "request": "prune stale remote-tracking refs for origin, dont download anything new"}
+{"id": "gitgap-0100-p2", "of": "gitgap-0100", "request": "Could you remove the stale remote-tracking refs for origin? Nothing new should be downloaded."}

@@ -1,0 +1,200 @@
+{"id": "t8-0001-p1", "of": "t8-0001", "request": "deploy.sh perms as a number, like 644"}
+{"id": "t8-0001-p2", "of": "t8-0001", "request": "Could you show me the permissions of deploy.sh in numeric form, for example 644?"}
+{"id": "t8-0002-p1", "of": "t8-0002", "request": "octal permission bits of id_ed25519, 644 or the like"}
+{"id": "t8-0002-p2", "of": "t8-0002", "request": "What are the octal permission bits on id_ed25519? I'm expecting something along the lines of 644."}
+{"id": "t8-0003-p1", "of": "t8-0003", "request": "current chmod number of notes.txt, 755 style"}
+{"id": "t8-0003-p2", "of": "t8-0003", "request": "Can you tell me the chmod number notes.txt has at the moment? I mean a number in the style of 755."}
+{"id": "t8-0004-p1", "of": "t8-0004", "request": "perms on 'backup script.command' as three digits, e.g. 644"}
+{"id": "t8-0004-p2", "of": "t8-0004", "request": "Please print the permissions of 'backup script.command' as three digits, the way 644 would be written."}
+{"id": "t8-0005-p1", "of": "t8-0005", "request": "secrets.env perms in octal, like 0644 or 644, either works"}
+{"id": "t8-0005-p2", "of": "t8-0005", "request": "I'd like to see the permissions for secrets.env as octal. It could look like 0644 or like 644, I don't mind which."}
+{"id": "t8-0006-p1", "of": "t8-0006", "request": "perms of ~/.ssh/config as a number, e.g. 644"}
+{"id": "t8-0006-p2", "of": "t8-0006", "request": "Could you give me the permissions of ~/.ssh/config in number form, such as 644, please?"}
+{"id": "t8-0007-p1", "of": "t8-0007", "request": "mode of run-tests.sh in numbers (like 777), want to see if its executable"}
+{"id": "t8-0007-p2", "of": "t8-0007", "request": "I'm wondering whether run-tests.sh is executable. Just show me its mode in numbers, for example 777."}
+{"id": "t8-0008-p1", "of": "t8-0008", "request": "deploy.sh should be 755"}
+{"id": "t8-0008-p2", "of": "t8-0008", "request": "Could you change deploy.sh so that it is 755?"}
+{"id": "t8-0009-p1", "of": "t8-0009", "request": "id_ed25519 -> 600, ssh says its too open"}
+{"id": "t8-0009-p2", "of": "t8-0009", "request": "ssh is complaining that id_ed25519 is too open. Can you make it 600?"}
+{"id": "t8-0010-p1", "of": "t8-0010", "request": "chmod notes.txt to 640"}
+{"id": "t8-0010-p2", "of": "t8-0010", "request": "Would you chmod notes.txt for me so that it ends up as 640?"}
+{"id": "t8-0011-p1", "of": "t8-0011", "request": "mode 744 for 'backup script.command'"}
+{"id": "t8-0011-p2", "of": "t8-0011", "request": "Please change 'backup script.command' so that its mode is 744."}
+{"id": "t8-0012-p1", "of": "t8-0012", "request": "make ~/.ssh/config 600"}
+{"id": "t8-0012-p2", "of": "t8-0012", "request": "I need ~/.ssh/config to be 600, could you change it?"}
+{"id": "t8-0013-p1", "of": "t8-0013", "request": "all files in bin with their perms as a number, e.g. 755"}
+{"id": "t8-0013-p2", "of": "t8-0013", "request": "Could you list each file in bin along with its permissions, written as a number in the style of 755?"}
+{"id": "t8-0014-p1", "of": "t8-0014", "request": "name and octal mode (like 644) of each .conf file in etc"}
+{"id": "t8-0014-p2", "of": "t8-0014", "request": "For every one of the .conf files in etc, please print its name together with its octal mode, for example 644."}
+{"id": "t8-0015-p1", "of": "t8-0015", "request": "everything in certs: octal perms (600 style) next to each file name"}
+{"id": "t8-0015-p2", "of": "t8-0015", "request": "Can you show the octal permissions of everything in certs, in a form like 600, with each one beside its file name?"}
+{"id": "t8-0016-p1", "of": "t8-0016", "request": "all files in bin -> 755"}
+{"id": "t8-0016-p2", "of": "t8-0016", "request": "Could you change every file in bin so that each one is 755?"}
+{"id": "t8-0017-p1", "of": "t8-0017", "request": "set all the .conf files in etc to 640"}
+{"id": "t8-0017-p2", "of": "t8-0017", "request": "I want each of the .conf files in etc to be 640. Can you do that?"}
+{"id": "t8-0018-p1", "of": "t8-0018", "request": "give new-hook.sh the same perms pre-commit.sh has, whatever they are (some number like 755)"}
+{"id": "t8-0018-p2", "of": "t8-0018", "request": "Whatever permissions pre-commit.sh has, new-hook.sh should have them too. It will be some number such as 755."}
+{"id": "t8-0019-p1", "of": "t8-0019", "request": "site.cfg should get template.cfg's mode. mode = the chmod number, like 644"}
+{"id": "t8-0019-p2", "of": "t8-0019", "request": "Could you take the mode that template.cfg has and apply it to site.cfg? When I say mode I mean the chmod number, 644 for example."}
+{"id": "t8-0020-p1", "of": "t8-0020", "request": "'report draft.docx' perms should match final.docx, probably something like 644"}
+{"id": "t8-0020-p2", "of": "t8-0020", "request": "Can you give 'report draft.docx' the same permissions that final.docx has? Those ought to be something like 644."}
+{"id": "t8-0021-p1", "of": "t8-0021", "request": "same permission bits on worker.py as server.py has (755 for example, havent looked)"}
+{"id": "t8-0021-p2", "of": "t8-0021", "request": "Please make the permission bits of worker.py the same as those of server.py. I haven't looked at what they are, it might be 755 for example."}
+{"id": "t8-0022-p1", "of": "t8-0022", "request": "copy notes.txt with todays date in front, in the style of 2025-03-14-notes.txt"}
+{"id": "t8-0022-p2", "of": "t8-0022", "request": "I'd like a copy of notes.txt under a dated name. 2025-03-14-notes.txt shows the pattern, but it should of course use today's date."}
+{"id": "t8-0023-p1", "of": "t8-0023", "request": "notes.txt copy named 2025-03-14-notes.txt"}
+{"id": "t8-0023-p2", "of": "t8-0023", "request": "Could you make a copy of notes.txt and call it 2025-03-14-notes.txt?"}
+{"id": "t8-0024-p1", "of": "t8-0024", "request": "rename draft.md with todays date at the end of the name, before the extension, like draft-20250314.md"}
+{"id": "t8-0024-p2", "of": "t8-0024", "request": "Can you rename draft.md and put today's date at the end of its name, ahead of the extension? The style would be draft-20250314.md."}
+{"id": "t8-0025-p1", "of": "t8-0025", "request": "draft.md should be called draft-20250314.md"}
+{"id": "t8-0025-p2", "of": "t8-0025", "request": "Could you rename the file draft.md so its new name is draft-20250314.md?"}
+{"id": "t8-0026-p1", "of": "t8-0026", "request": "make todays backup folder, same naming as the others (backup-2025-03-14)"}
+{"id": "t8-0026-p2", "of": "t8-0026", "request": "I need a new folder for today's backup. Name it the way the other ones are named, which looks like backup-2025-03-14."}
+{"id": "t8-0027-p1", "of": "t8-0027", "request": "new folder backup-2025-03-14"}
+{"id": "t8-0027-p2", "of": "t8-0027", "request": "Could you create a folder with the name backup-2025-03-14?"}
+{"id": "t8-0028-p1", "of": "t8-0028", "request": "empty log file for today, names are day first, e.g. log-14-03-2025.txt"}
+{"id": "t8-0028-p2", "of": "t8-0028", "request": "Can you create an empty log file for today? The names put the day first, in the style of log-14-03-2025.txt."}
+{"id": "t8-0029-p1", "of": "t8-0029", "request": "empty file named log-14-03-2025.txt"}
+{"id": "t8-0029-p2", "of": "t8-0029", "request": "Please make a new empty file called log-14-03-2025.txt."}
+{"id": "t8-0030-p1", "of": "t8-0030", "request": "photos folder to a tar.gz, archive named with this year and month, like photos-2025-03.tar.gz"}
+{"id": "t8-0030-p2", "of": "t8-0030", "request": "Could you tar.gz the photos folder? The archive name should have the current year and month in it, for example photos-2025-03.tar.gz."}
+{"id": "t8-0031-p1", "of": "t8-0031", "request": "photos folder into a tar.gz called photos-2025-03.tar.gz"}
+{"id": "t8-0031-p2", "of": "t8-0031", "request": "Could you make a tar.gz of the photos folder with the name photos-2025-03.tar.gz?"}
+{"id": "t8-0032-p1", "of": "t8-0032", "request": "zip site, zip name has todays date in it, like site_20250314.zip"}
+{"id": "t8-0032-p2", "of": "t8-0032", "request": "I'd like site zipped up, with today's date in the name of the zip, in the style of site_20250314.zip."}
+{"id": "t8-0033-p1", "of": "t8-0033", "request": "copy budget.xlsx into archive as 'budget 2025-03-14.xlsx' but with todays date in place of that one"}
+{"id": "t8-0033-p2", "of": "t8-0033", "request": "Could you copy budget.xlsx into archive? The copy's name should follow 'budget 2025-03-14.xlsx', only with today's date where that date is."}
+{"id": "t8-0034-p1", "of": "t8-0034", "request": "folder for the current month (name like 2025-03), then move the csv exports from here into it"}
+{"id": "t8-0034-p2", "of": "t8-0034", "request": "Can you create a folder for this month, with a name in the style of 2025-03, and then move the csv exports that are here into that folder?"}
+{"id": "t8-0035-p1", "of": "t8-0035", "request": "csv exports from here go into the 2025-03 folder"}
+{"id": "t8-0035-p2", "of": "t8-0035", "request": "Could you move the csv exports that are here over to the 2025-03 folder?"}
+{"id": "t8-0036-p1", "of": "t8-0036", "request": "append a line to journal.txt starting with todays date like the existing lines, e.g. '2025-03-14 started the migration'. text: started the migration"}
+{"id": "t8-0036-p2", "of": "t8-0036", "request": "Could you add one more line to journal.txt? Like the lines already there, it should start with today's date, for example '2025-03-14 started the migration'. The text is: started the migration"}
+{"id": "t8-0037-p1", "of": "t8-0037", "request": "copy the project folder next to itself with todays date as a suffix, like project.20250314"}
+{"id": "t8-0037-p2", "of": "t8-0037", "request": "I want a snapshot of the project folder sitting beside the original, with a date suffix on the name. Something like project.20250314, but with today's date."}
+{"id": "t8-0038-p1", "of": "t8-0038", "request": "rename screenshot.png with todays date in front and a space between, e.g. '2025-03-14 screenshot.png'"}
+{"id": "t8-0038-p2", "of": "t8-0038", "request": "Could you prefix screenshot.png with today's date, with a space separating the two, so the name looks like '2025-03-14 screenshot.png'?"}
+{"id": "t8-0039-p1", "of": "t8-0039", "request": "timestamped backup copy of db.sqlite, pattern db-20250314-090500.sqlite (date, dash, time with seconds)"}
+{"id": "t8-0039-p2", "of": "t8-0039", "request": "Please back up db.sqlite by making a timestamped copy. The name pattern is db-20250314-090500.sqlite, that is the date, a dash, then the time including seconds."}
+{"id": "t8-0040-p1", "of": "t8-0040", "request": "copy config.yaml into the backups folder with date and time added, like backups/config-2025-03-14_0905.yaml"}
+{"id": "t8-0040-p2", "of": "t8-0040", "request": "I'd like a copy of config.yaml saved in the backups folder with the date and time added to the name, for example backups/config-2025-03-14_0905.yaml."}
+{"id": "t8-0041-p1", "of": "t8-0041", "request": "rename report.pdf to start with its last changed date, e.g. 2025-03-14-report.pdf"}
+{"id": "t8-0041-p2", "of": "t8-0041", "request": "Can you rename report.pdf so the date it was last changed comes first in the name? It would look like 2025-03-14-report.pdf."}
+{"id": "t8-0042-p1", "of": "t8-0042", "request": "invoice.pdf copy in archive, name includes the month it was last modified, like invoice-2025-03.pdf"}
+{"id": "t8-0042-p2", "of": "t8-0042", "request": "Could you copy invoice.pdf into archive and put the month it was last modified into the name? invoice-2025-03.pdf is an example of what I mean."}
+{"id": "t8-0043-p1", "of": "t8-0043", "request": "notes: add each .txt file's modified date before the extension, so todo.txt becomes something like todo.2025-03-14.txt"}
+{"id": "t8-0043-p2", "of": "t8-0043", "request": "For every .txt file in notes, could you insert the file's modified date in front of the extension? todo.txt, for instance, would end up as something like todo.2025-03-14.txt."}
+{"id": "t8-0044-p1", "of": "t8-0044", "request": "jpgs in camera into year folders by each ones modified date, camera/2024/ and so on"}
+{"id": "t8-0044-p2", "of": "t8-0044", "request": "Please sort the jpgs in camera into folders by year, based on when each one was modified. That would give camera/2024/ and so on."}
+{"id": "t8-0045-p1", "of": "t8-0045", "request": "jpgs in camera go into camera/2024"}
+{"id": "t8-0045-p2", "of": "t8-0045", "request": "Could you move the jpgs that are in camera into camera/2024?"}
+{"id": "t8-0046-p1", "of": "t8-0046", "request": "put the receipts (pdfs in this folder) into month folders by each ones modified date, folder names like 2025-03"}
+{"id": "t8-0046-p2", "of": "t8-0046", "request": "The receipts are the pdfs in this folder. Could you file each one into a month folder according to its modified date? The folder names look like 2025-03."}
+{"id": "t8-0047-p1", "of": "t8-0047", "request": "date today in the form 14/03/2025"}
+{"id": "t8-0047-p2", "of": "t8-0047", "request": "Could you print today's date for me, written the way 14/03/2025 is?"}
+{"id": "t8-0048-p1", "of": "t8-0048", "request": "the date in compact form, like 20250314"}
+{"id": "t8-0048-p2", "of": "t8-0048", "request": "Show me the date in the compact form, please. 20250314 would be an example."}
+{"id": "t8-0049-p1", "of": "t8-0049", "request": "todays weekday, full name, e.g. Friday"}
+{"id": "t8-0049-p2", "of": "t8-0049", "request": "Which day of the week is it today? Please write the name out in full, the way Friday would be."}
+{"id": "t8-0050-p1", "of": "t8-0050", "request": "this month as name plus year, like March 2025"}
+{"id": "t8-0050-p2", "of": "t8-0050", "request": "Could you print the current month as its name followed by the year? For example March 2025."}
+{"id": "t8-0051-p1", "of": "t8-0051", "request": "date tomorrow, formatted like 2025-03-14"}
+{"id": "t8-0051-p2", "of": "t8-0051", "request": "What is tomorrow's date? Please use the same format as 2025-03-14."}
+{"id": "t8-0052-p1", "of": "t8-0052", "request": "date one week ago, short form like Mar 07"}
+{"id": "t8-0052-p2", "of": "t8-0052", "request": "Could you tell me what the date was a week ago? I'd like the short form, for example Mar 07."}
+{"id": "t8-0053-p1", "of": "t8-0053", "request": "time now on the 24 hour clock, e.g. 09:05"}
+{"id": "t8-0053-p2", "of": "t8-0053", "request": "Can you tell me the current time using the 24 hour clock, in the style of 09:05?"}
+{"id": "t8-0054-p1", "of": "t8-0054", "request": "date and time now, exactly this layout: 2025-03-14T09:05:00"}
+{"id": "t8-0054-p2", "of": "t8-0054", "request": "Please print the current date and time. It has to follow this exact layout: 2025-03-14T09:05:00"}
+{"id": "t8-0055-p1", "of": "t8-0055", "request": "unix timestamp now, number in seconds like 1741939200"}
+{"id": "t8-0055-p2", "of": "t8-0055", "request": "What is the unix timestamp at this moment? I mean a number in seconds, for example 1741939200."}
+{"id": "t8-0056-p1", "of": "t8-0056", "request": "unix time 1741939200 as a date"}
+{"id": "t8-0056-p2", "of": "t8-0056", "request": "Could you tell me which date the unix time 1741939200 corresponds to?"}
+{"id": "t8-0057-p1", "of": "t8-0057", "request": "weekday of 2025-03-14"}
+{"id": "t8-0057-p2", "of": "t8-0057", "request": "Which day of the week did 2025-03-14 fall on?"}
+{"id": "t8-0058-p1", "of": "t8-0058", "request": "video.mp4 size in bytes, only a number, like 1048576"}
+{"id": "t8-0058-p2", "of": "t8-0058", "request": "What is the size of video.mp4 in bytes? I want nothing but a number, such as 1048576."}
+{"id": "t8-0059-p1", "of": "t8-0059", "request": "byte count of 'site backup.tar', plain number like 20480"}
+{"id": "t8-0059-p2", "of": "t8-0059", "request": "Could you tell me the size of 'site backup.tar' in bytes? Just the plain number, the way 20480 would be."}
+{"id": "t8-0060-p1", "of": "t8-0060", "request": "csv files here with their size in bytes, one per line, in the form '20480 name.csv'"}
+{"id": "t8-0060-p2", "of": "t8-0060", "request": "Please list the size in bytes of each of the csv files here, one to a line, laid out like '20480 name.csv'."}
+{"id": "t8-0061-p1", "of": "t8-0061", "request": "installer.dmg size, human readable is ok, e.g. 12M"}
+{"id": "t8-0061-p2", "of": "t8-0061", "request": "What is the size of installer.dmg? A human readable figure such as 12M is fine."}
+{"id": "t8-0062-p1", "of": "t8-0062", "request": "photos folder total size in kilobytes, bare number, like 2048"}
+{"id": "t8-0062-p2", "of": "t8-0062", "request": "How many kilobytes does the photos folder take up in total? Please give a bare number, along the lines of 2048."}
+{"id": "t8-0063-p1", "of": "t8-0063", "request": "files here over 1048576 bytes"}
+{"id": "t8-0063-p2", "of": "t8-0063", "request": "Which of the files here are larger than 1048576 bytes? Please find them."}
+{"id": "t8-0064-p1", "of": "t8-0064", "request": "create pad.bin, exactly 1048576 bytes, all zeros"}
+{"id": "t8-0064-p2", "of": "t8-0064", "request": "I need a file named pad.bin that consists of exactly 1048576 bytes of zeros. Could you create it?"}
+{"id": "t8-0065-p1", "of": "t8-0065", "request": "how many lines in access.log, number only (e.g. 1500)"}
+{"id": "t8-0065-p2", "of": "t8-0065", "request": "Could you give me the line count for access.log? I want just the number, something like 1500."}
+{"id": "t8-0066-p1", "of": "t8-0066", "request": "first 15 lines of access.log"}
+{"id": "t8-0066-p2", "of": "t8-0066", "request": "Can you print the first 15 lines of access.log for me?"}
+{"id": "t8-0067-p1", "of": "t8-0067", "request": "word count of essay.txt, bare number like 2000"}
+{"id": "t8-0067-p2", "of": "t8-0067", "request": "Please count the words in essay.txt and answer with a bare number, 2000 for example."}
+{"id": "t8-0068-p1", "of": "t8-0068", "request": "line 42 of data.txt"}
+{"id": "t8-0068-p2", "of": "t8-0068", "request": "Could you show me what is on line 42 of data.txt?"}
+{"id": "t8-0069-p1", "of": "t8-0069", "request": "number of lines in data.txt, just the number, the way 42 would be"}
+{"id": "t8-0069-p2", "of": "t8-0069", "request": "Can you count the lines of data.txt? I only want the number by itself, written like 42 would be."}
+{"id": "t8-0070-p1", "of": "t8-0070", "request": "how many png files here, plain number like 12"}
+{"id": "t8-0070-p2", "of": "t8-0070", "request": "Could you tell me the number of png files here? A plain number is what I want, for example 12."}
+{"id": "t8-0071-p1", "of": "t8-0071", "request": "3 newest png files here"}
+{"id": "t8-0071-p2", "of": "t8-0071", "request": "Which are the 3 newest png files here? Please list them."}
+{"id": "t8-0072-p1", "of": "t8-0072", "request": "character count of tweet.txt, number only, e.g. 280"}
+{"id": "t8-0072-p2", "of": "t8-0072", "request": "I'd like to know the number of characters in tweet.txt. Just the number please, something like 280."}
+{"id": "t8-0073-p1", "of": "t8-0073", "request": "first 280 characters of tweet.txt, nothing more"}
+{"id": "t8-0073-p2", "of": "t8-0073", "request": "Could you print tweet.txt but stop after its first 280 characters?"}
+{"id": "t8-0074-p1", "of": "t8-0074", "request": "last modified date of report.docx, as a date like 2025-03-14"}
+{"id": "t8-0074-p2", "of": "t8-0074", "request": "On what date was report.docx last modified? Show it in the style of 2025-03-14."}
+{"id": "t8-0075-p1", "of": "t8-0075", "request": "when was server.cfg last modified, written like 2025-03-14 09:05"}
+{"id": "t8-0075-p2", "of": "t8-0075", "request": "Could you show the last modified time of server.cfg, in the same style as 2025-03-14 09:05?"}
+{"id": "t8-0076-p1", "of": "t8-0076", "request": "data.db mtime as a unix timestamp, number like 1741939200"}
+{"id": "t8-0076-p2", "of": "t8-0076", "request": "Please give me the mtime of data.db as a unix timestamp. That is a number such as 1741939200."}
+{"id": "t8-0077-p1", "of": "t8-0077", "request": "logs in logs, each with its last modified day in front, like '2025-03-14 app.log'"}
+{"id": "t8-0077-p2", "of": "t8-0077", "request": "Could you list each log in logs with the day it was last modified placed before the name? For example '2025-03-14 app.log'."}
+{"id": "t8-0078-p1", "of": "t8-0078", "request": "copy.txt should get original.txt's modification time (something like 2025-03-14 09:05, dont know exactly)"}
+{"id": "t8-0078-p2", "of": "t8-0078", "request": "Can you make the modification time of copy.txt the same as that of original.txt? I don't know exactly what it is, probably something like 2025-03-14 09:05."}
+{"id": "t8-0079-p1", "of": "t8-0079", "request": "server.cfg modified time -> 2025-03-14 09:05"}
+{"id": "t8-0079-p2", "of": "t8-0079", "request": "Could you change the modified time of server.cfg so that it is 2025-03-14 09:05?"}
+{"id": "t8-0080-p1", "of": "t8-0080", "request": "files under this folder modified after 2025-03-14"}
+{"id": "t8-0080-p2", "of": "t8-0080", "request": "Can you find the files under this folder that have been modified after 2025-03-14?"}
+{"id": "t8-0081-p1", "of": "t8-0081", "request": "installer.pkg sha256, just the hash (64 hex characters, like 9f86d081884c7d65...)"}
+{"id": "t8-0081-p2", "of": "t8-0081", "request": "Could you give me the sha256 of installer.pkg? I only want the hash itself, which is 64 hex characters along the lines of 9f86d081884c7d65..."}
+{"id": "t8-0082-p1", "of": "t8-0082", "request": "photo.raw md5, only the 32 character string, like d41d8cd98f00b204e9800998ecf8427e"}
+{"id": "t8-0082-p2", "of": "t8-0082", "request": "What is the md5 of photo.raw? Give me just the 32 character string, in the same style as d41d8cd98f00b204e9800998ecf8427e."}
+{"id": "t8-0083-p1", "of": "t8-0083", "request": "verify release.zip against sha256 2d7bfbd5cb7b4e4e3a0fc10a0c2b1b3f6f9f6e3f0c9e1a8a1c7f5d2b4e6a8c0d, print OK or FAILED"}
+{"id": "t8-0083-p2", "of": "t8-0083", "request": "Does release.zip have the sha256 2d7bfbd5cb7b4e4e3a0fc10a0c2b1b3f6f9f6e3f0c9e1a8a1c7f5d2b4e6a8c0d? Please tell me OK or FAILED."}
+{"id": "t8-0084-p1", "of": "t8-0084", "request": "tag the current commit for todays release, tags look like release-2025-03-14"}
+{"id": "t8-0084-p2", "of": "t8-0084", "request": "Could you put a tag on the current commit for today's release? Our tags follow the form release-2025-03-14."}
+{"id": "t8-0085-p1", "of": "t8-0085", "request": "tag release-2025-03-14 on this commit"}
+{"id": "t8-0085-p2", "of": "t8-0085", "request": "Could you give this commit the tag release-2025-03-14?"}
+{"id": "t8-0086-p1", "of": "t8-0086", "request": "new branch for todays hotfix and switch to it, branch names go like hotfix/20250314"}
+{"id": "t8-0086-p2", "of": "t8-0086", "request": "Please create a new branch for today's hotfix and switch over to it. Our branch names follow the pattern hotfix/20250314."}
+{"id": "t8-0087-p1", "of": "t8-0087", "request": "new branch hotfix/20250314, switch to it"}
+{"id": "t8-0087-p2", "of": "t8-0087", "request": "Could you make a branch called hotfix/20250314 and then switch to it?"}
+{"id": "t8-0088-p1", "of": "t8-0088", "request": "history, one line per commit: date in the form 2025-03-14 then the subject"}
+{"id": "t8-0088-p2", "of": "t8-0088", "request": "Can you show the history with one line for each commit? Each line should have the date, written in the form 2025-03-14, followed by the subject."}
+{"id": "t8-0089-p1", "of": "t8-0089", "request": "current commit's short hash, the 7 character kind like a1b2c3d"}
+{"id": "t8-0089-p2", "of": "t8-0089", "request": "What is the short hash of the current commit? I mean the 7 character kind, for example a1b2c3d."}
+{"id": "t8-0090-p1", "of": "t8-0090", "request": "last commit made by who, as name and email like Jane Doe <jane@example.com>"}
+{"id": "t8-0090-p2", "of": "t8-0090", "request": "Could you tell me who made the last commit? Please format it as name and email, in the style of Jane Doe <jane@example.com>."}
+{"id": "t8-0091-p1", "of": "t8-0091", "request": "commit whats staged, message like 'Snapshot 2025-03-14' but with todays date"}
+{"id": "t8-0091-p2", "of": "t8-0091", "request": "Please commit what is staged. The message should be along the lines of 'Snapshot 2025-03-14', only with today's date in it."}
+{"id": "t8-0092-p1", "of": "t8-0092", "request": "export the current commit to a zip named with todays date, e.g. src-20250314.zip"}
+{"id": "t8-0092-p2", "of": "t8-0092", "request": "Could you export the current commit as a zip? Its name should have today's date in it, in the style of src-20250314.zip."}
+{"id": "t8-0093-p1", "of": "t8-0093", "request": "banner.png width in pixels, number only, like 1920"}
+{"id": "t8-0093-p2", "of": "t8-0093", "request": "How wide is banner.png in pixels? I want only the number, for example 1920."}
+{"id": "t8-0094-p1", "of": "t8-0094", "request": "banner.png dimensions as WIDTHxHEIGHT, e.g. 1920x1080"}
+{"id": "t8-0094-p2", "of": "t8-0094", "request": "Could you print the dimensions of banner.png in the form WIDTHxHEIGHT? 1920x1080 would be an example."}
+{"id": "t8-0095-p1", "of": "t8-0095", "request": "make banner.png 1920 pixels wide, same proportions"}
+{"id": "t8-0095-p2", "of": "t8-0095", "request": "Can you resize banner.png to a width of 1920 pixels while keeping its proportions?"}
+{"id": "t8-0096-p1", "of": "t8-0096", "request": "owner of notes.txt, user name only, e.g. root"}
+{"id": "t8-0096-p2", "of": "t8-0096", "request": "Which user owns notes.txt? Please give only the user name, in the way root would be shown."}
+{"id": "t8-0097-p1", "of": "t8-0097", "request": "my home folder's full path, the /Users/jsmith kind"}
+{"id": "t8-0097-p2", "of": "t8-0097", "request": "What is the full path of my home folder? I mean a path of the /Users/jsmith kind."}
+{"id": "t8-0098-p1", "of": "t8-0098", "request": "folders for weeks 1 to 12, two digit numbers, names like week-01"}
+{"id": "t8-0098-p2", "of": "t8-0098", "request": "Could you make a folder for each of weeks 1 to 12? Use two digit numbers so the names look like week-01."}
+{"id": "t8-0099-p1", "of": "t8-0099", "request": "empty files for chapters 1 through 20, three digit numbers, i.e. chapter-001.md style names. dont wipe ones that already exist"}
+{"id": "t8-0099-p2", "of": "t8-0099", "request": "Can you make an empty file for each of chapters 1 through 20? The numbers should have three digits, so the names are in the chapter-001.md style. Any that already exist must not be wiped."}
+{"id": "t8-0100-p1", "of": "t8-0100", "request": "new folder week-01"}
+{"id": "t8-0100-p2", "of": "t8-0100", "request": "Could you make a folder with the name week-01?"}

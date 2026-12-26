@@ -1,0 +1,200 @@
+{"id": "padmin-0001-p1", "of": "padmin-0001", "request": "conf/nginx.conf: \"worker_processes 2\" should be \"worker_processes 8\", fix it in the file"}
+{"id": "padmin-0001-p2", "of": "padmin-0001", "request": "Could you edit conf/nginx.conf directly so that \"worker_processes 2\" becomes \"worker_processes 8\"?"}
+{"id": "padmin-0002-p1", "of": "padmin-0002", "request": "etc/sshd_config.local - drop all lines where the very first character is a #, in place"}
+{"id": "padmin-0002-p2", "of": "padmin-0002", "request": "I'd like every line in etc/sshd_config.local that has # as its very first character removed, modifying the file itself."}
+{"id": "padmin-0003-p1", "of": "padmin-0003", "request": "strip lines starting with # out of etc/ntp.conf, keep the unmodified original next to it as etc/ntp.conf.orig"}
+{"id": "padmin-0003-p2", "of": "padmin-0003", "request": "Can you take out every line of etc/ntp.conf that begins with #? Please leave an untouched copy of the original alongside it named etc/ntp.conf.orig."}
+{"id": "padmin-0004-p1", "of": "padmin-0004", "request": "conf/sshd_extra.conf: insert a line \"MaxSessions 4\" right under the line that is exactly \"Port 2222\""}
+{"id": "padmin-0004-p2", "of": "padmin-0004", "request": "In conf/sshd_extra.conf, find the line whose whole text is exactly \"Port 2222\" and put a new line \"MaxSessions 4\" immediately after it, please."}
+{"id": "padmin-0005-p1", "of": "padmin-0005", "request": "10.0.4.17 -> 10.0.9.30 in all .conf files under sites/ including subfolders"}
+{"id": "padmin-0005-p2", "of": "padmin-0005", "request": "Please go through every .conf file under sites/, including the ones in subfolders, and change 10.0.4.17 to 10.0.9.30."}
+{"id": "padmin-0006-p1", "of": "padmin-0006", "request": "db-old.internal becomes db-new.internal in the .conf files right in vhosts/, skip its subfolders"}
+{"id": "padmin-0006-p2", "of": "padmin-0006", "request": "Could you replace db-old.internal with db-new.internal in the .conf files that are directly inside vhosts/? The ones in subfolders of vhosts/ should not be touched."}
+{"id": "padmin-0007-p1", "of": "padmin-0007", "request": "etc/sshd_config: uncomment '#PermitRootLogin no', only that line"}
+{"id": "padmin-0007-p2", "of": "padmin-0007", "request": "Please uncomment just the line '#PermitRootLogin no' in etc/sshd_config and leave everything else as it is."}
+{"id": "padmin-0008-p1", "of": "padmin-0008", "request": "etc/hosts.import is from a windows box, remove the carriage returns at the line ends, in place"}
+{"id": "padmin-0008-p2", "of": "padmin-0008", "request": "The file etc/hosts.import was made on a Windows box. Can you get rid of the carriage return at the end of each line, changing the file itself?"}
+{"id": "padmin-0009-p1", "of": "padmin-0009", "request": "delete lines 4 to 9 of conf/crontab.txt in place"}
+{"id": "padmin-0009-p2", "of": "padmin-0009", "request": "I want lines 4 through 9 removed from conf/crontab.txt, with the change made to the file itself."}
+{"id": "padmin-0010-p1", "of": "padmin-0010", "request": "export/hosts.tsv tabs to commas, write to export/hosts.csv"}
+{"id": "padmin-0010-p2", "of": "padmin-0010", "request": "Please replace each tab in export/hosts.tsv with a comma and write the output to export/hosts.csv."}
+{"id": "padmin-0011-p1", "of": "padmin-0011", "request": "conf/limits.conf: the line starting with 'max_open_files = ' should get the value 65536, regardless of the current value"}
+{"id": "padmin-0011-p2", "of": "padmin-0011", "request": "There's a line in conf/limits.conf beginning with 'max_open_files = '. Whatever value it has at the moment, can you change it to 65536?"}
+{"id": "padmin-0012-p1", "of": "padmin-0012", "request": "secrets/api.key permissions in octal"}
+{"id": "padmin-0012-p2", "of": "padmin-0012", "request": "What are the permissions on secrets/api.key, written as an octal number?"}
+{"id": "padmin-0013-p1", "of": "padmin-0013", "request": "byte size of backups/db-2024-03-01.sql.gz, number only"}
+{"id": "padmin-0013-p2", "of": "padmin-0013", "request": "How many bytes is backups/db-2024-03-01.sql.gz? Print only the number, please."}
+{"id": "padmin-0014-p1", "of": "padmin-0014", "request": "last modified time of conf/haproxy.cfg as YYYY-MM-DD HH:MM"}
+{"id": "padmin-0014-p2", "of": "padmin-0014", "request": "I need the last modification time of conf/haproxy.cfg, formatted as YYYY-MM-DD HH:MM."}
+{"id": "padmin-0015-p1", "of": "padmin-0015", "request": "keys/ files, one per line: octal mode (eg 600) then name"}
+{"id": "padmin-0015-p2", "of": "padmin-0015", "request": "For each file in keys/, print a line with its octal mode (600, for example) followed by the file name."}
+{"id": "padmin-0016-p1", "of": "padmin-0016", "request": "unix timestamp of when logs/app.log was last modifed"}
+{"id": "padmin-0016-p2", "of": "padmin-0016", "request": "When was logs/app.log last modified? Give it to me as a Unix timestamp."}
+{"id": "padmin-0017-p1", "of": "padmin-0017", "request": "world-readable files anywhere under ssl/"}
+{"id": "padmin-0017-p2", "of": "padmin-0017", "request": "Show me the files at any depth under ssl/ that everyone can read, i.e. the world-readable ones."}
+{"id": "padmin-0018-p1", "of": "padmin-0018", "request": "files under deploy/ writable by group or others, either is enough"}
+{"id": "padmin-0018-p2", "of": "padmin-0018", "request": "Which files under deploy/ can be written by the group or by others? A file counts if either one applies."}
+{"id": "padmin-0019-p1", "of": "padmin-0019", "request": "remove group and other write on shared/ and everything under it, files and folders both"}
+{"id": "padmin-0019-p2", "of": "padmin-0019", "request": "Please remove write permission for group and others from shared itself and everything beneath it, both the files and the folders."}
+{"id": "padmin-0020-p1", "of": "padmin-0020", "request": "www/ and all directories under it to 755, all regular files to 644"}
+{"id": "padmin-0020-p2", "of": "padmin-0020", "request": "Could you set the permissions so that www itself and every directory below it is 755, while every regular file is 644?"}
+{"id": "padmin-0021-p1", "of": "padmin-0021", "request": "date 45 days ago in YYYY-MM-DD"}
+{"id": "padmin-0021-p2", "of": "padmin-0021", "request": "Can you tell me which date it was 45 days ago, formatted as YYYY-MM-DD?"}
+{"id": "padmin-0022-p1", "of": "padmin-0022", "request": "epoch 1700000000 as human readable date and time, UTC"}
+{"id": "padmin-0022-p2", "of": "padmin-0022", "request": "What date and time does the epoch value 1700000000 correspond to in UTC? Show it in a readable form."}
+{"id": "padmin-0023-p1", "of": "padmin-0023", "request": "unix timestamp of 2025-03-09 14:30:00 UTC"}
+{"id": "padmin-0023-p2", "of": "padmin-0023", "request": "What is 2025-03-09 14:30:00 UTC expressed as a Unix timestamp?"}
+{"id": "padmin-0024-p1", "of": "padmin-0024", "request": "2024-02-29 what weekday was that"}
+{"id": "padmin-0024-p2", "of": "padmin-0024", "request": "Tell me the day of the week that 2024-02-29 fell on."}
+{"id": "padmin-0025-p1", "of": "padmin-0025", "request": "new empty file in reports/ called report-YYYY-MM-DD.txt, with todays date in place of the pattern"}
+{"id": "padmin-0025-p2", "of": "padmin-0025", "request": "Please make an empty file inside reports/ whose name is report-YYYY-MM-DD.txt, where YYYY-MM-DD is replaced by today's date."}
+{"id": "padmin-0026-p1", "of": "padmin-0026", "request": "yesterday's date without dashes, eg 20250131"}
+{"id": "padmin-0026-p2", "of": "padmin-0026", "request": "Show me the date of yesterday written with no dashes in it, in the style of 20250131."}
+{"id": "padmin-0027-p1", "of": "padmin-0027", "request": "first day of next month as YYYY-MM-DD"}
+{"id": "padmin-0027-p2", "of": "padmin-0027", "request": "What's the date of the first day of next month? Give it in YYYY-MM-DD format."}
+{"id": "padmin-0028-p1", "of": "padmin-0028", "request": "flags/maintenance.on mtime -> three hours ago"}
+{"id": "padmin-0028-p2", "of": "padmin-0028", "request": "Please change the modification time on flags/maintenance.on so that it is three hours in the past."}
+{"id": "padmin-0029-p1", "of": "padmin-0029", "request": ".log files under var/log not modified for more than 30 days"}
+{"id": "padmin-0029-p2", "of": "padmin-0029", "request": "Show me the .log files under var/log whose last modification is more than 30 days back."}
+{"id": "padmin-0030-p1", "of": "padmin-0030", "request": "under srv/logs, .log files with a last modified date earlier than March 1 2025"}
+{"id": "padmin-0030-p2", "of": "padmin-0030", "request": "Can you list the .log files under srv/logs whose last modification was earlier than March 1 2025?"}
+{"id": "padmin-0031-p1", "of": "padmin-0031", "request": "remove .tmp files older than 7 days anywhere under cache/"}
+{"id": "padmin-0031-p2", "of": "padmin-0031", "request": "Under cache/, at whatever depth, please delete the .tmp files that are more than 7 days old."}
+{"id": "padmin-0032-p1", "of": "padmin-0032", "request": "spool/: delete .tmp files older than 7 days, top level only, dont touch its subfolders"}
+{"id": "padmin-0032-p2", "of": "padmin-0032", "request": "Please delete the .tmp files directly inside spool/ that are more than 7 days old. Anything in spool's subfolders should stay as it is."}
+{"id": "padmin-0033-p1", "of": "padmin-0033", "request": "files under data/ over 5 MB"}
+{"id": "padmin-0033-p2", "of": "padmin-0033", "request": "Could you show me the files under data/ that are larger than 5 MB?"}
+{"id": "padmin-0034-p1", "of": "padmin-0034", "request": "3 largest files under archive/ at any depth, with sizes"}
+{"id": "padmin-0034-p2", "of": "padmin-0034", "request": "What are the 3 biggest files anywhere beneath archive/? Show each one's size next to it."}
+{"id": "padmin-0035-p1", "of": "padmin-0035", "request": "all .yml files under playbooks/, names only, no folder part"}
+{"id": "padmin-0035-p2", "of": "padmin-0035", "request": "For every .yml file under playbooks/, show only the file name itself and leave off the folder it is in."}
+{"id": "padmin-0036-p1", "of": "padmin-0036", "request": "queue/ - which files under it are empty"}
+{"id": "padmin-0036-p2", "of": "padmin-0036", "request": "Are there any files under queue/ that are empty? List them."}
+{"id": "padmin-0037-p1", "of": "padmin-0037", "request": "delete empty folders under releases/, empty files stay"}
+{"id": "padmin-0037-p2", "of": "padmin-0037", "request": "Please remove the folders under releases/ that have nothing in them, but don't remove files that happen to be empty."}
+{"id": "padmin-0038-p1", "of": "padmin-0038", "request": "count files under spool/mail, all levels, files only not folders"}
+{"id": "padmin-0038-p2", "of": "padmin-0038", "request": "What is the number of files under spool/mail if you include every level? Only count files, not the folders."}
+{"id": "padmin-0039-p1", "of": "padmin-0039", "request": "files under homes/ modified in the last 2 hours"}
+{"id": "padmin-0039-p2", "of": "padmin-0039", "request": "I want to see which files under homes/ have been changed within the last 2 hours."}
+{"id": "padmin-0040-p1", "of": "padmin-0040", "request": "files under etc/ newer than etc/.last-deploy (its a marker file)"}
+{"id": "padmin-0040-p2", "of": "padmin-0040", "request": "Using etc/.last-deploy as a marker file, which files under etc/ are newer than it?"}
+{"id": "padmin-0041-p1", "of": "padmin-0041", "request": "broken symlinks under opt/, ie target missing"}
+{"id": "padmin-0041-p2", "of": "padmin-0041", "request": "Which symlinks under opt/ are broken? By broken I mean the thing they point to isn't there."}
+{"id": "padmin-0042-p1", "of": "padmin-0042", "request": "total size of the var/lib/docker-cache folder"}
+{"id": "padmin-0042-p2", "of": "padmin-0042", "request": "Can you tell me how much space the var/lib/docker-cache folder takes up altogether?"}
+{"id": "padmin-0043-p1", "of": "padmin-0043", "request": "sizes of the folders directly in srv/, human readable, largest first"}
+{"id": "padmin-0043-p2", "of": "padmin-0043", "request": "For each folder immediately inside srv/, show its size in human-readable form, ordered from biggest to smallest."}
+{"id": "padmin-0044-p1", "of": "padmin-0044", "request": "free space on the disk my home folder is on, human readable"}
+{"id": "padmin-0044-p2", "of": "padmin-0044", "request": "I'd like to know how much space is still free on the disk where my home folder lives, in human-readable units."}
+{"id": "padmin-0045-p1", "of": "padmin-0045", "request": "5 biggest items directly in var/, files or folders, sizes in KB, largest first"}
+{"id": "padmin-0045-p2", "of": "padmin-0045", "request": "Show the 5 largest entries directly inside var/, whether they are files or folders, with their sizes in KB and the biggest at the top."}
+{"id": "padmin-0046-p1", "of": "padmin-0046", "request": "total bytes of all .gz files in backups/, print the sum"}
+{"id": "padmin-0046-p2", "of": "padmin-0046", "request": "What do the sizes of all the .gz files in backups/ come to in bytes when you add them together? Print that total."}
+{"id": "padmin-0047-p1", "of": "padmin-0047", "request": "sort du-report.txt biggest first, first column is human sizes like 1.5G, 20M, 300K"}
+{"id": "padmin-0047-p2", "of": "padmin-0047", "request": "The first column of du-report.txt holds human-readable sizes such as 1.5G, 20M, 300K and so on. Can you sort the file with the largest at the top?"}
+{"id": "padmin-0048-p1", "of": "padmin-0048", "request": "which folder directly under home/ is the biggest"}
+{"id": "padmin-0048-p2", "of": "padmin-0048", "request": "Of the folders directly under home/, which one takes up the most space?"}
+{"id": "padmin-0049-p1", "of": "padmin-0049", "request": "total disk usage of logs/, excluding the .gz files in it"}
+{"id": "padmin-0049-p2", "of": "padmin-0049", "request": "How much disk space does logs/ use in total if the .gz files inside it are left out of the count?"}
+{"id": "padmin-0050-p1", "of": "padmin-0050", "request": "dumps/ files by size, biggest first, human-readable sizes"}
+{"id": "padmin-0050-p2", "of": "padmin-0050", "request": "Please show the files in dumps/ ordered from largest to smallest, with sizes in human-readable form."}
+{"id": "padmin-0051-p1", "of": "padmin-0051", "request": "remove all files listed in old-artifacts.txt, one path per line, some paths have spaces"}
+{"id": "padmin-0051-p2", "of": "padmin-0051", "request": "old-artifacts.txt contains one path on each line, and some of those paths have spaces in them. Please delete every file it lists."}
+{"id": "padmin-0052-p1", "of": "padmin-0052", "request": ".sh files under scripts/ containing TODO-OPS, file names only (some names have spaces)"}
+{"id": "padmin-0052-p2", "of": "padmin-0052", "request": "I want only the names of the .sh files under scripts/ that mention TODO-OPS. Be aware some of the names have spaces in them."}
+{"id": "padmin-0053-p1", "of": "padmin-0053", "request": "move the files named in to-archive.list (one per line) from incoming/ to archived/"}
+{"id": "padmin-0053-p2", "of": "padmin-0053", "request": "Each line of to-archive.list is a file name. Could you move every one of those files out of incoming/ and into archived/?"}
+{"id": "padmin-0054-p1", "of": "padmin-0054", "request": "gzip all .log files under archive/2024 including subfolders"}
+{"id": "padmin-0054-p2", "of": "padmin-0054", "request": "Please gzip-compress every .log file under archive/2024, and include the ones in its subfolders."}
+{"id": "padmin-0055-p1", "of": "padmin-0055", "request": "var/log/app: gzip .log files older than 14 days"}
+{"id": "padmin-0055-p2", "of": "padmin-0055", "request": "Could you gzip those .log files in var/log/app that are older than 14 days?"}
+{"id": "padmin-0056-p1", "of": "padmin-0056", "request": "unique IPv4 addresses from logs/auth.log, one per line"}
+{"id": "padmin-0056-p2", "of": "padmin-0056", "request": "Extract every IPv4 address that appears in logs/auth.log and print each distinct address a single time, one per line."}
+{"id": "padmin-0057-p1", "of": "padmin-0057", "request": "logs/sudo.log lines each contain user=NAME, count lines per user, most frequent first"}
+{"id": "padmin-0057-p2", "of": "padmin-0057", "request": "Every line in logs/sudo.log includes a user=NAME part. I'd like a count of lines for each user, with the user who appears most often at the top."}
+{"id": "padmin-0058-p1", "of": "padmin-0058", "request": "number of lines in logs/app.log that have ERROR (capitals) in them"}
+{"id": "padmin-0058-p2", "of": "padmin-0058", "request": "Count the lines of logs/app.log that contain ERROR written in capital letters."}
+{"id": "padmin-0059-p1", "of": "padmin-0059", "request": "count lines in logs/worker.log mentioning error, any case"}
+{"id": "padmin-0059-p2", "of": "padmin-0059", "request": "I need the number of lines in logs/worker.log that mention error, no matter how the upper and lower case letters are mixed."}
+{"id": "padmin-0060-p1", "of": "padmin-0060", "request": "logs/access.log lines with a 5xx status code, status is the 9th whitespace-separated field"}
+{"id": "padmin-0060-p2", "of": "padmin-0060", "request": "In logs/access.log the status code is the 9th whitespace-separated field. Print the lines where that status is 5xx."}
+{"id": "padmin-0061-p1", "of": "padmin-0061", "request": "where does the symlink current point"}
+{"id": "padmin-0061-p2", "of": "padmin-0061", "request": "There's a symlink called current. What is its target?"}
+{"id": "padmin-0062-p1", "of": "padmin-0062", "request": "real full path of ../shared/conf/app.yml, all symlinks resolved"}
+{"id": "padmin-0062-p2", "of": "padmin-0062", "request": "What is the complete real path of ../shared/conf/app.yml once every symlink in it has been resolved?"}
+{"id": "padmin-0063-p1", "of": "padmin-0063", "request": "live is a symlink to folder releases/v41, point it at releases/v42 instead"}
+{"id": "padmin-0063-p2", "of": "padmin-0063", "request": "The symlink live currently points to the folder releases/v41. Please change it so that it points to releases/v42."}
+{"id": "padmin-0064-p1", "of": "padmin-0064", "request": "enable site-a: symlink conf/enabled/site-a.conf -> conf/available/site-a.conf, relative target so it still works if conf/ is moved"}
+{"id": "padmin-0064-p2", "of": "padmin-0064", "request": "I want to enable site-a. Please make a symlink at conf/enabled/site-a.conf pointing to conf/available/site-a.conf, and use a relative target so the link keeps working if conf/ gets moved somewhere else."}
+{"id": "padmin-0065-p1", "of": "padmin-0065", "request": "incoming/: the 3 most recently modified files"}
+{"id": "padmin-0065-p2", "of": "padmin-0065", "request": "Which 3 files in incoming/ have the most recent modification times?"}
+{"id": "padmin-0066-p1", "of": "padmin-0066", "request": "long list reports/ with full modification time incl seconds and year"}
+{"id": "padmin-0066-p2", "of": "padmin-0066", "request": "Give me a long listing of reports/ where the modification time is shown in full, including the seconds and the year."}
+{"id": "padmin-0067-p1", "of": "padmin-0067", "request": "oldest file in outbox/"}
+{"id": "padmin-0067-p2", "of": "padmin-0067", "request": "Which file in outbox/ is the oldest one?"}
+{"id": "padmin-0068-p1", "of": "padmin-0068", "request": "list contents of backups/etc-2025-01-10.tar.gz without unpacking"}
+{"id": "padmin-0068-p2", "of": "padmin-0068", "request": "Can you show me what backups/etc-2025-01-10.tar.gz contains, without unpacking it?"}
+{"id": "padmin-0069-p1", "of": "padmin-0069", "request": "extract backups/www-2025-02-03.tar.gz into restore/www, folder doesnt exist yet"}
+{"id": "padmin-0069-p2", "of": "padmin-0069", "request": "Please unpack backups/www-2025-02-03.tar.gz so its contents land in restore/www. Note that restore/www has not been created yet."}
+{"id": "padmin-0070-p1", "of": "padmin-0070", "request": "extract just etc/hosts from backups/snap-0412.tar into the current folder, nothing else"}
+{"id": "padmin-0070-p2", "of": "padmin-0070", "request": "I only need etc/hosts from backups/snap-0412.tar. Extract that one into the current folder and nothing else from the archive."}
+{"id": "padmin-0071-p1", "of": "padmin-0071", "request": "gzipped tarball logs-march.tar.gz from logs/2025-03, excluding the .gz files in it"}
+{"id": "padmin-0071-p2", "of": "padmin-0071", "request": "Please create logs-march.tar.gz, a gzipped tarball of logs/2025-03, but don't include the .gz files that are inside that folder."}
+{"id": "padmin-0072-p1", "of": "padmin-0072", "request": "conf/ -> conf-backup.tar.gz (tar + gzip), going to a linux box so no ._ AppleDouble entries that macOS adds for extended attributes"}
+{"id": "padmin-0072-p2", "of": "padmin-0072", "request": "I need conf/ tarred and gzipped as conf-backup.tar.gz to send to a Linux box. Please leave out the ._ AppleDouble entries macOS adds for extended attributes."}
+{"id": "padmin-0073-p1", "of": "padmin-0073", "request": "unpack backups/app.tar.gz into deploy/ (already exists), strip the top-level app-1.4.2/ folder from the paths"}
+{"id": "padmin-0073-p2", "of": "padmin-0073", "request": "Could you extract backups/app.tar.gz into the deploy/ folder, which is already there, and remove the leading app-1.4.2/ top-level folder from the extracted paths?"}
+{"id": "padmin-0074-p1", "of": "padmin-0074", "request": "conf folder -> conf.bak copy, preserve permissions and modification times"}
+{"id": "padmin-0074-p2", "of": "padmin-0074", "request": "Please make a copy of the conf folder named conf.bak, with permissions and modification times kept the same."}
+{"id": "padmin-0075-p1", "of": "padmin-0075", "request": "copy templates/ .conf files to etc/, no overwriting existing ones there"}
+{"id": "padmin-0075-p2", "of": "padmin-0075", "request": "Could you copy every .conf file in templates/ over to etc/? If a file with that name is already in etc/, leave it and don't overwrite."}
+{"id": "padmin-0076-p1", "of": "padmin-0076", "request": "defaults/ .conf files copied to live/, overwrite existing"}
+{"id": "padmin-0076-p2", "of": "padmin-0076", "request": "Please copy the .conf files in defaults/ over to live/. Where one is already present in live/, replace it."}
+{"id": "padmin-0077-p1", "of": "padmin-0077", "request": "staging/ top-level files -> move to live/, all but the .lock files"}
+{"id": "padmin-0077-p2", "of": "padmin-0077", "request": "Please move all files located directly in staging/ over to live/, leaving the .lock files where they are."}
+{"id": "padmin-0078-p1", "of": "padmin-0078", "request": "in logs/ rename files that end in .log.1 to end in .log.old"}
+{"id": "padmin-0078-p2", "of": "padmin-0078", "request": "Every file in logs/ whose name ends with .log.1 should be renamed so the ending is .log.old instead. Can you do that?"}
+{"id": "padmin-0079-p1", "of": "padmin-0079", "request": "releases/agent-2.3.1.pkg sha256 checksum"}
+{"id": "padmin-0079-p2", "of": "padmin-0079", "request": "What is the sha256 hash of releases/agent-2.3.1.pkg?"}
+{"id": "padmin-0080-p1", "of": "padmin-0080", "request": "iso/boot.img md5, hash only, no file name"}
+{"id": "padmin-0080-p2", "of": "padmin-0080", "request": "Give me the md5 of iso/boot.img. I want only the hash itself, with no file name printed around it."}
+{"id": "padmin-0081-p1", "of": "padmin-0081", "request": "verify files in dist/ against dist/SHA256SUMS (sha256 list, names relative to dist/)"}
+{"id": "padmin-0081-p2", "of": "padmin-0081", "request": "dist/SHA256SUMS is a sha256 list whose file names are relative to dist/. Please verify the files in dist/ against it."}
+{"id": "padmin-0082-p1", "of": "padmin-0082", "request": "secrets/token.b64 decoded into secrets/token.bin"}
+{"id": "padmin-0082-p2", "of": "padmin-0082", "request": "Please decode the contents of secrets/token.b64 and save the output as secrets/token.bin."}
+{"id": "padmin-0083-p1", "of": "padmin-0083", "request": "decode conf/license.b64 and show it"}
+{"id": "padmin-0083-p2", "of": "padmin-0083", "request": "What does conf/license.b64 say once it has been decoded? Just display it."}
+{"id": "padmin-0084-p1", "of": "padmin-0084", "request": "exports/users.csv minus the header line"}
+{"id": "padmin-0084-p2", "of": "padmin-0084", "request": "Show the contents of exports/users.csv but leave out the header line."}
+{"id": "padmin-0085-p1", "of": "padmin-0085", "request": "logs/import.log, everything except the last 3 lines"}
+{"id": "padmin-0085-p2", "of": "padmin-0085", "request": "Show logs/import.log, leaving off the final 3 lines."}
+{"id": "padmin-0086-p1", "of": "padmin-0086", "request": "logs/cron.log last 20 lines reversed, newest line first"}
+{"id": "padmin-0086-p2", "of": "padmin-0086", "request": "Show me the last 20 lines of logs/cron.log, but flip the order so the newest line comes first."}
+{"id": "padmin-0087-p1", "of": "padmin-0087", "request": "5 to 50 step 5, one line, comma separated"}
+{"id": "padmin-0087-p2", "of": "padmin-0087", "request": "Output the numbers from 5 up to 50, going up by 5 each time, all on a single line with commas between them."}
+{"id": "padmin-0088-p1", "of": "padmin-0088", "request": "new temp dir inside ~/scratch, name starts with restore. and print its path"}
+{"id": "padmin-0088-p2", "of": "padmin-0088", "request": "Please create a fresh temporary directory within ~/scratch, with a name that begins with restore. and then print the path of the new directory."}
+{"id": "padmin-0089-p1", "of": "padmin-0089", "request": "total of the bytes column in logs/transfer.tsv, tab-separated, has a header row"}
+{"id": "padmin-0089-p2", "of": "padmin-0089", "request": "logs/transfer.tsv is a tab-separated file with a header row. What does its bytes column add up to?"}
+{"id": "padmin-0090-p1", "of": "padmin-0090", "request": "StartInterval value in LaunchAgents/com.acme.sync.plist"}
+{"id": "padmin-0090-p2", "of": "padmin-0090", "request": "What is StartInterval set to in LaunchAgents/com.acme.sync.plist? Print the value."}
+{"id": "padmin-0091-p1", "of": "padmin-0091", "request": "prefs/daemon.plist to JSON at prefs/daemon.json, leave the plist unchanged"}
+{"id": "padmin-0091-p2", "of": "padmin-0091", "request": "I'd like a JSON version of prefs/daemon.plist saved as prefs/daemon.json. The plist itself should stay exactly as it is."}
+{"id": "padmin-0092-p1", "of": "padmin-0092", "request": "just the macos version number"}
+{"id": "padmin-0092-p2", "of": "padmin-0092", "request": "Which version of macOS is this? Print only the version number and nothing else."}
+{"id": "padmin-0093-p1", "of": "padmin-0093", "request": "RAM on this machine in bytes"}
+{"id": "padmin-0093-p2", "of": "padmin-0093", "request": "What is the amount of RAM installed in this machine, expressed in bytes?"}
+{"id": "padmin-0094-p1", "of": "padmin-0094", "request": "login shell for my account according to directory services"}
+{"id": "padmin-0094-p2", "of": "padmin-0094", "request": "According to directory services, which login shell is recorded for my account?"}
+{"id": "padmin-0095-p1", "of": "padmin-0095", "request": "pid of the queue-worker.sh script thats running"}
+{"id": "padmin-0095-p2", "of": "padmin-0095", "request": "The queue-worker.sh script is running. What is its pid?"}
+{"id": "padmin-0096-p1", "of": "padmin-0096", "request": "run/sync.pid holds a pid, stop that process"}
+{"id": "padmin-0096-p2", "of": "padmin-0096", "request": "There is a pid saved in run/sync.pid. Please stop the process it belongs to."}
+{"id": "padmin-0097-p1", "of": "padmin-0097", "request": "full command line of the process with the pid from run/agent.pid"}
+{"id": "padmin-0097-p2", "of": "padmin-0097", "request": "run/agent.pid contains a pid. Can you show the complete command line of that process?"}
+{"id": "padmin-0098-p1", "of": "padmin-0098", "request": "logs/app.log should be emptied not deleted, a daemon still has it open"}
+{"id": "padmin-0098-p2", "of": "padmin-0098", "request": "A daemon still holds logs/app.log open, so please clear out its contents without removing the file."}
+{"id": "padmin-0099-p1", "of": "padmin-0099", "request": "backups/: delete all but the 5 newest backup-*.tar.gz files (names look like backup-2025-01-03.tar.gz)"}
+{"id": "padmin-0099-p2", "of": "padmin-0099", "request": "In backups/ there are files named like backup-2025-01-03.tar.gz. Please delete the older backup-*.tar.gz files so that only the 5 newest remain."}
+{"id": "padmin-0100-p1", "of": "padmin-0100", "request": "random 24 char password, letters and digits, into secrets/db.pass"}
+{"id": "padmin-0100-p2", "of": "padmin-0100", "request": "Please generate a random password of 24 characters using only letters and digits, and write it to secrets/db.pass."}

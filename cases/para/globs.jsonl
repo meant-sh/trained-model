@@ -1,0 +1,200 @@
+{"id": "globs-0001-p1", "of": "globs-0001", "request": "contents of meeting notes.txt"}
+{"id": "globs-0001-p2", "of": "globs-0001", "request": "Could you display what the file meeting notes.txt has in it?"}
+{"id": "globs-0002-p1", "of": "globs-0002", "request": "get rid of report (final).pdf"}
+{"id": "globs-0002-p2", "of": "globs-0002", "request": "I don't need report (final).pdf anymore, can you remove it for me?"}
+{"id": "globs-0003-p1", "of": "globs-0003", "request": "Sam's resume.docx needs a copy in the sent folder"}
+{"id": "globs-0003-p2", "of": "globs-0003", "request": "I'd like a copy of Sam's resume.docx placed in the sent folder, thanks."}
+{"id": "globs-0004-p1", "of": "globs-0004", "request": "move Q&A.md to docs"}
+{"id": "globs-0004-p2", "of": "globs-0004", "request": "Can you take Q&A.md and move it into the docs folder?"}
+{"id": "globs-0005-p1", "of": "globs-0005", "request": "delete -old.log, the dash at the front is part of the name"}
+{"id": "globs-0005-p2", "of": "globs-0005", "request": "There's a file named -old.log (its name really does begin with a dash). Please delete it."}
+{"id": "globs-0006-p1", "of": "globs-0006", "request": "show #todo.txt"}
+{"id": "globs-0006-p2", "of": "globs-0006", "request": "What does #todo.txt say? Print it out for me."}
+{"id": "globs-0007-p1", "of": "globs-0007", "request": "data[1].csv should be called data-old.csv"}
+{"id": "globs-0007-p2", "of": "globs-0007", "request": "Please change the name of data[1].csv so it becomes data-old.csv."}
+{"id": "globs-0008-p1", "of": "globs-0008", "request": "invoice_$500.pdf read only for all users"}
+{"id": "globs-0008-p2", "of": "globs-0008", "request": "Could you set invoice_$500.pdf so that it is read-only for everybody?"}
+{"id": "globs-0009-p1", "of": "globs-0009", "request": "Photos (2024) folder into a zip called photos.zip"}
+{"id": "globs-0009-p2", "of": "globs-0009", "request": "Could you compress the folder Photos (2024) as a zip archive named photos.zip?"}
+{"id": "globs-0010-p1", "of": "globs-0010", "request": "lines mentioning timeout in error log (old).txt"}
+{"id": "globs-0010-p2", "of": "globs-0010", "request": "Show me the lines of error log (old).txt that have timeout in them."}
+{"id": "globs-0011-p1", "of": "globs-0011", "request": "stage my file.txt in git"}
+{"id": "globs-0011-p2", "of": "globs-0011", "request": "Could you git add the file my file.txt for me?"}
+{"id": "globs-0012-p1", "of": "globs-0012", "request": "run tests.sh needs to be executable"}
+{"id": "globs-0012-p2", "of": "globs-0012", "request": "Can you set run tests.sh so that it can be executed?"}
+{"id": "globs-0013-p1", "of": "globs-0013", "request": "Tom & Jerry.mp4 should be named tom-and-jerry.mp4"}
+{"id": "globs-0013-p2", "of": "globs-0013", "request": "Please rename the file Tom & Jerry.mp4 so that it's called tom-and-jerry.mp4."}
+{"id": "globs-0014-p1", "of": "globs-0014", "request": "duplicate -template.txt as new.txt (the name does begin with a dash)"}
+{"id": "globs-0014-p2", "of": "globs-0014", "request": "I need a copy of -template.txt named new.txt. Note that the dash at the front belongs to the file name."}
+{"id": "globs-0015-p1", "of": "globs-0015", "request": "remove only the file whose name is literally what?.txt"}
+{"id": "globs-0015-p2", "of": "globs-0015", "request": "One of my files is actually named what?.txt, question mark and all. Can you delete that one and nothing else?"}
+{"id": "globs-0016-p1", "of": "globs-0016", "request": "notes #3.txt goes in archive/"}
+{"id": "globs-0016-p2", "of": "globs-0016", "request": "Would you move the file notes #3.txt into archive/ for me?"}
+{"id": "globs-0017-p1", "of": "globs-0017", "request": "line count of my list.txt"}
+{"id": "globs-0017-p2", "of": "globs-0017", "request": "Can you tell me the number of lines in my list.txt?"}
+{"id": "globs-0018-p1", "of": "globs-0018", "request": "tar up the folder Client Files (Smith & Co) as clients.tar.gz"}
+{"id": "globs-0018-p2", "of": "globs-0018", "request": "I need the folder Client Files (Smith & Co) packed into a tarball named clients.tar.gz."}
+{"id": "globs-0019-p1", "of": "globs-0019", "request": "differences between plan v1.txt and plan v2.txt"}
+{"id": "globs-0019-p2", "of": "globs-0019", "request": "Can you show me how plan v2.txt differs from plan v1.txt?"}
+{"id": "globs-0020-p1", "of": "globs-0020", "request": "folder New Folder (2) should be called projects"}
+{"id": "globs-0020-p2", "of": "globs-0020", "request": "Please change the name of the folder New Folder (2) to projects."}
+{"id": "globs-0021-p1", "of": "globs-0021", "request": "git rename old name.txt to new name.txt so the rename ends up staged"}
+{"id": "globs-0021-p2", "of": "globs-0021", "request": "I want old name.txt renamed to new name.txt, and please do it with git so that the rename is already staged."}
+{"id": "globs-0022-p1", "of": "globs-0022", "request": "new folder called Tax Documents 2025"}
+{"id": "globs-0022-p2", "of": "globs-0022", "request": "Could you make me a folder with the name Tax Documents 2025?"}
+{"id": "globs-0023-p1", "of": "globs-0023", "request": "add what's in it's done.txt onto the end of log.txt"}
+{"id": "globs-0023-p2", "of": "globs-0023", "request": "Please take the contents of it's done.txt and tack them on at the bottom of log.txt."}
+{"id": "globs-0024-p1", "of": "globs-0024", "request": "budget 2025.xlsx needs a copy in Shared Drive/Finance"}
+{"id": "globs-0024-p2", "of": "globs-0024", "request": "Can you put a copy of budget 2025.xlsx in the Shared Drive/Finance folder?"}
+{"id": "globs-0025-p1", "of": "globs-0025", "request": "show the first 2 lines of release notes (v2).md"}
+{"id": "globs-0025-p2", "of": "globs-0025", "request": "I just want to see the top 2 lines of release notes (v2).md, please."}
+{"id": "globs-0026-p1", "of": "globs-0026", "request": "screenshots go in the shots folder. their names all begin with Screenshot"}
+{"id": "globs-0026-p2", "of": "globs-0026", "request": "Can you move my screenshots to the shots folder? Every one of them has a name starting with Screenshot."}
+{"id": "globs-0027-p1", "of": "globs-0027", "request": "make a new folder ~/Desktop/review and copy the reports there (reports = files whose names start with report-)"}
+{"id": "globs-0027-p2", "of": "globs-0027", "request": "I'd like the reports copied into ~/Desktop/review, which is a new folder. By reports I mean the files with names beginning with report-"}
+{"id": "globs-0028-p1", "of": "globs-0028", "request": "count the invoices in this folder, meaning the pdfs that have invoice in the name"}
+{"id": "globs-0028-p2", "of": "globs-0028", "request": "The invoices are the pdfs with invoice in their name. How many of those does this folder have?"}
+{"id": "globs-0029-p1", "of": "globs-0029", "request": "app's daily logs into a zip named app-logs.zip, their names look like app-<date>.log"}
+{"id": "globs-0029-p2", "of": "globs-0029", "request": "The app writes a daily log named app-<date>.log. Could you zip those up into app-logs.zip?"}
+{"id": "globs-0030-p1", "of": "globs-0030", "request": "show all my notes back to back, meaning the .txt files in the notes folder with a name starting with note"}
+{"id": "globs-0030-p2", "of": "globs-0030", "request": "Could you print every one of my notes, one after another? My notes are the .txt files inside the notes folder whose names begin with note."}
+{"id": "globs-0031-p1", "of": "globs-0031", "request": "jpegs in this folder go into photos"}
+{"id": "globs-0031-p2", "of": "globs-0031", "request": "Could you take the jpegs that are in this folder and move them to photos?"}
+{"id": "globs-0032-p1", "of": "globs-0032", "request": "remove the jpeg images in here, .jpg or .jpeg, whichever exist"}
+{"id": "globs-0032-p2", "of": "globs-0032", "request": "Please get rid of the jpeg images in this spot. They might be .jpg or .jpeg, whichever ones are present."}
+{"id": "globs-0033-p1", "of": "globs-0033", "request": "all jpegs in this folder into pics/ - .jpg, .JPG, .jpeg, .JPEG, whatever the capitalisation"}
+{"id": "globs-0033-p2", "of": "globs-0033", "request": "I need each jpeg in this folder moved to pics/. The extension may be .jpg, .JPG, .jpeg or .JPEG, capitalised any way at all."}
+{"id": "globs-0034-p1", "of": "globs-0034", "request": "files in this folder with 2025 in the name"}
+{"id": "globs-0034-p2", "of": "globs-0034", "request": "Which files in this folder have 2025 somewhere in their name? Show me a list."}
+{"id": "globs-0035-p1", "of": "globs-0035", "request": "remove files that have 2024 in the name, anywhere beneath this folder"}
+{"id": "globs-0035-p2", "of": "globs-0035", "request": "Can you delete the files whose name contains 2024? They could be anywhere under this folder, however deep."}
+{"id": "globs-0036-p1", "of": "globs-0036", "request": "move everything that starts with draft into old/"}
+{"id": "globs-0036-p2", "of": "globs-0036", "request": "Anything whose name begins with draft should be moved to old/, please."}
+{"id": "globs-0037-p1", "of": "globs-0037", "request": "list files where -final comes right before the extension"}
+{"id": "globs-0037-p2", "of": "globs-0037", "request": "Can you show me the files whose name ends in -final just ahead of the extension?"}
+{"id": "globs-0038-p1", "of": "globs-0038", "request": "delete text files where the name ends in -old before the .txt"}
+{"id": "globs-0038-p2", "of": "globs-0038", "request": "Some text files have a name that ends in -old ahead of the .txt. Please remove those."}
+{"id": "globs-0039-p1", "of": "globs-0039", "request": "img_10.png through img_19.png need to be copied to batch2/"}
+{"id": "globs-0039-p2", "of": "globs-0039", "request": "Could you copy the images from img_10.png through img_19.png into batch2/?"}
+{"id": "globs-0040-p1", "of": "globs-0040", "request": "combine ch1.md to ch5.md in order as a single file part1.md"}
+{"id": "globs-0040-p2", "of": "globs-0040", "request": "I'd like ch1.md to ch5.md joined together, keeping them in order, into one file named part1.md."}
+{"id": "globs-0041-p1", "of": "globs-0041", "request": "remove .log files with a name of exactly three characters before the .log"}
+{"id": "globs-0041-p2", "of": "globs-0041", "request": "Could you delete those .log files that have exactly three characters in the name ahead of the .log?"}
+{"id": "globs-0042-p1", "of": "globs-0042", "request": "things here with a name starting with a capital letter"}
+{"id": "globs-0042-p2", "of": "globs-0042", "request": "What is in here that has a name beginning with a capital letter? List those things."}
+{"id": "globs-0043-p1", "of": "globs-0043", "request": "file names in here that contain a space"}
+{"id": "globs-0043-p2", "of": "globs-0043", "request": "Can you show me the file names in here that have a space in them?"}
+{"id": "globs-0044-p1", "of": "globs-0044", "request": "iphone photos (IMG_ something .HEIC) go to ~/Pictures/phone, which doesnt exist yet"}
+{"id": "globs-0044-p2", "of": "globs-0044", "request": "Could you move the iphone photos, the ones named IMG_ something .HEIC, into ~/Pictures/phone? That folder hasn't been created yet."}
+{"id": "globs-0045-p1", "of": "globs-0045", "request": "delete duplicate downloads - the ones that have (1), (2) and so on right before the extension"}
+{"id": "globs-0045-p2", "of": "globs-0045", "request": "My duplicate downloads have (1), (2) and so on just ahead of the extension. Please remove those duplicates."}
+{"id": "globs-0046-p1", "of": "globs-0046", "request": "how many files right here end in .test.js"}
+{"id": "globs-0046-p2", "of": "globs-0046", "request": "Could you give me a count of the files ending in .test.js right here in this spot?"}
+{"id": "globs-0047-p1", "of": "globs-0047", "request": "how many files end in .spec.ts in this folder plus all its subfolders"}
+{"id": "globs-0047-p2", "of": "globs-0047", "request": "I'd like to know the number of files ending in .spec.ts, looking in this folder and every subfolder of it."}
+{"id": "globs-0048-p1", "of": "globs-0048", "request": "all png and gif images from here into img/"}
+{"id": "globs-0048-p2", "of": "globs-0048", "request": "Can you take every png and gif image from here and move them over to img/?"}
+{"id": "globs-0049-p1", "of": "globs-0049", "request": "tar the January 2025 access logs as jan.tar.gz, names look like access-2025-01-DD.log"}
+{"id": "globs-0049-p2", "of": "globs-0049", "request": "The access logs for January 2025 have names like access-2025-01-DD.log. Could you archive them into jan.tar.gz?"}
+{"id": "globs-0050-p1", "of": "globs-0050", "request": "shell scripts in this folder (the .sh files) need to be executable"}
+{"id": "globs-0050-p2", "of": "globs-0050", "request": "Could you mark the shell scripts in this folder as executable? I mean the .sh files."}
+{"id": "globs-0051-p1", "of": "globs-0051", "request": "all .txt files under this folder, any depth"}
+{"id": "globs-0051-p2", "of": "globs-0051", "request": "Could you locate each .txt file beneath this folder, no matter how deeply it's nested?"}
+{"id": "globs-0052-p1", "of": "globs-0052", "request": "locate the .conf files, checking all the subfolders as well"}
+{"id": "globs-0052-p2", "of": "globs-0052", "request": "I'm trying to track down the .conf files. Please search every subfolder too and tell me where they are."}
+{"id": "globs-0053-p1", "of": "globs-0053", "request": "git stage every python file in the repo including the ones in subfolders"}
+{"id": "globs-0053-p2", "of": "globs-0053", "request": "I'd like all of the repo's python files staged, and that includes the ones sitting in subfolders."}
+{"id": "globs-0054-p1", "of": "globs-0054", "request": "python files in the repo's top folder only, stage those, none from subfolders"}
+{"id": "globs-0054-p2", "of": "globs-0054", "request": "Please stage the python files that are in the top folder of the repo and only those. The ones in subfolders should not be staged."}
+{"id": "globs-0055-p1", "of": "globs-0055", "request": "site folder into site.tar.gz, without the .log files"}
+{"id": "globs-0055-p2", "of": "globs-0055", "request": "Could you make site.tar.gz from the site folder, excluding the .log files?"}
+{"id": "globs-0056-p1", "of": "globs-0056", "request": "project folder into project.zip, leaving out anything that ends in .tmp"}
+{"id": "globs-0056-p2", "of": "globs-0056", "request": "I want the project folder zipped up as project.zip. Anything ending in .tmp should be skipped."}
+{"id": "globs-0057-p1", "of": "globs-0057", "request": "TODO in .js files under src at all levels, show file names and line numbers"}
+{"id": "globs-0057-p2", "of": "globs-0057", "request": "Can you look for TODO in the .js files beneath src, at every level, and give me the file names and line numbers with the matches?"}
+{"id": "globs-0058-p1", "of": "globs-0058", "request": "pdfs from My Documents need copying into out"}
+{"id": "globs-0058-p2", "of": "globs-0058", "request": "Would you copy the pdfs that are in My Documents over into out?"}
+{"id": "globs-0059-p1", "of": "globs-0059", "request": "remove every .tmp file in the Build Output folder"}
+{"id": "globs-0059-p2", "of": "globs-0059", "request": "There's a folder called Build Output. Please get rid of all the .tmp files in it."}
+{"id": "globs-0060-p1", "of": "globs-0060", "request": "search the txt files inside Field Notes (2025) for heron"}
+{"id": "globs-0060-p2", "of": "globs-0060", "request": "Could you grep for heron in the txt files that are inside Field Notes (2025)?"}
+{"id": "globs-0061-p1", "of": "globs-0061", "request": "src folder copied into backup/ as backup/src, minus the .o files"}
+{"id": "globs-0061-p2", "of": "globs-0061", "request": "I'd like the src folder copied into backup/ so that I end up with backup/src, except the .o files should be left out."}
+{"id": "globs-0062-p1", "of": "globs-0062", "request": "locate Annual Report 2025.docx somewhere under here"}
+{"id": "globs-0062-p2", "of": "globs-0062", "request": "A file named Annual Report 2025.docx is somewhere below this folder. Can you find where it is?"}
+{"id": "globs-0063-p1", "of": "globs-0063", "request": "anything with a name starting with Meeting Notes, in any folder below this one"}
+{"id": "globs-0063-p2", "of": "globs-0063", "request": "Could you find everything whose name begins with Meeting Notes? Look in any folder below this one."}
+{"id": "globs-0064-p1", "of": "globs-0064", "request": "everything inside conf copied into backup, including hidden files"}
+{"id": "globs-0064-p2", "of": "globs-0064", "request": "Please copy all that's inside conf into backup, and make sure the hidden files come along too."}
+{"id": "globs-0065-p1", "of": "globs-0065", "request": "remove the ._ junk files in this folder, the names that start with dot underscore"}
+{"id": "globs-0065-p2", "of": "globs-0065", "request": "This folder has those ._ junk files, the ones whose names start with dot underscore. Could you delete them?"}
+{"id": "globs-0066-p1", "of": "globs-0066", "request": "vim swap files here ending in .swp, hidden ones like .main.c.swp included, list them all"}
+{"id": "globs-0066-p2", "of": "globs-0066", "request": "Can you list every vim swap file here? I mean those ending in .swp, and I want the hidden ones such as .main.c.swp included."}
+{"id": "globs-0067-p1", "of": "globs-0067", "request": "count hidden files in this folder, files only not folders"}
+{"id": "globs-0067-p2", "of": "globs-0067", "request": "Could you tell me the number of hidden files in this folder? Count only files, not folders."}
+{"id": "globs-0068-p1", "of": "globs-0068", "request": "everything in staging moves out to the current folder, including dotfiles"}
+{"id": "globs-0068-p2", "of": "globs-0068", "request": "Please take everything out of staging and move it into the current folder, and bring the dotfiles too."}
+{"id": "globs-0069-p1", "of": "globs-0069", "request": "delete all .DS_Store under this folder"}
+{"id": "globs-0069-p2", "of": "globs-0069", "request": "Could you remove every single .DS_Store that exists beneath this folder?"}
+{"id": "globs-0070-p1", "of": "globs-0070", "request": "dotfiles in here ending in rc"}
+{"id": "globs-0070-p2", "of": "globs-0070", "request": "Which dotfiles in here have a name that ends in rc? Show them to me."}
+{"id": "globs-0071-p1", "of": "globs-0071", "request": "remove all hidden files in this folder except .gitignore, dont touch folders"}
+{"id": "globs-0071-p2", "of": "globs-0071", "request": "I want all the hidden files in this folder deleted, but .gitignore has to stay. Please leave folders alone."}
+{"id": "globs-0072-p1", "of": "globs-0072", "request": "how many lines altogether in the python files under src including subfolders, only the one number"}
+{"id": "globs-0072-p2", "of": "globs-0072", "request": "Could you give me the total line count of the python files under src, with subfolders included? I only want the one number."}
+{"id": "globs-0073-p1", "of": "globs-0073", "request": "total line count of the python files directly in lib, not its subfolders, print only the number"}
+{"id": "globs-0073-p2", "of": "globs-0073", "request": "Please add up the lines of the python files sitting directly in lib, without going into its subfolders, and print only the number."}
+{"id": "globs-0074-p1", "of": "globs-0074", "request": "all pngs anywhere under assets get copied into flat/"}
+{"id": "globs-0074-p2", "of": "globs-0074", "request": "Could you copy every png, from anywhere beneath assets, into flat/?"}
+{"id": "globs-0075-p1", "of": "globs-0075", "request": "svg files directly in icons, not its subfolders, copy them to export/"}
+{"id": "globs-0075-p2", "of": "globs-0075", "request": "Please copy the svg files to export/, but only those sitting directly in icons and not the ones in its subfolders."}
+{"id": "globs-0076-p1", "of": "globs-0076", "request": "remove every file in this folder but notes-keep.txt, leave the subfolders untouched"}
+{"id": "globs-0076-p2", "of": "globs-0076", "request": "Could you delete all the files in this folder, keeping only notes-keep.txt? The subfolders shouldn't be touched."}
+{"id": "globs-0077-p1", "of": "globs-0077", "request": "csv files from here go into raw/, every one except summary.csv"}
+{"id": "globs-0077-p2", "of": "globs-0077", "request": "Please move all of the csv files that are here into raw/, with the one exception of summary.csv."}
+{"id": "globs-0078-p1", "of": "globs-0078", "request": "webapp folder into webapp.tgz, minus node_modules"}
+{"id": "globs-0078-p2", "of": "globs-0078", "request": "Could you make a tar of the webapp folder named webapp.tgz that doesn't include node_modules?"}
+{"id": "globs-0079-p1", "of": "globs-0079", "request": "repo folder zipped as repo.zip, with its .git directory left out"}
+{"id": "globs-0079-p2", "of": "globs-0079", "request": "I'd like the repo folder zipped into repo.zip, except that its .git directory shouldn't be in there."}
+{"id": "globs-0080-p1", "of": "globs-0080", "request": "git stage it all except secrets.env"}
+{"id": "globs-0080-p2", "of": "globs-0080", "request": "Could you stage everything for me, apart from secrets.env?"}
+{"id": "globs-0081-p1", "of": "globs-0081", "request": "recursive search of this folder for the word password, skipping the vendor directory"}
+{"id": "globs-0081-p2", "of": "globs-0081", "request": "Can you look through this folder recursively for the word password? Just don't go into the vendor directory."}
+{"id": "globs-0082-p1", "of": "globs-0082", "request": "commit the staged changes, message fix login redirect loop"}
+{"id": "globs-0082-p2", "of": "globs-0082", "request": "Please commit what is staged right now and use fix login redirect loop as the message."}
+{"id": "globs-0083-p1", "of": "globs-0083", "request": "last three commits: short hash, author name and subject, separated by ' | '"}
+{"id": "globs-0083-p2", "of": "globs-0083", "request": "Could you print the last three commits, each as its short hash, author name and subject, with ' | ' between them?"}
+{"id": "globs-0084-p1", "of": "globs-0084", "request": "commits written by Mary Ann Lee, one line each"}
+{"id": "globs-0084-p2", "of": "globs-0084", "request": "Can you show me the commits that Mary Ann Lee wrote? I'd like one line each."}
+{"id": "globs-0085-p1", "of": "globs-0085", "request": "lines in server.log that contain connection reset by peer"}
+{"id": "globs-0085-p2", "of": "globs-0085", "request": "Which lines of server.log contain connection reset by peer? Show them please."}
+{"id": "globs-0086-p1", "of": "globs-0086", "request": "count of lines in gateway.log containing upstream timed out"}
+{"id": "globs-0086-p2", "of": "globs-0086", "request": "Could you tell me the number of lines in gateway.log that contain upstream timed out?"}
+{"id": "globs-0087-p1", "of": "globs-0087", "request": "replace every New York with Boston in cities.txt"}
+{"id": "globs-0087-p2", "of": "globs-0087", "request": "I need each New York in cities.txt changed to Boston, could you do that?"}
+{"id": "globs-0088-p1", "of": "globs-0088", "request": "current commit gets the tag v2.0, message second major release"}
+{"id": "globs-0088-p2", "of": "globs-0088", "request": "Could you put a tag v2.0 on the current commit, with second major release as the message?"}
+{"id": "globs-0089-p1", "of": "globs-0089", "request": "append the line * buy milk at the end of todo.txt"}
+{"id": "globs-0089-p2", "of": "globs-0089", "request": "Please put the line * buy milk at the very end of todo.txt."}
+{"id": "globs-0090-p1", "of": "globs-0090", "request": "lines in app.log containing [ERROR]"}
+{"id": "globs-0090-p2", "of": "globs-0090", "request": "Can you print the lines of app.log that have [ERROR] in them?"}
+{"id": "globs-0091-p1", "of": "globs-0091", "request": "show lines of prices.txt containing $5.00"}
+{"id": "globs-0091-p2", "of": "globs-0091", "request": "I'm looking for the lines in prices.txt that have $5.00 in them. Which ones are they?"}
+{"id": "globs-0092-p1", "of": "globs-0092", "request": "all readme files below here, any capitalisation (README.md, Readme.txt, readme ...)"}
+{"id": "globs-0092-p2", "of": "globs-0092", "request": "Could you locate every readme file beneath this spot? The capitalisation varies (README.md, Readme.txt, readme ...) and I want them all."}
+{"id": "globs-0093-p1", "of": "globs-0093", "request": "search app.log for error, any capitalisation"}
+{"id": "globs-0093-p2", "of": "globs-0093", "request": "Can you find error in app.log for me? It can be capitalised any way."}
+{"id": "globs-0094-p1", "of": "globs-0094", "request": "lines of build.log with WARN exactly in capitals, not warn or Warn"}
+{"id": "globs-0094-p2", "of": "globs-0094", "request": "Which lines of build.log have WARN, written exactly like that in capitals? I don't want warn or Warn."}
+{"id": "globs-0095-p1", "of": "globs-0095", "request": "extract only notes.txt from backup.zip, not sure of its capitalisation inside the archive"}
+{"id": "globs-0095-p2", "of": "globs-0095", "request": "I need just notes.txt taken out of backup.zip. I don't know how its name is capitalised inside the archive, though."}
+{"id": "globs-0096-p1", "of": "globs-0096", "request": "readme is tracked in git as readme.md, rename to README.md in a way that git records the rename"}
+{"id": "globs-0096-p2", "of": "globs-0096", "request": "Git tracks the readme as readme.md. Could you rename it to README.md so that the rename is recorded by git?"}
+{"id": "globs-0097-p1", "of": "globs-0097", "request": "remove any .tmp files in here (might be none), then create a folder called build"}
+{"id": "globs-0097-p2", "of": "globs-0097", "request": "First clean out whatever .tmp files are in here, and there may not be any, then make a folder named build."}
+{"id": "globs-0098-p1", "of": "globs-0098", "request": "remove crash dumps, i.e. anything named core.something plus any .dmp file, whichever of those exist"}
+{"id": "globs-0098-p2", "of": "globs-0098", "request": "Please get rid of the crash dumps. That means anything named core.something and any .dmp file, whichever of them exist."}
+{"id": "globs-0099-p1", "of": "globs-0099", "request": "number of csv files in this folder, print a number and 0 if none"}
+{"id": "globs-0099-p2", "of": "globs-0099", "request": "Can you count the csv files in this folder? I want a number printed, and it should be 0 when there aren't any."}
+{"id": "globs-0100-p1", "of": "globs-0100", "request": "commits that touched markdown files anywhere in the repo, one line per commit"}
+{"id": "globs-0100-p2", "of": "globs-0100", "request": "Could you list the commits which touched markdown files, wherever in the repo they are? One line per commit, please."}

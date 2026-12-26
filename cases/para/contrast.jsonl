@@ -1,0 +1,200 @@
+{"id": "contrast-0001-p1", "of": "contrast-0001", "request": "files in logs/ not modified for over two weeks"}
+{"id": "contrast-0001-p2", "of": "contrast-0001", "request": "Can you tell me which of the files in logs/ were last modified more than two weeks ago?"}
+{"id": "contrast-0002-p1", "of": "contrast-0002", "request": "everything under reports last changed before 1 March 2026"}
+{"id": "contrast-0002-p2", "of": "contrast-0002", "request": "I'd like a listing of whatever is under reports and hasn't been changed since before 1 March 2026."}
+{"id": "contrast-0003-p1", "of": "contrast-0003", "request": "uploads files modifed in the last 2 days"}
+{"id": "contrast-0003-p2", "of": "contrast-0003", "request": "Which files in uploads have been modified at some point within the last 2 days? Please show them."}
+{"id": "contrast-0004-p1", "of": "contrast-0004", "request": "get rid of .tmp files in cache older than 30 days"}
+{"id": "contrast-0004-p2", "of": "contrast-0004", "request": "In cache, could you delete the .tmp files that are more than 30 days old?"}
+{"id": "contrast-0005-p1", "of": "contrast-0005", "request": "under exports, delete all .bak files last modified before 2025-07-01"}
+{"id": "contrast-0005-p2", "of": "contrast-0005", "request": "I want every .bak file under exports gone if it was last modified before 2025-07-01."}
+{"id": "contrast-0006-p1", "of": "contrast-0006", "request": "show contents of site-backup.tar.gz without unpacking"}
+{"id": "contrast-0006-p2", "of": "contrast-0006", "request": "Can you tell me what's inside site-backup.tar.gz? I don't want it unpacked, just a look."}
+{"id": "contrast-0007-p1", "of": "contrast-0007", "request": "fonts.tgz, extract into the vendor folder"}
+{"id": "contrast-0007-p2", "of": "contrast-0007", "request": "Please unpack fonts.tgz so its contents end up in the vendor folder."}
+{"id": "contrast-0008-p1", "of": "contrast-0008", "request": "what files are in handouts.zip"}
+{"id": "contrast-0008-p2", "of": "contrast-0008", "request": "Could you show me a list of the files that handouts.zip contains?"}
+{"id": "contrast-0009-p1", "of": "contrast-0009", "request": "unzip photos-2024.zip to a new folder named album"}
+{"id": "contrast-0009-p2", "of": "contrast-0009", "request": "I want photos-2024.zip extracted, with everything going into a new folder called album."}
+{"id": "contrast-0010-p1", "of": "contrast-0010", "request": "get only README.md out of release.zip, rest stays packed"}
+{"id": "contrast-0010-p2", "of": "contrast-0010", "request": "From release.zip I only need README.md. Please extract that one file and leave everything else packed."}
+{"id": "contrast-0011-p1", "of": "contrast-0011", "request": "show contents of access.log.gz on screen, dont decompress the file on disk"}
+{"id": "contrast-0011-p2", "of": "contrast-0011", "request": "I'd like to see what's in access.log.gz printed to the screen, but the file on disk should not be decompressed."}
+{"id": "contrast-0012-p1", "of": "contrast-0012", "request": "metrics.csv.gz, decompress it and keep the .gz file as well"}
+{"id": "contrast-0012-p2", "of": "contrast-0012", "request": "Could you decompress metrics.csv.gz for me? I want the .gz file to stay around too."}
+{"id": "contrast-0013-p1", "of": "contrast-0013", "request": "lines only in old-users.txt, not in new-users.txt (both files sorted)"}
+{"id": "contrast-0013-p2", "of": "contrast-0013", "request": "Both old-users.txt and new-users.txt are sorted already. Which lines appear only in old-users.txt? Please show them."}
+{"id": "contrast-0014-p1", "of": "contrast-0014", "request": "lines only in wanted.txt (the second list), not in installed.txt, both are sorted"}
+{"id": "contrast-0014-p2", "of": "contrast-0014", "request": "I have two sorted lists, installed.txt and wanted.txt. Please show the lines that appear only in the second one, wanted.txt."}
+{"id": "contrast-0015-p1", "of": "contrast-0015", "request": "lines common to monday.list and tuesday.list, both already sorted"}
+{"id": "contrast-0015-p2", "of": "contrast-0015", "request": "monday.list and tuesday.list are both sorted already. Could you print the lines that the two files share?"}
+{"id": "contrast-0016-p1", "of": "contrast-0016", "request": "signup.txt addresses missing from unsubscribed.txt, files are not sorted"}
+{"id": "contrast-0016-p2", "of": "contrast-0016", "request": "Neither signup.txt nor unsubscribed.txt is sorted. Can you show me the addresses that are in signup.txt but not in unsubscribed.txt?"}
+{"id": "contrast-0017-p1", "of": "contrast-0017", "request": "hosts in both rack-a.txt and rack-b.txt (unsorted files)"}
+{"id": "contrast-0017-p2", "of": "contrast-0017", "request": "rack-a.txt and rack-b.txt aren't sorted. Which hosts appear in both of them? Please list those."}
+{"id": "contrast-0018-p1", "of": "contrast-0018", "request": "configs: drop the .bak ending from every file that has it"}
+{"id": "contrast-0018-p2", "of": "contrast-0018", "request": "Every file in configs whose name ends in .bak should lose that .bak ending. Can you rename them?"}
+{"id": "contrast-0019-p1", "of": "contrast-0019", "request": "scans: change every .jpeg extension to .jpg"}
+{"id": "contrast-0019-p2", "of": "contrast-0019", "request": "In scans, I'd like all of the .jpeg files renamed so that they end in .jpg rather than .jpeg."}
+{"id": "contrast-0020-p1", "of": "contrast-0020", "request": "names of .csv files in data, minus the .csv ending"}
+{"id": "contrast-0020-p2", "of": "contrast-0020", "request": "Could you print the name of each .csv file in data, leaving the .csv off the end of each one?"}
+{"id": "contrast-0021-p1", "of": "contrast-0021", "request": "show what each .markdown file in notes would be called with .md instead, dont rename anything"}
+{"id": "contrast-0021-p2", "of": "contrast-0021", "request": "I'm not renaming anything yet. For every .markdown file in notes, please just print the name it would have if its extension were .md."}
+{"id": "contrast-0022-p1", "of": "contrast-0022", "request": "total number of ERROR occurences in server.log, counting every one even when a line has several"}
+{"id": "contrast-0022-p2", "of": "contrast-0022", "request": "I want to know how many times ERROR appears in server.log. A line can have it more than once, and each occurrence should be counted."}
+{"id": "contrast-0023-p1", "of": "contrast-0023", "request": "number of lines in build.out mentioning warning"}
+{"id": "contrast-0023-p2", "of": "contrast-0023", "request": "How many lines of build.out mention warning? I want a count of the lines."}
+{"id": "contrast-0024-p1", "of": "contrast-0024", "request": "files under src that mention deprecated_api"}
+{"id": "contrast-0024-p2", "of": "contrast-0024", "request": "Can you tell me which of the files under src mention deprecated_api?"}
+{"id": "contrast-0025-p1", "of": "contrast-0025", "request": "count of files anywhere under docs containing the string TODO"}
+{"id": "contrast-0025-p2", "of": "contrast-0025", "request": "Anywhere under docs, how many files have the string TODO in them? I just want the number of files."}
+{"id": "contrast-0026-p1", "of": "contrast-0026", "request": "per file in chapters, number of lines containing the word draft"}
+{"id": "contrast-0026-p2", "of": "contrast-0026", "request": "For every file in chapters, can you tell me how many of its lines contain the word draft?"}
+{"id": "contrast-0027-p1", "of": "contrast-0027", "request": "changelog.txt lines containing Fix, capital F, exactly that spelling"}
+{"id": "contrast-0027-p2", "of": "contrast-0027", "request": "Please show the lines in changelog.txt that have Fix in them, spelled exactly like that with a capital F."}
+{"id": "contrast-0028-p1", "of": "contrast-0028", "request": "feedback.txt lines that mention refund, any capitalization"}
+{"id": "contrast-0028-p2", "of": "contrast-0028", "request": "Which lines in feedback.txt mention refund? The capitalization shouldn't matter, so match it any way it is written."}
+{"id": "contrast-0029-p1", "of": "contrast-0029", "request": "all files named readme.md under projects, any letter case in the name"}
+{"id": "contrast-0029-p2", "of": "contrast-0029", "request": "Under projects, could you find every file whose name is readme.md, no matter what letter case the name uses?"}
+{"id": "contrast-0030-p1", "of": "contrast-0030", "request": "files called Makefile under vendor, exact spelling with capital M"}
+{"id": "contrast-0030-p2", "of": "contrast-0030", "request": "Can you show me where the files called Makefile are under vendor? The name has to be spelled exactly that way, with a capital M."}
+{"id": "contrast-0031-p1", "of": "contrast-0031", "request": "inventory.txt lines with cat as a whole word, not category or concat"}
+{"id": "contrast-0031-p2", "of": "contrast-0031", "request": "Show me the lines in inventory.txt that contain cat as a whole word. Words like category or concat should not count."}
+{"id": "contrast-0032-p1", "of": "contrast-0032", "request": "all lines of words.txt containing port anywhere, even inside longer words like export"}
+{"id": "contrast-0032-p2", "of": "contrast-0032", "request": "I want every line of words.txt with port anywhere in it. It should also match when port is inside a longer word like export."}
+{"id": "contrast-0033-p1", "of": "contrast-0033", "request": "notes.md: replace the word log with journal everywhere, leave longer words like login or catalog alone"}
+{"id": "contrast-0033-p2", "of": "contrast-0033", "request": "Could you change the word log to journal everywhere in notes.md? Longer words such as login or catalog must not be touched."}
+{"id": "contrast-0034-p1", "of": "contrast-0034", "request": "edit style-guide.txt in place: color becomes colour everywhere, even inside longer words such as colorful"}
+{"id": "contrast-0034-p2", "of": "contrast-0034", "request": "Throughout style-guide.txt, I'd like color replaced with colour, and that includes when it is part of a longer word such as colorful. Please edit the file itself."}
+{"id": "contrast-0035-p1", "of": "contrast-0035", "request": ".md files in this folder only, not in subfolders"}
+{"id": "contrast-0035-p2", "of": "contrast-0035", "request": "Can you list the .md files that are in this folder? I don't want the ones that are in subfolders."}
+{"id": "contrast-0036-p1", "of": "contrast-0036", "request": "all .yaml files here plus in every subfolder"}
+{"id": "contrast-0036-p2", "of": "contrast-0036", "request": "Please list every .yaml file, both the ones in this folder and the ones in all of its subfolders."}
+{"id": "contrast-0037-p1", "of": "contrast-0037", "request": "remove .pyc files from this directory only, dont touch subdirectories"}
+{"id": "contrast-0037-p2", "of": "contrast-0037", "request": "I'd like the .pyc files in this directory deleted, but only this directory. Leave the subdirectories alone."}
+{"id": "contrast-0038-p1", "of": "contrast-0038", "request": "delete all .orig files in this folder and everthing below it"}
+{"id": "contrast-0038-p2", "of": "contrast-0038", "request": "Could you remove every .orig file, both in this folder and in everything below it?"}
+{"id": "contrast-0039-p1", "of": "contrast-0039", "request": "look for PermitRootLogin in the files directly inside etc, not in its subfolders"}
+{"id": "contrast-0039-p2", "of": "contrast-0039", "request": "Can you search for PermitRootLogin in the files that sit directly inside etc? Don't go into its subfolders."}
+{"id": "contrast-0040-p1", "of": "contrast-0040", "request": "look for max_connections in conf and every folder under it"}
+{"id": "contrast-0040-p2", "of": "contrast-0040", "request": "I need to find max_connections. Please search conf and also every folder under it."}
+{"id": "contrast-0041-p1", "of": "contrast-0041", "request": "just the folders in here, no files"}
+{"id": "contrast-0041-p2", "of": "contrast-0041", "request": "Could you list only the folders that are in here? I don't want any files in the list."}
+{"id": "contrast-0042-p1", "of": "contrast-0042", "request": "only the regular files in this directory, no directories"}
+{"id": "contrast-0042-p2", "of": "contrast-0042", "request": "Please show just the regular files that sit in this directory and skip the directories."}
+{"id": "contrast-0043-p1", "of": "contrast-0043", "request": "total count of files under assets, subfolders included, folders themselves not counted"}
+{"id": "contrast-0043-p2", "of": "contrast-0043", "request": "In total, how many files are there under assets? Count the ones in subfolders too, but don't count the folders themselves."}
+{"id": "contrast-0044-p1", "of": "contrast-0044", "request": "count directories inside packages at any depth, not counting packages itself"}
+{"id": "contrast-0044-p2", "of": "contrast-0044", "request": "I'd like to know how many directories are inside packages, at any depth. packages itself shouldn't be counted."}
+{"id": "contrast-0045-p1", "of": "contrast-0045", "request": "inbox .pdf files, copy them into filed"}
+{"id": "contrast-0045-p2", "of": "contrast-0045", "request": "Could you copy the .pdf files that are in inbox into filed?"}
+{"id": "contrast-0046-p1", "of": "contrast-0046", "request": "all .wav files in recordings go to processed, move them"}
+{"id": "contrast-0046-p2", "of": "contrast-0046", "request": "Please move all of the .wav files out of recordings and into processed."}
+{"id": "contrast-0047-p1", "of": "contrast-0047", "request": "duplicate the templates folder as templates-v2"}
+{"id": "contrast-0047-p2", "of": "contrast-0047", "request": "I'd like a copy of the templates folder, and the copy should be named templates-v2."}
+{"id": "contrast-0048-p1", "of": "contrast-0048", "request": "put the whole drafts folder inside archive (move it)"}
+{"id": "contrast-0048-p2", "of": "contrast-0048", "request": "Can you move the drafts folder, the whole thing, into archive?"}
+{"id": "contrast-0049-p1", "of": "contrast-0049", "request": "overwrite settings.cfg with a copy of defaults.cfg"}
+{"id": "contrast-0049-p2", "of": "contrast-0049", "request": "Please copy defaults.cfg over settings.cfg. Whatever is in settings.cfg now should be replaced."}
+{"id": "contrast-0050-p1", "of": "contrast-0050", "request": "copy all of new-icons into icons, never overwriting a file already there"}
+{"id": "contrast-0050-p2", "of": "contrast-0050", "request": "I want everything from new-icons copied into icons, but any file that already exists in icons must not be overwritten."}
+{"id": "contrast-0051-p1", "of": "contrast-0051", "request": "outbox .docx files go into shared, move them, but if shared already has one with the same name keep shared's"}
+{"id": "contrast-0051-p2", "of": "contrast-0051", "request": "Please move the .docx files out of outbox and into shared. If shared already holds a file with the same name, the one in shared should be kept."}
+{"id": "contrast-0052-p1", "of": "contrast-0052", "request": "put budget.xlsx in finance, replacing the budget.xlsx already there (move it)"}
+{"id": "contrast-0052-p2", "of": "contrast-0052", "request": "I want budget.xlsx moved into finance. There is already a budget.xlsx in there, and it should be overwritten."}
+{"id": "contrast-0053-p1", "of": "contrast-0053", "request": "extract theme.zip here and overwrite files that already exist"}
+{"id": "contrast-0053-p2", "of": "contrast-0053", "request": "Could you unzip theme.zip right here? Any files that already exist should be overwritten."}
+{"id": "contrast-0054-p1", "of": "contrast-0054", "request": "unzip patch.zip here, skipping anything that already exists"}
+{"id": "contrast-0054-p2", "of": "contrast-0054", "request": "Please extract patch.zip here. If something already exists, skip it."}
+{"id": "contrast-0055-p1", "of": "contrast-0055", "request": "rsync photos/ to backup/photos/ as a preview only, show what would be copied, copy nothing"}
+{"id": "contrast-0055-p2", "of": "contrast-0055", "request": "Before I do it for real, what would rsync copy from photos/ to backup/photos/? Just show me, without actually copying anything."}
+{"id": "contrast-0056-p1", "of": "contrast-0056", "request": "make public/ an exact mirror of site/, deleting files in public that are no longer in site. for real, no dry run"}
+{"id": "contrast-0056-p2", "of": "contrast-0056", "request": "I need public/ to match site/ exactly, so mirror site/ into it and remove any files in public that site no longer has. This is not a dry run, please actually do it."}
+{"id": "contrast-0057-p1", "of": "contrast-0057", "request": "show which untracked files cleaning this repo would remove, dont delete anything"}
+{"id": "contrast-0057-p2", "of": "contrast-0057", "request": "If I cleaned this repo, which untracked files would be removed? Don't delete anything, I only want to see the list."}
+{"id": "contrast-0058-p1", "of": "contrast-0058", "request": "remove untracked files from this repo, ignored ones stay"}
+{"id": "contrast-0058-p2", "of": "contrast-0058", "request": "Could you delete the untracked files in this repo? The ignored files should be kept, though."}
+{"id": "contrast-0059-p1", "of": "contrast-0059", "request": "cities.txt, first 5 lines"}
+{"id": "contrast-0059-p2", "of": "contrast-0059", "request": "Could you show me the first 5 lines of cities.txt?"}
+{"id": "contrast-0060-p1", "of": "contrast-0060", "request": "last 4 lines of deploy.log"}
+{"id": "contrast-0060-p2", "of": "contrast-0060", "request": "What are the last 4 lines of deploy.log? Please print them."}
+{"id": "contrast-0061-p1", "of": "contrast-0061", "request": "scores.tsv, everything except the first 3 lines"}
+{"id": "contrast-0061-p2", "of": "contrast-0061", "request": "I'd like to see scores.tsv printed with its first 3 lines left out."}
+{"id": "contrast-0062-p1", "of": "contrast-0062", "request": "3 most recent commits, one line each"}
+{"id": "contrast-0062-p2", "of": "contrast-0062", "request": "What are the 3 most recent commits? Please show each one on a single line."}
+{"id": "contrast-0063-p1", "of": "contrast-0063", "request": "first two commits ever in this repo, one line per commit"}
+{"id": "contrast-0063-p2", "of": "contrast-0063", "request": "Show me the first two commits that were ever made in this repo, with one line for each commit."}
+{"id": "contrast-0064-p1", "of": "contrast-0064", "request": "all commits but the 2 newest, one per line"}
+{"id": "contrast-0064-p2", "of": "contrast-0064", "request": "Could you list every commit apart from the 2 newest ones, one commit per line?"}
+{"id": "contrast-0065-p1", "of": "contrast-0065", "request": "3 most recently modified files in downloads"}
+{"id": "contrast-0065-p2", "of": "contrast-0065", "request": "In downloads, which 3 files have been modified most recently? Please show them."}
+{"id": "contrast-0066-p1", "of": "contrast-0066", "request": "two oldest files in queue"}
+{"id": "contrast-0066-p2", "of": "contrast-0066", "request": "Which are the two oldest files in queue? I'd like to see them."}
+{"id": "contrast-0067-p1", "of": "contrast-0067", "request": "ports.txt in numeric order, smallest first"}
+{"id": "contrast-0067-p2", "of": "contrast-0067", "request": "Could you print ports.txt sorted numerically, with the smallest number first?"}
+{"id": "contrast-0068-p1", "of": "contrast-0068", "request": "latency.txt sorted as numbers, largest at the top"}
+{"id": "contrast-0068-p2", "of": "contrast-0068", "request": "Please print latency.txt with its lines sorted as numbers and the largest one at the top."}
+{"id": "contrast-0069-p1", "of": "contrast-0069", "request": "surnames.txt lines in alphabetical order"}
+{"id": "contrast-0069-p2", "of": "contrast-0069", "request": "Could you print the lines of surnames.txt sorted alphabetically?"}
+{"id": "contrast-0070-p1", "of": "contrast-0070", "request": "files in media, biggest first"}
+{"id": "contrast-0070-p2", "of": "contrast-0070", "request": "Can you list the files in media in order of size, with the biggest one first?"}
+{"id": "contrast-0071-p1", "of": "contrast-0071", "request": "contents of drafts by last modified time, newest at the top"}
+{"id": "contrast-0071-p2", "of": "contrast-0071", "request": "Please list what's in drafts, ordered by when each thing was last modified, with the newest at the top."}
+{"id": "contrast-0072-p1", "of": "contrast-0072", "request": "print sales.csv sorted by second column numerically, highest first. comma separated, no header row"}
+{"id": "contrast-0072-p2", "of": "contrast-0072", "request": "sales.csv is comma separated and has no header row. Could you just print it sorted by the second column as numbers, with the highest first?"}
+{"id": "contrast-0073-p1", "of": "contrast-0073", "request": "members.csv sorted alphabetically by the third column, print it. comma separated, no header"}
+{"id": "contrast-0073-p2", "of": "contrast-0073", "request": "I have a comma separated file, members.csv, with no header. Please print it sorted alphabetically by its third column."}
+{"id": "contrast-0074-p1", "of": "contrast-0074", "request": "size of the dataset folder"}
+{"id": "contrast-0074-p2", "of": "contrast-0074", "request": "How much space does the dataset folder take up?"}
+{"id": "contrast-0075-p1", "of": "contrast-0075", "request": "video.mp4 size in bytes, exact"}
+{"id": "contrast-0075-p2", "of": "contrast-0075", "request": "What is the exact size of video.mp4, in bytes?"}
+{"id": "contrast-0076-p1", "of": "contrast-0076", "request": "deploy.yml: replace every staging with production, edit the file directly"}
+{"id": "contrast-0076-p2", "of": "contrast-0076", "request": "In deploy.yml, every staging should become production. Please modify the file directly."}
+{"id": "contrast-0077-p1", "of": "contrast-0077", "request": "make env.local as a copy of env.sample with localhost replaced by 10.0.0.5, dont change env.sample"}
+{"id": "contrast-0077-p2", "of": "contrast-0077", "request": "I need a copy of env.sample named env.local where localhost has been replaced by 10.0.0.5. env.sample itself should stay as it is."}
+{"id": "contrast-0078-p1", "of": "contrast-0078", "request": "wordlist.txt, sort it in place"}
+{"id": "contrast-0078-p2", "of": "contrast-0078", "request": "Could you sort wordlist.txt in place, so the file itself ends up sorted?"}
+{"id": "contrast-0079-p1", "of": "contrast-0079", "request": "sorted copy of attendees.txt saved as attendees-sorted.txt, original unchanged"}
+{"id": "contrast-0079-p2", "of": "contrast-0079", "request": "Please save a sorted version of attendees.txt as attendees-sorted.txt. The original should not be changed."}
+{"id": "contrast-0080-p1", "of": "contrast-0080", "request": "add the contents of today.txt onto the end of journal.txt"}
+{"id": "contrast-0080-p2", "of": "contrast-0080", "request": "Could you append what's in today.txt to the end of journal.txt?"}
+{"id": "contrast-0081-p1", "of": "contrast-0081", "request": "replace the contents of latest.txt with what's in build-417.txt"}
+{"id": "contrast-0081-p2", "of": "contrast-0081", "request": "I want latest.txt overwritten with the contents of build-417.txt, please."}
+{"id": "contrast-0082-p1", "of": "contrast-0082", "request": "append a node_modules/ line to the bottom of .gitignore"}
+{"id": "contrast-0082-p2", "of": "contrast-0082", "request": "Could you add a line that says node_modules/ at the bottom of .gitignore?"}
+{"id": "contrast-0083-p1", "of": "contrast-0083", "request": "replace everything in ignore-list.txt with the single line *.log"}
+{"id": "contrast-0083-p2", "of": "contrast-0083", "request": "Whatever is in ignore-list.txt now should be replaced, so that the file contains just the single line *.log."}
+{"id": "contrast-0084-p1", "of": "contrast-0084", "request": "diff of my staged changes"}
+{"id": "contrast-0084-p2", "of": "contrast-0084", "request": "Can I see the diff of the changes I have staged?"}
+{"id": "contrast-0085-p1", "of": "contrast-0085", "request": "diff of my changes that arent staged yet"}
+{"id": "contrast-0085-p2", "of": "contrast-0085", "request": "Could you show me the changes I've made that are not staged yet?"}
+{"id": "contrast-0086-p1", "of": "contrast-0086", "request": "one diff of all my uncommitted changes, staged and unstaged together"}
+{"id": "contrast-0086-p2", "of": "contrast-0086", "request": "I want to see all of my uncommitted changes as one diff, with the staged and the unstaged ones together."}
+{"id": "contrast-0087-p1", "of": "contrast-0087", "request": "take parser.py out of staging, keep my edits to it"}
+{"id": "contrast-0087-p2", "of": "contrast-0087", "request": "Could you unstage parser.py for me? My edits to it should be kept."}
+{"id": "contrast-0088-p1", "of": "contrast-0088", "request": "discard unstaged edits to styles.css, anything already staged for that file stays staged"}
+{"id": "contrast-0088-p2", "of": "contrast-0088", "request": "I want to throw away my unstaged edits to styles.css. Whatever I have already staged for that file should remain staged."}
+{"id": "contrast-0089-p1", "of": "contrast-0089", "request": "put router.js back to the last commit, discarding every change to it, staged part and unstaged part"}
+{"id": "contrast-0089-p2", "of": "contrast-0089", "request": "Please discard all of the changes to router.js, both the staged part and the unstaged part, so that the file is back to how it was in the last commit."}
+{"id": "contrast-0090-p1", "of": "contrast-0090", "request": "which files have I staged, names only"}
+{"id": "contrast-0090-p2", "of": "contrast-0090", "request": "Could you give me the names of the files that I have staged?"}
+{"id": "contrast-0091-p1", "of": "contrast-0091", "request": "tracked files with modifications not staged"}
+{"id": "contrast-0091-p2", "of": "contrast-0091", "request": "Can you tell me which tracked files have modifications that are not staged?"}
+{"id": "contrast-0092-p1", "of": "contrast-0092", "request": "remove my local branch old-experiment (fully merged), keep the one on origin"}
+{"id": "contrast-0092-p2", "of": "contrast-0092", "request": "old-experiment is fully merged, so please delete my local branch of it. The one on origin should stay."}
+{"id": "contrast-0093-p1", "of": "contrast-0093", "request": "remove the hotfix-login branch on origin, keep my local copy of the branch"}
+{"id": "contrast-0093-p2", "of": "contrast-0093", "request": "I'd like the hotfix-login branch deleted on origin. My local copy of the branch should be kept."}
+{"id": "contrast-0094-p1", "of": "contrast-0094", "request": "branches that exist on the remote"}
+{"id": "contrast-0094-p2", "of": "contrast-0094", "request": "Which branches exist on the remote? Please list them."}
+{"id": "contrast-0095-p1", "of": "contrast-0095", "request": "local branches only, no remote ones"}
+{"id": "contrast-0095-p2", "of": "contrast-0095", "request": "Please show me just my local branches and none of the remote ones."}
+{"id": "contrast-0096-p1", "of": "contrast-0096", "request": "commits on main not on origin/main yet"}
+{"id": "contrast-0096-p2", "of": "contrast-0096", "request": "Could you show me which commits I have on main that are not on origin/main yet?"}
+{"id": "contrast-0097-p1", "of": "contrast-0097", "request": "commits on origin/develop missing from my local develop (already fetched)"}
+{"id": "contrast-0097-p2", "of": "contrast-0097", "request": "I've already fetched. Which commits are on origin/develop that my local develop doesn't have?"}
+{"id": "contrast-0098-p1", "of": "contrast-0098", "request": "undo last commit, keep its changes staged"}
+{"id": "contrast-0098-p2", "of": "contrast-0098", "request": "I'd like to undo my last commit, but its changes should stay staged."}
+{"id": "contrast-0099-p1", "of": "contrast-0099", "request": "drop the last commit and throw its changes away completly, dont want them anymore"}
+{"id": "contrast-0099-p2", "of": "contrast-0099", "request": "I do not want the changes from the last commit anymore. Please remove that commit and discard its changes completely."}
+{"id": "contrast-0100-p1", "of": "contrast-0100", "request": "undo the last two commits, leave their changes in my working tree unstaged"}
+{"id": "contrast-0100-p2", "of": "contrast-0100", "request": "Could you undo the last two commits? Their changes should be left in my working tree, unstaged."}

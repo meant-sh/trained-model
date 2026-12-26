@@ -1,0 +1,30 @@
+{"id": "speed-0001", "request": "show the ten biggest files in this folder"}
+{"id": "speed-0002", "request": "count the lines in notes.txt"}
+{"id": "speed-0003", "request": "rename report.txt to report-old.txt"}
+{"id": "speed-0004", "request": "make a folder called archive and move every log file into it"}
+{"id": "speed-0005", "request": "which process is listening on port 3000"}
+{"id": "speed-0006", "request": "show my local ip address"}
+{"id": "speed-0007", "request": "compress the photos folder into photos.zip"}
+{"id": "speed-0008", "request": "find every file that mentions TODO under src"}
+{"id": "speed-0009", "request": "show the last 20 lines of server.log"}
+{"id": "speed-0010", "request": "how much disk space is left"}
+{"id": "speed-0011", "request": "list files changed in the last two days"}
+{"id": "speed-0012", "request": "convert banner.png to a jpeg"}
+{"id": "speed-0013", "request": "undo the last git commit but keep my changes"}
+{"id": "speed-0014", "request": "show the git log as one line per commit"}
+{"id": "speed-0015", "request": "create a new branch called fix-login and switch to it"}
+{"id": "speed-0016", "request": "what is the sha256 of installer.dmg"}
+{"id": "speed-0017", "request": "copy the contents of notes.txt to the clipboard"}
+{"id": "speed-0018", "request": "replace every foo with bar in config.yml"}
+{"id": "speed-0019", "request": "show which folders here take the most space"}
+{"id": "speed-0020", "request": "delete all the .DS_Store files under this folder"}
+{"id": "speed-0021", "request": "print the third column of data.csv"}
+{"id": "speed-0022", "request": "sort names.txt and remove duplicates"}
+{"id": "speed-0023", "request": "make deploy.sh executable"}
+{"id": "speed-0024", "request": "extract backup.tar.gz into the restore folder"}
+{"id": "speed-0025", "request": "show hidden files in this folder"}
+{"id": "speed-0026", "request": "download https://example.com/file.zip and save it as file.zip"}
+{"id": "speed-0027", "request": "how many png files are in Pictures"}
+{"id": "speed-0028", "request": "show the wifi network I am connected to"}
+{"id": "speed-0029", "request": "print the current date as year-month-day"}
+{"id": "speed-0030", "request": "find empty folders under projects"}

@@ -1,0 +1,200 @@
+{"id": "t7-0001-p1", "of": "t7-0001", "request": "mail domains in subscribers.txt, no repeats"}
+{"id": "t7-0001-p2", "of": "t7-0001", "request": "I'd like a list of the mail domains that appear in subscribers.txt, with each domain shown just one time."}
+{"id": "t7-0002-p1", "of": "t7-0002", "request": "contacts.lst is one email address per line, show only whats after the @ sign, no duplicates"}
+{"id": "t7-0002-p2", "of": "t7-0002", "request": "Each line of contacts.lst is a single email address. I'd like to see only the bit that follows the @ sign, and each of those only once."}
+{"id": "t7-0003-p1", "of": "t7-0003", "request": "distinct domains from invitees.txt, meaning whatever comes after the @"}
+{"id": "t7-0003-p2", "of": "t7-0003", "request": "What are the different domains in invitees.txt? By domain I mean the part after the @, and I want each one listed once."}
+{"id": "t7-0004-p1", "of": "t7-0004", "request": "members.txt has one address per line, show every domain in it once so i can see which email providers our members use"}
+{"id": "t7-0004-p2", "of": "t7-0004", "request": "Which email providers do our members use? Each line of members.txt is one address, so could you print each domain that occurs in it a single time?"}
+{"id": "t7-0005-p1", "of": "t7-0005", "request": "'mailing list.txt' domains, deduped"}
+{"id": "t7-0005-p2", "of": "t7-0005", "request": "Can you show me the domains that appear in 'mailing list.txt', each one only once?"}
+{"id": "t7-0006-p1", "of": "t7-0006", "request": "subscribers.txt address count for each domain, largest on top"}
+{"id": "t7-0006-p2", "of": "t7-0006", "request": "For subscribers.txt, could you tell me how many addresses each domain has, starting with the domain that has the most?"}
+{"id": "t7-0007-p1", "of": "t7-0007", "request": "signups.txt emails counted per domain, most common domain first"}
+{"id": "t7-0007-p2", "of": "t7-0007", "request": "I'd like a tally of the email addresses in signups.txt by domain, ordered so that the domain seen most often comes at the top."}
+{"id": "t7-0008-p1", "of": "t7-0008", "request": "rsvp.txt has one email per line. count by the part after the @, most frequent first"}
+{"id": "t7-0008-p2", "of": "t7-0008", "request": "Each line of rsvp.txt is one email. Could you count how often each part after the @ occurs and put the most frequent at the top?"}
+{"id": "t7-0009-p1", "of": "t7-0009", "request": "leads.txt addresses grouped by domain with a count each, highest count first"}
+{"id": "t7-0009-p2", "of": "t7-0009", "request": "Can you bucket the addresses in leads.txt by domain and show how many fall in each, starting from the highest count?"}
+{"id": "t7-0010-p1", "of": "t7-0010", "request": "attendees.txt, number of people per domain"}
+{"id": "t7-0010-p2", "of": "t7-0010", "request": "For each domain in attendees.txt, how many people are there from it?"}
+{"id": "t7-0011-p1", "of": "t7-0011", "request": "address count per domain for 'beta testers.txt'"}
+{"id": "t7-0011-p2", "of": "t7-0011", "request": "How many addresses does each domain have in 'beta testers.txt'? I'd like a count for every domain that appears there."}
+{"id": "t7-0012-p1", "of": "t7-0012", "request": "per domain address counts for bounces.txt"}
+{"id": "t7-0012-p2", "of": "t7-0012", "request": "Could you tell me how many addresses there are for each domain in bounces.txt, please?"}
+{"id": "t7-0013-p1", "of": "t7-0013", "request": "domain with the most addreses in members.txt, just that one"}
+{"id": "t7-0013-p2", "of": "t7-0013", "request": "I want to know which domain has more addresses than any other in members.txt. Please show only that single domain."}
+{"id": "t7-0014-p1", "of": "t7-0014", "request": "most common email domain in donors.txt, only the one"}
+{"id": "t7-0014-p2", "of": "t7-0014", "request": "Out of all the email domains in donors.txt, which single one comes up the most?"}
+{"id": "t7-0015-p1", "of": "t7-0015", "request": "optin.txt top domain, one line only"}
+{"id": "t7-0015-p2", "of": "t7-0015", "request": "Which domain is the top one in optin.txt? I only need that one line."}
+{"id": "t7-0016-p1", "of": "t7-0016", "request": "count of different domains in subscribers.txt"}
+{"id": "t7-0016-p2", "of": "t7-0016", "request": "Could you tell me how many different domains occur in subscribers.txt?"}
+{"id": "t7-0017-p1", "of": "t7-0017", "request": "recipients.txt, how many distinct mail domains, number only"}
+{"id": "t7-0017-p2", "of": "t7-0017", "request": "How many distinct mail domains does recipients.txt contain? Please give me the number and nothing else."}
+{"id": "t7-0018-p1", "of": "t7-0018", "request": "guests.txt: how many unique domains, domain being whats after the @"}
+{"id": "t7-0018-p2", "of": "t7-0018", "request": "In guests.txt, how many unique domains are there? I mean the part after the @."}
+{"id": "t7-0019-p1", "of": "t7-0019", "request": "number of addresses in subscribers.txt"}
+{"id": "t7-0019-p2", "of": "t7-0019", "request": "Can you tell me how many addresses subscribers.txt has in it?"}
+{"id": "t7-0020-p1", "of": "t7-0020", "request": "recipients.txt email address count, only the number"}
+{"id": "t7-0020-p2", "of": "t7-0020", "request": "How many email addresses does recipients.txt hold? Just the number please, nothing else."}
+{"id": "t7-0021-p1", "of": "t7-0021", "request": "logins.txt: just whats before the @ of each address, keep file order"}
+{"id": "t7-0021-p2", "of": "t7-0021", "request": "For each address in logins.txt, could you show only the part in front of the @, in the same order the file has them?"}
+{"id": "t7-0022-p1", "of": "t7-0022", "request": "usernames from accounts.txt (one email per line), ie everything before the @ sign, in file order"}
+{"id": "t7-0022-p2", "of": "t7-0022", "request": "Each line of accounts.txt is one email. Please give me the usernames, by which I mean all of what comes before the @ sign, keeping the order of the file."}
+{"id": "t7-0023-p1", "of": "t7-0023", "request": "handles.txt addresses without the domain, same order"}
+{"id": "t7-0023-p2", "of": "t7-0023", "request": "Could you show me every address in handles.txt with its domain removed, so only the rest is left, and keep them in the original order?"}
+{"id": "t7-0024-p1", "of": "t7-0024", "request": "mailinator.com addresses in bounces.txt"}
+{"id": "t7-0024-p2", "of": "t7-0024", "request": "Which of the addresses in bounces.txt are at mailinator.com? Please print them."}
+{"id": "t7-0025-p1", "of": "t7-0025", "request": "attendees.txt lines that are exactly example.org addresses, not sub.example.org and not the other example domains"}
+{"id": "t7-0025-p2", "of": "t7-0025", "request": "I'm after the lines in attendees.txt whose address is at example.org. It has to be exactly example.org, so sub.example.org and the other example domains don't count."}
+{"id": "t7-0026-p1", "of": "t7-0026", "request": "count of gmail.com addresses in signups.txt"}
+{"id": "t7-0026-p2", "of": "t7-0026", "request": "Of all the addresses in signups.txt, how many are gmail.com ones?"}
+{"id": "t7-0027-p1", "of": "t7-0027", "request": "how many me.com addresses in clients.txt"}
+{"id": "t7-0027-p2", "of": "t7-0027", "request": "Could you tell me the number of addresses in clients.txt that are me.com ones?"}
+{"id": "t7-0028-p1", "of": "t7-0028", "request": "signups.txt - remove all the mailinator.com addresses, theyre throwaway accounts"}
+{"id": "t7-0028-p2", "of": "t7-0028", "request": "The mailinator.com addresses in signups.txt are throwaway accounts. Could you get rid of every one of them from that file?"}
+{"id": "t7-0029-p1", "of": "t7-0029", "request": "remove example.org people from invite-list.txt, sub.example.org and everybody else stays"}
+{"id": "t7-0029-p2", "of": "t7-0029", "request": "Could you drop the people at example.org from invite-list.txt? Anyone at sub.example.org, and everyone else, should stay right where they are."}
+{"id": "t7-0030-p1", "of": "t7-0030", "request": "gmail.com addresses in members.txt -> new file gmail.txt"}
+{"id": "t7-0030-p2", "of": "t7-0030", "request": "I'd like a new file called gmail.txt that holds the gmail.com addresses found in members.txt."}
+{"id": "t7-0031-p1", "of": "t7-0031", "request": "export.txt addresses per domain, most common first. domains sometimes have capitals (Gmail.com, GMAIL.COM), count those together as lowercase"}
+{"id": "t7-0031-p2", "of": "t7-0031", "request": "Could you count how many addresses each domain has in export.txt and put the most common first? A few domains were typed with capitals (Gmail.com, GMAIL.COM), and those should be lowercased and counted as the same domain."}
+{"id": "t7-0032-p1", "of": "t7-0032", "request": "raw-emails.txt domain tally, biggest count first, case of the domain doesnt matter, show them lowercased"}
+{"id": "t7-0032-p2", "of": "t7-0032", "request": "How many times does each domain occur in raw-emails.txt? Put the biggest count first, treat upper and lower case versions of a domain as the same, and show the domains lowercased."}
+{"id": "t7-0033-p1", "of": "t7-0033", "request": "users per email domain in users.csv (it has an email column), largest group first"}
+{"id": "t7-0033-p2", "of": "t7-0033", "request": "There's an email column in users.csv. Can you work out how many users belong to each email domain, starting with the largest group?"}
+{"id": "t7-0034-p1", "of": "t7-0034", "request": "signups.csv rows per domain of the email field, most to fewest"}
+{"id": "t7-0034-p2", "of": "t7-0034", "request": "For signups.csv, how many rows are there for each domain in the email field? Order them from the most rows down to the fewest."}
+{"id": "t7-0035-p1", "of": "t7-0035", "request": "tickets.csv count per requester_email domain, top one first"}
+{"id": "t7-0035-p2", "of": "t7-0035", "request": "Can you group tickets.csv by the domain of requester_email and show a count for each group, with the top one first?"}
+{"id": "t7-0036-p1", "of": "t7-0036", "request": "distinct email domains in the email column of users.csv"}
+{"id": "t7-0036-p2", "of": "t7-0036", "request": "Looking at the email column of users.csv, which different email domains does it contain?"}
+{"id": "t7-0037-p1", "of": "t7-0037", "request": "signups.csv rows with a web.de email"}
+{"id": "t7-0037-p2", "of": "t7-0037", "request": "Which rows of signups.csv have an email that is a web.de address? Please print those rows."}
+{"id": "t7-0038-p1", "of": "t7-0038", "request": "audit.log: the user= value from each line that has one"}
+{"id": "t7-0038-p2", "of": "t7-0038", "request": "Wherever a line of audit.log has a user= on it, could you show me the value that goes with it?"}
+{"id": "t7-0039-p1", "of": "t7-0039", "request": "users in audit.log, each name once. name is whats after user= (target_user= is something else)"}
+{"id": "t7-0039-p2", "of": "t7-0039", "request": "Please list the users that occur in audit.log, each name a single time. A name is whatever comes after user=, and target_user= is a separate thing."}
+{"id": "t7-0040-p1", "of": "t7-0040", "request": "sudo-audit.log has user=NAME somewhere on its lines. line count per user, most active first"}
+{"id": "t7-0040-p2", "of": "t7-0040", "request": "Somewhere on the lines of sudo-audit.log there is a user=NAME part. Could you show how many lines each user has, with the most active user at the top?"}
+{"id": "t7-0041-p1", "of": "t7-0041", "request": "tally of result= values in audit.log, biggest first"}
+{"id": "t7-0041-p2", "of": "t7-0041", "request": "Could you count how often each of the result= values occurs in audit.log, with the biggest count first?"}
+{"id": "t7-0042-p1", "of": "t7-0042", "request": "services writing to app.log, from the service=... field, no dupes"}
+{"id": "t7-0042-p2", "of": "t7-0042", "request": "I'd like to know which services write to app.log. Go by the service=... field and don't repeat any."}
+{"id": "t7-0043-p1", "of": "t7-0043", "request": "svc.log line count per level, highest first. level is the level=... part and its not always in the same spot"}
+{"id": "t7-0043-p2", "of": "t7-0043", "request": "How many log lines does svc.log have for each level? The level is the level=... part, which isn't always in the same position, and I want the highest count first."}
+{"id": "t7-0044-p1", "of": "t7-0044", "request": "number of distinct services logging in events.log, by the service= field"}
+{"id": "t7-0044-p2", "of": "t7-0044", "request": "Going by the service= field, how many distinct services are logging in events.log?"}
+{"id": "t7-0045-p1", "of": "t7-0045", "request": "app.log, error lines only: count per service, most first"}
+{"id": "t7-0045-p2", "of": "t7-0045", "request": "Looking only at the error lines of app.log, how many does each service have? Please sort by count with the most first."}
+{"id": "t7-0046-p1", "of": "t7-0046", "request": "lines per peer= address in transfer.log, busiest peer on top"}
+{"id": "t7-0046-p2", "of": "t7-0046", "request": "For transfer.log, how many lines does each peer= address have? Put the busiest peer at the top."}
+{"id": "t7-0047-p1", "of": "t7-0047", "request": "files transferred per transfer.log, each file= name once"}
+{"id": "t7-0047-p2", "of": "t7-0047", "request": "According to transfer.log, which files got transferred? Please list every file= name a single time."}
+{"id": "t7-0048-p1", "of": "t7-0048", "request": "most frequent peer in xfer.log (written peer=ADDRESS), top one only"}
+{"id": "t7-0048-p2", "of": "t7-0048", "request": "Peers in xfer.log are written as peer=ADDRESS. Which one shows up the most? I only need the top one."}
+{"id": "t7-0049-p1", "of": "t7-0049", "request": "orders per sku in orders.log, best seller first. each order line has sku=..."}
+{"id": "t7-0049-p2", "of": "t7-0049", "request": "Every order line in orders.log carries sku=... on it. Could you count the orders for each sku and list the best seller first?"}
+{"id": "t7-0050-p1", "of": "t7-0050", "request": "coupon codes used in orders.log, each once (they look like coupon=CODE)"}
+{"id": "t7-0050-p2", "of": "t7-0050", "request": "Which coupon codes were used in orders.log? They are written as coupon=CODE, and I want each code listed one time."}
+{"id": "t7-0051-p1", "of": "t7-0051", "request": "shop.log: count per country going by country=, most orders at the top"}
+{"id": "t7-0051-p2", "of": "t7-0051", "request": "Could you split the lines of shop.log up by country= and tell me how many there are for each country, ordered from the most orders downwards?"}
+{"id": "t7-0052-p1", "of": "t7-0052", "request": "best selling sku in sales.log, only the winner. every order line has sku="}
+{"id": "t7-0052-p2", "of": "t7-0052", "request": "Which sku sold the most according to sales.log? There is a sku= on every order line, and I only want to see the winner."}
+{"id": "t7-0053-p1", "of": "t7-0053", "request": "how many different countries in orders.log, by the country= field"}
+{"id": "t7-0053-p2", "of": "t7-0053", "request": "Using the country= field, could you tell me the number of different countries that occur in orders.log?"}
+{"id": "t7-0054-p1", "of": "t7-0054", "request": "auth.log: addresses people connect from, its the bit right after the word 'from'. one per line, each once"}
+{"id": "t7-0054-p2", "of": "t7-0054", "request": "The address someone connects from is the thing right after the word 'from' in auth.log. Please list those addresses one per line without repeating any."}
+{"id": "t7-0055-p1", "of": "t7-0055", "request": "auth.log connections per source, most frequent first. source = the word after 'from'"}
+{"id": "t7-0055-p2", "of": "t7-0055", "request": "How many connections did each source make in auth.log? The source is the word that comes after 'from', and I'd like the most frequent first."}
+{"id": "t7-0056-p1", "of": "t7-0056", "request": "failed logins in secure.log per IP with counts, sorted by count descending. IP comes after 'from'"}
+{"id": "t7-0056-p2", "of": "t7-0056", "request": "Can you show which IPs had failed logins in secure.log, and how many each one had? The IP is what follows 'from'. Sort by count, descending."}
+{"id": "t7-0057-p1", "of": "t7-0057", "request": "accounts that logged in or tried to in ssh.log, no repeats. account name is the word after 'for'"}
+{"id": "t7-0057-p2", "of": "t7-0057", "request": "According to ssh.log, who logged in or attempted to? The account name is the word that comes after 'for', and I'd like them listed with no repeats."}
+{"id": "t7-0058-p1", "of": "t7-0058", "request": "auth.log - which IP shows up most after 'from', only that one"}
+{"id": "t7-0058-p2", "of": "t7-0058", "request": "Which IP appears the most often after 'from' in auth.log? Show me just that one."}
+{"id": "t7-0059-p1", "of": "t7-0059", "request": "entries per person in deploys.log, busiest first. person is the name after the word 'by'"}
+{"id": "t7-0059-p2", "of": "t7-0059", "request": "How many entries does each person have in deploys.log? The person is named after the word 'by', and the busiest should come first."}
+{"id": "t7-0060-p1", "of": "t7-0060", "request": "services mentioned in deploys.log, one line each. name always comes after the word 'service'"}
+{"id": "t7-0060-p2", "of": "t7-0060", "request": "I'd like to see which services deploys.log mentions, one line per service. The name always comes after the word 'service'."}
+{"id": "t7-0061-p1", "of": "t7-0061", "request": "release.log count per service (the word after 'service'), most touched service first"}
+{"id": "t7-0061-p2", "of": "t7-0061", "request": "Could you give me a count for each service in release.log? The service is the word after 'service', and the most touched service should be at the top."}
+{"id": "t7-0062-p1", "of": "t7-0062", "request": "deploys.log prod lines only: how many per person, highest first. name is after 'by'"}
+{"id": "t7-0062-p2", "of": "t7-0062", "request": "Looking at just the prod lines of deploys.log, how many did each person do? The name comes after 'by', and I want the highest first."}
+{"id": "t7-0063-p1", "of": "t7-0063", "request": "mentions per module in build.log, most mentioned on top. modules appear as 'module NAME'"}
+{"id": "t7-0063-p2", "of": "t7-0063", "request": "In build.log, modules are mentioned as 'module NAME'. Could you count how many mentions each module gets, with the most mentioned at the top?"}
+{"id": "t7-0064-p1", "of": "t7-0064", "request": "modules in build.log, deduped, its the word after 'module'"}
+{"id": "t7-0064-p2", "of": "t7-0064", "request": "Which modules does build.log talk about? Use the word after 'module' and don't list any of them twice."}
+{"id": "t7-0065-p1", "of": "t7-0065", "request": "mail.log: word after 'via' from every line that has it, repeats ok"}
+{"id": "t7-0065-p2", "of": "t7-0065", "request": "For each line of mail.log that contains 'via', could you show the word that comes after it? It's fine if there are repeats."}
+{"id": "t7-0066-p1", "of": "t7-0066", "request": "tally mail.log by relay, biggest first. relay name comes right after 'via'"}
+{"id": "t7-0066-p2", "of": "t7-0066", "request": "I'd like the lines of mail.log counted for each relay, biggest first. The relay name is the word right after 'via'."}
+{"id": "t7-0067-p1", "of": "t7-0067", "request": "cron.log: count lines by the word after 'status', most common first, to see how the jobs ended"}
+{"id": "t7-0067-p2", "of": "t7-0067", "request": "I want to see how the jobs in cron.log ended. Could you count the lines according to the word that follows 'status', with the most common first?"}
+{"id": "t7-0068-p1", "of": "t7-0068", "request": "number of different job names in jobs.log, name is the word after 'job'"}
+{"id": "t7-0068-p2", "of": "t7-0068", "request": "The job name in jobs.log follows the word 'job'. How many different job names does the file have?"}
+{"id": "t7-0069-p1", "of": "t7-0069", "request": "dns.log queries per client address, busiest client first. address is straight after the word 'client'"}
+{"id": "t7-0069-p2", "of": "t7-0069", "request": "How many queries does each client address have in dns.log? The address is the thing straight after the word 'client', and the busiest client should be listed first."}
+{"id": "t7-0070-p1", "of": "t7-0070", "request": "resolver.log most queried name, top line only. name is the word following 'for'"}
+{"id": "t7-0070-p2", "of": "t7-0070", "request": "Which name gets queried the most in resolver.log? It's the word following 'for', and I only want the top line."}
+{"id": "t7-0071-p1", "of": "t7-0071", "request": "count of audit.log lines mentioning user=dana"}
+{"id": "t7-0071-p2", "of": "t7-0071", "request": "Could you tell me the number of lines in audit.log that mention user=dana?"}
+{"id": "t7-0072-p1", "of": "t7-0072", "request": "number of Failed lines in auth.log"}
+{"id": "t7-0072-p2", "of": "t7-0072", "request": "Can you count the Failed lines in auth.log for me?"}
+{"id": "t7-0073-p1", "of": "t7-0073", "request": "how many deploys.log lines say prod"}
+{"id": "t7-0073-p2", "of": "t7-0073", "request": "How many of the lines in deploys.log say prod? I'd like the count."}
+{"id": "t7-0074-p1", "of": "t7-0074", "request": "service.ini [logging] section: level should be debug"}
+{"id": "t7-0074-p2", "of": "t7-0074", "request": "Could you set level to debug in service.ini, in the [logging] section?"}
+{"id": "t7-0075-p1", "of": "t7-0075", "request": "app.ini, timeout under [database] = 15. other sections have thier own timeout, dont touch those"}
+{"id": "t7-0075-p2", "of": "t7-0075", "request": "In app.ini, please make the timeout under [database] 15. The other sections each have a timeout of their own, and those should be left as they are."}
+{"id": "t7-0076-p1", "of": "t7-0076", "request": "[cache] port in settings.ini -> 6380, only cache, not server or database"}
+{"id": "t7-0076-p2", "of": "t7-0076", "request": "The port for [cache] in settings.ini ought to be 6380. Please change only cache, not server or database."}
+{"id": "t7-0077-p1", "of": "t7-0077", "request": "config.ini: database host should point at db-replica.internal, meaning the host line in the [database] section"}
+{"id": "t7-0077-p2", "of": "t7-0077", "request": "I need the database host in config.ini to point at db-replica.internal. The line I mean is host in the [database] section."}
+{"id": "t7-0078-p1", "of": "t7-0078", "request": "imap port in mail.ini should be 143"}
+{"id": "t7-0078-p2", "of": "t7-0078", "request": "Could you change the imap port in mail.ini to 143?"}
+{"id": "t7-0079-p1", "of": "t7-0079", "request": "tls off for smtp in mailer.conf (ini style file, has [smtp] and [imap] parts, value is on or off)"}
+{"id": "t7-0079-p2", "of": "t7-0079", "request": "mailer.conf is an ini style file with [smtp] and [imap] parts, and its tls value is either on or off. Can you switch tls off for smtp?"}
+{"id": "t7-0080-p1", "of": "t7-0080", "request": "game.cfg: quality for audio = medium, video and network keep their own quality setting"}
+{"id": "t7-0080-p2", "of": "t7-0080", "request": "I'd like quality set to medium for audio in game.cfg. video and network have their own quality setting, and those should stay as they are."}
+{"id": "t7-0081-p1", "of": "t7-0081", "request": "prefs.ini [audio] section, volume to 55, leave music_volume alone"}
+{"id": "t7-0081-p2", "of": "t7-0081", "request": "In the [audio] section of prefs.ini, volume should be 55. Please don't change music_volume."}
+{"id": "t7-0082-p1", "of": "t7-0082", "request": "backup.ini offsite backup dir -> /Volumes/Vault/weekly"}
+{"id": "t7-0082-p2", "of": "t7-0082", "request": "Could you change the offsite backup dir in backup.ini so that it is /Volumes/Vault/weekly from now on?"}
+{"id": "t7-0083-p1", "of": "t7-0083", "request": "jobs.ini: enabled under [offsite] should be true"}
+{"id": "t7-0083-p2", "of": "t7-0083", "request": "Can you flip enabled to true in jobs.ini, in the part under [offsite]?"}
+{"id": "t7-0084-p1", "of": "t7-0084", "request": "set paper to 102mm in section lab of printers.ini"}
+{"id": "t7-0084-p2", "of": "t7-0084", "request": "In printers.ini, the paper setting in section lab should read 102mm. Could you update it?"}
+{"id": "t7-0085-p1", "of": "t7-0085", "request": "cups-local.ini: reception printer should do 2 copies, thats the copies setting in the [reception] block"}
+{"id": "t7-0085-p2", "of": "t7-0085", "request": "I'd like the reception printer to print 2 copies. The setting is copies, in the [reception] block of cups-local.ini."}
+{"id": "t7-0086-p1", "of": "t7-0086", "request": "app.ini timeout 60, all sections"}
+{"id": "t7-0086-p2", "of": "t7-0086", "request": "Could you change timeout to 60 in app.ini, in each and every section?"}
+{"id": "t7-0087-p1", "of": "t7-0087", "request": "printers.ini: duplex on for all printers, any section"}
+{"id": "t7-0087-p2", "of": "t7-0087", "request": "Every printer in printers.ini should have duplex on, no matter which section it is in. Can you change that?"}
+{"id": "t7-0088-p1", "of": "t7-0088", "request": "app.ini: get rid of pool_size in the [database] section"}
+{"id": "t7-0088-p2", "of": "t7-0088", "request": "Could you take the pool_size setting out of app.ini? I mean in the [database] section."}
+{"id": "t7-0089-p1", "of": "t7-0089", "request": "backup.ini: delete the compress line under [offsite] only, the local one stays"}
+{"id": "t7-0089-p2", "of": "t7-0089", "request": "Please remove the compress line from backup.ini, but just the one under [offsite]. The one for local should be kept."}
+{"id": "t7-0090-p1", "of": "t7-0090", "request": "game.cfg - remove quality from the [network] part, audio and video keep theirs"}
+{"id": "t7-0090-p2", "of": "t7-0090", "request": "Please take quality out of the [network] part of game.cfg. Afterwards audio and video should each still have their own."}
+{"id": "t7-0091-p1", "of": "t7-0091", "request": "cache port in app.ini, from the [cache] section"}
+{"id": "t7-0091-p2", "of": "t7-0091", "request": "Could you tell me which port the cache is on in app.ini? It is in the [cache] section."}
+{"id": "t7-0092-p1", "of": "t7-0092", "request": "mail.ini: user that imap logs in as, value only"}
+{"id": "t7-0092-p2", "of": "t7-0092", "request": "According to mail.ini, what user does imap log in as? I only want the value printed."}
+{"id": "t7-0093-p1", "of": "t7-0093", "request": "backup.ini [offsite] section, whats keep set to"}
+{"id": "t7-0093-p2", "of": "t7-0093", "request": "What is the value of keep in backup.ini, in the [offsite] section?"}
+{"id": "t7-0094-p1", "of": "t7-0094", "request": "printers.ini section [lab]: paper setting of the lab printer, just the value"}
+{"id": "t7-0094-p2", "of": "t7-0094", "request": "Which paper is the lab printer set to in printers.ini? It's in section [lab], and I only want the value."}
+{"id": "t7-0095-p1", "of": "t7-0095", "request": "service.conf: timeout to 45. file is plain key = value lines. connect_timeout is a different setting, it must stay"}
+{"id": "t7-0095-p2", "of": "t7-0095", "request": "Could you change timeout to 45 in service.conf? The file is just plain key = value lines. Note that connect_timeout is a different setting and has to stay as it is."}
+{"id": "t7-0096-p1", "of": "t7-0096", "request": "ledger.properties workers -> 8"}
+{"id": "t7-0096-p2", "of": "t7-0096", "request": "Could you raise workers to 8 in ledger.properties?"}
+{"id": "t7-0097-p1", "of": "t7-0097", "request": "site.conf title should be Allotment Diary"}
+{"id": "t7-0097-p2", "of": "t7-0097", "request": "Would you set the title in site.conf to Allotment Diary for me?"}
+{"id": "t7-0098-p1", "of": "t7-0098", "request": "set retries to 5 in worker.conf"}
+{"id": "t7-0098-p2", "of": "t7-0098", "request": "Could you make retries 5 in worker.conf, please?"}
+{"id": "t7-0099-p1", "of": "t7-0099", "request": "timeout value in service.conf, value only. not connect_timeout, not the commented one"}
+{"id": "t7-0099-p2", "of": "t7-0099", "request": "What value does timeout have in service.conf? I want just the value, and I mean neither connect_timeout nor the commented one."}
+{"id": "t7-0100-p1", "of": "t7-0100", "request": "workers value in ledger.properties"}
+{"id": "t7-0100-p2", "of": "t7-0100", "request": "What is workers set to in ledger.properties? Please print the value."}

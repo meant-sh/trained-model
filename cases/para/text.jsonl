@@ -1,0 +1,200 @@
+{"id": "text-0001-p1", "of": "text-0001", "request": "lines in notes.txt with budget, any case"}
+{"id": "text-0001-p2", "of": "text-0001", "request": "Could you show me the lines of notes.txt that mention budget? It shouldn't matter whether it's in caps or not."}
+{"id": "text-0002-p1", "of": "text-0002", "request": "animals.txt lines with cat as a word by itself, not category or bobcat etc"}
+{"id": "text-0002-p2", "of": "text-0002", "request": "I'd like to see which lines of animals.txt contain the word cat on its own. Things like category or bobcat or whatever shouldn't count."}
+{"id": "text-0003-p1", "of": "text-0003", "request": "TODOs in src with file names and line numbers"}
+{"id": "text-0003-p2", "of": "text-0003", "request": "Can you find the TODOs in src for me? I want to know the file name and the line number for each one."}
+{"id": "text-0004-p1", "of": "text-0004", "request": "grep config/ for localhost:5432, file names only no matching lines"}
+{"id": "text-0004-p2", "of": "text-0004", "request": "Would you grep under config/ for localhost:5432? I only want the names of the files, not the lines that match."}
+{"id": "text-0005-p1", "of": "text-0005", "request": "count requests in access.log with 404 status, watch out 404 is also in some urls and sizes"}
+{"id": "text-0005-p2", "of": "text-0005", "request": "I need the number of requests in access.log that came back with a 404 status. Be careful, because 404 also turns up inside some of the urls and sizes."}
+{"id": "text-0006-p1", "of": "text-0006", "request": "settings.conf minus comments and blank lines, only the actual settings"}
+{"id": "text-0006-p2", "of": "text-0006", "request": "Can you show me settings.conf without the comments and the blank lines? All I'm after is the actual settings."}
+{"id": "text-0007-p1", "of": "text-0007", "request": "FATAL line in server.log plus 2 lines before and 2 after"}
+{"id": "text-0007-p2", "of": "text-0007", "request": "Can I see the FATAL line from server.log, together with the 2 lines that come before it and the 2 that come after?"}
+{"id": "text-0008-p1", "of": "text-0008", "request": "lines in prices.txt containing exactly $5.00"}
+{"id": "text-0008-p2", "of": "text-0008", "request": "Which lines of prices.txt contain exactly $5.00? Please show them to me."}
+{"id": "text-0009-p1", "of": "text-0009", "request": "markdown files in docs without a Copyright line"}
+{"id": "text-0009-p2", "of": "text-0009", "request": "Can you tell me which of the markdown files in docs don't have a Copyright line in them?"}
+{"id": "text-0010-p1", "of": "text-0010", "request": "count the word \"the\" in story.txt, every occurence, upper or lower case, not words like there or other"}
+{"id": "text-0010-p2", "of": "text-0010", "request": "I want to know how often the word \"the\" appears in story.txt. Every occurrence should count whether it's upper or lower case, but words like there or other should not."}
+{"id": "text-0011-p1", "of": "text-0011", "request": "lines longer than 80 characters in README.txt, with line numbers"}
+{"id": "text-0011-p2", "of": "text-0011", "request": "Does README.txt have any lines longer than 80 characters? If it does, please show them along with their line numbers."}
+{"id": "text-0012-p1", "of": "text-0012", "request": "look for OutOfMemoryError in gzipped logs app.log.1.gz and app.log.2.gz, dont unpack them"}
+{"id": "text-0012-p2", "of": "text-0012", "request": "I need to find OutOfMemoryError in app.log.1.gz and app.log.2.gz. They're gzipped logs, and I don't want them unpacked."}
+{"id": "text-0013-p1", "of": "text-0013", "request": "api_key in yaml files anywhere under here, .yaml and .yml both"}
+{"id": "text-0013-p2", "of": "text-0013", "request": "Where does api_key appear in the yaml files? Look everywhere under this folder, and include both the .yaml and the .yml ones."}
+{"id": "text-0014-p1", "of": "text-0014", "request": "distinct values in colors.txt, lots of repeats in there"}
+{"id": "text-0014-p2", "of": "text-0014", "request": "There are many repeated entries in colors.txt. Could you show me just the distinct values?"}
+{"id": "text-0015-p1", "of": "text-0015", "request": "count of each status in statuses.txt"}
+{"id": "text-0015-p2", "of": "text-0015", "request": "For statuses.txt, I'd like to know how many times each status appears."}
+{"id": "text-0016-p1", "of": "text-0016", "request": "3 ip addresses with the most hits in visits.log, ip is first on each line"}
+{"id": "text-0016-p2", "of": "text-0016", "request": "Which 3 ip addresses have the highest number of hits in visits.log? The ip is the first thing on every line."}
+{"id": "text-0017-p1", "of": "text-0017", "request": "sales.csv sorted by amount (3rd column) highest to lowest, header row stays on top"}
+{"id": "text-0017-p2", "of": "text-0017", "request": "Please print sales.csv ordered by amount, which is the third column, from the highest down to the lowest. The header row should still be at the top."}
+{"id": "text-0018-p1", "of": "text-0018", "request": "people.tsv ordered by last name. tab separated, first name, last name, city"}
+{"id": "text-0018-p2", "of": "text-0018", "request": "I have people.tsv, which is tab separated with first name, last name and city. Could you print it sorted by last name?"}
+{"id": "text-0019-p1", "of": "text-0019", "request": "versions.txt sorted as version numbers, 1.10.0 after 1.9.3"}
+{"id": "text-0019-p2", "of": "text-0019", "request": "Can you sort versions.txt the right way for version numbers, so that 1.10.0 comes after 1.9.3?"}
+{"id": "text-0020-p1", "of": "text-0020", "request": "five most common words in speech.txt, ignoring capitalization and punctuation"}
+{"id": "text-0020-p2", "of": "text-0020", "request": "Which five words are used the most in speech.txt? Capitalization and punctuation shouldn't matter."}
+{"id": "text-0021-p1", "of": "text-0021", "request": "email column of contacts.csv only, its the second column"}
+{"id": "text-0021-p2", "of": "text-0021", "request": "Could I get only the email column out of contacts.csv? It's the second column."}
+{"id": "text-0022-p1", "of": "text-0022", "request": "orders in orders.csv with quantity over 10, quantity is last column"}
+{"id": "text-0022-p2", "of": "text-0022", "request": "Can you show me the orders in orders.csv where the quantity is more than 10? The quantity is in the last column."}
+{"id": "text-0023-p1", "of": "text-0023", "request": "total of the amount column in expenses.csv, has a header row"}
+{"id": "text-0023-p2", "of": "text-0023", "request": "Would you add up the amount column in expenses.csv for me? Note that the file has a header row."}
+{"id": "text-0024-p1", "of": "text-0024", "request": "average of numbers in temps.txt, one per line, dont count the empty line i think is in there"}
+{"id": "text-0024-p2", "of": "text-0024", "request": "What's the average of the numbers in temps.txt? There's one number on each line, though I believe an empty line is in there somewhere, and that shouldn't be counted."}
+{"id": "text-0025-p1", "of": "text-0025", "request": "hours per person from timesheet.csv, columns are person, day, hours"}
+{"id": "text-0025-p2", "of": "text-0025", "request": "I need the total hours for each person in timesheet.csv. The columns are person, day, hours."}
+{"id": "text-0026-p1", "of": "text-0026", "request": "member count in members.csv excluding the header row"}
+{"id": "text-0026-p2", "of": "text-0026", "request": "Can you tell me how many members members.csv lists? Don't count the header row."}
+{"id": "text-0027-p1", "of": "text-0027", "request": "changelog.txt top 5 lines"}
+{"id": "text-0027-p2", "of": "text-0027", "request": "Could you show me the first 5 lines of changelog.txt?"}
+{"id": "text-0028-p1", "of": "text-0028", "request": "last three lines of build.log"}
+{"id": "text-0028-p2", "of": "text-0028", "request": "Can I see how build.log ends? Just the last three lines."}
+{"id": "text-0029-p1", "of": "text-0029", "request": "data.txt lines 12 through 15 only"}
+{"id": "text-0029-p2", "of": "text-0029", "request": "Please show me only lines 12 through 15 of data.txt and nothing more."}
+{"id": "text-0030-p1", "of": "text-0030", "request": "line 42 of big.txt"}
+{"id": "text-0030-p2", "of": "text-0030", "request": "Can you show me what line 42 of big.txt says?"}
+{"id": "text-0031-p1", "of": "text-0031", "request": "only the [database] section from config.ini"}
+{"id": "text-0031-p2", "of": "text-0031", "request": "Please print the [database] section of config.ini and nothing but that section."}
+{"id": "text-0032-p1", "of": "text-0032", "request": "ids.txt lines as one line, comma separated"}
+{"id": "text-0032-p2", "of": "text-0032", "request": "Could you put all the lines of ids.txt on a single line with commas between them?"}
+{"id": "text-0033-p1", "of": "text-0033", "request": "old.cfg vs new.cfg diff"}
+{"id": "text-0033-p2", "of": "text-0033", "request": "Can you show me a diff of old.cfg compared with new.cfg?"}
+{"id": "text-0034-p1", "of": "text-0034", "request": "names in invited.txt not in rsvp.txt yet. one name per line in both, neither sorted"}
+{"id": "text-0034-p2", "of": "text-0034", "request": "Which people are on invited.txt but haven't turned up in rsvp.txt so far? Both files have one name per line, and neither of them is sorted."}
+{"id": "text-0035-p1", "of": "text-0035", "request": "lines common to a.txt and b.txt, files arent sorted"}
+{"id": "text-0035-p2", "of": "text-0035", "request": "I'd like to see the lines that a.txt and b.txt have in common. Neither file is sorted."}
+{"id": "text-0036-p1", "of": "text-0036", "request": "all email addresses from contacts-dump.txt, one per line, no dupes"}
+{"id": "text-0036-p2", "of": "text-0036", "request": "Could you extract all of the email addresses in contacts-dump.txt? I want one on each line with no duplicates."}
+{"id": "text-0037-p1", "of": "text-0037", "request": "order numbers from emails.txt, format is ORD- then digits"}
+{"id": "text-0037-p2", "of": "text-0037", "request": "Please pull the order numbers out of emails.txt for me. Each one is ORD- followed by digits."}
+{"id": "text-0038-p1", "of": "text-0038", "request": "version from package.json using jq"}
+{"id": "text-0038-p2", "of": "text-0038", "request": "Could you use jq to read the version from package.json?"}
+{"id": "text-0039-p1", "of": "text-0039", "request": "names of only the active users in users.json"}
+{"id": "text-0039-p2", "of": "text-0039", "request": "From users.json, I'd like the names of the users who are active, and no one else."}
+{"id": "text-0040-p1", "of": "text-0040", "request": "count of things in the items array in cart.json"}
+{"id": "text-0040-p2", "of": "text-0040", "request": "Can you tell me the number of entries in the items array of cart.json?"}
+{"id": "text-0041-p1", "of": "text-0041", "request": "name and age of each object in people.json as csv lines, its an array of objects"}
+{"id": "text-0041-p2", "of": "text-0041", "request": "people.json holds an array of objects. Could you output csv lines containing only the name and age of each one?"}
+{"id": "text-0042-p1", "of": "text-0042", "request": "CFBundleVersion from Info.plist, build number not the short version string"}
+{"id": "text-0042-p2", "of": "text-0042", "request": "Can you tell me what CFBundleVersion is set to in Info.plist? I mean the build number and not the short version string."}
+{"id": "text-0043-p1", "of": "text-0043", "request": "Info.plist as json to stdout with plutil, leave the file unchanged"}
+{"id": "text-0043-p2", "of": "text-0043", "request": "Can you use plutil to print Info.plist as json on stdout? The file itself shouldn't be modified."}
+{"id": "text-0044-p1", "of": "text-0044", "request": "ERROR lines per hour in app.log, timestamps like 2026-03-14 09:15:02"}
+{"id": "text-0044-p2", "of": "text-0044", "request": "I'd like to know how many ERROR lines app.log has for each hour. The timestamps are in the form 2026-03-14 09:15:02."}
+{"id": "text-0045-p1", "of": "text-0045", "request": "worker.log entries between 10:00 and 10:30"}
+{"id": "text-0045-p2", "of": "text-0045", "request": "Could you pull up the entries in worker.log that run from 10:00 to 10:30?"}
+{"id": "text-0046-p1", "of": "text-0046", "request": "most frequent error message in service.log"}
+{"id": "text-0046-p2", "of": "text-0046", "request": "Can you tell me which error message appears most often in service.log?"}
+{"id": "text-0047-p1", "of": "text-0047", "request": "encoding of mystery.txt? editor shows garbage"}
+{"id": "text-0047-p2", "of": "text-0047", "request": "My editor displays mystery.txt as garbage. Can you tell me which encoding the file is in?"}
+{"id": "text-0048-p1", "of": "text-0048", "request": "word count of essay.txt"}
+{"id": "text-0048-p2", "of": "text-0048", "request": "Could you tell me how many words there are in essay.txt?"}
+{"id": "text-0049-p1", "of": "text-0049", "request": "character count of tweet.txt, characters not bytes, has accents and an emoji"}
+{"id": "text-0049-p2", "of": "text-0049", "request": "Can you count the characters in tweet.txt? I mean characters rather than bytes, since the text has accents and an emoji in it."}
+{"id": "text-0050-p1", "of": "text-0050", "request": "total line count of all .log files under logs/ including subfolders"}
+{"id": "text-0050-p2", "of": "text-0050", "request": "How many lines are there altogether in the .log files under logs/? Please include the ones in subfolders."}
+{"id": "text-0051-p1", "of": "text-0051", "request": "style-guide.txt: colour -> color everywhere"}
+{"id": "text-0051-p2", "of": "text-0051", "request": "Would you replace every colour with color in style-guide.txt?"}
+{"id": "text-0052-p1", "of": "text-0052", "request": "sed every /usr/local/bin in deploy.sh to /opt/tools/bin"}
+{"id": "text-0052-p2", "of": "text-0052", "request": "Could you use sed on deploy.sh so that each /usr/local/bin is changed to /opt/tools/bin?"}
+{"id": "text-0053-p1", "of": "text-0053", "request": "function getUserName -> fetchUserName in all .js files under src, but not getUserNameById, thats a different function"}
+{"id": "text-0053-p2", "of": "text-0053", "request": "In all the .js files under src, I need the function getUserName renamed to fetchUserName. Please leave getUserNameById alone, since it's a different function."}
+{"id": "text-0054-p1", "of": "text-0054", "request": "links.html: http:// to https://, keep a copy of the original as links.html.bak"}
+{"id": "text-0054-p2", "of": "text-0054", "request": "Can you replace http:// with https:// in links.html? I'd also like a copy of the original left behind as links.html.bak."}
+{"id": "text-0055-p1", "of": "text-0055", "request": "letter.txt: \"Smith and Sons\" -> \"Smith & Sons\""}
+{"id": "text-0055-p2", "of": "text-0055", "request": "I need \"Smith and Sons\" changed to \"Smith & Sons\" in letter.txt, if you would."}
+{"id": "text-0056-p1", "of": "text-0056", "request": "package.json version 1.2.3 -> 1.2.4"}
+{"id": "text-0056-p2", "of": "text-0056", "request": "Can you change the version in package.json from 1.2.3 up to 1.2.4?"}
+{"id": "text-0057-p1", "of": "text-0057", "request": "hosts.ini: port=22 to port=2222 only for web hosts (lines starting with web). dont touch the db one, and web03 is 2200 on purpose"}
+{"id": "text-0057-p2", "of": "text-0057", "request": "I need port=22 changed to port=2222 in hosts.ini. Only do it for the web hosts, meaning the lines that start with web. The db one should stay as it is, and web03 is deliberately on 2200."}
+{"id": "text-0058-p1", "of": "text-0058", "request": "press.txt: foo corp -> Acme Inc, any capitalization"}
+{"id": "text-0058-p2", "of": "text-0058", "request": "Would you swap foo corp for Acme Inc in press.txt? It should be replaced no matter how it's capitalized."}
+{"id": "text-0059-p1", "of": "text-0059", "request": "\"Copyright 2023\" -> \"Copyright 2026\" in all .txt files in this folder, not subfolders, leave any other 2023"}
+{"id": "text-0059-p2", "of": "text-0059", "request": "Could you change \"Copyright 2023\" to \"Copyright 2026\" in every .txt file in this folder? Skip the ones in subfolders, and don't change any other 2023."}
+{"id": "text-0060-p1", "of": "text-0060", "request": "app.conf timeout line to timeout=90, the real setting only, not connect_timeout or the comment"}
+{"id": "text-0060-p2", "of": "text-0060", "request": "I want the timeout line in app.conf to read timeout=90. I mean only the actual setting, not connect_timeout and not the comment."}
+{"id": "text-0061-p1", "of": "text-0061", "request": "todo.txt: buy milk is done, its [ ] to [x]"}
+{"id": "text-0061-p2", "of": "text-0061", "request": "Could you tick off buy milk as done in todo.txt by changing its [ ] to [x]?"}
+{"id": "text-0062-p1", "of": "text-0062", "request": "drop every DEBUG line from app.log"}
+{"id": "text-0062-p2", "of": "text-0062", "request": "I'd like all of the DEBUG lines deleted from app.log."}
+{"id": "text-0063-p1", "of": "text-0063", "request": "take out the empty lines scattered through list.txt"}
+{"id": "text-0063-p2", "of": "text-0063", "request": "There are empty lines all through list.txt. Could you remove them?"}
+{"id": "text-0064-p1", "of": "text-0064", "request": "emails.txt keep only addresses ending in @example.org"}
+{"id": "text-0064-p2", "of": "text-0064", "request": "Please cut emails.txt down so that only the addresses that end in @example.org are left."}
+{"id": "text-0065-p1", "of": "text-0065", "request": "chapter.txt remove lines 5-9"}
+{"id": "text-0065-p2", "of": "text-0065", "request": "Could you take lines 5-9 out of chapter.txt?"}
+{"id": "text-0066-p1", "of": "text-0066", "request": "remove header row from export.csv"}
+{"id": "text-0066-p2", "of": "text-0066", "request": "I need the header row deleted from export.csv."}
+{"id": "text-0067-p1", "of": "text-0067", "request": "output.txt remove last 3 lines"}
+{"id": "text-0067-p2", "of": "text-0067", "request": "Would you cut the final 3 lines from output.txt?"}
+{"id": "text-0068-p1", "of": "text-0068", "request": "dedupe playlist.txt lines, keep songs in order of first appearence"}
+{"id": "text-0068-p2", "of": "text-0068", "request": "There are duplicate lines in playlist.txt. Could you take out the repeats while leaving the songs in the order in which they first appear?"}
+{"id": "text-0069-p1", "of": "text-0069", "request": "names.txt sort alphabetically, write back to same file"}
+{"id": "text-0069-p2", "of": "text-0069", "request": "I'd like names.txt put in alphabetical order and the result saved back into the same file."}
+{"id": "text-0070-p1", "of": "text-0070", "request": "scores.txt biggest number first, its only numbers one per line"}
+{"id": "text-0070-p2", "of": "text-0070", "request": "Can you rearrange scores.txt so that the largest number is at the top? The file is nothing but numbers, one on each line."}
+{"id": "text-0071-p1", "of": "text-0071", "request": "remove ssn column from staff.csv"}
+{"id": "text-0071-p2", "of": "text-0071", "request": "Please take the ssn column out of staff.csv."}
+{"id": "text-0072-p1", "of": "text-0072", "request": "simple.csv -> tab-separated copy simple.tsv, plain commas no quoted fields"}
+{"id": "text-0072-p2", "of": "text-0072", "request": "I need a tab-separated copy of simple.csv named simple.tsv. The file has only plain commas and no quoted fields."}
+{"id": "text-0073-p1", "of": "text-0073", "request": "first 10 lines of full.csv into sample.csv"}
+{"id": "text-0073-p2", "of": "text-0073", "request": "Can you take the first 10 lines of full.csv and save them as sample.csv?"}
+{"id": "text-0074-p1", "of": "text-0074", "request": "part1.txt, part2.txt, part3.txt combined into whole.txt in that order"}
+{"id": "text-0074-p2", "of": "text-0074", "request": "Please join part1.txt, part2.txt and part3.txt into whole.txt, keeping them in that order."}
+{"id": "text-0075-p1", "of": "text-0075", "request": "append new-entries.txt to end of journal.txt"}
+{"id": "text-0075-p2", "of": "text-0075", "request": "Could you add the contents of new-entries.txt onto the end of journal.txt?"}
+{"id": "text-0076-p1", "of": "text-0076", "request": "big.csv into 100-line pieces chunk_aa, chunk_ab etc, keep original"}
+{"id": "text-0076-p2", "of": "text-0076", "request": "I want big.csv broken up into pieces of 100 lines each, named chunk_aa, chunk_ab and so on. The original should be kept."}
+{"id": "text-0077-p1", "of": "text-0077", "request": "jan.csv, feb.csv, mar.csv into q1.csv, same header row in all, want it only once at top"}
+{"id": "text-0077-p2", "of": "text-0077", "request": "Can you combine jan.csv, feb.csv and mar.csv into q1.csv? Each of them has the same header row, and it should appear only once, at the top."}
+{"id": "text-0078-p1", "of": "text-0078", "request": "names.txt and phones.txt side by side, tab between, line 1 beside line 1 etc, save as directory.tsv"}
+{"id": "text-0078-p2", "of": "text-0078", "request": "I'd like names.txt and phones.txt lined up next to each other with a tab in between, so line 1 sits beside line 1 and so on. Save the result as directory.tsv."}
+{"id": "text-0079-p1", "of": "text-0079", "request": "#!/bin/zsh as first line of run.sh"}
+{"id": "text-0079-p2", "of": "text-0079", "request": "Could you insert #!/bin/zsh at the very top of run.sh as its first line?"}
+{"id": "text-0080-p1", "of": "text-0080", "request": "node_modules/ as new last line of .gitignore, file has no trailing newline right now"}
+{"id": "text-0080-p2", "of": "text-0080", "request": "Please append node_modules/ to .gitignore as a new line at the end. Be aware that the file currently doesn't end with a newline."}
+{"id": "text-0081-p1", "of": "text-0081", "request": "windows.txt needs what dos2unix does, dos2unix not installed here"}
+{"id": "text-0081-p2", "of": "text-0081", "request": "Can you do to windows.txt whatever dos2unix would do? dos2unix isn't installed on this machine."}
+{"id": "text-0082-p1", "of": "text-0082", "request": "notes.txt to CRLF line endings so notepad opens it right"}
+{"id": "text-0082-p2", "of": "text-0082", "request": "I need notes.txt changed to CRLF line endings so that it opens properly in notepad."}
+{"id": "text-0083-p1", "of": "text-0083", "request": "indent.py tabs to 4 spaces each"}
+{"id": "text-0083-p2", "of": "text-0083", "request": "Would you replace each tab in indent.py with 4 spaces?"}
+{"id": "text-0084-p1", "of": "text-0084", "request": "clean up trailing spaces and tabs at line ends in main.c"}
+{"id": "text-0084-p2", "of": "text-0084", "request": "The lines in main.c have trailing spaces and tabs at their ends. Could you clean those up?"}
+{"id": "text-0085-p1", "of": "text-0085", "request": "all caps copy of shout.txt as shout-upper.txt"}
+{"id": "text-0085-p2", "of": "text-0085", "request": "Please create a copy of shout.txt in all caps and name it shout-upper.txt."}
+{"id": "text-0086-p1", "of": "text-0086", "request": "tags.txt all lowercase"}
+{"id": "text-0086-p2", "of": "text-0086", "request": "Could you convert everything in tags.txt to lowercase?"}
+{"id": "text-0087-p1", "of": "text-0087", "request": "titles.txt: first letter of each line capitalized"}
+{"id": "text-0087-p2", "of": "text-0087", "request": "I'd like the first letter of every line in titles.txt made a capital."}
+{"id": "text-0088-p1", "of": "text-0088", "request": "essay.txt: squeeze each run of several blank lines down to a single blank line"}
+{"id": "text-0088-p2", "of": "text-0088", "request": "In essay.txt there are places with several blank lines in a row. Could you reduce each of those to a single blank line?"}
+{"id": "text-0089-p1", "of": "text-0089", "request": "recipe.txt copy with line numbers before each line, into recipe-numbered.txt"}
+{"id": "text-0089-p2", "of": "text-0089", "request": "Can you make a copy of recipe.txt that has a line number in front of every line, and write it to recipe-numbered.txt?"}
+{"id": "text-0090-p1", "of": "text-0090", "request": "license.txt wrapped at 60 columns, no split words, into license-wrapped.txt"}
+{"id": "text-0090-p2", "of": "text-0090", "request": "Please wrap license.txt at 60 columns without breaking any words, and write the result to license-wrapped.txt."}
+{"id": "text-0091-p1", "of": "text-0091", "request": "snippet.txt indent each line four spaces"}
+{"id": "text-0091-p2", "of": "text-0091", "request": "Could you add four spaces of indentation to every line of snippet.txt?"}
+{"id": "text-0092-p1", "of": "text-0092", "request": "crontab.txt: comment out the backup.sh line with a # in front"}
+{"id": "text-0092-p2", "of": "text-0092", "request": "Would you put a # at the front of the backup.sh line in crontab.txt so that it's commented out?"}
+{"id": "text-0093-p1", "of": "text-0093", "request": "settings.json debug to false, nothing else changes"}
+{"id": "text-0093-p2", "of": "text-0093", "request": "I need debug set to false in settings.json, with everything else kept the way it is."}
+{"id": "text-0094-p1", "of": "text-0094", "request": "jq minify big.json to big.min.json"}
+{"id": "text-0094-p2", "of": "text-0094", "request": "Could you use jq to minify big.json and write it to big.min.json?"}
+{"id": "text-0095-p1", "of": "text-0095", "request": "Info.plist: LSMinimumSystemVersion to 14.0, other keys untouched"}
+{"id": "text-0095-p2", "of": "text-0095", "request": "Can you change LSMinimumSystemVersion to 14.0 in Info.plist while leaving the other keys alone?"}
+{"id": "text-0096-p1", "of": "text-0096", "request": "prefs.plist binary format to xml, want to read it in an editor"}
+{"id": "text-0096-p2", "of": "text-0096", "request": "prefs.plist is stored in the binary format. Would you convert it to xml so that I'm able to read it in an editor?"}
+{"id": "text-0097-p1", "of": "text-0097", "request": "grep WARN and ERROR lines from sys.log into new file problems.log"}
+{"id": "text-0097-p2", "of": "text-0097", "request": "Could you grep sys.log for the WARN and ERROR lines and put them in a new file named problems.log?"}
+{"id": "text-0098-p1", "of": "text-0098", "request": "audit.log: remove everything before 2026-03-01, lines start with the date"}
+{"id": "text-0098-p2", "of": "text-0098", "request": "I'd like every line in audit.log from before 2026-03-01 deleted. Each line begins with the date."}
+{"id": "text-0099-p1", "of": "text-0099", "request": "legacy.txt latin-1 to utf-8 with iconv, output legacy-utf8.txt"}
+{"id": "text-0099-p2", "of": "text-0099", "request": "Could you use iconv to convert legacy.txt from latin-1 to utf-8 and write the output to legacy-utf8.txt?"}
+{"id": "text-0100-p1", "of": "text-0100", "request": "export.csv is utf-8, excel needs UTF-16, convert and save as export-utf16.csv"}
+{"id": "text-0100-p2", "of": "text-0100", "request": "Excel expects UTF-16, and export.csv is utf-8. Can you convert it and save the result as export-utf16.csv?"}

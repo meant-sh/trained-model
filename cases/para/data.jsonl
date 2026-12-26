@@ -1,0 +1,200 @@
+{"id": "data-0001-p1", "of": "data-0001", "request": "contacts.csv -> emails.csv, only the name and email columns"}
+{"id": "data-0001-p2", "of": "data-0001", "request": "Please copy only the name and email columns from contacts.csv into a new file called emails.csv."}
+{"id": "data-0002-p1", "of": "data-0002", "request": "staff.csv without the ssn column, saved as staff_public.csv"}
+{"id": "data-0002-p2", "of": "data-0002", "request": "I need a copy of staff.csv called staff_public.csv that has every column except ssn, can you make that?"}
+{"id": "data-0003-p1", "of": "data-0003", "request": "reorder inventory.tsv columns (its sku, qty, name now) to name, sku, qty and write to inventory_by_name.tsv"}
+{"id": "data-0003-p2", "of": "data-0003", "request": "The columns in inventory.tsv are sku, qty, name. Please write a version to inventory_by_name.tsv where name comes first, followed by sku and then qty."}
+{"id": "data-0004-p1", "of": "data-0004", "request": "get rid of the notes column in tickets.csv, edit the file in place"}
+{"id": "data-0004-p2", "of": "data-0004", "request": "Can you take the notes column out of tickets.csv? I want the file itself modified, not a copy."}
+{"id": "data-0005-p1", "of": "data-0005", "request": "just the company names from clients.csv into companies.txt, one per line, no header (fields are quoted and have commas inside)"}
+{"id": "data-0005-p2", "of": "data-0005", "request": "Some fields in clients.csv are quoted and contain commas. Could you put only the company names into companies.txt, one on each line, and leave the header out?"}
+{"id": "data-0006-p1", "of": "data-0006", "request": "orders.csv, show the orders from the west region"}
+{"id": "data-0006-p2", "of": "data-0006", "request": "Can you show me the orders in orders.csv that came from the west region?"}
+{"id": "data-0007-p1", "of": "data-0007", "request": "sales.csv rows with amount above 500 into big_sales.csv, header line kept"}
+{"id": "data-0007-p2", "of": "data-0007", "request": "I'd like big_sales.csv to hold the rows from sales.csv whose amount is more than 500, and please keep the header line too."}
+{"id": "data-0008-p1", "of": "data-0008", "request": "readings.tsv rows with temp from 20 to 25 inclusive"}
+{"id": "data-0008-p2", "of": "data-0008", "request": "Which rows in readings.tsv have a temp between 20 and 25? Include 20 and 25 themselves."}
+{"id": "data-0009-p1", "of": "data-0009", "request": "remove every booking with status cancelled from bookings.csv"}
+{"id": "data-0009-p2", "of": "data-0009", "request": "Please get rid of all the bookings in bookings.csv whose status column says cancelled."}
+{"id": "data-0010-p1", "of": "data-0010", "request": "count of rows in signups.csv where plan = pro"}
+{"id": "data-0010-p2", "of": "data-0010", "request": "In signups.csv, how many of the rows have pro as the plan?"}
+{"id": "data-0011-p1", "of": "data-0011", "request": "names of the people in members.csv that joined in 2024"}
+{"id": "data-0011-p2", "of": "data-0011", "request": "Who joined in 2024? Print the names of those people from members.csv."}
+{"id": "data-0012-p1", "of": "data-0012", "request": "homes under 300000 from listings.csv into cheap.csv, with the header (adresses are quoted and have commas)"}
+{"id": "data-0012-p2", "of": "data-0012", "request": "The addresses in listings.csv are quoted and have commas in them. Please write only the homes priced below 300000 to cheap.csv, header included."}
+{"id": "data-0013-p1", "of": "data-0013", "request": "add up the amount column of expenses.csv"}
+{"id": "data-0013-p2", "of": "data-0013", "request": "What does the amount column in expenses.csv add up to?"}
+{"id": "data-0014-p1", "of": "data-0014", "request": "average score in scores.tsv"}
+{"id": "data-0014-p2", "of": "data-0014", "request": "Could you tell me what the mean score is in scores.tsv?"}
+{"id": "data-0015-p1", "of": "data-0015", "request": "products.csv - whats the highest price"}
+{"id": "data-0015-p2", "of": "data-0015", "request": "What is the highest price that appears in products.csv?"}
+{"id": "data-0016-p1", "of": "data-0016", "request": "name of the cheapest product in pricelist.csv (name and price columns)"}
+{"id": "data-0016-p2", "of": "data-0016", "request": "Looking at the name and price columns of pricelist.csv, which product has the lowest price? Show its name."}
+{"id": "data-0017-p1", "of": "data-0017", "request": "orders.csv amount totals for each region"}
+{"id": "data-0017-p2", "of": "data-0017", "request": "Can you add up the amount for each region in orders.csv and show me the totals?"}
+{"id": "data-0018-p1", "of": "data-0018", "request": "number of orders per status in orders.csv"}
+{"id": "data-0018-p2", "of": "data-0018", "request": "For every status in orders.csv, how many orders are there?"}
+{"id": "data-0019-p1", "of": "data-0019", "request": "number of distinct countries in visitors.csv"}
+{"id": "data-0019-p2", "of": "data-0019", "request": "I'm wondering how many different countries show up in visitors.csv, can you count them?"}
+{"id": "data-0020-p1", "of": "data-0020", "request": "values of the dept column in employees.tsv, sorted alphabetically, no repeats"}
+{"id": "data-0020-p2", "of": "data-0020", "request": "I want to list the departments found in the dept column of employees.tsv in alphabetical order, showing each one only once."}
+{"id": "data-0021-p1", "of": "data-0021", "request": "employees.tsv: avg salary per dept"}
+{"id": "data-0021-p2", "of": "data-0021", "request": "What's the average salary in each dept in employees.tsv?"}
+{"id": "data-0022-p1", "of": "data-0022", "request": "top customer by total of the amount column in orders.csv"}
+{"id": "data-0022-p2", "of": "data-0022", "request": "Going by the sum of the amount column for each customer in orders.csv, which customer is our biggest?"}
+{"id": "data-0023-p1", "of": "data-0023", "request": "min and max temp in readings.tsv"}
+{"id": "data-0023-p2", "of": "data-0023", "request": "Would you tell me the lowest temp and the highest temp in readings.tsv?"}
+{"id": "data-0024-p1", "of": "data-0024", "request": "total of the amount column in invoices.csv, watch out some client names are quoted with commas in them"}
+{"id": "data-0024-p2", "of": "data-0024", "request": "Please add up the amount column in invoices.csv. Be careful, because some of the client names are quoted and contain commas."}
+{"id": "data-0025-p1", "of": "data-0025", "request": "number of records in subscribers.csv excluding the header"}
+{"id": "data-0025-p2", "of": "data-0025", "request": "Leaving the header out of the count, how many records does subscribers.csv have?"}
+{"id": "data-0026-p1", "of": "data-0026", "request": "orders.csv: sum of the amount column where customer is acme and date (like 2025-01-14) is from jan 1 to mar 31 2025"}
+{"id": "data-0026-p2", "of": "data-0026", "request": "In orders.csv, how much does the amount column add up to for rows whose customer is acme and whose date column (formatted like 2025-01-14) falls between jan 1 and mar 31 2025?"}
+{"id": "data-0027-p1", "of": "data-0027", "request": "top 3 products by total of the units column in units.csv (columns date, product, units; one line per day and product), best seller first"}
+{"id": "data-0027-p2", "of": "data-0027", "request": "Each line of units.csv is one day and one product, in columns named date, product and units. Could you tell me the 3 products with the most units sold overall, starting with the best seller?"}
+{"id": "data-0028-p1", "of": "data-0028", "request": "scores.csv ordered by score (2nd column) descending -> ranked.csv, header kept at the top"}
+{"id": "data-0028-p2", "of": "data-0028", "request": "Can you write scores.csv to ranked.csv sorted by score, which is the second column, with the highest first? The header needs to stay as the top line."}
+{"id": "data-0029-p1", "of": "data-0029", "request": "events.csv, order by date column (the 3rd) earliest first, header stays line 1, write back to same file"}
+{"id": "data-0029-p2", "of": "data-0029", "request": "I want events.csv sorted on its date column, the third column, from earliest to latest, with the header still on the first line, and the result saved over the same file."}
+{"id": "data-0030-p1", "of": "data-0030", "request": "people.tsv by age youngest first (its name, tab, age, no header), just show it"}
+{"id": "data-0030-p2", "of": "data-0030", "request": "people.tsv has no header, each line is a name, a tab and an age. Could you print it sorted by age starting with the youngest?"}
+{"id": "data-0031-p1", "of": "data-0031", "request": "payments.csv -> payments_by_date.csv sorted oldest first, header first. dates are in the 2nd column like 03/15/2024 (month/day/year)"}
+{"id": "data-0031-p2", "of": "data-0031", "request": "The 2nd column of payments.csv holds dates such as 03/15/2024, which is month/day/year. Please write it to payments_by_date.csv ordered from oldest to newest and leave the header as the first line."}
+{"id": "data-0032-p1", "of": "data-0032", "request": "employees.csv sorted by dept (column 3) a-z, then salary (column 4) high to low within a dept, print it"}
+{"id": "data-0032-p2", "of": "data-0032", "request": "I need you to show employees.csv ordered by dept, the third column, from a-z, and within each dept by salary, the fourth column, from highest to lowest."}
+{"id": "data-0033-p1", "of": "data-0033", "request": "sort stock.tsv lines on the 3rd column (qty) largest first, write over the file. no header in it"}
+{"id": "data-0033-p2", "of": "data-0033", "request": "stock.tsv has no header. Please reorder its lines by the 3rd column (qty) so the biggest number comes first, and overwrite the file with the result."}
+{"id": "data-0034-p1", "of": "data-0034", "request": "3 cheapest rows in catalog.csv by price (3rd column), cheapest first"}
+{"id": "data-0034-p2", "of": "data-0034", "request": "Which 3 rows of catalog.csv are the cheapest? The price is in the third column. Show them with the cheapest one first."}
+{"id": "data-0035-p1", "of": "data-0035", "request": "drop the repeated lines in emails.csv, keep the order as is"}
+{"id": "data-0035-p2", "of": "data-0035", "request": "There are repeated lines in emails.csv. Could you remove the repeats from the file without changing the order of the lines?"}
+{"id": "data-0036-p1", "of": "data-0036", "request": "sorted distinct lines of tags.txt into unique_tags.txt"}
+{"id": "data-0036-p2", "of": "data-0036", "request": "Please write each distinct line of tags.txt once, in sorted order, to unique_tags.txt."}
+{"id": "data-0037-p1", "of": "data-0037", "request": "customers.csv has several rows with the same email, keep just the first row per email, output to customers_dedup.csv"}
+{"id": "data-0037-p2", "of": "data-0037", "request": "In customers.csv one email can appear on several rows. Could you write a version to customers_dedup.csv that keeps only the first row for each email?"}
+{"id": "data-0038-p1", "of": "data-0038", "request": "lines in hosts.csv that occur more than once"}
+{"id": "data-0038-p2", "of": "data-0038", "request": "Are there any lines in hosts.csv that appear more than once? Show me which ones."}
+{"id": "data-0039-p1", "of": "data-0039", "request": "most common referrer in referrals.csv and its count"}
+{"id": "data-0039-p2", "of": "data-0039", "request": "I'd like to know which referrer appears most often in referrals.csv, and how many times it appears."}
+{"id": "data-0040-p1", "of": "data-0040", "request": "purchases.csv plus a last column with each customer's name, looked up by customer_id in customers.csv, saved as purchases_named.csv"}
+{"id": "data-0040-p2", "of": "data-0040", "request": "Is there a way to look up each customer_id from purchases.csv in customers.csv and add the customer's name as a last column? Save the result as purchases_named.csv."}
+{"id": "data-0041-p1", "of": "data-0041", "request": "name and office for ids found in both staff.tsv (id, name) and offices.tsv (id, office)"}
+{"id": "data-0041-p2", "of": "data-0041", "request": "staff.tsv lists id and name, and offices.tsv lists id and office. For the ids that appear in both files, can you show the name and the office?"}
+{"id": "data-0042-p1", "of": "data-0042", "request": "ids in all_users.csv that arent in active.csv"}
+{"id": "data-0042-p2", "of": "data-0042", "request": "Can you tell me which ids from all_users.csv do not appear in active.csv?"}
+{"id": "data-0043-p1", "of": "data-0043", "request": "names.txt and phones.txt joined line by line with a comma in between, save as directory.csv"}
+{"id": "data-0043-p2", "of": "data-0043", "request": "I want directory.csv to have names.txt and phones.txt next to each other on each line, separated by a comma. Can you make that?"}
+{"id": "data-0044-p1", "of": "data-0044", "request": "jan.csv feb.csv mar.csv merged into q1.csv, same header in all of them so only one header at the top"}
+{"id": "data-0044-p2", "of": "data-0044", "request": "Please merge jan.csv, feb.csv and mar.csv into q1.csv. Each one has the same header, and it should appear only once, at the top."}
+{"id": "data-0045-p1", "of": "data-0045", "request": "make a tab separated version of data.csv called data.tsv"}
+{"id": "data-0045-p2", "of": "data-0045", "request": "Please convert data.csv to tab separated and name the result data.tsv."}
+{"id": "data-0046-p1", "of": "data-0046", "request": "export.tsv (tab delimited) to a comma separated copy, export.csv"}
+{"id": "data-0046-p2", "of": "data-0046", "request": "export.tsv is delimited with tabs. Could you make me a copy named export.csv that is comma separated?"}
+{"id": "data-0047-p1", "of": "data-0047", "request": "addresses.csv to tab separated addresses.tsv. some fields are double quoted with commas inside, keep those commas, drop the quotes"}
+{"id": "data-0047-p2", "of": "data-0047", "request": "I need addresses.csv turned into a tab separated file called addresses.tsv. A few fields are in double quotes and have commas inside them. Those commas have to stay, and the quotes should be removed."}
+{"id": "data-0048-p1", "of": "data-0048", "request": "members.psv has | between fields, write members.csv that uses commas instead"}
+{"id": "data-0048-p2", "of": "data-0048", "request": "The fields in members.psv are separated by |. Can you create members.csv with commas in place of them?"}
+{"id": "data-0049-p1", "of": "data-0049", "request": "roster.csv as a table, columns lined up"}
+{"id": "data-0049-p2", "of": "data-0049", "request": "Can you show roster.csv as a table so that the columns line up?"}
+{"id": "data-0050-p1", "of": "data-0050", "request": "add id,name,score as the first line of results.csv, the header is missing"}
+{"id": "data-0050-p2", "of": "data-0050", "request": "The header is missing from results.csv. Please insert id,name,score as the first line of the file."}
+{"id": "data-0051-p1", "of": "data-0051", "request": "tasks.csv -> tasks_numbered.csv with a new first column called n that numbers the rows (first data row is 1, next is 2...)"}
+{"id": "data-0051-p2", "of": "data-0051", "request": "I need to add row numbers to tasks.csv. Put them in a new first column called n, where the first data row gets 1, the next one 2 and so on, and write the output to tasks_numbered.csv."}
+{"id": "data-0052-p1", "of": "data-0052", "request": "drop the header line from upload.csv"}
+{"id": "data-0052-p2", "of": "data-0052", "request": "The header line in upload.csv shouldn't be there any more. Could you take it out of the file?"}
+{"id": "data-0053-p1", "of": "data-0053", "request": "shipments.csv into one file for each region (west.csv, east.csv and so on), header row at the start of every file"}
+{"id": "data-0053-p2", "of": "data-0053", "request": "I'd like shipments.csv broken up by region, one file per region, like west.csv, east.csv and so on. Every one of those files should begin with the header row."}
+{"id": "data-0054-p1", "of": "data-0054", "request": "split transactions.tsv by type into by_type/card.tsv, by_type/cash.tsv etc. its tab separated payee, type, amount with no header"}
+{"id": "data-0054-p2", "of": "data-0054", "request": "transactions.tsv has no header and its tab separated columns are payee, type, amount. Could you divide it up by type, into by_type/card.tsv, by_type/cash.tsv etc.?"}
+{"id": "data-0055-p1", "of": "data-0055", "request": "uppercase the country column (3rd one) in airports.csv in place, leave the header and other columns as they are"}
+{"id": "data-0055-p2", "of": "data-0055", "request": "In airports.csv the country column (the 3rd one) should be uppercase. Please change the file in place and leave the header and the other columns as they are."}
+{"id": "data-0056-p1", "of": "data-0056", "request": "grades.csv: status pending -> done. only in the status column (the last one), since assignment titles have that word too"}
+{"id": "data-0056-p2", "of": "data-0056", "request": "Wherever the status in grades.csv is pending, please change it to done. Do that only in the status column (the last one), because the assignment titles contain that word as well."}
+{"id": "data-0057-p1", "of": "data-0057", "request": "cart.csv needs a 4th column named total = qty times price on every row, change the file itself"}
+{"id": "data-0057-p2", "of": "data-0057", "request": "I'd like you to update cart.csv itself so it has a 4th column named total, holding qty times price for every row."}
+{"id": "data-0058-p1", "of": "data-0058", "request": "header plus first 10 data rows of big.csv into sample.csv"}
+{"id": "data-0058-p2", "of": "data-0058", "request": "Please put the header and the first 10 data rows from big.csv into sample.csv."}
+{"id": "data-0059-p1", "of": "data-0059", "request": "column names of wide.csv, one per line"}
+{"id": "data-0059-p2", "of": "data-0059", "request": "Would you list the column names in wide.csv for me, one per line?"}
+{"id": "data-0060-p1", "of": "data-0060", "request": "strip the spaces before and after the commas in messy.csv, in place, dont touch spaces inside the values"}
+{"id": "data-0060-p2", "of": "data-0060", "request": "In messy.csv there are spaces before and after the commas. Could you remove those in place while leaving the spaces inside the values alone?"}
+{"id": "data-0061-p1", "of": "data-0061", "request": "package.json version?"}
+{"id": "data-0061-p2", "of": "data-0061", "request": "Can you tell me which version package.json says it is?"}
+{"id": "data-0062-p1", "of": "data-0062", "request": "database port in config.json"}
+{"id": "data-0062-p2", "of": "data-0062", "request": "According to config.json, what port is the database using?"}
+{"id": "data-0063-p1", "of": "data-0063", "request": "top level keys in settings.json"}
+{"id": "data-0063-p2", "of": "data-0063", "request": "What are the top level keys of settings.json? Please list them."}
+{"id": "data-0064-p1", "of": "data-0064", "request": "users.json, names of users with role admin"}
+{"id": "data-0064-p2", "of": "data-0064", "request": "Which users in users.json have the role admin? I just need their names."}
+{"id": "data-0065-p1", "of": "data-0065", "request": "number of items in the array in todos.json"}
+{"id": "data-0065-p2", "of": "data-0065", "request": "How many items are there in the array that todos.json contains?"}
+{"id": "data-0066-p1", "of": "data-0066", "request": "count of todos in todos.json that arent done yet"}
+{"id": "data-0066-p2", "of": "data-0066", "request": "Help me count the todos in todos.json that are not done yet."}
+{"id": "data-0067-p1", "of": "data-0067", "request": "nicely indented version of compact.json (its all on one line) into pretty.json"}
+{"id": "data-0067-p2", "of": "data-0067", "request": "Everything in compact.json is on one line. Could you write a nicely indented version of it to pretty.json?"}
+{"id": "data-0068-p1", "of": "data-0068", "request": "data.json minified -> data.min.json"}
+{"id": "data-0068-p2", "of": "data-0068", "request": "Can you please produce a minified copy of data.json and save it as data.min.json?"}
+{"id": "data-0069-p1", "of": "data-0069", "request": "app.json: debug should be false, the top level one, not the one under features"}
+{"id": "data-0069-p2", "of": "data-0069", "request": "Please change debug to false in app.json. I mean the top level debug, not the one under features."}
+{"id": "data-0070-p1", "of": "data-0070", "request": "config.json, timeout under server to 60, leave the other timeout settings in that file alone"}
+{"id": "data-0070-p2", "of": "data-0070", "request": "Can you set the timeout under server in config.json to 60? That file has other timeout settings as well, and those shouldn't be touched."}
+{"id": "data-0071-p1", "of": "data-0071", "request": "deploy.json environments list needs staging added"}
+{"id": "data-0071-p2", "of": "data-0071", "request": "How would I put staging into the environments list in deploy.json?"}
+{"id": "data-0072-p1", "of": "data-0072", "request": "remove the apiKey field from service.json, about to share the file"}
+{"id": "data-0072-p2", "of": "data-0072", "request": "I'm about to share service.json, so could you remove the apiKey field from it first?"}
+{"id": "data-0073-p1", "of": "data-0073", "request": "defaults.json with overrides.json merged on top -> merged.json. overrides values win, nested objects merged key by key, not replaced whole"}
+{"id": "data-0073-p2", "of": "data-0073", "request": "Please layer overrides.json over defaults.json and save the result as merged.json. Where both have a value the one from overrides wins, and nested objects should be merged key by key and not replaced whole."}
+{"id": "data-0074-p1", "of": "data-0074", "request": "combine the json arrays in part1.json and part2.json into a single array in all.json, part1 items first"}
+{"id": "data-0074-p2", "of": "data-0074", "request": "part1.json and part2.json both contain a json array. Could you put them together as a single array in all.json, with the part1 items coming first?"}
+{"id": "data-0075-p1", "of": "data-0075", "request": "events.jsonl (one json object per line) to events.csv, columns ts,user,action, with a header line"}
+{"id": "data-0075-p2", "of": "data-0075", "request": "events.jsonl has one json object per line. Could you convert it into events.csv with a header line and the columns ts,user,action?"}
+{"id": "data-0076-p1", "of": "data-0076", "request": "count the lines in app.jsonl with level error"}
+{"id": "data-0076-p2", "of": "data-0076", "request": "Could you tell me how many of the lines in app.jsonl have error as their level?"}
+{"id": "data-0077-p1", "of": "data-0077", "request": "users in events.jsonl, each name only once"}
+{"id": "data-0077-p2", "of": "data-0077", "request": "I'd like a list of the users that appear in events.jsonl, with each name shown just once."}
+{"id": "data-0078-p1", "of": "data-0078", "request": "total for the cart in cart.json, every item has a price and a qty"}
+{"id": "data-0078-p2", "of": "data-0078", "request": "The items in cart.json each have a price and a qty. How much does the whole cart add up to?"}
+{"id": "data-0079-p1", "of": "data-0079", "request": "name and email of every entry in users.json, one user per line"}
+{"id": "data-0079-p2", "of": "data-0079", "request": "For each entry in users.json, could you show the name and email, with one user on each line?"}
+{"id": "data-0080-p1", "of": "data-0080", "request": "repo with the most stars in repos.json"}
+{"id": "data-0080-p2", "of": "data-0080", "request": "Out of the repos in repos.json, which one has the most stars?"}
+{"id": "data-0081-p1", "of": "data-0081", "request": "remove users with active set to false from users.json, leave the others exactly as they are, write back to the same file"}
+{"id": "data-0081-p2", "of": "data-0081", "request": "I'd like you to take out the users in users.json that have active set to false. The rest should stay exactly as they are, and the result should be saved to the same file."}
+{"id": "data-0082-p1", "of": "data-0082", "request": "people.csv (header name,age then rows) to people.json, an array of objects with name and age keys"}
+{"id": "data-0082-p2", "of": "data-0082", "request": "people.csv starts with a header (name,age) followed by rows. Could you create people.json from it as an array of objects that have name and age keys?"}
+{"id": "data-0083-p1", "of": "data-0083", "request": "CFBundleShortVersionString from Info.plist"}
+{"id": "data-0083-p2", "of": "data-0083", "request": "Would you tell me what CFBundleShortVersionString is set to in Info.plist?"}
+{"id": "data-0084-p1", "of": "data-0084", "request": "prefs.plist to json, call it prefs.json, leave the plist file as it is"}
+{"id": "data-0084-p2", "of": "data-0084", "request": "I need a json version of prefs.plist saved as prefs.json. Please keep the plist file as it is."}
+{"id": "data-0085-p1", "of": "data-0085", "request": "names of the packages under dependencies in package.json, names only, not the dev ones"}
+{"id": "data-0085-p2", "of": "data-0085", "request": "Can you list the packages under dependencies in package.json? I only want the names, and I don't want the dev ones."}
+{"id": "data-0086-p1", "of": "data-0086", "request": "number of events per action in events.jsonl"}
+{"id": "data-0086-p2", "of": "data-0086", "request": "How many events are there for each action in events.jsonl?"}
+{"id": "data-0087-p1", "of": "data-0087", "request": "tables in shop.db"}
+{"id": "data-0087-p2", "of": "data-0087", "request": "Can you show me which tables exist in shop.db?"}
+{"id": "data-0088-p1", "of": "data-0088", "request": "row count of the customers table in shop.db"}
+{"id": "data-0088-p2", "of": "data-0088", "request": "I need you to count the rows in the customers table of shop.db for me."}
+{"id": "data-0089-p1", "of": "data-0089", "request": "shop.db - emails of customers living in Berlin"}
+{"id": "data-0089-p2", "of": "data-0089", "request": "Which customers in shop.db live in Berlin? I need their emails."}
+{"id": "data-0090-p1", "of": "data-0090", "request": "sum of the total column for orders with status paid in shop.db"}
+{"id": "data-0090-p2", "of": "data-0090", "request": "For the orders in shop.db whose status is paid, what does the total column add up to?"}
+{"id": "data-0091-p1", "of": "data-0091", "request": "products table in shop.db -> products.csv, include a header row"}
+{"id": "data-0091-p2", "of": "data-0091", "request": "Can you please save the products table from shop.db as products.csv, and include a header row?"}
+{"id": "data-0092-p1", "of": "data-0092", "request": "app.db users table: remove users with an email ending in @test.local"}
+{"id": "data-0092-p2", "of": "data-0092", "request": "In the users table of app.db, please remove every user whose email ends with @test.local."}
+{"id": "data-0093-p1", "of": "data-0093", "request": "shop.db, order 1042 should be marked as shipped"}
+{"id": "data-0093-p2", "of": "data-0093", "request": "I want to set order 1042 to shipped in shop.db."}
+{"id": "data-0094-p1", "of": "data-0094", "request": "import leads.csv into crm.db as a new table called leads, first line of the csv has the column names"}
+{"id": "data-0094-p2", "of": "data-0094", "request": "I want the contents of leads.csv in a new table called leads in crm.db. The first line of the csv holds the column names. Can you load it?"}
+{"id": "data-0095-p1", "of": "data-0095", "request": "shop.db: number of orders each customer has placed, customer's name shown with the count"}
+{"id": "data-0095-p2", "of": "data-0095", "request": "Using shop.db, could you show how many orders each customer has placed, with the customer's name next to the count?"}
+{"id": "data-0096-p1", "of": "data-0096", "request": "columns of the orders table in shop.db"}
+{"id": "data-0096-p2", "of": "data-0096", "request": "Please show me which columns the orders table in shop.db has."}
+{"id": "data-0097-p1", "of": "data-0097", "request": "name and email of every customer in shop.db with at least one order, written to buyers.tsv, tab separated, no header, sorted by name, each customer once"}
+{"id": "data-0097-p2", "of": "data-0097", "request": "Could you write buyers.tsv from shop.db? It should have the name and email of every customer who has at least one order, tab separated with no header, sorted by name, and with each customer listed once."}
+{"id": "data-0098-p1", "of": "data-0098", "request": "name of the highest priced product in shop.db"}
+{"id": "data-0098-p2", "of": "data-0098", "request": "In shop.db, which product has the highest price? I want its name."}
+{"id": "data-0099-p1", "of": "data-0099", "request": "whole shop.db database as sql statements, saved in shop.sql"}
+{"id": "data-0099-p2", "of": "data-0099", "request": "Is there a way to write out the whole shop.db database as sql statements to a file named shop.sql?"}
+{"id": "data-0100-p1", "of": "data-0100", "request": "number of orders placed in march 2025, shop.db, orders table, placed_on column"}
+{"id": "data-0100-p2", "of": "data-0100", "request": "The orders table in shop.db has a placed_on column. Can you count the orders that were placed in march 2025?"}

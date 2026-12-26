@@ -1,0 +1,200 @@
+{"id": "panalyst-0001-p1", "of": "panalyst-0001", "request": "first 5 lines of sales_2024-03.csv"}
+{"id": "panalyst-0001-p2", "of": "panalyst-0001", "request": "Could you print out the first 5 lines of sales_2024-03.csv for me?"}
+{"id": "panalyst-0002-p1", "of": "panalyst-0002", "request": "column names of survey_wave2.csv, one per line"}
+{"id": "panalyst-0002-p2", "of": "panalyst-0002", "request": "Can you tell me what the column names are in survey_wave2.csv? I'd like them one per line."}
+{"id": "panalyst-0003-p1", "of": "panalyst-0003", "request": "last 3 rows of exports/orders_feb.csv, header line above them"}
+{"id": "panalyst-0003-p2", "of": "panalyst-0003", "request": "I'd like to see the last 3 rows of exports/orders_feb.csv, with the header line printed above them."}
+{"id": "panalyst-0004-p1", "of": "panalyst-0004", "request": "number of columns in 'responses (final).csv'"}
+{"id": "panalyst-0004-p2", "of": "panalyst-0004", "request": "Can you tell me how many columns there are in 'responses (final).csv'?"}
+{"id": "panalyst-0005-p1", "of": "panalyst-0005", "request": "how many rows in orders_2024-01.csv not counting the header"}
+{"id": "panalyst-0005-p2", "of": "panalyst-0005", "request": "What is the row count of orders_2024-01.csv once you take off the header?"}
+{"id": "panalyst-0006-p1", "of": "panalyst-0006", "request": "lines per csv file in exports, headers count too"}
+{"id": "panalyst-0006-p2", "of": "panalyst-0006", "request": "For each csv file in exports, can you give me its line count? Headers are included, I only want the number of lines per file."}
+{"id": "panalyst-0007-p1", "of": "panalyst-0007", "request": "number of responses in survey_q3.csv with consent = no"}
+{"id": "panalyst-0007-p2", "of": "panalyst-0007", "request": "In survey_q3.csv, how many of the responses have consent = no?"}
+{"id": "panalyst-0008-p1", "of": "panalyst-0008", "request": "how many rows of feedback_may.csv have consent no and country DE"}
+{"id": "panalyst-0008-p2", "of": "panalyst-0008", "request": "Could you count the rows in feedback_may.csv where consent is no and country is DE at the same time?"}
+{"id": "panalyst-0009-p1", "of": "panalyst-0009", "request": "sum of the amount column in invoices_2024-04.csv"}
+{"id": "panalyst-0009-p2", "of": "panalyst-0009", "request": "Could you total up the amount column of invoices_2024-04.csv?"}
+{"id": "panalyst-0010-p1", "of": "panalyst-0010", "request": "sum amount in invoices_may.csv, only rows where paid is yes"}
+{"id": "panalyst-0010-p2", "of": "panalyst-0010", "request": "What does amount in invoices_may.csv add up to if you only take the ones where paid is yes?"}
+{"id": "panalyst-0011-p1", "of": "panalyst-0011", "request": "amount totals for each region in sales_h1.csv, one line per region"}
+{"id": "panalyst-0011-p2", "of": "panalyst-0011", "request": "From sales_h1.csv, could you give me the total of amount for each region, with one line per region?"}
+{"id": "panalyst-0012-p1", "of": "panalyst-0012", "request": "merge monthly files sales_2024-01.csv through sales_2024-06.csv into sales_h1.csv, only one header row"}
+{"id": "panalyst-0012-p2", "of": "panalyst-0012", "request": "Could you put the monthly files sales_2024-01.csv through sales_2024-06.csv together into sales_h1.csv, so that there is only one header row?"}
+{"id": "panalyst-0013-p1", "of": "panalyst-0013", "request": "every csv in monthly/ joined into all_months.csv here, header line only once at the top"}
+{"id": "panalyst-0013-p2", "of": "panalyst-0013", "request": "Could you combine every csv that sits in monthly/ into all_months.csv here? The header line should appear only once, at the top."}
+{"id": "panalyst-0014-p1", "of": "panalyst-0014", "request": "add new_batch.csv onto the end of master.csv, dont repeat the header"}
+{"id": "panalyst-0014-p2", "of": "panalyst-0014", "request": "Could you append new_batch.csv to the end of master.csv, making sure the header is not repeated?"}
+{"id": "panalyst-0015-p1", "of": "panalyst-0015", "request": "exports/ should have one file per month of 2024, orders_2024-01.csv up to orders_2024-12.csv. which months are missing"}
+{"id": "panalyst-0015-p2", "of": "panalyst-0015", "request": "There is supposed to be one file per month of 2024 in exports/, named orders_2024-01.csv up to orders_2024-12.csv. Can you tell me which months are missing?"}
+{"id": "panalyst-0016-p1", "of": "panalyst-0016", "request": "lines that changed between customers_v1.csv and customers_v2.csv"}
+{"id": "panalyst-0016-p2", "of": "panalyst-0016", "request": "Can you show me the lines that changed between customers_v1.csv and customers_v2.csv?"}
+{"id": "panalyst-0017-p1", "of": "panalyst-0017", "request": "ids in panel_2023.txt but not in panel_2024.txt, each has one id per line, not sorted"}
+{"id": "panalyst-0017-p2", "of": "panalyst-0017", "request": "panel_2023.txt and panel_2024.txt each have one id per line and they aren't sorted. Which ids are in panel_2023.txt but not in panel_2024.txt?"}
+{"id": "panalyst-0018-p1", "of": "panalyst-0018", "request": "ids that are in both cohort_a.txt and cohort_b.txt"}
+{"id": "panalyst-0018-p2", "of": "panalyst-0018", "request": "Which ids exist in both cohort_a.txt and cohort_b.txt? Those are the ones I need."}
+{"id": "panalyst-0019-p1", "of": "panalyst-0019", "request": "dedupe the lines of emails.txt in place, keep the order they first appear in"}
+{"id": "panalyst-0019-p2", "of": "panalyst-0019", "request": "Could you take the duplicate lines out of emails.txt in place, while keeping the lines in the order they first appear in?"}
+{"id": "panalyst-0020-p1", "of": "panalyst-0020", "request": "tags.txt sorted alphabetically with repeats dropped, written back to the same file"}
+{"id": "panalyst-0020-p2", "of": "panalyst-0020", "request": "Could you sort tags.txt alphabetically, drop the repeats, and write the result back to the same file?"}
+{"id": "panalyst-0021-p1", "of": "panalyst-0021", "request": "lines that appear more than once in signup_ids.txt"}
+{"id": "panalyst-0021-p2", "of": "panalyst-0021", "request": "Is there any line in signup_ids.txt that is in there more than once? Show me those."}
+{"id": "panalyst-0022-p1", "of": "panalyst-0022", "request": "survey_latin1.csv is latin1, need it as utf-8 in a new file survey_utf8.csv"}
+{"id": "panalyst-0022-p2", "of": "panalyst-0022", "request": "The file survey_latin1.csv is in latin1. Could you convert it to utf-8 and save that as a new file, survey_utf8.csv?"}
+{"id": "panalyst-0023-p1", "of": "panalyst-0023", "request": "strip the carriage returns from the line ends of export.csv, it came from a Windows machine. edit the file itself"}
+{"id": "panalyst-0023-p2", "of": "panalyst-0023", "request": "export.csv was made on a Windows machine. Could you remove the carriage returns from the line ends, editing the file itself?"}
+{"id": "panalyst-0024-p1", "of": "panalyst-0024", "request": "analysis/model.py history, one line per commit"}
+{"id": "panalyst-0024-p2", "of": "panalyst-0024", "request": "Can you show me the history of analysis/model.py, with one line per commit?"}
+{"id": "panalyst-0025-p1", "of": "panalyst-0025", "request": "load_data.py is broken, restore it to how it was in the last commit, leave my other edits alone"}
+{"id": "panalyst-0025-p2", "of": "panalyst-0025", "request": "I've broken load_data.py. Could you put it back to the way it was in the last commit without touching my other edits?"}
+{"id": "panalyst-0026-p1", "of": "panalyst-0026", "request": "rows of orders_march.csv where status is refunded -> refunds.csv, header kept"}
+{"id": "panalyst-0026-p2", "of": "panalyst-0026", "request": "Could you take the rows in orders_march.csv where status is refunded and write them to refunds.csv? Please keep the header."}
+{"id": "panalyst-0027-p1", "of": "panalyst-0027", "request": "print just the email and plan columns of subscribers.csv"}
+{"id": "panalyst-0027-p2", "of": "panalyst-0027", "request": "From subscribers.csv I only want the email and plan columns. Could you print those?"}
+{"id": "panalyst-0028-p1", "of": "panalyst-0028", "request": "tx_q2.csv top 3 transactions by amount, biggest first, whole rows"}
+{"id": "panalyst-0028-p2", "of": "panalyst-0028", "request": "Which are the 3 biggest transactions by amount in tx_q2.csv? Please show the whole rows, with the biggest first."}
+{"id": "panalyst-0029-p1", "of": "panalyst-0029", "request": "reps that appear in sales_emea.csv, sorted, no repeats"}
+{"id": "panalyst-0029-p2", "of": "panalyst-0029", "request": "Could you give me a sorted list, without repeats, of the reps that appear in sales_emea.csv?"}
+{"id": "panalyst-0030-p1", "of": "panalyst-0030", "request": "requests from 14/Mar/2024 with status 500 in access.log (usual apache combined format)"}
+{"id": "panalyst-0030-p2", "of": "panalyst-0030", "request": "access.log uses the usual apache combined format. Can you show me the requests from 14/Mar/2024 that came back with status 500?"}
+{"id": "panalyst-0031-p1", "of": "panalyst-0031", "request": "app.log lines from 2024-05-02 between 09:00 and 09:59. every line starts with a timestamp like 2024-05-02T09:15:33"}
+{"id": "panalyst-0031-p2", "of": "panalyst-0031", "request": "Every line of app.log starts with a timestamp like 2024-05-02T09:15:33. Could you show me the lines from 2024-05-02 between 09:00 and 09:59?"}
+{"id": "panalyst-0032-p1", "of": "panalyst-0032", "request": "sku of every row with qty 0 in inventory.tsv, its tab separated"}
+{"id": "panalyst-0032-p2", "of": "panalyst-0032", "request": "inventory.tsv is a tab separated file. Could you list the sku for each row where qty is 0?"}
+{"id": "panalyst-0033-p1", "of": "panalyst-0033", "request": "which csvs under data, any depth, contain the customer id C-10482. file names only"}
+{"id": "panalyst-0033-p2", "of": "panalyst-0033", "request": "I'm looking for the customer id C-10482. Could you find every csv under data, at any depth, that contains it, and give me just the file names?"}
+{"id": "panalyst-0034-p1", "of": "panalyst-0034", "request": "partners.csv without the internal_notes column, saved as partners_public.csv"}
+{"id": "panalyst-0034-p2", "of": "panalyst-0034", "request": "Could you remove the internal_notes column from partners.csv and save what's left as partners_public.csv?"}
+{"id": "panalyst-0035-p1", "of": "panalyst-0035", "request": "mean of the score column in exam_results.csv"}
+{"id": "panalyst-0035-p2", "of": "panalyst-0035", "request": "Could you work out the mean of the score column in exam_results.csv for me?"}
+{"id": "panalyst-0036-p1", "of": "panalyst-0036", "request": "how many orders for each value of status in orders_week12.csv, most common on top"}
+{"id": "panalyst-0036-p2", "of": "panalyst-0036", "request": "In orders_week12.csv, could you count the orders for each value of status and put the most common one on top?"}
+{"id": "panalyst-0037-p1", "of": "panalyst-0037", "request": "access_0312.log: top 5 ip addresses by number of requests, ip is the first field on each line"}
+{"id": "panalyst-0037-p2", "of": "panalyst-0037", "request": "In access_0312.log the ip is the first field on each line. Which are the top 5 ip addresses by number of requests?"}
+{"id": "panalyst-0038-p1", "of": "panalyst-0038", "request": "sales_2024-02.csv units sold per product, only the West region"}
+{"id": "panalyst-0038-p2", "of": "panalyst-0038", "request": "For the West region only, how many units were sold per product in sales_2024-02.csv?"}
+{"id": "panalyst-0039-p1", "of": "panalyst-0039", "request": "percentage of rows in ab_test.csv with converted = 1"}
+{"id": "panalyst-0039-p2", "of": "panalyst-0039", "request": "Out of all the rows in ab_test.csv, what percentage have converted = 1?"}
+{"id": "panalyst-0040-p1", "of": "panalyst-0040", "request": "north.csv, south.csv and east.csv merged in that order into regions_all.csv, one header line, plus a new first column named source holding the file name each row came from"}
+{"id": "panalyst-0040-p2", "of": "panalyst-0040", "request": "Could you merge north.csv, south.csv and east.csv, in that order, into regions_all.csv? There should be one header line, and a new first column named source that holds the name of the file each row came from."}
+{"id": "panalyst-0041-p1", "of": "panalyst-0041", "request": "header for body_noheader.csv is in header.txt, make complete.csv with the header first then the body"}
+{"id": "panalyst-0041-p2", "of": "panalyst-0041", "request": "The header is missing from body_noheader.csv and sits in header.txt instead. Could you build complete.csv for me, with the header first and then the body?"}
+{"id": "panalyst-0042-p1", "of": "panalyst-0042", "request": "ids.txt and scores.txt match up row by row, join them side by side with a comma in between into id_scores.csv"}
+{"id": "panalyst-0042-p2", "of": "panalyst-0042", "request": "The rows of ids.txt and scores.txt line up one to one. Could you put them side by side, with a comma in between, and write that into id_scores.csv?"}
+{"id": "panalyst-0043-p1", "of": "panalyst-0043", "request": "csv files directly in reports/ that are completely empty (0 bytes), ignoring the archive subfolder"}
+{"id": "panalyst-0043-p2", "of": "panalyst-0043", "request": "Looking only at the csv files directly in reports/ and ignoring the archive subfolder, which ones are completely empty (0 bytes)?"}
+{"id": "panalyst-0044-p1", "of": "panalyst-0044", "request": "csv files in monthly/ with only the header and no data rows"}
+{"id": "panalyst-0044-p2", "of": "panalyst-0044", "request": "Are there csv files in monthly/ that have just the header and no data rows? Tell me which ones."}
+{"id": "panalyst-0045-p1", "of": "panalyst-0045", "request": "files in daily/ are named extract_YYYY-MM-DD.json, which dates from 2024-03-01 to 2024-03-10 have no file"}
+{"id": "panalyst-0045-p2", "of": "panalyst-0045", "request": "The files in daily/ are named extract_YYYY-MM-DD.json. For the dates from 2024-03-01 to 2024-03-10, can you tell me which ones have no file?"}
+{"id": "panalyst-0046-p1", "of": "panalyst-0046", "request": "missing ids in wave1.csv, the id column should run from 1 to 40"}
+{"id": "panalyst-0046-p2", "of": "panalyst-0046", "request": "In wave1.csv the id column is supposed to run from 1 to 40. Can you tell me which ids are missing?"}
+{"id": "panalyst-0047-p1", "of": "panalyst-0047", "request": "data_clean.csv vs 'data_clean (copy).csv', byte for byte the same?"}
+{"id": "panalyst-0047-p2", "of": "panalyst-0047", "request": "Can you check whether data_clean.csv and 'data_clean (copy).csv' are the same byte for byte?"}
+{"id": "panalyst-0048-p1", "of": "panalyst-0048", "request": "export_new.csv = same rows as export_old.csv plus some new ones, row order changed. write only the new rows to added_rows.csv"}
+{"id": "panalyst-0048-p2", "of": "panalyst-0048", "request": "export_new.csv contains the same rows as export_old.csv and some new ones as well, but the order of the rows changed. Could you save only the rows that are new into added_rows.csv?"}
+{"id": "panalyst-0049-p1", "of": "panalyst-0049", "request": "which columns were added or removed between q1_export.csv and q2_export.csv, compare only the header rows"}
+{"id": "panalyst-0049-p2", "of": "panalyst-0049", "request": "Could you compare only the header rows of q1_export.csv and q2_export.csv and show me which columns were added or removed?"}
+{"id": "panalyst-0050-p1", "of": "panalyst-0050", "request": "everything i changed in clean.py since the last commit, staged or not"}
+{"id": "panalyst-0050-p2", "of": "panalyst-0050", "request": "Can I see all the changes I've made to clean.py since the last commit, whether they are staged or not?"}
+{"id": "panalyst-0051-p1", "of": "panalyst-0051", "request": "contacts.csv deduped on the email column, first row for each email kept, written to contacts_dedup.csv"}
+{"id": "panalyst-0051-p2", "of": "panalyst-0051", "request": "Could you remove duplicates from contacts.csv based on the email column, keeping the first row for each email, and write the result to contacts_dedup.csv?"}
+{"id": "panalyst-0052-p1", "of": "panalyst-0052", "request": "number of rows in ledger.csv that exactly repeat an earlier row, a row that shows up 3 times counts as 2 repeats"}
+{"id": "panalyst-0052-p2", "of": "panalyst-0052", "request": "In ledger.csv, how many rows are exact repeats of a row that came earlier? If a row shows up 3 times, that counts as 2 repeats."}
+{"id": "panalyst-0053-p1", "of": "panalyst-0053", "request": "every file under downloads whose content is identical to another files, some are exact copies of each other"}
+{"id": "panalyst-0053-p2", "of": "panalyst-0053", "request": "Under downloads there are files that are exact copies of each other. Could you list every file whose content is identical to that of another file?"}
+{"id": "panalyst-0054-p1", "of": "panalyst-0054", "request": "members.tsv is tab separated, want the same thing comma separated in members.csv"}
+{"id": "panalyst-0054-p2", "of": "panalyst-0054", "request": "members.tsv uses tabs. Could you give me the same data as comma separated, in members.csv?"}
+{"id": "panalyst-0055-p1", "of": "panalyst-0055", "request": "results.json (an array of objects) -> results.csv with a header and the columns id, name, score"}
+{"id": "panalyst-0055-p2", "of": "panalyst-0055", "request": "results.json holds an array of objects. Could you write a results.csv from it that has a header and the columns id, name, score?"}
+{"id": "panalyst-0056-p1", "of": "panalyst-0056", "request": "what encoding is legacy_export.txt, it shows wierd characters"}
+{"id": "panalyst-0056-p2", "of": "panalyst-0056", "request": "I'm getting weird characters in legacy_export.txt. Can you tell me what encoding it is?"}
+{"id": "panalyst-0057-p1", "of": "panalyst-0057", "request": "leads.csv: make the whole email column lowercase, save as leads_clean.csv, names and the rest stay as they are"}
+{"id": "panalyst-0057-p2", "of": "panalyst-0057", "request": "Could you lowercase everything in the email column of leads.csv and save that as leads_clean.csv? The names and the rest should stay as they are."}
+{"id": "panalyst-0058-p1", "of": "panalyst-0058", "request": "visit_date column in visits.csv looks like 03/14/2024 (month/day/year), write visits_iso.csv with that column as 2024-03-14, everything else untouched"}
+{"id": "panalyst-0058-p2", "of": "panalyst-0058", "request": "The visit_date column in visits.csv is written like 03/14/2024 (month/day/year). Could you write visits_iso.csv where that column reads like 2024-03-14 and everything else is left untouched?"}
+{"id": "panalyst-0059-p1", "of": "panalyst-0059", "request": "each csv in bigdata/ gzipped on its own, originals kept too"}
+{"id": "panalyst-0059-p2", "of": "panalyst-0059", "request": "Could you gzip every csv in bigdata/ separately, on its own, and keep the originals as well?"}
+{"id": "panalyst-0060-p1", "of": "panalyst-0060", "request": "gzip the .log files in old_logs, uncompressed ones arent needed afterwards"}
+{"id": "panalyst-0060-p2", "of": "panalyst-0060", "request": "Could you compress the .log files in old_logs with gzip? I won't need the uncompressed ones afterwards."}
+{"id": "panalyst-0061-p1", "of": "panalyst-0061", "request": "user_id of every line of events.jsonl (one json object per line) into user_ids.txt, plain values one per line, no quotes"}
+{"id": "panalyst-0061-p2", "of": "panalyst-0061", "request": "events.jsonl has one json object on each line. Could you pull out the user_id of every line into user_ids.txt, as plain values, one per line (no quotes)?"}
+{"id": "panalyst-0062-p1", "of": "panalyst-0062", "request": "print api_dump.json indented so a human can read it, its all on one line"}
+{"id": "panalyst-0062-p2", "of": "panalyst-0062", "request": "api_dump.json is all on one line. Could you print it indented, so that a human can read it?"}
+{"id": "panalyst-0063-p1", "of": "panalyst-0063", "request": "number of entries in the items array of catalog.json"}
+{"id": "panalyst-0063-p2", "of": "panalyst-0063", "request": "Can you tell me how many entries the items array of catalog.json has?"}
+{"id": "panalyst-0064-p1", "of": "panalyst-0064", "request": "orders_api.json is a json array of orders, sum the total field for the ones whose status is shipped"}
+{"id": "panalyst-0064-p2", "of": "panalyst-0064", "request": "orders_api.json is a json array of orders. What does the total field add up to for the ones whose status is shipped?"}
+{"id": "panalyst-0065-p1", "of": "panalyst-0065", "request": "big_export.csv into pieces of 1000 lines each, named chunk_aa, chunk_ab and so on"}
+{"id": "panalyst-0065-p2", "of": "panalyst-0065", "request": "Could you break big_export.csv up into pieces of 1000 lines each, with the names chunk_aa, chunk_ab and so on?"}
+{"id": "panalyst-0066-p1", "of": "panalyst-0066", "request": "transactions.csv into files of 500 data rows each, header line repeated at the top of every piece, named part_aa.csv, part_ab.csv, ..."}
+{"id": "panalyst-0066-p2", "of": "panalyst-0066", "request": "Could you split transactions.csv into files with 500 data rows each, repeating the header line at the top of every piece? Please name them part_aa.csv, part_ab.csv, ..."}
+{"id": "panalyst-0067-p1", "of": "panalyst-0067", "request": "dump.sql in 100 KB pieces (1 KB = 1024 bytes), file names starting with dump_part_"}
+{"id": "panalyst-0067-p2", "of": "panalyst-0067", "request": "Could you split dump.sql into 100 KB pieces (1 KB = 1024 bytes), with file names that start with dump_part_?"}
+{"id": "panalyst-0068-p1", "of": "panalyst-0068", "request": "sales_all.csv split into one file per region in a by_region folder, named after the value in the region column (by_region/West.csv and so on), each starting with the header"}
+{"id": "panalyst-0068-p2", "of": "panalyst-0068", "request": "From sales_all.csv, could you write one file per region into a by_region folder? Each file should be named after the value in the region column (by_region/West.csv and so on) and start with the header."}
+{"id": "panalyst-0069-p1", "of": "panalyst-0069", "request": "header plus the first 100 data rows of population.csv, saved as sample.csv"}
+{"id": "panalyst-0069-p2", "of": "panalyst-0069", "request": "Could you take the header and the first 100 data rows of population.csv and save them as sample.csv?"}
+{"id": "panalyst-0070-p1", "of": "panalyst-0070", "request": "readings.csv thinned to every 10th data row (the 10th, 20th, 30th ...) plus the header, saved as readings_sample.csv"}
+{"id": "panalyst-0070-p2", "of": "panalyst-0070", "request": "Could you reduce readings.csv to every 10th data row (the 10th, 20th, 30th ...) plus the header, and save that as readings_sample.csv?"}
+{"id": "panalyst-0071-p1", "of": "panalyst-0071", "request": "Q1 2024 files (sales_2024-01.csv, sales_2024-02.csv and sales_2024-03.csv) archived into q1_2024.tar.gz, csvs stay where they are"}
+{"id": "panalyst-0071-p2", "of": "panalyst-0071", "request": "Could you archive the Q1 2024 files, meaning sales_2024-01.csv, sales_2024-02.csv and sales_2024-03.csv, into q1_2024.tar.gz? The csvs should be left where they are."}
+{"id": "panalyst-0072-p1", "of": "panalyst-0072", "request": "whole q2 folder zipped into q2_backup.zip, folder deleted afterwards"}
+{"id": "panalyst-0072-p2", "of": "panalyst-0072", "request": "Could you zip the whole q2 folder into q2_backup.zip and then delete the folder?"}
+{"id": "panalyst-0073-p1", "of": "panalyst-0073", "request": "list the contents of archive_2023.tar.gz, dont unpack anything"}
+{"id": "panalyst-0073-p2", "of": "panalyst-0073", "request": "Can you list what is in archive_2023.tar.gz for me? Just a listing, please don't unpack anything."}
+{"id": "panalyst-0074-p1", "of": "panalyst-0074", "request": "extract archive_q4.tar.gz into a new folder named restored, not here"}
+{"id": "panalyst-0074-p2", "of": "panalyst-0074", "request": "Could you extract archive_q4.tar.gz for me? It should go into a new folder named restored and not into this one."}
+{"id": "panalyst-0075-p1", "of": "panalyst-0075", "request": "only 2023/november.csv extracted from yearly.zip, nothing else"}
+{"id": "panalyst-0075-p2", "of": "panalyst-0075", "request": "I'd like just 2023/november.csv pulled out of yearly.zip, and nothing else."}
+{"id": "panalyst-0076-p1", "of": "panalyst-0076", "request": "whats the biggest file under data at any depth"}
+{"id": "panalyst-0076-p2", "of": "panalyst-0076", "request": "Which file under data is the biggest, looking at any depth?"}
+{"id": "panalyst-0077-p1", "of": "panalyst-0077", "request": "pdfs from downloads copied into papers/2024, no overwriting ones already there"}
+{"id": "panalyst-0077-p2", "of": "panalyst-0077", "request": "Could you copy all of the pdfs in downloads over to papers/2024, without overwriting any that are already there?"}
+{"id": "panalyst-0078-p1", "of": "panalyst-0078", "request": "notebooks folder packed into notebooks.tgz, .ipynb_checkpoints directories left out"}
+{"id": "panalyst-0078-p2", "of": "panalyst-0078", "request": "Could you pack up the notebooks folder as notebooks.tgz, leaving the .ipynb_checkpoints directories out of it?"}
+{"id": "panalyst-0079-p1", "of": "panalyst-0079", "request": "Q3 exports (export_2024-07.csv, export_2024-08.csv, export_2024-09.csv) go into archive/2024-Q3/, that folder doesnt exist yet"}
+{"id": "panalyst-0079-p2", "of": "panalyst-0079", "request": "I'd like the Q3 exports (export_2024-07.csv, export_2024-08.csv, export_2024-09.csv) moved into archive/2024-Q3/. That folder isn't there yet."}
+{"id": "panalyst-0080-p1", "of": "panalyst-0080", "request": ".tmp files in this folder only, delete them, not the ones in subfolders"}
+{"id": "panalyst-0080-p2", "of": "panalyst-0080", "request": "Could you delete the .tmp files that are in this folder itself? The ones in subfolders should not be deleted."}
+{"id": "panalyst-0081-p1", "of": "panalyst-0081", "request": "get rid of every .ipynb_checkpoints folder anywhere under this project"}
+{"id": "panalyst-0081-p2", "of": "panalyst-0081", "request": "Wherever there is a .ipynb_checkpoints folder under this project, could you remove it?"}
+{"id": "panalyst-0082-p1", "of": "panalyst-0082", "request": "tmp_*.csv files in scratch not modified in over 30 days, delete them"}
+{"id": "panalyst-0082-p2", "of": "panalyst-0082", "request": "Could you delete the tmp_*.csv files in scratch that have not been modified in over 30 days?"}
+{"id": "panalyst-0083-p1", "of": "panalyst-0083", "request": "every file in staging or its subfolders last modified before March 1 2024 should be deleted"}
+{"id": "panalyst-0083-p2", "of": "panalyst-0083", "request": "Could you delete all the files in staging or its subfolders whose last modification was before March 1 2024?"}
+{"id": "panalyst-0084-p1", "of": "panalyst-0084", "request": "empty out output, the folder itself stays"}
+{"id": "panalyst-0084-p2", "of": "panalyst-0084", "request": "Could you delete everything that is inside output? The folder itself should stay."}
+{"id": "panalyst-0085-p1", "of": "panalyst-0085", "request": "empty (zero byte) files under exports incl subfolders, delete them, no folders removed"}
+{"id": "panalyst-0085-p2", "of": "panalyst-0085", "request": "Could you delete the empty (zero byte) files under exports, with subfolders included? Please don't remove any folders."}
+{"id": "panalyst-0086-p1", "of": "panalyst-0086", "request": "rename the .CSV extensions here to lowercase .csv, rest of each name left alone"}
+{"id": "panalyst-0086-p2", "of": "panalyst-0086", "request": "The files here with a .CSV extension should have a lowercase .csv instead. Could you rename them and leave the rest of each name alone?"}
+{"id": "panalyst-0087-p1", "of": "panalyst-0087", "request": "file names in inbox: spaces become underscores"}
+{"id": "panalyst-0087-p2", "of": "panalyst-0087", "request": "Could you swap the spaces in the file names in inbox for underscores?"}
+{"id": "panalyst-0088-p1", "of": "panalyst-0088", "request": "commit report.ipynb only, message Update Q2 charts. other things i have staged arent ready, leave them staged"}
+{"id": "panalyst-0088-p2", "of": "panalyst-0088", "request": "Could you commit only report.ipynb with the message Update Q2 charts? I've got other things staged that aren't ready yet, and they should stay staged."}
+{"id": "panalyst-0089-p1", "of": "panalyst-0089", "request": "print etl.sh as it looked at the v1.0 tag, dont change my copy"}
+{"id": "panalyst-0089-p2", "of": "panalyst-0089", "request": "I'd like to see what etl.sh looked like at the v1.0 tag. Please just print it and don't change my copy."}
+{"id": "panalyst-0090-p1", "of": "panalyst-0090", "request": "pipeline.py back to the version from tag release-2, overwriting whats there now, staying on main"}
+{"id": "panalyst-0090-p2", "of": "panalyst-0090", "request": "Could you restore pipeline.py to the version from tag release-2 and overwrite what's there now? I want to stay on main."}
+{"id": "panalyst-0091-p1", "of": "panalyst-0091", "request": "commit that deleted old_cleaning.py?"}
+{"id": "panalyst-0091-p2", "of": "panalyst-0091", "request": "Can you find out which commit it was that deleted old_cleaning.py?"}
+{"id": "panalyst-0092-p1", "of": "panalyst-0092", "request": "results folder shouldnt be tracked in git anymore, files stay on disk"}
+{"id": "panalyst-0092-p2", "of": "panalyst-0092", "request": "I'd like git to stop tracking the results folder, but the files should be kept on disk."}
+{"id": "panalyst-0093-p1", "of": "panalyst-0093", "request": "number of commits per author in this repo"}
+{"id": "panalyst-0093-p2", "of": "panalyst-0093", "request": "Can you show me the commit counts by author for this repo?"}
+{"id": "panalyst-0094-p1", "of": "panalyst-0094", "request": "commited too early, undo the last commit but my changes must stay in the files"}
+{"id": "panalyst-0094-p2", "of": "panalyst-0094", "request": "I made that commit too early. Could you take the last commit back, while my changes stay in the files?"}
+{"id": "panalyst-0095-p1", "of": "panalyst-0095", "request": "commits whose message mentions outlier"}
+{"id": "panalyst-0095-p2", "of": "panalyst-0095", "request": "Which commits have a message that mentions outlier? Please list them."}
+{"id": "panalyst-0096-p1", "of": "panalyst-0096", "request": "commits that added or removed the text zscore in the code itself, not in the commit message"}
+{"id": "panalyst-0096-p2", "of": "panalyst-0096", "request": "I'm looking for the commits that added or removed the text zscore in the code itself (not in the commit message). Which ones are they?"}
+{"id": "panalyst-0097-p1", "of": "panalyst-0097", "request": "tables in study.db, its a sqlite file"}
+{"id": "panalyst-0097-p2", "of": "panalyst-0097", "request": "study.db is a sqlite file. Can you tell me which tables it has?"}
+{"id": "panalyst-0098-p1", "of": "panalyst-0098", "request": "responses table from survey.sqlite dumped to responses.csv with a header row"}
+{"id": "panalyst-0098-p2", "of": "panalyst-0098", "request": "Could you dump the responses table in survey.sqlite out to responses.csv, including a header row?"}
+{"id": "panalyst-0099-p1", "of": "panalyst-0099", "request": "measurements.csv loaded into a new table called measurements in lab.db, first line is the column names"}
+{"id": "panalyst-0099-p2", "of": "panalyst-0099", "request": "Could you load measurements.csv into lab.db as a new table called measurements? The first line is the column names."}
+{"id": "panalyst-0100-p1", "of": "panalyst-0100", "request": "notes that mention attrition, upper or lower case. notes are the .txt and .md files under notes/, any depth"}
+{"id": "panalyst-0100-p2", "of": "panalyst-0100", "request": "My notes are the .txt and .md files under notes/, at any depth. Which of them mention attrition, in upper or lower case?"}

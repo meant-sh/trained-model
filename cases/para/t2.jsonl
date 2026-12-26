@@ -1,0 +1,200 @@
+{"id": "t2-0001-p1", "of": "t2-0001", "request": "all .txt files here should be .md"}
+{"id": "t2-0001-p2", "of": "t2-0001", "request": "Could you change the extension on all the .txt files here from .txt to .md?"}
+{"id": "t2-0002-p1", "of": "t2-0002", "request": "jpeg files should have jpg as the extension"}
+{"id": "t2-0002-p2", "of": "t2-0002", "request": "Could you rename the jpeg files so their extension is jpg instead?"}
+{"id": "t2-0003-p1", "of": "t2-0003", "request": "rename .htm pages so they end in .html"}
+{"id": "t2-0003-p2", "of": "t2-0003", "request": "All of the .htm pages ought to end in .html instead, can you rename them?"}
+{"id": "t2-0004-p1", "of": "t2-0004", "request": "every .yaml in config should be .yml"}
+{"id": "t2-0004-p2", "of": "t2-0004", "request": "Inside config, please rename each .yaml file so that its extension is .yml."}
+{"id": "t2-0005-p1", "of": "t2-0005", "request": "each .tar.gz here should end in .tgz instead"}
+{"id": "t2-0005-p2", "of": "t2-0005", "request": "Could you rename every .tar.gz in here so that it ends in .tgz rather than .tar.gz?"}
+{"id": "t2-0006-p1", "of": "t2-0006", "request": "copy each .conf file to the same name with .bak in place of .conf"}
+{"id": "t2-0006-p2", "of": "t2-0006", "request": "For each .conf file, I'd like a copy whose name is the same except that .bak takes the place of .conf."}
+{"id": "t2-0007-p1", "of": "t2-0007", "request": "rename files ending .text to end .txt"}
+{"id": "t2-0007-p2", "of": "t2-0007", "request": "Any files that end .text should end .txt instead, please rename them."}
+{"id": "t2-0008-p1", "of": "t2-0008", "request": "everything in posts with .markdown should be .md instead"}
+{"id": "t2-0008-p2", "of": "t2-0008", "request": "For everything in posts, please replace the .markdown extension with .md."}
+{"id": "t2-0009-p1", "of": "t2-0009", "request": "sorted copy of each csv here next to it, same name but ending .sorted instead of .csv"}
+{"id": "t2-0009-p2", "of": "t2-0009", "request": "Next to each csv here, could you write a sorted copy that has the same name but ends in .sorted rather than .csv?"}
+{"id": "t2-0010-p1", "of": "t2-0010", "request": "*.backup should be *.bak"}
+{"id": "t2-0010-p2", "of": "t2-0010", "request": "Could you rename everything matching *.backup so it becomes *.bak?"}
+{"id": "t2-0011-p1", "of": "t2-0011", "request": "'budget 2026.numbers.csv' extension should be tsv"}
+{"id": "t2-0011-p2", "of": "t2-0011", "request": "Could you rename 'budget 2026.numbers.csv' so that its extension is tsv?"}
+{"id": "t2-0012-p1", "of": "t2-0012", "request": "rename everything in data ending with .jsonl to end with .ndjson"}
+{"id": "t2-0012-p2", "of": "t2-0012", "request": "In data, anything that ends with .jsonl should end with .ndjson instead, please rename it."}
+{"id": "t2-0013-p1", "of": "t2-0013", "request": "c files in src should have a .cpp extension, theyre really c++"}
+{"id": "t2-0013-p2", "of": "t2-0013", "request": "The c files in src are really c++, so could you rename them to have a .cpp extension?"}
+{"id": "t2-0014-p1", "of": "t2-0014", "request": "rename readings/*.dat to end in .csv, they are comma separated"}
+{"id": "t2-0014-p2", "of": "t2-0014", "request": "It turns out readings/*.dat are actually comma separated, so please rename them so they end in .csv."}
+{"id": "t2-0015-p1", "of": "t2-0015", "request": "videos in here: .mpeg should be .mpg"}
+{"id": "t2-0015-p2", "of": "t2-0015", "request": "For the videos in here, please rename them so .mpeg becomes .mpg."}
+{"id": "t2-0016-p1", "of": "t2-0016", "request": "every .md file copied to a .txt file, same base name"}
+{"id": "t2-0016-p2", "of": "t2-0016", "request": "For every .md file, could you make a copy that is a .txt file with the same base name?"}
+{"id": "t2-0017-p1", "of": "t2-0017", "request": "rename the .tiff files in scans to .tif"}
+{"id": "t2-0017-p2", "of": "t2-0017", "request": "There are .tiff files in scans, could you change them to .tif?"}
+{"id": "t2-0018-p1", "of": "t2-0018", "request": "JSON version of every .plist here beside it, same name with a .json extension, leave the plists as is"}
+{"id": "t2-0018-p2", "of": "t2-0018", "request": "Beside every .plist here, please write a JSON version that has the same name but a .json extension, and don't change the plists themselves."}
+{"id": "t2-0019-p1", "of": "t2-0019", "request": ".command files in tools should have a .sh extension instead"}
+{"id": "t2-0019-p2", "of": "t2-0019", "request": "Could you rename the .command files in tools so they have a .sh extension instead?"}
+{"id": "t2-0020-p1", "of": "t2-0020", "request": "rename .eml files in mail to .txt so my editor opens them"}
+{"id": "t2-0020-p2", "of": "t2-0020", "request": "So that my editor opens them, please change the .eml files in mail to be .txt."}
+{"id": "t2-0021-p1", "of": "t2-0021", "request": "fix names of files here that have .pdf twice, like invoice.pdf.pdf"}
+{"id": "t2-0021-p2", "of": "t2-0021", "request": "A few files here ended up with .pdf twice, like invoice.pdf.pdf. Could you rename those so the name is right?"}
+{"id": "t2-0022-p1", "of": "t2-0022", "request": "files ending in .txt.txt should have a single .txt, rename"}
+{"id": "t2-0022-p2", "of": "t2-0022", "request": "Could you rename the files that end in .txt.txt so they have just one .txt?"}
+{"id": "t2-0023-p1", "of": "t2-0023", "request": "pictures in scans with a doubled extension (.jpg.jpg), drop the extra one from the name"}
+{"id": "t2-0023-p2", "of": "t2-0023", "request": "A bunch of pictures in scans ended up with a doubled extension (.jpg.jpg). Please take the extra one off."}
+{"id": "t2-0024-p1", "of": "t2-0024", "request": "strip the .download ending from names of the files here"}
+{"id": "t2-0024-p2", "of": "t2-0024", "request": "Could you take the .download ending off the names of the files here?"}
+{"id": "t2-0025-p1", "of": "t2-0025", "request": "rename the .bak files in etc without the .bak"}
+{"id": "t2-0025-p2", "of": "t2-0025", "request": "For the .bak files in etc, please rename them so the .bak is gone from the name."}
+{"id": "t2-0026-p1", "of": "t2-0026", "request": "take .orig off the names of the .orig files git left after the merge, i checked, theyre the good versions"}
+{"id": "t2-0026-p2", "of": "t2-0026", "request": "After the merge git left .orig files around. I checked them and they are the good versions, so please rename them without the .orig."}
+{"id": "t2-0027-p1", "of": "t2-0027", "request": "strip .part off the end of each .part file name, downloads are finished"}
+{"id": "t2-0027-p2", "of": "t2-0027", "request": "The .part files have finished downloading, so could you rename each one without the .part on the end?"}
+{"id": "t2-0028-p1", "of": "t2-0028", "request": "re-enable the plugins: rename everything in plugins that has a trailing .disabled without it"}
+{"id": "t2-0028-p2", "of": "t2-0028", "request": "I want the plugins turned back on, so for everything in plugins whose name has a trailing .disabled, please take that off."}
+{"id": "t2-0029-p1", "of": "t2-0029", "request": "docx files with names ending in ' copy' (like 'offer copy.docx'): rename without the ' copy' bit"}
+{"id": "t2-0029-p2", "of": "t2-0029", "request": "Some docx files have names ending in ' copy', for example 'offer copy.docx'. Could you rename them so that ' copy' bit is gone?"}
+{"id": "t2-0030-p1", "of": "t2-0030", "request": "strip _final from the end of psd names, poster_final.psd becomes poster.psd"}
+{"id": "t2-0030-p2", "of": "t2-0030", "request": "Could you rename the psd files so _final is gone from the end of the name? For instance poster_final.psd becomes poster.psd."}
+{"id": "t2-0031-p1", "of": "t2-0031", "request": ".min.js files in dist should be plain .js (app.min.js to app.js etc)"}
+{"id": "t2-0031-p2", "of": "t2-0031", "request": "Could you rename the .min.js files in dist to plain .js, so that app.min.js turns into app.js and so on?"}
+{"id": "t2-0032-p1", "of": "t2-0032", "request": "rename pngs in icons without the @2x"}
+{"id": "t2-0032-p2", "of": "t2-0032", "request": "In icons, could you rename the png files so their names no longer have the @2x?"}
+{"id": "t2-0033-p1", "of": "t2-0033", "request": "markdown notes saved as name.md.txt, strip the .txt from those names"}
+{"id": "t2-0033-p2", "of": "t2-0033", "request": "My markdown notes ended up saved as name.md.txt. Could you take the .txt off of those names?"}
+{"id": "t2-0034-p1", "of": "t2-0034", "request": "strip .sh from the name of each script in bin, they shouldnt have an extension"}
+{"id": "t2-0034-p2", "of": "t2-0034", "request": "Scripts in bin should not have an extension, so please rename each one without the .sh."}
+{"id": "t2-0035-p1", "of": "t2-0035", "request": "csvs in exports with a doubled .csv.csv ending should have a single .csv"}
+{"id": "t2-0035-p2", "of": "t2-0035", "request": "Some csvs in exports have a doubled .csv.csv ending. Could you rename them so it is a single .csv?"}
+{"id": "t2-0036-p1", "of": "t2-0036", "request": "strip the \" (1)\" Safari added to the end of some mp3 names, so \"intro (1).mp3\" is just intro.mp3"}
+{"id": "t2-0036-p2", "of": "t2-0036", "request": "Some mp3 names got \" (1)\" added to the end by Safari, for example \"intro (1).mp3\". Could you rename them without it, so that one is just intro.mp3?"}
+{"id": "t2-0037-p1", "of": "t2-0037", "request": "folders with names ending in -old: rename without the -old"}
+{"id": "t2-0037-p2", "of": "t2-0037", "request": "Could you rename the folders whose names end in -old so that the -old is no longer there?"}
+{"id": "t2-0038-p1", "of": "t2-0038", "request": "fix every page in public saved with .html twice so theres a single .html"}
+{"id": "t2-0038-p2", "of": "t2-0038", "request": "Pages were saved with .html twice. Could you rename every one in public so there is a single .html?"}
+{"id": "t2-0039-p1", "of": "t2-0039", "request": "copy each .yml.template here to the same name without .template, it needs a real config"}
+{"id": "t2-0039-p2", "of": "t2-0039", "request": "Every .yml.template here needs a real config, so please copy each one to the same name with the .template left off."}
+{"id": "t2-0040-p1", "of": "t2-0040", "request": "symlink for every .sh script here, same name minus the .sh"}
+{"id": "t2-0040-p2", "of": "t2-0040", "request": "Could you make a symlink to each .sh script here, where the symlink has the same name minus the .sh?"}
+{"id": "t2-0041-p1", "of": "t2-0041", "request": "rename everything in bundles ending .zip.zip to end with one .zip"}
+{"id": "t2-0041-p2", "of": "t2-0041", "request": "In bundles, anything that ends .zip.zip should end with one .zip, could you rename those?"}
+{"id": "t2-0042-p1", "of": "t2-0042", "request": "txt files here are named like handbook-en-v3.txt, strip the version (whatever comes after the last dash) from the names, keep the .txt"}
+{"id": "t2-0042-p2", "of": "t2-0042", "request": "The txt files here have names like handbook-en-v3.txt. Could you rename them without the version, which is whatever comes after the last dash, while keeping the .txt?"}
+{"id": "t2-0043-p1", "of": "t2-0043", "request": "fix the doubled extension on 'Q3 report.final.docx.docx'"}
+{"id": "t2-0043-p2", "of": "t2-0043", "request": "Could you rename 'Q3 report.final.docx.docx' so that its extension is no longer doubled?"}
+{"id": "t2-0044-p1", "of": "t2-0044", "request": "md files here are named like 2025-03-14-standup.md, rename each to just its date (first 10 characters), keep the .md"}
+{"id": "t2-0044-p2", "of": "t2-0044", "request": "The md files here have names like 2025-03-14-standup.md. Could you rename each to only its date, meaning the first 10 characters, and keep the .md?"}
+{"id": "t2-0045-p1", "of": "t2-0045", "request": "jpgs named like 2023_lisbon_014.jpg: make a folder per year (first 4 characters), move every jpg into its year folder"}
+{"id": "t2-0045-p2", "of": "t2-0045", "request": "These jpgs have names like 2023_lisbon_014.jpg. Please create a folder for each year, which is the first 4 characters, and move every jpg into the folder for its year."}
+{"id": "t2-0046-p1", "of": "t2-0046", "request": "pdfs are named client_month.pdf (eg acme_march.pdf), sort them into folders named after the client, the part before the first underscore"}
+{"id": "t2-0046-p2", "of": "t2-0046", "request": "The pdfs follow the pattern client_month.pdf, for example acme_march.pdf. Could you sort them into folders named after the client, meaning the part before the first underscore?"}
+{"id": "t2-0047-p1", "of": "t2-0047", "request": "each pdf here renamed to just its invoice number (part before the first dash) plus .pdf"}
+{"id": "t2-0047-p2", "of": "t2-0047", "request": "Could you rename each pdf here so it is only its invoice number, which is the part before the first dash, plus .pdf?"}
+{"id": "t2-0048-p1", "of": "t2-0048", "request": "jpg names in camera: cut to first 8 characters (the date), keep .jpg"}
+{"id": "t2-0048-p2", "of": "t2-0048", "request": "Could you shorten the jpg names in camera to their first 8 characters, which is the date, while keeping .jpg?"}
+{"id": "t2-0049-p1", "of": "t2-0049", "request": "ticket id of each .txt file here, just print it, the part of its name before the first underscore"}
+{"id": "t2-0049-p2", "of": "t2-0049", "request": "For each .txt file here, could you print only the ticket id, i.e. the part of its name before the first underscore?"}
+{"id": "t2-0050-p1", "of": "t2-0050", "request": "every pdf in applicants renamed to only the surname (first word of its name), keep .pdf"}
+{"id": "t2-0050-p2", "of": "t2-0050", "request": "Could you rename every pdf in applicants to only the surname, which is the first word of its name, and keep .pdf?"}
+{"id": "t2-0051-p1", "of": "t2-0051", "request": "empty folder for each .tar.gz here, named after the part of the archive name before the first dot"}
+{"id": "t2-0051-p2", "of": "t2-0051", "request": "Please create an empty folder for each .tar.gz here, naming it with the part of the archive name that comes before the first dot."}
+{"id": "t2-0052-p1", "of": "t2-0052", "request": "each txt in tickets copied into the flat folder, named with only the ticket id (part before the first underscore) and .txt"}
+{"id": "t2-0052-p2", "of": "t2-0052", "request": "Can you copy each txt in tickets into the flat folder, giving the copy a name that is only the ticket id, meaning the part before the first underscore, and .txt?"}
+{"id": "t2-0053-p1", "of": "t2-0053", "request": "first three letters of each csv name here = airport code, move every csv into a folder named after its code"}
+{"id": "t2-0053-p2", "of": "t2-0053", "request": "Each csv name here starts with an airport code, which is its first three letters. Please move every csv into a folder named after its code."}
+{"id": "t2-0054-p1", "of": "t2-0054", "request": "episode names in show: cut to just the code at the front (first 6 characters, like S01E04), keep .mkv"}
+{"id": "t2-0054-p2", "of": "t2-0054", "request": "I'd like the episode names in show shortened so only the code at the front remains, that is the first 6 characters like S01E04, with .mkv kept."}
+{"id": "t2-0055-p1", "of": "t2-0055", "request": "symlink for each versioned folder here (node-22.4.0 and so on), named just after the tool (the bit before the first dash), pointing at that folder"}
+{"id": "t2-0055-p2", "of": "t2-0055", "request": "There are versioned folders here, node-22.4.0 and so on. For each one, could you make a symlink that points at that folder and is named just after the tool, the bit before the first dash?"}
+{"id": "t2-0056-p1", "of": "t2-0056", "request": "txt files here look like alpha-2026-01-final.txt, rename each to the part before the first dash plus .txt"}
+{"id": "t2-0056-p2", "of": "t2-0056", "request": "The txt files here look like alpha-2026-01-final.txt. Would you rename each one to the part before the first dash, plus .txt?"}
+{"id": "t2-0057-p1", "of": "t2-0057", "request": "csv files here look like sensor_a_20260110.csv, strip the date from the names (everything after the last underscore), keep .csv"}
+{"id": "t2-0057-p2", "of": "t2-0057", "request": "The csv files here look like sensor_a_20260110.csv. Please rename them with the date cut off, the date being everything after the last underscore, and keep .csv."}
+{"id": "t2-0058-p1", "of": "t2-0058", "request": "flac files in album start with a two digit track number, rename each to only that number plus .flac"}
+{"id": "t2-0058-p2", "of": "t2-0058", "request": "Each of the flac files in album starts with a two digit track number. Could you rename each to only that number plus .flac?"}
+{"id": "t2-0059-p1", "of": "t2-0059", "request": "each .pub key in keys renamed to just the user name (the part before the @), keep .pub"}
+{"id": "t2-0059-p2", "of": "t2-0059", "request": "I need each .pub key in keys renamed so it is just the user name, which is the part before the @, keeping .pub."}
+{"id": "t2-0060-p1", "of": "t2-0060", "request": "sql dumps are named table__date__kind.sql (two underscores between the parts), rename each to table.sql"}
+{"id": "t2-0060-p2", "of": "t2-0060", "request": "The sql dumps follow the pattern table__date__kind.sql, with two underscores between the parts. Can you rename each one to table.sql?"}
+{"id": "t2-0061-p1", "of": "t2-0061", "request": "first 5 characters of each docx name = project code. folder per code, move the docx files into them"}
+{"id": "t2-0061-p2", "of": "t2-0061", "request": "Each docx name begins with a project code, which is its first 5 characters. Please make a folder per code and move the docx files into them."}
+{"id": "t2-0062-p1", "of": "t2-0062", "request": "conf files here have dotted names such as web.prod.eu.conf, rename each to only the part before the first dot plus .conf, so web.conf"}
+{"id": "t2-0062-p2", "of": "t2-0062", "request": "The conf files here have dotted names such as web.prod.eu.conf. Could you rename each to only the part before the first dot plus .conf, which gives web.conf?"}
+{"id": "t2-0063-p1", "of": "t2-0063", "request": "one folder per host, logs moved inside. host = start of each .log name up to the first dot"}
+{"id": "t2-0063-p2", "of": "t2-0063", "request": "I'd like the logs grouped by host, where the host is the start of each .log name up to the first dot. Please make one folder per host and move the logs inside."}
+{"id": "t2-0064-p1", "of": "t2-0064", "request": "empty .txt note for every mov here, named with the first 8 characters of the mov's name"}
+{"id": "t2-0064-p2", "of": "t2-0064", "request": "For every mov here, can you create an empty .txt note whose name is the first 8 characters of the mov's name?"}
+{"id": "t2-0065-p1", "of": "t2-0065", "request": "contact cards here are named like jane+newsletter.vcf, rename each to only what comes before the first plus sign, with .vcf"}
+{"id": "t2-0065-p2", "of": "t2-0065", "request": "The contact cards here have names like jane+newsletter.vcf. Please rename each to only what comes before the first plus sign, with .vcf."}
+{"id": "t2-0066-p1", "of": "t2-0066", "request": "each epub here goes into a folder named with the first character of its file name"}
+{"id": "t2-0066-p2", "of": "t2-0066", "request": "Would you file each epub here into a folder whose name is the first character of the epub's file name?"}
+{"id": "t2-0067-p1", "of": "t2-0067", "request": "folder for each pdf here, named like the pdf but without the .pdf, then move the pdf into its folder"}
+{"id": "t2-0067-p2", "of": "t2-0067", "request": "For each pdf here, please make a folder named like the pdf but without the .pdf, and then move the pdf into its folder."}
+{"id": "t2-0068-p1", "of": "t2-0068", "request": "each folder with dashes in its name renamed to only the client name (the part before the first dash)"}
+{"id": "t2-0068-p2", "of": "t2-0068", "request": "Can you rename each folder that has dashes in its name so it is only the client name, which is the part before the first dash?"}
+{"id": "t2-0069-p1", "of": "t2-0069", "request": "each json here copied into a folder named after the first two characters of its name (the country code), create folders as needed"}
+{"id": "t2-0069-p2", "of": "t2-0069", "request": "The first two characters of each json name here are the country code. Please copy each json into a folder named after that code, creating the folders as needed."}
+{"id": "t2-0070-p1", "of": "t2-0070", "request": "tack .bak onto the end of every .conf file here"}
+{"id": "t2-0070-p2", "of": "t2-0070", "request": "Could you add .bak to the end of the name of every .conf file here?"}
+{"id": "t2-0071-p1", "of": "t2-0071", "request": "backup copy of each .ini here, same name with .bak added at the end"}
+{"id": "t2-0071-p2", "of": "t2-0071", "request": "I'd like a backup copy of each .ini here, where the copy has the same name with .bak added at the end."}
+{"id": "t2-0072-p1", "of": "t2-0072", "request": "README, LICENSE and AUTHORS should each get .txt added"}
+{"id": "t2-0072-p2", "of": "t2-0072", "request": "Can you add .txt to the names of README, LICENSE and AUTHORS?"}
+{"id": "t2-0073-p1", "of": "t2-0073", "request": "disable the addons: every file in addons gets .disabled added to the end of its name"}
+{"id": "t2-0073-p2", "of": "t2-0073", "request": "I want the addons switched off, so please add .disabled to the end of the name of every file in addons."}
+{"id": "t2-0074-p1", "of": "t2-0074", "request": "files in scripts have no extension, add .sh to each"}
+{"id": "t2-0074-p2", "of": "t2-0074", "request": "None of the files in scripts have an extension. Could you add .sh to each of them?"}
+{"id": "t2-0075-p1", "of": "t2-0075", "request": "all the .log files get .old added to the end"}
+{"id": "t2-0075-p2", "of": "t2-0075", "request": "Please add .old to the end of the name of all the .log files."}
+{"id": "t2-0076-p1", "of": "t2-0076", "request": "main.c and util.c: add .orig on the end"}
+{"id": "t2-0076-p2", "of": "t2-0076", "request": "Would you rename main.c and util.c by putting .orig on the end of each?"}
+{"id": "t2-0077-p1", "of": "t2-0077", "request": "each folder name here gets -2025 added to the end"}
+{"id": "t2-0077-p2", "of": "t2-0077", "request": "Can you add -2025 to the end of the name of each folder here?"}
+{"id": "t2-0078-p1", "of": "t2-0078", "request": "add .jpg to each file in raw, the camera dumped them with no extension and they are jpegs"}
+{"id": "t2-0078-p2", "of": "t2-0078", "request": "The camera dumped files into raw with no extension. They are jpegs, so please add .jpg to each one."}
+{"id": "t2-0079-p1", "of": "t2-0079", "request": "sorted copy of each txt here next to it, named the full original name plus .sorted, like guests.txt.sorted"}
+{"id": "t2-0079-p2", "of": "t2-0079", "request": "Next to each txt here, could you write a sorted copy whose name is the full original name plus .sorted, for example guests.txt.sorted?"}
+{"id": "t2-0080-p1", "of": "t2-0080", "request": ".iso files arent finished yet, add .part to the end of them"}
+{"id": "t2-0080-p2", "of": "t2-0080", "request": "The .iso files are not finished yet, so please add .part to the end of their names."}
+{"id": "t2-0081-p1", "of": "t2-0081", "request": "the two folders site and db: add .backup to the end of their names"}
+{"id": "t2-0081-p2", "of": "t2-0081", "request": "There are two folders, site and db. Please add .backup to the end of each of their names."}
+{"id": "t2-0082-p1", "of": "t2-0082", "request": "every html file in layouts gets .tmpl added on the end"}
+{"id": "t2-0082-p2", "of": "t2-0082", "request": "Could you append .tmpl to the name of every html file in layouts?"}
+{"id": "t2-0083-p1", "of": "t2-0083", "request": "'tax return 2025.pdf' gets .locked added to the end"}
+{"id": "t2-0083-p2", "of": "t2-0083", "request": "Can you add .locked to the end of the name 'tax return 2025.pdf'?"}
+{"id": "t2-0084-p1", "of": "t2-0084", "request": "every .md file here: put draft- in front of the name"}
+{"id": "t2-0084-p2", "of": "t2-0084", "request": "Please add draft- to the front of the name of every .md file here."}
+{"id": "t2-0085-p1", "of": "t2-0085", "request": "add rome_ to the front of each jpg name in trip"}
+{"id": "t2-0085-p2", "of": "t2-0085", "request": "Could you give each jpg in trip the prefix rome_ on its name?"}
+{"id": "t2-0086-p1", "of": "t2-0086", "request": "stick 2025- on the start of each pdf name here"}
+{"id": "t2-0086-p2", "of": "t2-0086", "request": "I'd like 2025- added to the start of the name of each pdf here."}
+{"id": "t2-0087-p1", "of": "t2-0087", "request": "put a leading underscore in front of every .scss file name in styles, sass partials need one"}
+{"id": "t2-0087-p2", "of": "t2-0087", "request": "Sass partials need a leading underscore, so could you put one in front of the name of every .scss file in styles?"}
+{"id": "t2-0088-p1", "of": "t2-0088", "request": "put a dot at the front of the names of notes.txt and todo.txt to hide them"}
+{"id": "t2-0088-p2", "of": "t2-0088", "request": "I'd like notes.txt and todo.txt hidden. Can you do that by putting a dot at the front of their names?"}
+{"id": "t2-0089-p1", "of": "t2-0089", "request": "every folder here: archived- at the start of its name"}
+{"id": "t2-0089-p2", "of": "t2-0089", "request": "Please add archived- to the start of the name of every folder here."}
+{"id": "t2-0090-p1", "of": "t2-0090", "request": "strip the IMG_ from the start of each jpg name"}
+{"id": "t2-0090-p2", "of": "t2-0090", "request": "Could you rename each jpg so the IMG_ at the start of its name is gone?"}
+{"id": "t2-0091-p1", "of": "t2-0091", "request": "strip the leading 'Copy of ' from the file names here"}
+{"id": "t2-0091-p2", "of": "t2-0091", "request": "Please rename the files here so the leading 'Copy of ' is no longer in their names."}
+{"id": "t2-0092-p1", "of": "t2-0092", "request": "take draft- off the front of the md file names"}
+{"id": "t2-0092-p2", "of": "t2-0092", "request": "Can you rename the md files so that draft- is gone from the front of their names?"}
+{"id": "t2-0093-p1", "of": "t2-0093", "request": "wav files in stems start with a two digit number and an underscore, like 03_bass.wav, strip that numbering from the front of the names"}
+{"id": "t2-0093-p2", "of": "t2-0093", "request": "The wav files in stems begin with a two digit number and an underscore, like 03_bass.wav. Could you rename them with that numbering taken off the front?"}
+{"id": "t2-0094-p1", "of": "t2-0094", "request": "each docx name gets -draft before the extension, so plan.docx becomes plan-draft.docx"}
+{"id": "t2-0094-p2", "of": "t2-0094", "request": "Please add -draft to each docx name just before the extension, so that plan.docx becomes plan-draft.docx."}
+{"id": "t2-0095-p1", "of": "t2-0095", "request": "put _small at the end of the name of the pngs in thumbs, but before .png"}
+{"id": "t2-0095-p2", "of": "t2-0095", "request": "For the pngs in thumbs, could you add _small at the end of the name, but before .png?"}
+{"id": "t2-0096-p1", "of": "t2-0096", "request": "copy each .key file here with ' backup' added to the name before the extension (talk.key gives 'talk backup.key')"}
+{"id": "t2-0096-p2", "of": "t2-0096", "request": "For each .key file here, I'd like a copy that has ' backup' added to the name before the extension. For example talk.key gives 'talk backup.key'."}
+{"id": "t2-0097-p1", "of": "t2-0097", "request": "add -v2 to the end of the name of every file in assets, before its extension, whatever the extension is"}
+{"id": "t2-0097-p2", "of": "t2-0097", "request": "Whatever the extension is, every file in assets should get -v2 at the end of its name but before its extension. Can you rename them that way?"}
+{"id": "t2-0098-p1", "of": "t2-0098", "request": "css files in build: put .min right before .css, e.g. site.css to site.min.css"}
+{"id": "t2-0098-p2", "of": "t2-0098", "request": "Would you rename the css files in build so .min sits right before .css? For example site.css turns into site.min.css."}
+{"id": "t2-0099-p1", "of": "t2-0099", "request": "each pdf name here gets -2025 before the .pdf"}
+{"id": "t2-0099-p2", "of": "t2-0099", "request": "Could you add -2025 to the name of each pdf here, placing it before the .pdf?"}
+{"id": "t2-0100-p1", "of": "t2-0100", "request": "copy every png in art to the same full name with .orig stuck on the end, before i edit them"}
+{"id": "t2-0100-p2", "of": "t2-0100", "request": "I'm about to edit them, so first please copy every png in art to the same full name with .orig stuck on the end."}

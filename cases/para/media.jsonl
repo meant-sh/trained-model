@@ -1,0 +1,200 @@
+{"id": "media-0001-p1", "of": "media-0001", "request": "convert logo.png to jpeg"}
+{"id": "media-0001-p2", "of": "media-0001", "request": "Could you give me logo.png in jpeg form, please?"}
+{"id": "media-0002-p1", "of": "media-0002", "request": "png version of banner.jpg as well, dont remove the jpg"}
+{"id": "media-0002-p2", "of": "media-0002", "request": "I also need banner.jpg as a png. Could you make one and keep the jpg around?"}
+{"id": "media-0003-p1", "of": "media-0003", "request": "jpg from IMG_0412.HEIC"}
+{"id": "media-0003-p2", "of": "media-0003", "request": "Could you please convert IMG_0412.HEIC into a jpg for me?"}
+{"id": "media-0004-p1", "of": "media-0004", "request": "'scan 03.png' to TIFF, print shop wants one"}
+{"id": "media-0004-p2", "of": "media-0004", "request": "Would you be able to make a TIFF out of 'scan 03.png'? That's what the print shop is asking for."}
+{"id": "media-0005-p1", "of": "media-0005", "request": "sticker.png as a gif"}
+{"id": "media-0005-p2", "of": "media-0005", "request": "Could you create a gif version of sticker.png for me?"}
+{"id": "media-0006-p1", "of": "media-0006", "request": "old-chart.bmp is huge. save as png instead, then delete the bmp"}
+{"id": "media-0006-p2", "of": "media-0006", "request": "That old-chart.bmp is huge. Could you save it as a png instead and then remove the bmp?"}
+{"id": "media-0007-p1", "of": "media-0007", "request": "vacation.jpg to heic to save space, keep the original"}
+{"id": "media-0007-p2", "of": "media-0007", "request": "I'd like to save space by turning vacation.jpg into a heic, but the original should stay. How do I do that?"}
+{"id": "media-0008-p1", "of": "media-0008", "request": "poster.tiff -> poster.jpg, jpeg quality 60"}
+{"id": "media-0008-p2", "of": "media-0008", "request": "Could you export poster.tiff to poster.jpg, using a jpeg quality of 60?"}
+{"id": "media-0009-p1", "of": "media-0009", "request": "JPEG of mockup.png, 85% quality, name it mockup-web.jpg"}
+{"id": "media-0009-p2", "of": "media-0009", "request": "Could you make me a JPEG from mockup.png at 85% quality and call it mockup-web.jpg?"}
+{"id": "media-0010-p1", "of": "media-0010", "request": "hero.png with longest side 800px, saved as hero-800.png"}
+{"id": "media-0010-p2", "of": "media-0010", "request": "Could you shrink hero.png until its longest side is 800px, then save that as hero-800.png?"}
+{"id": "media-0011-p1", "of": "media-0011", "request": "tall.jpg, resize the file itself, no side over 500 px"}
+{"id": "media-0011-p2", "of": "media-0011", "request": "Could you resize tall.jpg itself, in place, so that neither of its sides is over 500 px?"}
+{"id": "media-0012-p1", "of": "media-0012", "request": "copy of poster.png thats 300 pixel wide, named poster-300.png, proportions kept"}
+{"id": "media-0012-p2", "of": "media-0012", "request": "I need a copy of poster.png that is 300 pixel wide, called poster-300.png. Please keep the proportions."}
+{"id": "media-0013-p1", "of": "media-0013", "request": "scale portrait.jpg to 400 tall keeping proportions, put it in thumbs/ with the same filename"}
+{"id": "media-0013-p2", "of": "media-0013", "request": "Could you scale portrait.jpg to 400 tall with the same proportions and put the result into thumbs/ under the same filename?"}
+{"id": "media-0014-p1", "of": "media-0014", "request": "stretch banner.png to exactly 1200 wide by 300 high, output banner-1200x300.png"}
+{"id": "media-0014-p2", "of": "media-0014", "request": "Could you stretch banner.png so that it's exactly 1200 wide by 300 high, and write that to banner-1200x300.png?"}
+{"id": "media-0015-p1", "of": "media-0015", "request": "map.png at 50% scale saved as map-half.png"}
+{"id": "media-0015-p2", "of": "media-0015", "request": "Could you scale map.png down to 50% of its size and save the result as map-half.png?"}
+{"id": "media-0016-p1", "of": "media-0016", "request": "big-render.png is far too large. quarter of its current width and height, overwrite the file"}
+{"id": "media-0016-p2", "of": "media-0016", "request": "big-render.png is much too large. Could you bring it down to a quarter of its current width and height and overwrite the file?"}
+{"id": "media-0017-p1", "of": "media-0017", "request": "jpeg thumbnail of 'product shot.png', 300px wide, named thumb.jpg"}
+{"id": "media-0017-p2", "of": "media-0017", "request": "Could you make a jpeg thumbnail of 'product shot.png' that's 300px wide and call it thumb.jpg?"}
+{"id": "media-0018-p1", "of": "media-0018", "request": "sideways.png needs a 90 degrees clockwise rotation, overwrite it"}
+{"id": "media-0018-p2", "of": "media-0018", "request": "Could you rotate sideways.png by 90 degrees clockwise and overwrite it with the result?"}
+{"id": "media-0019-p1", "of": "media-0019", "request": "upside-down.png is upside down, rotated 180. corrected copy goes to fixed.png"}
+{"id": "media-0019-p2", "of": "media-0019", "request": "The image upside-down.png is upside down (rotated 180). Could you write a corrected copy of it to fixed.png?"}
+{"id": "media-0020-p1", "of": "media-0020", "request": "scan.png a quarter turn to the left, result saved as scan-left.png"}
+{"id": "media-0020-p2", "of": "media-0020", "request": "Could you give scan.png a quarter turn to the left and save what you get as scan-left.png?"}
+{"id": "media-0021-p1", "of": "media-0021", "request": "flip selfie.png left to right, save as selfie-mirrored.png"}
+{"id": "media-0021-p2", "of": "media-0021", "request": "Could you mirror selfie.png left to right and save the result as selfie-mirrored.png?"}
+{"id": "media-0022-p1", "of": "media-0022", "request": "reflection.png flipped top to bottom, change the file itself, no copy"}
+{"id": "media-0022-p2", "of": "media-0022", "request": "Could you flip reflection.png top to bottom? I want the file itself changed and no copy made."}
+{"id": "media-0023-p1", "of": "media-0023", "request": "400x400 square from the middle of wide.png, named square.png"}
+{"id": "media-0023-p2", "of": "media-0023", "request": "Could you crop wide.png to a 400x400 square taken from the middle and call it square.png?"}
+{"id": "media-0024-p1", "of": "media-0024", "request": "header.png cropped around the centre to 800 wide and 200 high, written to header-crop.png"}
+{"id": "media-0024-p2", "of": "media-0024", "request": "Could you crop header.png around the centre so it's 800 wide and 200 high, and write the result to header-crop.png?"}
+{"id": "media-0025-p1", "of": "media-0025", "request": "thumb.png padded out to 500x500 with a white background, saved as thumb-padded.png"}
+{"id": "media-0025-p2", "of": "media-0025", "request": "Could you pad thumb.png out to 500x500 on a white background and save it as thumb-padded.png?"}
+{"id": "media-0026-p1", "of": "media-0026", "request": "print.png should say 300 dpi in the file, no resampling, pixel size stays the same"}
+{"id": "media-0026-p2", "of": "media-0026", "request": "Could you mark print.png as 300 dpi in the file itself? Please don't resample it, the pixel size has to stay as it is."}
+{"id": "media-0027-p1", "of": "media-0027", "request": "pixel dimensions of cover.png"}
+{"id": "media-0027-p2", "of": "media-0027", "request": "Can you tell me how big cover.png is, measured in pixels?"}
+{"id": "media-0028-p1", "of": "media-0028", "request": "mystery.dat wont open anywhere, what image format is it really"}
+{"id": "media-0028-p2", "of": "media-0028", "request": "Nothing will open mystery.dat. Can you tell me what image format it really is?"}
+{"id": "media-0029-p1", "of": "media-0029", "request": "dpi of flyer.tiff"}
+{"id": "media-0029-p2", "of": "media-0029", "request": "Can you tell me what the dpi is on flyer.tiff?"}
+{"id": "media-0030-p1", "of": "media-0030", "request": "pngs in shots/ wider than 1000 pixels"}
+{"id": "media-0030-p2", "of": "media-0030", "request": "Which of the pngs in shots/ are wider than 1000 pixels? Please list them."}
+{"id": "media-0031-p1", "of": "media-0031", "request": "width and height for every jpg in gallery"}
+{"id": "media-0031-p2", "of": "media-0031", "request": "Could you show me the width and height of each jpg in gallery?"}
+{"id": "media-0032-p1", "of": "media-0032", "request": "overlay.png, is there an alpha channel"}
+{"id": "media-0032-p2", "of": "media-0032", "request": "Can you tell me whether overlay.png has an alpha channel?"}
+{"id": "media-0033-p1", "of": "media-0033", "request": "jpeg copies of all pngs in shots, into a new folder called shots-jpg"}
+{"id": "media-0033-p2", "of": "media-0033", "request": "Could you make jpeg copies of every png in shots and put them in a new folder called shots-jpg?"}
+{"id": "media-0034-p1", "of": "media-0034", "request": "all JPEGs in photos resized to at most 1024 on the long side, results go in the web folder, originals stay as they are"}
+{"id": "media-0034-p2", "of": "media-0034", "request": "Could you resize every JPEG in photos so the long side is at most 1024, and put the results in the web folder? The originals should stay just as they are."}
+{"id": "media-0035-p1", "of": "media-0035", "request": "200px-max thumbnails of the jpgs in gallery go in thumbs/. skip ones that already have a thumbnail there"}
+{"id": "media-0035-p2", "of": "media-0035", "request": "Could you make 200px-max thumbnails of the jpgs in gallery and put them into thumbs/? Any that already have a thumbnail there should be skipped."}
+{"id": "media-0036-p1", "of": "media-0036", "request": "every png in scans is upside down, rotate them 180 in place"}
+{"id": "media-0036-p2", "of": "media-0036", "request": "The pngs in scans all came out upside down. Could you rotate each of them 180 in place?"}
+{"id": "media-0037-p1", "of": "media-0037", "request": "HEICs in 'iPhone import' to jpg, beside the originals, heic files stay"}
+{"id": "media-0037-p2", "of": "media-0037", "request": "Could you convert the HEICs in 'iPhone import' to jpg and put each jpg next to its original? Please keep the heic files."}
+{"id": "media-0038-p1", "of": "media-0038", "request": "turn all bmp files here into png, and after that remove the bmps"}
+{"id": "media-0038-p2", "of": "media-0038", "request": "I'd like all the bmp files here converted to png. Once that's done the bmps can be removed."}
+{"id": "media-0039-p1", "of": "media-0039", "request": "there are .tiff files at various depths under archive/. each gets a png version right beside it, tiffs left alone"}
+{"id": "media-0039-p2", "of": "media-0039", "request": "There are .tiff files at various depths under archive/. Could you make a png version of each one right beside it and leave the tiffs alone?"}
+{"id": "media-0040-p1", "of": "media-0040", "request": "shrink any jpg in this folder wider than 1000px to 1000 wide, in place. smaller ones stay untouched"}
+{"id": "media-0040-p2", "of": "media-0040", "request": "Could you shrink every jpg in this folder that's wider than 1000px down to 1000 wide, in place? Please don't touch the smaller ones."}
+{"id": "media-0041-p1", "of": "media-0041", "request": "signed-form.png into a pdf, signed-form.pdf"}
+{"id": "media-0041-p2", "of": "media-0041", "request": "Could you turn signed-form.png into a pdf for me, named signed-form.pdf?"}
+{"id": "media-0042-p1", "of": "media-0042", "request": "invoice.pdf rendered as a png image named invoice.png"}
+{"id": "media-0042-p2", "of": "media-0042", "request": "I'd like invoice.pdf rendered as a png image and named invoice.png. Is that something you can do?"}
+{"id": "media-0043-p1", "of": "media-0043", "request": "convert notes.txt to rtf"}
+{"id": "media-0043-p2", "of": "media-0043", "request": "Could you turn notes.txt into an rtf for me, please?"}
+{"id": "media-0044-p1", "of": "media-0044", "request": "letter.rtf to a Word document"}
+{"id": "media-0044-p2", "of": "media-0044", "request": "I need letter.rtf as a Word document. Would you convert it?"}
+{"id": "media-0045-p1", "of": "media-0045", "request": "plain text of report.docx goes into report-text.txt"}
+{"id": "media-0045-p2", "of": "media-0045", "request": "Could you extract the plain text from report.docx and put it in report-text.txt?"}
+{"id": "media-0046-p1", "of": "media-0046", "request": "page.html down to plain text, saved as page.txt"}
+{"id": "media-0046-p2", "of": "media-0046", "request": "Could you reduce page.html to just its plain text and save that as page.txt?"}
+{"id": "media-0047-p1", "of": "media-0047", "request": "chapter.txt as an html file at site/chapter.html"}
+{"id": "media-0047-p2", "of": "media-0047", "request": "Could you turn chapter.txt into an html file and put it at site/chapter.html?"}
+{"id": "media-0048-p1", "of": "media-0048", "request": "docx of old-contract.doc please, its in the ancient word format"}
+{"id": "media-0048-p2", "of": "media-0048", "request": "old-contract.doc is still in the ancient word format. Could you make me a docx of it?"}
+{"id": "media-0049-p1", "of": "media-0049", "request": "intro.txt, body.txt and outro.txt, in that order, merged into one rtf called book.rtf"}
+{"id": "media-0049-p2", "of": "media-0049", "request": "Could you merge intro.txt, body.txt and outro.txt, in that order, into a single rtf named book.rtf?"}
+{"id": "media-0050-p1", "of": "media-0050", "request": "all rtf files in chapters/ combined into a single chapters.docx, filename order"}
+{"id": "media-0050-p2", "of": "media-0050", "request": "Could you combine every rtf file in chapters/ into a single chapters.docx, going in filename order?"}
+{"id": "media-0051-p1", "of": "media-0051", "request": "part1.docx and part2.docx together as one plain text file, combined.txt"}
+{"id": "media-0051-p2", "of": "media-0051", "request": "Could you join part1.docx and part2.docx so that I end up with a single plain text file called combined.txt?"}
+{"id": "media-0052-p1", "of": "media-0052", "request": "text of memo.docx"}
+{"id": "media-0052-p2", "of": "media-0052", "request": "Could you print out the text that's in memo.docx for me?"}
+{"id": "media-0053-p1", "of": "media-0053", "request": "docx versions of all the .doc files in legacy/, put them in converted/"}
+{"id": "media-0053-p2", "of": "media-0053", "request": "For the .doc files in legacy/, could you make a docx version of every one of them inside converted/?"}
+{"id": "media-0054-p1", "of": "media-0054", "request": "every rtf file in this folder as plain text, next to the rtf"}
+{"id": "media-0054-p2", "of": "media-0054", "request": "Could you make plain-text versions of all the rtf files in this folder and leave them next to the rtf files?"}
+{"id": "media-0055-p1", "of": "media-0055", "request": "word count of proposal.docx"}
+{"id": "media-0055-p2", "of": "media-0055", "request": "Can you tell me the number of words in proposal.docx?"}
+{"id": "media-0056-p1", "of": "media-0056", "request": "convert tone.wav to an m4a, aac"}
+{"id": "media-0056-p2", "of": "media-0056", "request": "Could you convert tone.wav into an m4a file with aac audio?"}
+{"id": "media-0057-p1", "of": "media-0057", "request": "need chime.wav as aiff"}
+{"id": "media-0057-p2", "of": "media-0057", "request": "How would I go about converting chime.wav to aiff?"}
+{"id": "media-0058-p1", "of": "media-0058", "request": "wav file from voice.aiff, the transcription tool needs it"}
+{"id": "media-0058-p2", "of": "media-0058", "request": "The transcription tool needs a wav file. Could you convert voice.aiff into one?"}
+{"id": "media-0059-p1", "of": "media-0059", "request": "loop.wav as caf"}
+{"id": "media-0059-p2", "of": "media-0059", "request": "Could you make me a caf version of loop.wav, please?"}
+{"id": "media-0060-p1", "of": "media-0060", "request": "interview.wav at 16 kHz, saved as interview-16k.wav"}
+{"id": "media-0060-p2", "of": "media-0060", "request": "Could you downsample interview.wav to 16 kHz and save the result as interview-16k.wav?"}
+{"id": "media-0061-p1", "of": "media-0061", "request": "stereo-take.wav to mono, output mono-take.wav"}
+{"id": "media-0061-p2", "of": "media-0061", "request": "Could you mix stereo-take.wav down to mono and save it as mono-take.wav?"}
+{"id": "media-0062-p1", "of": "media-0062", "request": "convert podcast.wav to podcast.m4a as AAC, mono, 22050 Hz"}
+{"id": "media-0062-p2", "of": "media-0062", "request": "Could you turn podcast.wav into podcast.m4a? It should be AAC, mono, and 22050 Hz."}
+{"id": "media-0063-p1", "of": "media-0063", "request": "aiff files in the aiff/ folder for every wav in samples/"}
+{"id": "media-0063-p2", "of": "media-0063", "request": "Could you convert each wav in samples/ to an aiff file and place it inside the aiff/ folder, please?"}
+{"id": "media-0064-p1", "of": "media-0064", "request": "convert song.m4a back to wav, uncompressed 16 bit"}
+{"id": "media-0064-p2", "of": "media-0064", "request": "Could you take song.m4a back to a wav that is uncompressed and 16 bit?"}
+{"id": "media-0065-p1", "of": "media-0065", "request": "duration of talk.wav"}
+{"id": "media-0065-p2", "of": "media-0065", "request": "Can you tell me how long talk.wav runs?"}
+{"id": "media-0066-p1", "of": "media-0066", "request": "mix.aiff sample rate"}
+{"id": "media-0066-p2", "of": "media-0066", "request": "Could you tell me what sample rate mix.aiff has?"}
+{"id": "media-0067-p1", "of": "media-0067", "request": "jingle.m4a, mono or stereo"}
+{"id": "media-0067-p2", "of": "media-0067", "request": "Can you tell me whether jingle.m4a is mono or stereo?"}
+{"id": "media-0068-p1", "of": "media-0068", "request": "what audio format is clip.audio, it has no proper extension"}
+{"id": "media-0068-p2", "of": "media-0068", "request": "There's no proper extension on clip.audio. Can you tell me what audio format that file is?"}
+{"id": "media-0069-p1", "of": "media-0069", "request": "convert settings.plist to the binary plist format"}
+{"id": "media-0069-p2", "of": "media-0069", "request": "I need settings.plist to be in the binary plist format. Could you change it?"}
+{"id": "media-0070-p1", "of": "media-0070", "request": "readable xml copy of prefs.plist as prefs.xml, its binary. original stays unchanged"}
+{"id": "media-0070-p2", "of": "media-0070", "request": "My prefs.plist is binary and I'd like a readable xml copy of it saved as prefs.xml. Please don't change the original."}
+{"id": "media-0071-p1", "of": "media-0071", "request": "Info.plist as JSON into bundle.json"}
+{"id": "media-0071-p2", "of": "media-0071", "request": "Could you export Info.plist to bundle.json in JSON form?"}
+{"id": "media-0072-p1", "of": "media-0072", "request": "config.json to an xml plist called config.plist"}
+{"id": "media-0072-p2", "of": "media-0072", "request": "Could you convert config.json into an xml plist and name it config.plist?"}
+{"id": "media-0073-p1", "of": "media-0073", "request": "CFBundleVersion from Info.plist"}
+{"id": "media-0073-p2", "of": "media-0073", "request": "Can you look up the CFBundleVersion in Info.plist and tell me what it is?"}
+{"id": "media-0074-p1", "of": "media-0074", "request": "port set under Server in app.plist"}
+{"id": "media-0074-p2", "of": "media-0074", "request": "Can you tell me which port is set under Server in app.plist?"}
+{"id": "media-0075-p1", "of": "media-0075", "request": "MaxConnections in server.plist should be 50"}
+{"id": "media-0075-p2", "of": "media-0075", "request": "Could you change MaxConnections to 50 in server.plist?"}
+{"id": "media-0076-p1", "of": "media-0076", "request": "Host inside Server in app.plist should be db.internal"}
+{"id": "media-0076-p2", "of": "media-0076", "request": "Inside Server in app.plist there's a Host value. Could you change it to db.internal?"}
+{"id": "media-0077-p1", "of": "media-0077", "request": "flags.plist needs a new boolean key, EnableBeta = true"}
+{"id": "media-0077-p2", "of": "media-0077", "request": "Could you add a key named EnableBeta to flags.plist? It should be a boolean set to true."}
+{"id": "media-0078-p1", "of": "media-0078", "request": "DebugMenu key in prefs.plist, remove it"}
+{"id": "media-0078-p2", "of": "media-0078", "request": "Could you remove the DebugMenu key from prefs.plist for me?"}
+{"id": "media-0079-p1", "of": "media-0079", "request": "which plists in LaunchAgents are malformed, check them"}
+{"id": "media-0079-p2", "of": "media-0079", "request": "Could you check the plists in LaunchAgents and let me know which of them are malformed?"}
+{"id": "media-0080-p1", "of": "media-0080", "request": "Languages array in locale.plist, add fr at the end"}
+{"id": "media-0080-p2", "of": "media-0080", "request": "Could you append fr to the end of the Languages array in locale.plist?"}
+{"id": "media-0081-p1", "of": "media-0081", "request": "whats inside state.plist, its a binary plist"}
+{"id": "media-0081-p2", "of": "media-0081", "request": "I have a binary plist called state.plist. Could you show me what it contains?"}
+{"id": "media-0082-p1", "of": "media-0082", "request": "utf-8 copy of legacy.txt named legacy-utf8.txt, the file is latin-1"}
+{"id": "media-0082-p2", "of": "media-0082", "request": "The file legacy.txt is encoded as latin-1. Could you make a utf-8 copy of it called legacy-utf8.txt?"}
+{"id": "media-0083-p1", "of": "media-0083", "request": "names.csv exported as names-utf16.csv, Excel wants UTF-16"}
+{"id": "media-0083-p2", "of": "media-0083", "request": "Excel is asking for UTF-16. Could you export names.csv in that encoding as names-utf16.csv?"}
+{"id": "media-0084-p1", "of": "media-0084", "request": "convert subtitles.srt from utf-16 to utf-8, in place"}
+{"id": "media-0084-p2", "of": "media-0084", "request": "subtitles.srt is in utf-16 at the moment. Could you convert it to utf-8, in place?"}
+{"id": "media-0085-p1", "of": "media-0085", "request": "latin1 copy of menu.txt into out/, same name. the old till only reads latin1"}
+{"id": "media-0085-p2", "of": "media-0085", "request": "Our old till can only read latin1. Could you put a latin1 copy of menu.txt in out/ under the same name?"}
+{"id": "media-0086-p1", "of": "media-0086", "request": "encoding of data.csv"}
+{"id": "media-0086-p2", "of": "media-0086", "request": "Can you tell me which encoding data.csv is in?"}
+{"id": "media-0087-p1", "of": "media-0087", "request": "logo.bin base64 encoded, written to logo.b64"}
+{"id": "media-0087-p2", "of": "media-0087", "request": "Could you base64 encode logo.bin and put the output into logo.b64?"}
+{"id": "media-0088-p1", "of": "media-0088", "request": "attachment.b64 decoded to attachment.pdf"}
+{"id": "media-0088-p2", "of": "media-0088", "request": "Could you decode attachment.b64 and write the result into attachment.pdf?"}
+{"id": "media-0089-p1", "of": "media-0089", "request": "contents of token.txt, base64 encoded, just printed"}
+{"id": "media-0089-p2", "of": "media-0089", "request": "Could you print out what's in token.txt, base64 encoded?"}
+{"id": "media-0090-p1", "of": "media-0090", "request": "installer.pkg sha256"}
+{"id": "media-0090-p2", "of": "media-0090", "request": "Can you give me the sha256 of installer.pkg?"}
+{"id": "media-0091-p1", "of": "media-0091", "request": "check ubuntu-mini.iso against this sha256: 43a355975020393e563144820840fbfb7fdf0dc1e50981bdff7655f4011813ea, does it match"}
+{"id": "media-0091-p2", "of": "media-0091", "request": "I have this sha256: 43a355975020393e563144820840fbfb7fdf0dc1e50981bdff7655f4011813ea. Can you tell me whether ubuntu-mini.iso matches it?"}
+{"id": "media-0092-p1", "of": "media-0092", "request": "is fc216ef7adc1c6974aa4658e170bc968 really the md5 of firmware.bin? its supposed to be"}
+{"id": "media-0092-p2", "of": "media-0092", "request": "The md5 of firmware.bin is supposed to be fc216ef7adc1c6974aa4658e170bc968. Could you check whether that's right?"}
+{"id": "media-0093-p1", "of": "media-0093", "request": "sha256 checksums of everything in dist/ into a file called SHA256SUMS"}
+{"id": "media-0093-p2", "of": "media-0093", "request": "Could you compute sha256 checksums for everything in dist/ and write them to a file called SHA256SUMS?"}
+{"id": "media-0094-p1", "of": "media-0094", "request": "which files fail when verified against checksums.sha256"}
+{"id": "media-0094-p2", "of": "media-0094", "request": "Could you verify the files against checksums.sha256 and tell me which ones fail?"}
+{"id": "media-0095-p1", "of": "media-0095", "request": "first 16 bytes of firmware.img, in hex"}
+{"id": "media-0095-p2", "of": "media-0095", "request": "Could you show me the first 16 bytes of firmware.img as hex?"}
+{"id": "media-0096-p1", "of": "media-0096", "request": "readable strings in core.bin mentioning password, any?"}
+{"id": "media-0096-p2", "of": "media-0096", "request": "Are there any readable strings inside core.bin that mention password?"}
+{"id": "media-0097-p1", "of": "media-0097", "request": "printable strings in blob.dat, at least 12 characters long"}
+{"id": "media-0097-p2", "of": "media-0097", "request": "Could you list the printable strings in blob.dat that are at least 12 characters long?"}
+{"id": "media-0098-p1", "of": "media-0098", "request": "payload.hex is a plain hex dump. need the binary back as payload.bin"}
+{"id": "media-0098-p2", "of": "media-0098", "request": "payload.hex is a plain hex dump. Could you turn it back into the binary and save that as payload.bin?"}
+{"id": "media-0099-p1", "of": "media-0099", "request": "export.csv has a UTF-8 BOM, strip it, editing the file in place"}
+{"id": "media-0099-p2", "of": "media-0099", "request": "Could you take the UTF-8 BOM off export.csv? Please edit the file in place."}
+{"id": "media-0100-p1", "of": "media-0100", "request": "all .txt in legacy/ from windows-1252 to utf-8, results written into utf8/ under the same names"}
+{"id": "media-0100-p2", "of": "media-0100", "request": "Could you convert every .txt in legacy/ from windows-1252 to utf-8 and write the results into utf8/ with the same names?"}

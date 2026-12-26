@@ -1,0 +1,14 @@
+== cases/train/t1.jsonl
+== cases/train/t2.jsonl
+== cases/train/t3.jsonl
+== cases/train/t4.jsonl
+== cases/train/t5.jsonl
+== cases/train/t6.jsonl
+== cases/train/t7.jsonl
+== cases/train/t8.jsonl
+== cases/train/compound.jsonl
+== cases/train/fields.jsonl
+== cases/train/files.jsonl
+== cases/train/rename.jsonl
+== cases/train/pdesign.jsonl
+1299 ok of 1299

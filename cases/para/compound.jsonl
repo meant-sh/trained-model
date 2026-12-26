@@ -1,0 +1,198 @@
+{"id": "compound-0001-p1", "of": "compound-0001", "request": "new folder invoices, all pdfs from this folder go in it"}
+{"id": "compound-0001-p2", "of": "compound-0001", "request": "Could you create a folder called invoices and move all the pdfs in this folder into it?"}
+{"id": "compound-0002-p1", "of": "compound-0002", "request": "backup config.yml as config.yml.bak then change the port in it from 8080 to 9090"}
+{"id": "compound-0002-p2", "of": "compound-0002", "request": "Could you first back up config.yml as config.yml.bak and after that change the port in config.yml from 8080 to 9090?"}
+{"id": "compound-0003-p1", "of": "compound-0003", "request": "copy hosts.txt with todays date on the end (like hosts.txt.2026-03-09), then add the line 10.0.0.9 buildbox to the original"}
+{"id": "compound-0003-p2", "of": "compound-0003", "request": "I'd like a copy of hosts.txt saved with today's date on the end, like hosts.txt.2026-03-09. After that, could you add the line 10.0.0.9 buildbox to the original?"}
+{"id": "compound-0004-p1", "of": "compound-0004", "request": "errors.zip with every .log file anywhere under logs that mentions ERROR"}
+{"id": "compound-0004-p2", "of": "compound-0004", "request": "Could you find every .log file anywhere under logs that mentions ERROR and zip them all up into errors.zip?"}
+{"id": "compound-0005-p1", "of": "compound-0005", "request": "3 most recent jpgs in camera, copy to ~/best"}
+{"id": "compound-0005-p2", "of": "compound-0005", "request": "Could you copy the 3 most recent jpgs from camera into ~/best for me?"}
+{"id": "compound-0006-p1", "of": "compound-0006", "request": "five oldest files in inbox go into a new folder inbox/archive"}
+{"id": "compound-0006-p2", "of": "compound-0006", "request": "Could you create a new folder inbox/archive and move the five oldest files in inbox into it?"}
+{"id": "compound-0007-p1", "of": "compound-0007", "request": "two new dirs raw and edited, .cr2 files into raw, .jpg ones into edited"}
+{"id": "compound-0007-p2", "of": "compound-0007", "request": "Could you create two dirs, raw and edited, and then put the .cr2 files in raw and the .jpg ones in edited?"}
+{"id": "compound-0008-p1", "of": "compound-0008", "request": "move every file directly in downloads over 1 MB into downloads/big, which doesnt exist yet"}
+{"id": "compound-0008-p2", "of": "compound-0008", "request": "Any file sitting directly in downloads that's over 1 MB should go into downloads/big. That folder doesn't exist yet. Could you do that?"}
+{"id": "compound-0009-p1", "of": "compound-0009", "request": "site.tar.gz extracted into a new folder called site, then show what came out"}
+{"id": "compound-0009-p2", "of": "compound-0009", "request": "Could you extract site.tar.gz into a new folder called site and then show me what came out of it?"}
+{"id": "compound-0010-p1", "of": "compound-0010", "request": "photos.zip unzipped into a new dir named trip, then list the files in there"}
+{"id": "compound-0010-p2", "of": "compound-0010", "request": "Could you unzip photos.zip into a new dir named trip and, once that's done, list the files that are in there?"}
+{"id": "compound-0011-p1", "of": "compound-0011", "request": "replace foo.example.com with bar.example.org in every .conf file under conf that contains the word legacy, other files left alone"}
+{"id": "compound-0011-p2", "of": "compound-0011", "request": "For every .conf file under conf that contains the word legacy, could you replace foo.example.com with bar.example.org? The other files should be left alone."}
+{"id": "compound-0012-p1", "of": "compound-0012", "request": "remove the files listed in remove.txt, one path per line"}
+{"id": "compound-0012-p2", "of": "compound-0012", "request": "remove.txt has a list of files, one path per line. Could you delete the files it lists?"}
+{"id": "compound-0013-p1", "of": "compound-0013", "request": "a folder here for each team name in teams.txt, one name per line"}
+{"id": "compound-0013-p2", "of": "compound-0013", "request": "teams.txt contains one team name per line. Could you make a folder here for each of them?"}
+{"id": "compound-0014-p1", "of": "compound-0014", "request": "disk usage of each folder here into usage.txt and on screen too"}
+{"id": "compound-0014-p2", "of": "compound-0014", "request": "Could you write the disk usage of each folder here into usage.txt and also show it on screen?"}
+{"id": "compound-0015-p1", "of": "compound-0015", "request": "file count for each folder under projects, nested ones count too, biggest number first"}
+{"id": "compound-0015-p2", "of": "compound-0015", "request": "For each folder under projects, could you tell me how many files it has in it? Nested ones count too, and the biggest number should come first."}
+{"id": "compound-0016-p1", "of": "compound-0016", "request": "commit all tracked changes with message 'release 2.1', tag that commit v2.1"}
+{"id": "compound-0016-p2", "of": "compound-0016", "request": "Could you commit all the tracked changes with the message 'release 2.1' and then tag that commit as v2.1?"}
+{"id": "compound-0017-p1", "of": "compound-0017", "request": "new branch hotfix-login, commit only auth.py on it with message 'fix login redirect', push the branch to the remote called backup"}
+{"id": "compound-0017-p2", "of": "compound-0017", "request": "Could you create a branch named hotfix-login, commit only auth.py on it with the message 'fix login redirect', and then push the branch to the remote called backup?"}
+{"id": "compound-0018-p1", "of": "compound-0018", "request": "files in mirror that differ from the ones in master or are missing, compared by checksum"}
+{"id": "compound-0018-p2", "of": "compound-0018", "request": "Could you compare mirror against master by checksum and tell me which files in mirror are different from the ones in master or missing?"}
+{"id": "compound-0019-p1", "of": "compound-0019", "request": "empty .gitkeep file in each immediate subfolder of assets, not deeper and not in assets itself"}
+{"id": "compound-0019-p2", "of": "compound-0019", "request": "Could you put an empty .gitkeep file in each immediate subfolder of assets? Not any deeper than that, and not in assets itself."}
+{"id": "compound-0020-p1", "of": "compound-0020", "request": "each line in topics.txt needs a file notes/<line>.md, create empty ones where missing, dont wipe any that already exist"}
+{"id": "compound-0020-p2", "of": "compound-0020", "request": "For every line in topics.txt there should be a file notes/<line>.md. Could you create empty ones where they're missing without wiping any that already exist?"}
+{"id": "compound-0022-p1", "of": "compound-0022", "request": "docs folder tar and gzip into docs-backup.tgz, then delete the folder"}
+{"id": "compound-0022-p2", "of": "compound-0022", "request": "Could you tar and gzip the docs folder into docs-backup.tgz and then get rid of the folder?"}
+{"id": "compound-0023-p1", "of": "compound-0023", "request": "3 biggest files anywhere under media with their sizes, largest first"}
+{"id": "compound-0023-p2", "of": "compound-0023", "request": "Could you show me the 3 biggest files anywhere under media along with their sizes, largest first?"}
+{"id": "compound-0024-p1", "of": "compound-0024", "request": "line counts of every .py file in this folder, longest file first"}
+{"id": "compound-0024-p2", "of": "compound-0024", "request": "Could you count the lines in each .py file in this folder and show the longest file first?"}
+{"id": "compound-0025-p1", "of": "compound-0025", "request": ".jpeg files in here -> .jpg"}
+{"id": "compound-0025-p2", "of": "compound-0025", "request": "Could you rename the .jpeg files in here so they end in .jpg instead?"}
+{"id": "compound-0026-p1", "of": "compound-0026", "request": "annotated tag v1.4.0 with the message stable on main (i'm on dev right now), then push just that tag to origin"}
+{"id": "compound-0026-p2", "of": "compound-0026", "request": "I'm on dev right now, but could you put an annotated tag v1.4.0 with the message stable on main and push just that tag to origin?"}
+{"id": "compound-0027-p1", "of": "compound-0027", "request": "stage and commit only whats under docs/ (new files too) with message 'update docs', then show a summary of that commit"}
+{"id": "compound-0027-p2", "of": "compound-0027", "request": "Could you stage and commit just what's under docs/, including new files, with the message 'update docs'? After that, show me a summary of that commit."}
+{"id": "compound-0028-p1", "of": "compound-0028", "request": "branch called experiment starting at the tag v1.0, push it to origin. dont switch branches, i have uncommitted stuff here"}
+{"id": "compound-0028-p2", "of": "compound-0028", "request": "Could you make a branch called experiment that starts at the tag v1.0 and push it to origin? Please don't switch branches, because I have uncommitted stuff here."}
+{"id": "compound-0029-p1", "of": "compound-0029", "request": "get the latest from the upstream remote and replay my feature commits on top of its main, no merge commit"}
+{"id": "compound-0029-p2", "of": "compound-0029", "request": "Could you grab the latest from the upstream remote and replay my feature commits on top of its main? I don't want a merge commit."}
+{"id": "compound-0030-p1", "of": "compound-0030", "request": "remove all my local branches already merged into main, not main itself"}
+{"id": "compound-0030-p2", "of": "compound-0030", "request": "Could you delete all of my local branches that are already merged into main? Not main itself, obviously."}
+{"id": "compound-0031-p1", "of": "compound-0031", "request": "gzip .log files in logs not modified for more than a week"}
+{"id": "compound-0031-p2", "of": "compound-0031", "request": "Could you gzip the .log files in logs that haven't been modified for more than a week?"}
+{"id": "compound-0032-p1", "of": "compound-0032", "request": "files under data bigger than 100k and last modified before 2026 packed into stale.tar.gz, dont delete anything"}
+{"id": "compound-0032-p2", "of": "compound-0032", "request": "Could you find the files under data that are bigger than 100k and were last modified before 2026, then pack them into stale.tar.gz? Nothing should be deleted."}
+{"id": "compound-0033-p1", "of": "compound-0033", "request": "make a new folder release, copy README.md and LICENSE into it, then zip that folder as release.zip"}
+{"id": "compound-0033-p2", "of": "compound-0033", "request": "Could you create a new folder release, copy README.md and LICENSE into it, and then zip that folder up as release.zip?"}
+{"id": "compound-0034-p1", "of": "compound-0034", "request": "manual log rotation: app.log.1 becomes app.log.2, app.log becomes app.log.1, then a fresh empty app.log"}
+{"id": "compound-0034-p2", "of": "compound-0034", "request": "Could you rotate the log by hand? app.log.1 becomes app.log.2, app.log becomes app.log.1, and after that a fresh empty app.log should be started."}
+{"id": "compound-0035-p1", "of": "compound-0035", "request": "copyright line 2025 to 2026 in all .js and .css files under web, only the line that says Copyright, any other 2025 stays as it is"}
+{"id": "compound-0035-p2", "of": "compound-0035", "request": "Could you bump the copyright line from 2025 to 2026 in all .js and .css files under web? Only the line that says Copyright should change, and any other 2025 stays as it is."}
+{"id": "compound-0036-p1", "of": "compound-0036", "request": "folders week1 through week12, an empty notes.md inside each"}
+{"id": "compound-0036-p2", "of": "compound-0036", "request": "Could you make folders week1 through week12 and put an empty notes.md inside each one?"}
+{"id": "compound-0037-p1", "of": "compound-0037", "request": "csv files in parts merged into one all.csv in file name order, header row only once at the top"}
+{"id": "compound-0037-p2", "of": "compound-0037", "request": "Could you merge the csv files in parts into one all.csv, in file name order? The header row should appear only once, at the top."}
+{"id": "compound-0038-p1", "of": "compound-0038", "request": "names.txt sorted alphabetically, duplicate lines dropped, saved back to the same file, then tell me how many names are left"}
+{"id": "compound-0038-p2", "of": "compound-0038", "request": "Could you sort names.txt alphabetically, drop the duplicate lines and save it back to the same file? Then tell me how many names are left."}
+{"id": "compound-0039-p1", "of": "compound-0039", "request": "header line id,name,email as the first line of every csv in imports"}
+{"id": "compound-0039-p2", "of": "compound-0039", "request": "Could you add the header line id,name,email as the first line of each csv in imports?"}
+{"id": "compound-0040-p1", "of": "compound-0040", "request": "lowercase all the file names in scans"}
+{"id": "compound-0040-p2", "of": "compound-0040", "request": "Could you rename the files in scans so that all the file names are lowercase?"}
+{"id": "compound-0041-p1", "of": "compound-0041", "request": "files in dump into subfolders named after their extension, dump/pdf, dump/txt and so on. only files directly in dump, leave the folder thats already there"}
+{"id": "compound-0041-p2", "of": "compound-0041", "request": "Could you sort the files in dump into subfolders named after their extension, so dump/pdf, dump/txt and so on? Only the files directly in dump, and leave the folder that's already there."}
+{"id": "compound-0042-p1", "of": "compound-0042", "request": "every jpg in album gets its last modified date as a prefix, like 2026-03-04_beach day.jpg"}
+{"id": "compound-0042-p2", "of": "compound-0042", "request": "Could you prefix each jpg in album with the date it was last modified, so it looks like 2026-03-04_beach day.jpg?"}
+{"id": "compound-0043-p1", "of": "compound-0043", "request": ".txt files in chapters renamed to 01.txt, 02.txt, 03.txt ... in their current alphabetical order"}
+{"id": "compound-0043-p2", "of": "compound-0043", "request": "Could you rename the .txt files in chapters to 01.txt, 02.txt, 03.txt ... following the alphabetical order they're in now?"}
+{"id": "compound-0044-p1", "of": "compound-0044", "request": "TODO line count for each file under src, most first, files with none left out"}
+{"id": "compound-0044-p2", "of": "compound-0044", "request": "Could you tell me how many TODO lines each file under src has? Most first, please, and leave out the files that have none."}
+{"id": "compound-0045-p1", "of": "compound-0045", "request": "5 client IPs with the most requests in access.log, with the counts"}
+{"id": "compound-0045-p2", "of": "compound-0045", "request": "Which are the top 5 client IPs in access.log by number of requests? Please show the counts as well."}
+{"id": "compound-0046-p1", "of": "compound-0046", "request": "combined size of all mp4 files under videos, subfolders included"}
+{"id": "compound-0046-p2", "of": "compound-0046", "request": "Could you tell me the combined size of all the mp4 files under videos, including subfolders?"}
+{"id": "compound-0047-p1", "of": "compound-0047", "request": "file name and number of data rows for each csv in exports, header line not counted"}
+{"id": "compound-0047-p2", "of": "compound-0047", "request": "Could you print, for each csv in exports, the file name and how many data rows it has? The header line doesn't count."}
+{"id": "compound-0048-p1", "of": "compound-0048", "request": "last line of each .log in logs, with the file name so i know which is which"}
+{"id": "compound-0048-p2", "of": "compound-0048", "request": "Could you show me the last line of every .log in logs, along with the file name so I know which is which?"}
+{"id": "compound-0049-p1", "of": "compound-0049", "request": "which paths in manifest.txt dont exist (one path per line)"}
+{"id": "compound-0049-p2", "of": "compound-0049", "request": "manifest.txt lists one path per line. Could you tell me which of those paths don't exist?"}
+{"id": "compound-0050-p1", "of": "compound-0050", "request": "commit count per author on this branch, most first"}
+{"id": "compound-0050-p2", "of": "compound-0050", "request": "Could you show me how many commits each author has made on this branch, with the most first?"}
+{"id": "compound-0051-p1", "of": "compound-0051", "request": "delete every .DS_Store under this folder, tell me how many got removed"}
+{"id": "compound-0051-p2", "of": "compound-0051", "request": "Could you remove all the .DS_Store files under this folder and then tell me how many you removed?"}
+{"id": "compound-0052-p1", "of": "compound-0052", "request": "copy of LICENSE into every package folder under packages that doesnt have one yet"}
+{"id": "compound-0052-p2", "of": "compound-0052", "request": "Could you copy LICENSE into each package folder under packages, but only the ones that don't have one yet?"}
+{"id": "compound-0053-p1", "of": "compound-0053", "request": "separate .tar.gz for each folder inside projects, named after the folder and saved next to it (projects/api.tar.gz and so on)"}
+{"id": "compound-0053-p2", "of": "compound-0053", "request": "Could you make a separate .tar.gz for each folder inside projects? Each should be named after its folder and saved next to it, so projects/api.tar.gz and so on."}
+{"id": "compound-0054-p1", "of": "compound-0054", "request": "each zip in incoming unpacked into its own folder, same name as the zip minus .zip"}
+{"id": "compound-0054-p2", "of": "compound-0054", "request": "Could you unpack every zip in incoming into its own folder? The folder should have the same name as the zip minus .zip."}
+{"id": "compound-0055-p1", "of": "compound-0055", "request": "remove every node_modules folder under code then show how big code is now"}
+{"id": "compound-0055-p2", "of": "compound-0055", "request": "Could you delete all the node_modules folders under code and afterwards show me how big code is now?"}
+{"id": "compound-0056-p1", "of": "compound-0056", "request": "every .txt in inbox with URGENT in its contents goes into a new folder inbox/urgent"}
+{"id": "compound-0056-p2", "of": "compound-0056", "request": "Could you create a new folder inbox/urgent and move into it every .txt in inbox whose contents include URGENT?"}
+{"id": "compound-0057-p1", "of": "compound-0057", "request": "copy the files named in picks.txt (file names from gallery, one per line) into a new folder called selected"}
+{"id": "compound-0057-p2", "of": "compound-0057", "request": "picks.txt holds file names from gallery, one per line. Could you copy those files into a new folder called selected?"}
+{"id": "compound-0058-p1", "of": "compound-0058", "request": "remove from blocklist.txt every line thats also in allow.txt, whole line matches only, save the result back to blocklist.txt"}
+{"id": "compound-0058-p2", "of": "compound-0058", "request": "Could you take out of blocklist.txt every line that also appears in allow.txt, counting whole line matches only, and save the result back to blocklist.txt?"}
+{"id": "compound-0059-p1", "of": "compound-0059", "request": "quotas.csv has lines like name,quota. each quota number goes into its own file quotas/<name>.txt"}
+{"id": "compound-0059-p2", "of": "compound-0059", "request": "quotas.csv has lines that look like name,quota. Could you write each quota number into its own file quotas/<name>.txt?"}
+{"id": "compound-0060-p1", "of": "compound-0060", "request": "every .sh under scripts executable, subfolders too, and list the ones you touched"}
+{"id": "compound-0060-p2", "of": "compound-0060", "request": "Could you make every .sh under scripts executable, including the ones in subfolders, and list the ones you touched?"}
+{"id": "compound-0061-p1", "of": "compound-0061", "request": "permissions under public: every directory 755, every file 644"}
+{"id": "compound-0061-p2", "of": "compound-0061", "request": "Could you fix the permissions under public so that every directory is 755 and every file is 644?"}
+{"id": "compound-0062-p1", "of": "compound-0062", "request": "symlink in my home folder for each file in dotfiles, with a dot in front of the name (dotfiles/vimrc gets ~/.vimrc). if something is already there leave it alone"}
+{"id": "compound-0062-p2", "of": "compound-0062", "request": "For each file in dotfiles, could you make a symlink in my home folder with a dot in front of the name, so dotfiles/vimrc gets ~/.vimrc? If something is already there, leave it alone."}
+{"id": "compound-0063-p1", "of": "compound-0063", "request": "new folder under journal named with todays date as YYYY-MM-DD, draft.md goes into it"}
+{"id": "compound-0063-p2", "of": "compound-0063", "request": "Could you make a folder under journal that's named with today's date as YYYY-MM-DD and then move draft.md into it?"}
+{"id": "compound-0064-p1", "of": "compound-0064", "request": "big.csv split into pieces of 100 lines each, pieces in a new folder chunks, big.csv kept"}
+{"id": "compound-0064-p2", "of": "compound-0064", "request": "Could you split big.csv into pieces of 100 lines each and put the pieces in a new folder chunks? Keep big.csv."}
+{"id": "compound-0065-p1", "of": "compound-0065", "request": ".log files in logs combined into one combined.log, lines sorted by the timestamp they start with, then gzip it so only combined.log.gz is left"}
+{"id": "compound-0065-p2", "of": "compound-0065", "request": "Could you combine the .log files in logs into one combined.log, with the lines sorted by the timestamp they start with? Then gzip it, so that I end up with just combined.log.gz."}
+{"id": "compound-0066-p1", "of": "compound-0066", "request": "create every branch in branches.txt (a branch name per line) from the current commit, stay on main"}
+{"id": "compound-0066-p2", "of": "compound-0066", "request": "branches.txt has a branch name on each line. Could you create all of them from the current commit while staying on main?"}
+{"id": "compound-0067-p1", "of": "compound-0067", "request": "each modified file committed as its own commit with message 'update <path>', for example update lib/util.py, untracked files stay out"}
+{"id": "compound-0067-p2", "of": "compound-0067", "request": "Could you commit each modified file as its own commit, with the message 'update <path>', for example update lib/util.py? Untracked files stay out."}
+{"id": "compound-0068-p1", "of": "compound-0068", "request": "stash my changes, switch to main, pull from origin, then back to feature and pop the stash"}
+{"id": "compound-0068-p2", "of": "compound-0068", "request": "Could you stash my changes, switch to main and pull from origin? After that, come back to feature and pop the stash."}
+{"id": "compound-0069-p1", "of": "compound-0069", "request": "files touched in the last 3 commits, just the paths, each one once"}
+{"id": "compound-0069-p2", "of": "compound-0069", "request": "Could you tell me which files were touched in the last 3 commits? I only want the paths, with each one shown once."}
+{"id": "compound-0070-p1", "of": "compound-0070", "request": "number of files under assets per extension, most common first"}
+{"id": "compound-0070-p2", "of": "compound-0070", "request": "Could you count the files under assets by extension and show the most common first?"}
+{"id": "compound-0071-p1", "of": "compound-0071", "request": "folders under sites without an index.html directly inside them"}
+{"id": "compound-0071-p2", "of": "compound-0071", "request": "Could you tell me which folders under sites don't have an index.html directly inside them?"}
+{"id": "compound-0072-p1", "of": "compound-0072", "request": "any files under photos with exactly the same content? list the duplicates"}
+{"id": "compound-0072-p2", "of": "compound-0072", "request": "I'd like to know whether any files under photos have exactly the same content. Could you list the duplicates?"}
+{"id": "compound-0073-p1", "of": "compound-0073", "request": "size in bytes of each file named in list.txt, next to its name"}
+{"id": "compound-0073-p2", "of": "compound-0073", "request": "For each file named in list.txt, could you print its size in bytes next to its name?"}
+{"id": "compound-0074-p1", "of": "compound-0074", "request": "3 folders in here that take up the most space, biggest first"}
+{"id": "compound-0074-p2", "of": "compound-0074", "request": "Could you show me which 3 folders in here take up the most space, with the biggest first?"}
+{"id": "compound-0075-p1", "of": "compound-0075", "request": "4 most recently changed files anywhere under src, newest at the top"}
+{"id": "compound-0075-p2", "of": "compound-0075", "request": "Could you show me the 4 most recently changed files anywhere under src, with the newest at the top?"}
+{"id": "compound-0076-p1", "of": "compound-0076", "request": "remove the branch old-ui here and on origin, both"}
+{"id": "compound-0076-p2", "of": "compound-0076", "request": "Could you delete the branch old-ui, both here and on origin?"}
+{"id": "compound-0077-p1", "of": "compound-0077", "request": "local master branch renamed to main, then push main to origin"}
+{"id": "compound-0077-p2", "of": "compound-0077", "request": "Could you rename my local master branch to main and then push main to origin?"}
+{"id": "compound-0078-p1", "of": "compound-0078", "request": "revert the last 2 commits to undo them (history has to stay, no reset), then push main to origin"}
+{"id": "compound-0078-p2", "of": "compound-0078", "request": "Could you undo the last 2 commits by reverting them and then push main to origin? The history has to stay, so no reset."}
+{"id": "compound-0079-p1", "of": "compound-0079", "request": "code as it was at tag v2.0 exported into ~/releases/app-v2.0.zip, the releases folder isnt there yet"}
+{"id": "compound-0079-p2", "of": "compound-0079", "request": "Could you export the code as it was at tag v2.0 into ~/releases/app-v2.0.zip? The releases folder isn't there yet."}
+{"id": "compound-0080-p1", "of": "compound-0080", "request": "add ~/remotes/mirror.git as a remote named mirror, then push all my branches to it"}
+{"id": "compound-0080-p2", "of": "compound-0080", "request": "Could you add ~/remotes/mirror.git as a remote named mirror and then push all of my branches to it?"}
+{"id": "compound-0081-p1", "of": "compound-0081", "request": "discard my uncommitted edits to the tracked files in src, keep everything else including the untracked file, then show the status"}
+{"id": "compound-0081-p2", "of": "compound-0081", "request": "Could you throw away my uncommitted edits to the tracked files in src and then show the status? Everything else should be kept, the untracked file too."}
+{"id": "compound-0082-p1", "of": "compound-0082", "request": "forgot notes.md in the last commit, add it to that commit, same message, nothing else"}
+{"id": "compound-0082-p2", "of": "compound-0082", "request": "I left notes.md out of the last commit by mistake. Could you add it to that commit, keeping the same message and adding nothing else?"}
+{"id": "compound-0083-p1", "of": "compound-0083", "request": "make the folder site its own git repo with a main branch, commit everything in it as 'first commit'"}
+{"id": "compound-0083-p2", "of": "compound-0083", "request": "Could you turn the folder site into its own git repo with a main branch and then commit everything in it as 'first commit'?"}
+{"id": "compound-0084-p1", "of": "compound-0084", "request": "email column (the 3rd one) from contacts.csv into emails.txt, sorted, no repeats, no header, then print how many addresses there are"}
+{"id": "compound-0084-p2", "of": "compound-0084", "request": "Could you pull the email column, which is the 3rd one, out of contacts.csv into emails.txt? It should be sorted with no repeats and without the header. Then print how many addresses there are."}
+{"id": "compound-0085-p1", "of": "compound-0085", "request": ".txt files in legacy are Latin-1, convert each to UTF-8 into a new folder utf8, same file names, originals untouched"}
+{"id": "compound-0085-p2", "of": "compound-0085", "request": "The .txt files in legacy are in Latin-1. Could you convert each one to UTF-8 and put it in a new folder utf8 under the same file name, leaving the originals untouched?"}
+{"id": "compound-0086-p1", "of": "compound-0086", "request": "data.db moved to ~/storage, with a symlink called data.db left here pointing at it"}
+{"id": "compound-0086-p2", "of": "compound-0086", "request": "Could you move data.db to ~/storage and leave behind a symlink called data.db here that points at it?"}
+{"id": "compound-0087-p1", "of": "compound-0087", "request": "only the .md files under docs copied into md-only, folders kept, so docs/api/x.md ends up as md-only/docs/api/x.md"}
+{"id": "compound-0087-p2", "of": "compound-0087", "request": "Could you copy only the .md files under docs into md-only while keeping the folders? For example docs/api/x.md should end up as md-only/docs/api/x.md."}
+{"id": "compound-0088-p1", "of": "compound-0088", "request": "backups: keep the three newest .tar.gz files only, delete the other .tar.gz ones"}
+{"id": "compound-0088-p2", "of": "compound-0088", "request": "In backups, could you keep only the three newest .tar.gz files and delete the other .tar.gz ones?"}
+{"id": "compound-0089-p1", "of": "compound-0089", "request": "only the csv files from export.zip, extracted into a new folder csv"}
+{"id": "compound-0089-p2", "of": "compound-0089", "request": "Could you pull just the csv files out of export.zip and put them into a new folder csv?"}
+{"id": "compound-0090-p1", "of": "compound-0090", "request": "staging.env and production.env got saved the wrong way round, swap their contents"}
+{"id": "compound-0090-p2", "of": "compound-0090", "request": "I saved staging.env and production.env the wrong way round. Could you swap the contents of the two?"}
+{"id": "compound-0091-p1", "of": "compound-0091", "request": "deploy.sh made executable and moved to ~/bin as just deploy, ~/bin might not exist yet"}
+{"id": "compound-0091-p2", "of": "compound-0091", "request": "Could you make deploy.sh executable and then move it to ~/bin as just deploy? ~/bin might not exist yet."}
+{"id": "compound-0092-p1", "of": "compound-0092", "request": "all files from the subfolders of scans moved up into scans itself, emptied subfolders removed"}
+{"id": "compound-0092-p2", "of": "compound-0092", "request": "Could you move all the files from the subfolders of scans up into scans itself and then remove the emptied subfolders?"}
+{"id": "compound-0093-p1", "of": "compound-0093", "request": "sha256 checksums for every file under dist written into dist.sha256, then verify the files against it"}
+{"id": "compound-0093-p2", "of": "compound-0093", "request": "Could you write sha256 checksums for every file under dist into dist.sha256 and then verify the files against it?"}
+{"id": "compound-0094-p1", "of": "compound-0094", "request": "files that exist in staging but not in prod"}
+{"id": "compound-0094-p2", "of": "compound-0094", "request": "Could you tell me which files exist in staging but aren't in prod?"}
+{"id": "compound-0095-p1", "of": "compound-0095", "request": "third column summed for every csv in sales, header skipped, one total per file printed"}
+{"id": "compound-0095-p2", "of": "compound-0095", "request": "For every csv in sales, could you add up the third column, skipping the header, and print one total per file?"}
+{"id": "compound-0096-p1", "of": "compound-0096", "request": "total lines of shell in the .sh files under scripts, subfolders included"}
+{"id": "compound-0096-p2", "of": "compound-0096", "request": "Could you tell me how many lines of shell there are in total in the .sh files under scripts, including subfolders?"}
+{"id": "compound-0097-p1", "of": "compound-0097", "request": "commit count for each local branch"}
+{"id": "compound-0097-p2", "of": "compound-0097", "request": "Could you show me how many commits each of the local branches has?"}
+{"id": "compound-0098-p1", "of": "compound-0098", "request": "files tracked by git here that are bigger than 50 KB"}
+{"id": "compound-0098-p2", "of": "compound-0098", "request": "Could you tell me which of the files tracked by git here are bigger than 50 KB?"}
+{"id": "compound-0099-p1", "of": "compound-0099", "request": "current branch of each git repo under repos, repo name next to it"}
+{"id": "compound-0099-p2", "of": "compound-0099", "request": "For each git repo under repos, could you print its current branch with the repo name next to it?"}
+{"id": "compound-0100-p1", "of": "compound-0100", "request": "number of lines of app.log containing each phrase in keywords.txt"}
+{"id": "compound-0100-p2", "of": "compound-0100", "request": "For each phrase in keywords.txt, could you tell me how many lines of app.log contain it?"}

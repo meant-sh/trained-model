@@ -1,0 +1,200 @@
+{"id": "git-0001-p1", "of": "git-0001", "request": "my changes so far"}
+{"id": "git-0001-p2", "of": "git-0001", "request": "Can you show me which things I've changed in here?"}
+{"id": "git-0002-p1", "of": "git-0002", "request": "staged diff only, skip unstaged"}
+{"id": "git-0002-p2", "of": "git-0002", "request": "I'd like to see the diff of what's staged, leaving out anything I haven't staged yet."}
+{"id": "git-0003-p1", "of": "git-0003", "request": "staged file names only"}
+{"id": "git-0003-p2", "of": "git-0003", "request": "Which files are staged right now? I only want the names, no other output."}
+{"id": "git-0004-p1", "of": "git-0004", "request": "line 12 of server.py, whos the author"}
+{"id": "git-0004-p2", "of": "git-0004", "request": "Could you tell me which person wrote line 12 of server.py?"}
+{"id": "git-0005-p1", "of": "git-0005", "request": "authors of lines 5 to 8 in utils.js"}
+{"id": "git-0005-p2", "of": "git-0005", "request": "I need to know who is behind lines 5 through 8 in utils.js, can you look that up?"}
+{"id": "git-0006-p1", "of": "git-0006", "request": "commits by dana"}
+{"id": "git-0006-p2", "of": "git-0006", "request": "I'd like to see the commits that dana has made, please."}
+{"id": "git-0007-p1", "of": "git-0007", "request": "commits from March 2026"}
+{"id": "git-0007-p2", "of": "git-0007", "request": "Which commits were made during March 2026? Please list them."}
+{"id": "git-0008-p1", "of": "git-0008", "request": "all commits touching deploy/nginx.conf"}
+{"id": "git-0008-p2", "of": "git-0008", "request": "Which commits have changed deploy/nginx.conf? I want every one of them."}
+{"id": "git-0009-p1", "of": "git-0009", "request": "commits with timeout in the mesage"}
+{"id": "git-0009-p2", "of": "git-0009", "request": "Can you look through the commit messages and find the ones that mention timeout?"}
+{"id": "git-0010-p1", "of": "git-0010", "request": "README.md from two commits back"}
+{"id": "git-0010-p2", "of": "git-0010", "request": "What did README.md look like two commits ago? Print that version for me."}
+{"id": "git-0011-p1", "of": "git-0011", "request": "config/app.toml contents at v1.0"}
+{"id": "git-0011-p2", "of": "git-0011", "request": "Please print config/app.toml the way it was at v1.0."}
+{"id": "git-0012-p1", "of": "git-0012", "request": "file names only, whats different between main and feature/login"}
+{"id": "git-0012-p2", "of": "git-0012", "request": "Which files are different between main and feature/login? I only need their names."}
+{"id": "git-0013-p1", "of": "git-0013", "request": "server.py changes from v1.0 to v2.0"}
+{"id": "git-0013-p2", "of": "git-0013", "request": "I'd like to see how server.py changed between v1.0 and v2.0."}
+{"id": "git-0014-p1", "of": "git-0014", "request": "list branches, most recent commit first"}
+{"id": "git-0014-p2", "of": "git-0014", "request": "Can you list the branches ordered by their latest commit, with the newest one at the top?"}
+{"id": "git-0015-p1", "of": "git-0015", "request": "branches merged into main already"}
+{"id": "git-0015-p2", "of": "git-0015", "request": "I'd like to know which branches have already been merged into main."}
+{"id": "git-0016-p1", "of": "git-0016", "request": "branches not yet merged into main"}
+{"id": "git-0016-p2", "of": "git-0016", "request": "Are there branches that haven't been merged into main yet? Please list them."}
+{"id": "git-0017-p1", "of": "git-0017", "request": "tags in this repo"}
+{"id": "git-0017-p2", "of": "git-0017", "request": "What tags do we have? Please list them."}
+{"id": "git-0018-p1", "of": "git-0018", "request": "remotes and their urls"}
+{"id": "git-0018-p2", "of": "git-0018", "request": "Which remotes are set up here, and what url does each one point to?"}
+{"id": "git-0019-p1", "of": "git-0019", "request": "number of commits on current branch"}
+{"id": "git-0019-p2", "of": "git-0019", "request": "How many commits are there on the branch I'm on right now?"}
+{"id": "git-0020-p1", "of": "git-0020", "request": "count sam's commits"}
+{"id": "git-0020-p2", "of": "git-0020", "request": "I'd like to know the number of commits sam has made."}
+{"id": "git-0021-p1", "of": "git-0021", "request": "which commit first added the string MAX_RETRIES"}
+{"id": "git-0021-p2", "of": "git-0021", "request": "I'm trying to track down the commit where the string MAX_RETRIES was first introduced, can you find it?"}
+{"id": "git-0022-p1", "of": "git-0022", "request": "commit email for this repo"}
+{"id": "git-0022-p2", "of": "git-0022", "request": "Which email address is this repo configured to commit with?"}
+{"id": "git-0023-p1", "of": "git-0023", "request": "git settings for just this repo"}
+{"id": "git-0023-p2", "of": "git-0023", "request": "Can you print the git settings that are specific to this repo?"}
+{"id": "git-0024-p1", "of": "git-0024", "request": "any stashes?"}
+{"id": "git-0024-p2", "of": "git-0024", "request": "Is there anything sitting in my stash right now?"}
+{"id": "git-0025-p1", "of": "git-0025", "request": "contents of the latest stash"}
+{"id": "git-0025-p2", "of": "git-0025", "request": "What's in the most recent stash? Please show me its contents."}
+{"id": "git-0026-p1", "of": "git-0026", "request": "latest commit in here"}
+{"id": "git-0026-p2", "of": "git-0026", "request": "Could you show me the most recent commit that was made in this repo?"}
+{"id": "git-0027-p1", "of": "git-0027", "request": "files changed in the last commit"}
+{"id": "git-0027-p2", "of": "git-0027", "request": "I'd like a list of the files that the latest commit touched."}
+{"id": "git-0028-p1", "of": "git-0028", "request": "commits on feature/search not in main yet"}
+{"id": "git-0028-p2", "of": "git-0028", "request": "Which commits does feature/search have that main doesn't have yet?"}
+{"id": "git-0029-p1", "of": "git-0029", "request": "my unpushed commits, the ones not on origin yet"}
+{"id": "git-0029-p2", "of": "git-0029", "request": "I've got commits that haven't been pushed to origin yet, can you show me which ones?"}
+{"id": "git-0030-p1", "of": "git-0030", "request": "who edited deploy.sh last"}
+{"id": "git-0030-p2", "of": "git-0030", "request": "Who was the most recent person to make a change to deploy.sh?"}
+{"id": "git-0031-p1", "of": "git-0031", "request": "priya's commits from february 2026"}
+{"id": "git-0031-p2", "of": "git-0031", "request": "I'd like to see the commits priya made during february 2026."}
+{"id": "git-0032-p1", "of": "git-0032", "request": "commits from today"}
+{"id": "git-0032-p2", "of": "git-0032", "request": "What has been committed today? Please list those commits."}
+{"id": "git-0033-p1", "of": "git-0033", "request": "commits from the last 7 days"}
+{"id": "git-0033-p2", "of": "git-0033", "request": "Can I see the git history covering the past 7 days?"}
+{"id": "git-0034-p1", "of": "git-0034", "request": "upstream remote branches"}
+{"id": "git-0034-p2", "of": "git-0034", "request": "Which branches exist on the upstream remote? Please list them."}
+{"id": "git-0035-p1", "of": "git-0035", "request": "current branch name"}
+{"id": "git-0035-p2", "of": "git-0035", "request": "Which branch do I have checked out right now?"}
+{"id": "git-0036-p1", "of": "git-0036", "request": "list untracked files here"}
+{"id": "git-0036-p2", "of": "git-0036", "request": "Do I have untracked files in this repo? If so, please list them."}
+{"id": "git-0037-p1", "of": "git-0037", "request": "preview what git clean would delete, dont remove anything"}
+{"id": "git-0037-p2", "of": "git-0037", "request": "What would git clean remove if I ran it? Only show me, please don't actually delete anything."}
+{"id": "git-0038-p1", "of": "git-0038", "request": "which commit deleted legacy.py"}
+{"id": "git-0038-p2", "of": "git-0038", "request": "legacy.py isn't here anymore. Can you find the commit that removed it?"}
+{"id": "git-0039-p1", "of": "git-0039", "request": "build/output.log is ignored, why"}
+{"id": "git-0039-p2", "of": "git-0039", "request": "Can you tell me the reason build/output.log is getting ignored?"}
+{"id": "git-0040-p1", "of": "git-0040", "request": "upstream branch of main"}
+{"id": "git-0040-p2", "of": "git-0040", "request": "Which upstream branch is main set to track?"}
+{"id": "git-0041-p1", "of": "git-0041", "request": "make a branch called fix-typo and switch to it"}
+{"id": "git-0041-p2", "of": "git-0041", "request": "I'd like a new branch named fix-typo, and please put me on it once it's created."}
+{"id": "git-0042-p1", "of": "git-0042", "request": "move me to release-2.1"}
+{"id": "git-0042-p2", "of": "git-0042", "request": "Could you switch me over to release-2.1, please?"}
+{"id": "git-0043-p1", "of": "git-0043", "request": "rename current branch to payments-v2, name has a typo"}
+{"id": "git-0043-p2", "of": "git-0043", "request": "I misspelled the name of the branch I'm on. Could you rename this branch to payments-v2?"}
+{"id": "git-0044-p1", "of": "git-0044", "request": "delete feature/login branch, its merged now"}
+{"id": "git-0044-p2", "of": "git-0044", "request": "Now that feature/login has been merged, could you delete that branch?"}
+{"id": "git-0045-p1", "of": "git-0045", "request": "delete spike-cache branch, i know its not merged"}
+{"id": "git-0045-p2", "of": "git-0045", "request": "Please remove the spike-cache branch. I'm aware it's unmerged and I want it gone anyway."}
+{"id": "git-0046-p1", "of": "git-0046", "request": "branch hotfix-1.0 off the v1.0 tag, stay on current branch"}
+{"id": "git-0046-p2", "of": "git-0046", "request": "Could you make a branch called hotfix-1.0 starting at the v1.0 tag, without switching me to it?"}
+{"id": "git-0047-p1", "of": "git-0047", "request": "add server.py to staging"}
+{"id": "git-0047-p2", "of": "git-0047", "request": "Please stage server.py for me."}
+{"id": "git-0048-p1", "of": "git-0048", "request": "stage all css files, subfolders too"}
+{"id": "git-0048-p2", "of": "git-0048", "request": "I want every css file staged, and that includes the ones inside subfolders."}
+{"id": "git-0049-p1", "of": "git-0049", "request": "stage modified tracked files only, no untracked"}
+{"id": "git-0049-p2", "of": "git-0049", "request": "Could you add just the tracked files that were modified to the index and leave out anything untracked?"}
+{"id": "git-0050-p1", "of": "git-0050", "request": "take config.yml out of staging, keep the edits"}
+{"id": "git-0050-p2", "of": "git-0050", "request": "Could you unstage config.yml for me without losing the edits I made to it?"}
+{"id": "git-0051-p1", "of": "git-0051", "request": "clear the staging area"}
+{"id": "git-0051-p2", "of": "git-0051", "request": "Could you unstage all of the things I've staged?"}
+{"id": "git-0052-p1", "of": "git-0052", "request": "commit staged changes, message Fix login redirect"}
+{"id": "git-0052-p2", "of": "git-0052", "request": "Please make a commit of what I have staged, using the message Fix login redirect."}
+{"id": "git-0053-p1", "of": "git-0053", "request": "Bump deps as the message, commit all tracked changes"}
+{"id": "git-0053-p2", "of": "git-0053", "request": "Could you commit all of my tracked changes and give it the message Bump deps?"}
+{"id": "git-0054-p1", "of": "git-0054", "request": "fix last commit message to 'Add rate limiter', had a typo"}
+{"id": "git-0054-p2", "of": "git-0054", "request": "My most recent commit message has a typo in it. Can you change it so it says 'Add rate limiter'?"}
+{"id": "git-0055-p1", "of": "git-0055", "request": "change last commit message to 'Document the API', leave my staged stuff out of it"}
+{"id": "git-0055-p2", "of": "git-0055", "request": "I'd like to reword my last commit to 'Document the API', but the things I already have staged shouldn't get pulled into it."}
+{"id": "git-0056-p1", "of": "git-0056", "request": "add tests/test_api.py to the last commit, same message"}
+{"id": "git-0056-p2", "of": "git-0056", "request": "tests/test_api.py was supposed to go in the last commit and I forgot it. Could you add it to that commit and leave the message as it is?"}
+{"id": "git-0057-p1", "of": "git-0057", "request": "uncommit the last commit, keep the changes"}
+{"id": "git-0057-p2", "of": "git-0057", "request": "Can you undo the last commit I made while keeping its changes around?"}
+{"id": "git-0058-p1", "of": "git-0058", "request": "get rid of the last commit and all its changes"}
+{"id": "git-0058-p2", "of": "git-0058", "request": "Please throw away my last commit entirely, I don't want to keep those changes at all."}
+{"id": "git-0059-p1", "of": "git-0059", "request": "remove last commit plus its changes, leave my uncommitted notes.md edits alone"}
+{"id": "git-0059-p2", "of": "git-0059", "request": "I want the last commit and its changes dropped, but please don't touch the uncommitted edits I have in notes.md."}
+{"id": "git-0060-p1", "of": "git-0060", "request": "throw away changes in styles.css, only that file"}
+{"id": "git-0060-p2", "of": "git-0060", "request": "Could you discard the changes I made to styles.css, and only that file?"}
+{"id": "git-0061-p1", "of": "git-0061", "request": "reset app.js to last committed version, including staged changes"}
+{"id": "git-0061-p2", "of": "git-0061", "request": "Could you put app.js back to how it was in the last commit? That goes for the staged changes too."}
+{"id": "git-0062-p1", "of": "git-0062", "request": "restore schema.sql, deleted it by accident"}
+{"id": "git-0062-p2", "of": "git-0062", "request": "I accidentally deleted schema.sql, could you get it back for me?"}
+{"id": "git-0063-p1", "of": "git-0063", "request": "restore legacy.py, got deleted two commits ago"}
+{"id": "git-0063-p2", "of": "git-0063", "request": "legacy.py was deleted two commits ago, can you bring it back for me?"}
+{"id": "git-0064-p1", "of": "git-0064", "request": "stash what i changed"}
+{"id": "git-0064-p2", "of": "git-0064", "request": "Could you put my changes in a stash for me?"}
+{"id": "git-0065-p1", "of": "git-0065", "request": "stash it all, new unadded files too"}
+{"id": "git-0065-p2", "of": "git-0065", "request": "Please stash everything I have, and include the new files that I haven't added yet."}
+{"id": "git-0066-p1", "of": "git-0066", "request": "pop my stash"}
+{"id": "git-0066-p2", "of": "git-0066", "request": "Could you pop the stash for me, please?"}
+{"id": "git-0067-p1", "of": "git-0067", "request": "apply stashed changes, dont remove the stash, might need it again"}
+{"id": "git-0067-p2", "of": "git-0067", "request": "I'd like my stashed changes applied, but the stash should stay around in case I need it again."}
+{"id": "git-0068-p1", "of": "git-0068", "request": "apply the footer links stash, the older one, and keep it"}
+{"id": "git-0068-p2", "of": "git-0068", "request": "There's an older stash, the footer links one. Could you apply it without removing it?"}
+{"id": "git-0069-p1", "of": "git-0069", "request": "remove the oldest stash"}
+{"id": "git-0069-p2", "of": "git-0069", "request": "Could you drop the stash that's the oldest one I have?"}
+{"id": "git-0070-p1", "of": "git-0070", "request": "stash only api.py changes, leave the rest alone"}
+{"id": "git-0070-p2", "of": "git-0070", "request": "Could you stash just the changes I made to api.py and leave everything else the way it is?"}
+{"id": "git-0071-p1", "of": "git-0071", "request": "tag here as v1.3.0"}
+{"id": "git-0071-p2", "of": "git-0071", "request": "Could you tag this as v1.3.0 for me?"}
+{"id": "git-0072-p1", "of": "git-0072", "request": "annotated tag v2.0, message Second major release"}
+{"id": "git-0072-p2", "of": "git-0072", "request": "Please create an annotated tag named v2.0 and give it the message Second major release."}
+{"id": "git-0073-p1", "of": "git-0073", "request": "remove tag beta-1 locally"}
+{"id": "git-0073-p2", "of": "git-0073", "request": "Could you delete the beta-1 tag for me, locally?"}
+{"id": "git-0074-p1", "of": "git-0074", "request": "draft.md got staged by mistake, remove from index, leave the file alone"}
+{"id": "git-0074-p2", "of": "git-0074", "request": "I didn't mean to stage draft.md. Could you take it out of the index while leaving the file alone?"}
+{"id": "git-0075-p1", "of": "git-0075", "request": "commit just README.md, message Fix typo in readme, other staged files stay staged"}
+{"id": "git-0075-p2", "of": "git-0075", "request": "Could you commit only README.md with the message Fix typo in readme? The other staged files should be left staged."}
+{"id": "git-0076-p1", "of": "git-0076", "request": "send tag v1.4 to backup"}
+{"id": "git-0076-p2", "of": "git-0076", "request": "Could you push the v1.4 tag up to backup for me?"}
+{"id": "git-0077-p1", "of": "git-0077", "request": "new remote upstream at ~/remotes/upstream.git"}
+{"id": "git-0077-p2", "of": "git-0077", "request": "I need a remote called upstream that points at ~/remotes/upstream.git, can you add it?"}
+{"id": "git-0078-p1", "of": "git-0078", "request": "change origin's url to ~/remotes/new-origin.git, it moved"}
+{"id": "git-0078-p2", "of": "git-0078", "request": "origin has moved to a new location. Could you point it at ~/remotes/new-origin.git?"}
+{"id": "git-0079-p1", "of": "git-0079", "request": "remove the backup remote"}
+{"id": "git-0079-p2", "of": "git-0079", "request": "Could you get rid of the remote named backup, please?"}
+{"id": "git-0080-p1", "of": "git-0080", "request": "feature/export needs pushing to upstream"}
+{"id": "git-0080-p2", "of": "git-0080", "request": "Could you push feature/export up to upstream for me?"}
+{"id": "git-0081-p1", "of": "git-0081", "request": "push current branch to backup, make that its upstream"}
+{"id": "git-0081-p2", "of": "git-0081", "request": "I'd like this branch pushed to backup, and backup set as its upstream too."}
+{"id": "git-0082-p1", "of": "git-0082", "request": "main should track upstream/main not origin/main"}
+{"id": "git-0082-p2", "of": "git-0082", "request": "Right now main tracks origin/main. Could you make it track upstream/main instead?"}
+{"id": "git-0083-p1", "of": "git-0083", "request": "delete old-ui branch on origin, keep the local one"}
+{"id": "git-0083-p2", "of": "git-0083", "request": "Could you remove the old-ui branch from origin? I want to keep my local copy of it."}
+{"id": "git-0084-p1", "of": "git-0084", "request": "remove staging-test on the upstream remote"}
+{"id": "git-0084-p2", "of": "git-0084", "request": "Could you delete staging-test from the upstream remote for me?"}
+{"id": "git-0085-p1", "of": "git-0085", "request": "fetch from upstream"}
+{"id": "git-0085-p2", "of": "git-0085", "request": "Could you fetch upstream for me, please?"}
+{"id": "git-0086-p1", "of": "git-0086", "request": "pull with a rebase, no merge"}
+{"id": "git-0086-p2", "of": "git-0086", "request": "Could you pull, but have it rebase instead of doing a merge?"}
+{"id": "git-0087-p1", "of": "git-0087", "request": "pull upstream main, rebase my local commits on top"}
+{"id": "git-0087-p2", "of": "git-0087", "request": "I'd like to pull main from upstream and have my local commits rebased on top of it."}
+{"id": "git-0088-p1", "of": "git-0088", "request": "cherry-pick hotfix/crash's latest commit onto main"}
+{"id": "git-0088-p2", "of": "git-0088", "request": "Could you take the latest commit from hotfix/crash and cherry-pick it onto main?"}
+{"id": "git-0089-p1", "of": "git-0089", "request": "revert last commit, its pushed already so no history rewriting"}
+{"id": "git-0089-p2", "of": "git-0089", "request": "The last commit has already been pushed, so could you revert it in a way that doesn't rewrite history?"}
+{"id": "git-0090-p1", "of": "git-0090", "request": "revert the bad-deploy tagged commit, keep the later commits"}
+{"id": "git-0090-p2", "of": "git-0090", "request": "There's a commit tagged bad-deploy that I'd like reverted, but the commits that came after it need to stay."}
+{"id": "git-0091-p1", "of": "git-0091", "request": "delete all untracked files and folders, leave ignored stuff alone"}
+{"id": "git-0091-p2", "of": "git-0091", "request": "Could you clear out all of the untracked files and folders, while leaving the ignored stuff alone?"}
+{"id": "git-0092-p1", "of": "git-0092", "request": "remove all the git-ignored stuff here (dist/ and the .pyc files), keep my untracked files"}
+{"id": "git-0092-p2", "of": "git-0092", "request": "I'd like everything git is ignoring here deleted, meaning dist/ and the .pyc files, but my untracked files have to stay."}
+{"id": "git-0093-p1", "of": "git-0093", "request": "gitignore secrets.env"}
+{"id": "git-0093-p2", "of": "git-0093", "request": "Could you put secrets.env into the gitignore for me?"}
+{"id": "git-0094-p1", "of": "git-0094", "request": "ignore all .log files in this repo"}
+{"id": "git-0094-p2", "of": "git-0094", "request": "I'd like git to ignore every .log file in this repository, can you set that up?"}
+{"id": "git-0095-p1", "of": "git-0095", "request": "untrack config/local.json, keep the file on disk"}
+{"id": "git-0095-p2", "of": "git-0095", "request": "I'd like git to stop tracking config/local.json, but the file itself should stay on disk."}
+{"id": "git-0096-p1", "of": "git-0096", "request": "email for this repo only: dev@nightowl.example"}
+{"id": "git-0096-p2", "of": "git-0096", "request": "Could you set my email to dev@nightowl.example, just for this repo and nowhere else?"}
+{"id": "git-0097-p1", "of": "git-0097", "request": "local branch from upstream's feature/billing, check it out"}
+{"id": "git-0097-p2", "of": "git-0097", "request": "Could you check out feature/billing from upstream as a local branch for me?"}
+{"id": "git-0098-p1", "of": "git-0098", "request": "amended an already pushed commit. force push main to origin the safe way, the one that refuses if someone else pushed in the meantime"}
+{"id": "git-0098-p2", "of": "git-0098", "request": "I amended a commit after it had already been pushed, so main needs a force push to origin. Please use the safe kind that refuses if somebody else has pushed in the meantime."}
+{"id": "git-0099-p1", "of": "git-0099", "request": "remove feature/old-search locally and on origin too"}
+{"id": "git-0099-p2", "of": "git-0099", "request": "Could you delete the feature/old-search branch in both places, locally and on origin?"}
+{"id": "git-0100-p1", "of": "git-0100", "request": "stage all of it but not local.env"}
+{"id": "git-0100-p2", "of": "git-0100", "request": "Could you stage everything for me, with the exception of local.env?"}

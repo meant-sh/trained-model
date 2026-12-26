@@ -1,0 +1,200 @@
+{"id": "pwriter-0001-p1", "of": "pwriter-0001", "request": "all the pdfs in here go into a new folder called readings"}
+{"id": "pwriter-0001-p2", "of": "pwriter-0001", "request": "Could you make a new folder called readings and move all the pdfs in here into it?"}
+{"id": "pwriter-0002-p1", "of": "pwriter-0002", "request": "every pdf from this folder and all the folders inside it, into one new folder named all-pdfs"}
+{"id": "pwriter-0002-p2", "of": "pwriter-0002", "request": "I'd like every pdf collected into one new folder named all-pdfs, both the ones in this folder and the ones in all the folders inside it."}
+{"id": "pwriter-0003-p1", "of": "pwriter-0003", "request": "sort these into course folders, names starting with BIO101 go in a BIO101 folder, same for HIST220 and MATH140"}
+{"id": "pwriter-0003-p2", "of": "pwriter-0003", "request": "Can you sort these into folders by course? Everything with a name that starts with BIO101 should go in a BIO101 folder, and likewise for HIST220 and MATH140."}
+{"id": "pwriter-0004-p1", "of": "pwriter-0004", "request": "every file in here into folders by the month it was last changed, folder names like 2026-03"}
+{"id": "pwriter-0004-p2", "of": "pwriter-0004", "request": "Could you sort every file in here into folders according to the month it was last changed? The folders should have names like 2026-03."}
+{"id": "pwriter-0005-p1", "of": "pwriter-0005", "request": "scans from 2025 into a folder called 2025-scans, names look like scan_20250314_001.jpg with the date after scan_"}
+{"id": "pwriter-0005-p2", "of": "pwriter-0005", "request": "I want the scans from 2025 moved into a folder called 2025-scans. The names look like scan_20250314_001.jpg, where the date comes after scan_."}
+{"id": "pwriter-0006-p1", "of": "pwriter-0006", "request": "every course folder inside Fall2026 has a syllabus.pdf, copy each into a new folder here called syllabi, named after its course like BIO101.pdf"}
+{"id": "pwriter-0006-p2", "of": "pwriter-0006", "request": "Each course folder inside Fall2026 has a file called syllabus.pdf in it. Could you copy every one of them into a new folder here called syllabi, and name each copy after its course, like BIO101.pdf?"}
+{"id": "pwriter-0007-p1", "of": "pwriter-0007", "request": "folders for next term: Lectures, Assignments and Readings, all inside one called Spring2027"}
+{"id": "pwriter-0007-p2", "of": "pwriter-0007", "request": "I need folders for next term. Could you make one called Spring2027 with Lectures, Assignments and Readings all inside it?"}
+{"id": "pwriter-0008-p1", "of": "pwriter-0008", "request": "everything from drafts into final, dont replace anything already in final"}
+{"id": "pwriter-0008-p2", "of": "pwriter-0008", "request": "Please move everything from drafts into final. If something is already in final, don't replace it."}
+{"id": "pwriter-0009-p1", "of": "pwriter-0009", "request": "all the files in revised over to submitted, if the same name is already there the revised one wins"}
+{"id": "pwriter-0009-p2", "of": "pwriter-0009", "request": "Can you move all the files in revised over to submitted? Where a file with the same name is already there, the revised one should be used."}
+{"id": "pwriter-0010-p1", "of": "pwriter-0010", "request": "rename chapter one draft.docx to 01-opening.docx"}
+{"id": "pwriter-0010-p2", "of": "pwriter-0010", "request": "The file chapter one draft.docx has the wrong name. Could you call it 01-opening.docx instead?"}
+{"id": "pwriter-0011-p1", "of": "pwriter-0011", "request": "change all the .txt notes in this folder to end in .md"}
+{"id": "pwriter-0011-p2", "of": "pwriter-0011", "request": "Could you rename all the .txt notes in this folder so they end in .md instead?"}
+{"id": "pwriter-0012-p1", "of": "pwriter-0012", "request": "draft- in front of the name of every docx file in here"}
+{"id": "pwriter-0012-p2", "of": "pwriter-0012", "request": "I'd like the name of every docx file in here to start with draft-. Could you put that in front of each name?"}
+{"id": "pwriter-0013-p1", "of": "pwriter-0013", "request": "spaces in the file names in this folder should be underscores"}
+{"id": "pwriter-0013-p2", "of": "pwriter-0013", "request": "The names of the files in this folder have spaces in them. Could you replace those spaces with underscores?"}
+{"id": "pwriter-0014-p1", "of": "pwriter-0014", "request": "number my chapters to keep them in order: intro.md, setup.md, journey.md, return.md in that order, becoming 01-intro.md, 02-setup.md and so on"}
+{"id": "pwriter-0014-p2", "of": "pwriter-0014", "request": "I want my chapters numbered so they stay in order. The files are intro.md, setup.md, journey.md and return.md, in that order. Could you rename them to 01-intro.md, 02-setup.md and so on?"}
+{"id": "pwriter-0015-p1", "of": "pwriter-0015", "request": "chapter files are ch1.md up to ch12.md, make the numbers two digits so they sort properly, ch01.md, ch02.md and so on"}
+{"id": "pwriter-0015-p2", "of": "pwriter-0015", "request": "My chapter files are called ch1.md up to ch12.md and they don't sort properly. Could you make the numbers two digits, so ch01.md, ch02.md and so on?"}
+{"id": "pwriter-0016-p1", "of": "pwriter-0016", "request": "scans in here ending in capital .JPG should end in lowercase .jpg"}
+{"id": "pwriter-0016-p2", "of": "pwriter-0016", "request": "A few of the scans in here end in .JPG in capitals. Could you change those to lowercase .jpg?"}
+{"id": "pwriter-0017-p1", "of": "pwriter-0017", "request": "how many words in chapter-03.md"}
+{"id": "pwriter-0017-p2", "of": "pwriter-0017", "request": "Could you tell me the word count of chapter-03.md?"}
+{"id": "pwriter-0018-p1", "of": "pwriter-0018", "request": "total word count of all the chapters in the manuscript folder, chapters are the .md files"}
+{"id": "pwriter-0018-p2", "of": "pwriter-0018", "request": "How many words do all the chapters in the manuscript folder add up to in total? The chapters are the .md files."}
+{"id": "pwriter-0019-p1", "of": "pwriter-0019", "request": "word count per chapter in book (the .md files), shortest to longest"}
+{"id": "pwriter-0019-p2", "of": "pwriter-0019", "request": "Could I see the word count of each chapter in book, sorted from shortest to longest? The chapters are the .md files."}
+{"id": "pwriter-0020-p1", "of": "pwriter-0020", "request": "rough page count of my thesis so far at 300 words a page, chapters are the .txt files in thesis/chapters"}
+{"id": "pwriter-0020-p2", "of": "pwriter-0020", "request": "If a page is 300 words, roughly how many pages have I written for my thesis so far? The chapters are the .txt files in thesis/chapters."}
+{"id": "pwriter-0021-p1", "of": "pwriter-0021", "request": "number of lecture notes in notes, they all end in .md"}
+{"id": "pwriter-0021-p2", "of": "pwriter-0021", "request": "I'd like to know how many lecture notes I have in notes. They all end in .md."}
+{"id": "pwriter-0022-p1", "of": "pwriter-0022", "request": "number of lines in refs.txt that have something on them, not the empty ones"}
+{"id": "pwriter-0022-p2", "of": "pwriter-0022", "request": "Could you count the lines in refs.txt that actually have something on them? The empty ones should not be counted."}
+{"id": "pwriter-0023-p1", "of": "pwriter-0023", "request": "how often does the word whereas appear across the chapter files in draft (the .md ones), any capitalisation counts"}
+{"id": "pwriter-0023-p2", "of": "pwriter-0023", "request": "I think I overuse the word whereas. How many times does it appear across the chapter files in draft, meaning the .md ones? Count it with any capitalisation."}
+{"id": "pwriter-0024-p1", "of": "pwriter-0024", "request": "how many characters in abstract.txt, limit is 1500"}
+{"id": "pwriter-0024-p2", "of": "pwriter-0024", "request": "The limit is 1500 characters. How many characters does abstract.txt have?"}
+{"id": "pwriter-0025-p1", "of": "pwriter-0025", "request": "number of pdfs in each course folder in Fall2026"}
+{"id": "pwriter-0025-p2", "of": "pwriter-0025", "request": "Could you show me how many pdfs there are in every course folder in Fall2026?"}
+{"id": "pwriter-0026-p1", "of": "pwriter-0026", "request": "notes in here that mention photosynthesis"}
+{"id": "pwriter-0026-p2", "of": "pwriter-0026", "request": "Which of the notes in here mention photosynthesis? I'd like to know."}
+{"id": "pwriter-0027-p1", "of": "pwriter-0027", "request": "where did i write \"due friday\" in the notes folder, file and line number for each"}
+{"id": "pwriter-0027-p2", "of": "pwriter-0027", "request": "I wrote \"due friday\" somewhere in the notes folder. Could you show me where, with the file and the line number for each?"}
+{"id": "pwriter-0028-p1", "of": "pwriter-0028", "request": "number of notes in lectures that mention Keynes"}
+{"id": "pwriter-0028-p2", "of": "pwriter-0028", "request": "Keynes comes up in some of the notes in lectures. How many of them mention him?"}
+{"id": "pwriter-0029-p1", "of": "pwriter-0029", "request": "notes in this folder that mention both mitosis and meiosis"}
+{"id": "pwriter-0029-p2", "of": "pwriter-0029", "request": "I'm looking for the notes in this folder that mention mitosis and meiosis both. Which ones are they?"}
+{"id": "pwriter-0030-p1", "of": "pwriter-0030", "request": "find a note with office hours in its name, somewhere under my Documents folder"}
+{"id": "pwriter-0030-p2", "of": "pwriter-0030", "request": "There is a note with office hours in its name somewhere under my Documents folder. Could you find it for me?"}
+{"id": "pwriter-0031-p1", "of": "pwriter-0031", "request": "chapters that no longer have TODO in them, chapters are the md files in manuscript"}
+{"id": "pwriter-0031-p2", "of": "pwriter-0031", "request": "The chapters are the md files in manuscript. Which of them don't have TODO in them anymore?"}
+{"id": "pwriter-0032-p1", "of": "pwriter-0032", "request": "notes under courses changed in the last 7 days that mention exam"}
+{"id": "pwriter-0032-p2", "of": "pwriter-0032", "request": "Which notes under courses did I change in the last 7 days and also mention exam? Please list them."}
+{"id": "pwriter-0033-p1", "of": "pwriter-0033", "request": "every line in grades.csv for the course HIST220"}
+{"id": "pwriter-0033-p2", "of": "pwriter-0033", "request": "Could you show me all the lines in grades.csv that are for the course HIST220?"}
+{"id": "pwriter-0034-p1", "of": "pwriter-0034", "request": "chapters into one file called book.md, they are the .md files in the chapters folder, numbers at the start of the names (01, 02, ...) give the order"}
+{"id": "pwriter-0034-p2", "of": "pwriter-0034", "request": "I want my chapters merged into one file called book.md. The chapters are the .md files in the chapters folder, and the order comes from the numbers at the start of the names (01, 02, ...)."}
+{"id": "pwriter-0035-p1", "of": "pwriter-0035", "request": "join part1.txt, part2.txt and so on up to part12.txt, in number order, into whole.txt"}
+{"id": "pwriter-0035-p2", "of": "pwriter-0035", "request": "Could you put part1.txt, part2.txt and so on up to part12.txt together into whole.txt? They need to be in number order."}
+{"id": "pwriter-0036-p1", "of": "pwriter-0036", "request": "intro.txt, body.txt, conclusion.txt in that order into essay.txt, empty line between each one"}
+{"id": "pwriter-0036-p2", "of": "pwriter-0036", "request": "Could you put intro.txt, body.txt and conclusion.txt together into essay.txt, in that order? I'd like an empty line between each one."}
+{"id": "pwriter-0037-p1", "of": "pwriter-0037", "request": "whats in new-refs.txt onto the end of bibliography.txt"}
+{"id": "pwriter-0037-p2", "of": "pwriter-0037", "request": "Could you take what's in new-refs.txt and add it onto the end of bibliography.txt?"}
+{"id": "pwriter-0038-p1", "of": "pwriter-0038", "request": "every .md in the notes folder into one file all-notes.md, each note's file name on a line of its own before it"}
+{"id": "pwriter-0038-p2", "of": "pwriter-0038", "request": "I'd like one file, all-notes.md, made out of every .md in the notes folder. Before each note, put its file name on a line of its own."}
+{"id": "pwriter-0039-p1", "of": "pwriter-0039", "request": "week1.csv week2.csv week3.csv merged into all-weeks.csv, each starts with the same heading line and i only want it once at the top"}
+{"id": "pwriter-0039-p2", "of": "pwriter-0039", "request": "Could you merge week1.csv week2.csv week3.csv into all-weeks.csv? Each of them starts with the same heading line, and I only want that line once, at the top."}
+{"id": "pwriter-0040-p1", "of": "pwriter-0040", "request": "copy the thesis folder with todays date on the end of the name, like thesis-2026-12-25"}
+{"id": "pwriter-0040-p2", "of": "pwriter-0040", "request": "Could you make a copy of the thesis folder and put today's date on the end of the name, like thesis-2026-12-25?"}
+{"id": "pwriter-0041-p1", "of": "pwriter-0041", "request": "backup zip of the novel folder with todays date in the name, like novel-backup-2026-12-25.zip"}
+{"id": "pwriter-0041-p2", "of": "pwriter-0041", "request": "I'd like the novel folder zipped up as a backup. Put today's date in the name, like novel-backup-2026-12-25.zip."}
+{"id": "pwriter-0042-p1", "of": "pwriter-0042", "request": "copy of chapter-07.md saved as chapter-07.md.bak before i start editing"}
+{"id": "pwriter-0042-p2", "of": "pwriter-0042", "request": "I'm about to start editing. Could you first save a copy of chapter-07.md as chapter-07.md.bak?"}
+{"id": "pwriter-0043-p1", "of": "pwriter-0043", "request": "dissertation folder copied into the backups folder, named with todays date and the time so i can keep several a day, like dissertation-20261225-1430"}
+{"id": "pwriter-0043-p2", "of": "pwriter-0043", "request": "Could you copy the dissertation folder into the backups folder? I want to keep several a day, so name it with today's date and the time, like dissertation-20261225-1430."}
+{"id": "pwriter-0044-p1", "of": "pwriter-0044", "request": "backups folder: keep only the three newest zip files, delete the older zips"}
+{"id": "pwriter-0044-p2", "of": "pwriter-0044", "request": "In the backups folder I only want to keep the three newest zip files. Could you delete the zips that are older than those?"}
+{"id": "pwriter-0045-p1", "of": "pwriter-0045", "request": "chapter-02.md in manuscript is wrecked, put the copy from the backup-2026-11-30 folder back over it"}
+{"id": "pwriter-0045-p2", "of": "pwriter-0045", "request": "I've wrecked chapter-02.md in manuscript. Could you put the copy from the backup-2026-11-30 folder back over it?"}
+{"id": "pwriter-0046-p1", "of": "pwriter-0046", "request": "plain text file of essay.docx"}
+{"id": "pwriter-0046-p2", "of": "pwriter-0046", "request": "Could I have essay.docx as a plain text file, please?"}
+{"id": "pwriter-0047-p1", "of": "pwriter-0047", "request": "all the rtf files in this folder to word documents (docx)"}
+{"id": "pwriter-0047-p2", "of": "pwriter-0047", "request": "Could you turn all the rtf files in this folder into word documents (docx)?"}
+{"id": "pwriter-0048-p1", "of": "pwriter-0048", "request": "chapter1.rtf, chapter2.rtf and chapter3.rtf into a single word file called manuscript.docx"}
+{"id": "pwriter-0048-p2", "of": "pwriter-0048", "request": "I'd like chapter1.rtf, chapter2.rtf and chapter3.rtf combined into a single word file called manuscript.docx."}
+{"id": "pwriter-0049-p1", "of": "pwriter-0049", "request": "whats written in handout.html without all the web code, saved as handout.txt"}
+{"id": "pwriter-0049-p2", "of": "pwriter-0049", "request": "Could you save what's written in handout.html as handout.txt? I don't want all the web code in it."}
+{"id": "pwriter-0050-p1", "of": "pwriter-0050", "request": "docx version of every chapter in the story folder (the .txt files), docx files go in a new folder called for-editor"}
+{"id": "pwriter-0050-p2", "of": "pwriter-0050", "request": "Every chapter in the story folder is a .txt file. Could you make a docx version of each and put the docx files in a new folder called for-editor?"}
+{"id": "pwriter-0051-p1", "of": "pwriter-0051", "request": "essay-final.docx and essay-final-v2.docx, exactly the same or not"}
+{"id": "pwriter-0051-p2", "of": "pwriter-0051", "request": "Can you tell me whether essay-final.docx and essay-final-v2.docx are exactly the same?"}
+{"id": "pwriter-0052-p1", "of": "pwriter-0052", "request": "changes between draft-monday.txt and draft-friday.txt"}
+{"id": "pwriter-0052-p2", "of": "pwriter-0052", "request": "Could you show me what I changed between draft-monday.txt and draft-friday.txt?"}
+{"id": "pwriter-0053-p1", "of": "pwriter-0053", "request": "files that are different between the folders thesis and thesis-backup, names only, not the changes"}
+{"id": "pwriter-0053-p2", "of": "pwriter-0053", "request": "I'd like to know which files are different between the folders thesis and thesis-backup. Only the names please, there's no need to show the changes."}
+{"id": "pwriter-0054-p1", "of": "pwriter-0054", "request": "real differences between letter-a.txt and letter-b.txt, ignore ones that are only capital letters or extra spaces"}
+{"id": "pwriter-0054-p2", "of": "pwriter-0054", "request": "What are the real differences between letter-a.txt and letter-b.txt? Ignore the ones that are only capital letters or extra spaces."}
+{"id": "pwriter-0055-p1", "of": "pwriter-0055", "request": "scene-old.txt and scene-new.txt next to each other in two columns to see what changed"}
+{"id": "pwriter-0055-p2", "of": "pwriter-0055", "request": "Could you show scene-old.txt and scene-new.txt next to each other in two columns? I want to see what changed."}
+{"id": "pwriter-0056-p1", "of": "pwriter-0056", "request": "books on reading-list-2026.txt that were not on reading-list-2025.txt, both have one title per line"}
+{"id": "pwriter-0056-p2", "of": "pwriter-0056", "request": "reading-list-2026.txt and reading-list-2025.txt both have one title per line. Which books are on reading-list-2026.txt that were not on reading-list-2025.txt?"}
+{"id": "pwriter-0057-p1", "of": "pwriter-0057", "request": "newest file in this folder"}
+{"id": "pwriter-0057-p2", "of": "pwriter-0057", "request": "Which file in this folder is the newest one?"}
+{"id": "pwriter-0058-p1", "of": "pwriter-0058", "request": "most recently changed file anywhere under the thesis folder, subfolders included"}
+{"id": "pwriter-0058-p2", "of": "pwriter-0058", "request": "Which file did I change most recently anywhere under the thesis folder? Look in its subfolders too."}
+{"id": "pwriter-0059-p1", "of": "pwriter-0059", "request": "last 3 files i worked on in drafts"}
+{"id": "pwriter-0059-p2", "of": "pwriter-0059", "request": "What are the last 3 files I worked on in drafts?"}
+{"id": "pwriter-0060-p1", "of": "pwriter-0060", "request": "most recently saved file in cv-versions copied into the applications folder as cv.pdf, replacing the one there"}
+{"id": "pwriter-0060-p2", "of": "pwriter-0060", "request": "Could you take whichever file in cv-versions I saved most recently and copy it into the applications folder as cv.pdf? It should replace the one that is there."}
+{"id": "pwriter-0061-p1", "of": "pwriter-0061", "request": "notes/plan.md or backup/plan.md, which is newer"}
+{"id": "pwriter-0061-p2", "of": "pwriter-0061", "request": "I have notes/plan.md and backup/plan.md. Could you tell me which one is newer?"}
+{"id": "pwriter-0062-p1", "of": "pwriter-0062", "request": "list the files under my Documents folder that i changed today"}
+{"id": "pwriter-0062-p2", "of": "pwriter-0062", "request": "Could you list everything under my Documents folder that I changed today? I mean the files."}
+{"id": "pwriter-0063-p1", "of": "pwriter-0063", "request": "delete the files in my Downloads folder that are more than 30 days old"}
+{"id": "pwriter-0063-p2", "of": "pwriter-0063", "request": "My Downloads folder needs clearing out. Could you delete the files in it that are more than 30 days old?"}
+{"id": "pwriter-0064-p1", "of": "pwriter-0064", "request": "files in my Downloads folder from before 1 March 2026, delete them"}
+{"id": "pwriter-0064-p2", "of": "pwriter-0064", "request": "Could you delete the files in my Downloads folder that are from before 1 March 2026?"}
+{"id": "pwriter-0065-p1", "of": "pwriter-0065", "request": "delete the files in Downloads bigger than 100 MB, ive watched them already"}
+{"id": "pwriter-0065-p2", "of": "pwriter-0065", "request": "I've already watched the files in Downloads that are bigger than 100 MB. Could you remove them?"}
+{"id": "pwriter-0066-p1", "of": "pwriter-0066", "request": "folder is full of doubles like report (1).pdf, delete every file with (1) in its name"}
+{"id": "pwriter-0066-p2", "of": "pwriter-0066", "request": "This folder is full of doubles like report (1).pdf. Could you delete every file that has (1) in its name?"}
+{"id": "pwriter-0067-p1", "of": "pwriter-0067", "request": "files in here with \" (1)\" just before the extension: delete each one only if its exactly the same as the file without the \" (1)\""}
+{"id": "pwriter-0067-p2", "of": "pwriter-0067", "request": "Some files in here have \" (1)\" just before the extension. Could you delete each of those, but only when it is exactly the same as the file without the \" (1)\"?"}
+{"id": "pwriter-0068-p1", "of": "pwriter-0068", "request": "any exact duplicates among the files in scans, show which ones"}
+{"id": "pwriter-0068-p2", "of": "pwriter-0068", "request": "I'd like to know if any of the files in scans are exact duplicates of each other. Could you show me which ones?"}
+{"id": "pwriter-0069-p1", "of": "pwriter-0069", "request": "delete the .tmp files in this folder"}
+{"id": "pwriter-0069-p2", "of": "pwriter-0069", "request": "Could you remove the .tmp files that are in this folder?"}
+{"id": "pwriter-0070-p1", "of": "pwriter-0070", "request": "Word left little files starting with ~$ all over my Documents folder, delete all of them, subfolders too"}
+{"id": "pwriter-0070-p2", "of": "pwriter-0070", "request": "All over my Documents folder there are little files that Word left behind, with names that start with ~$. Could you delete them all, including the ones in subfolders?"}
+{"id": "pwriter-0071-p1", "of": "pwriter-0071", "request": "delete all the empty folders in here, also ones inside other folders"}
+{"id": "pwriter-0071-p2", "of": "pwriter-0071", "request": "Could you remove all the empty folders in here? That includes the ones inside other folders."}
+{"id": "pwriter-0072-p1", "of": "pwriter-0072", "request": "files in Downloads that i already have in Documents/Papers, delete them, but only when its exactly the same file with the same name"}
+{"id": "pwriter-0072-p2", "of": "pwriter-0072", "request": "Some files in Downloads I already have in Documents/Papers. Could you delete those from Downloads, but only when it's exactly the same file with the same name?"}
+{"id": "pwriter-0073-p1", "of": "pwriter-0073", "request": "assignment3 folder into assignment3.zip so i can hand it in"}
+{"id": "pwriter-0073-p2", "of": "pwriter-0073", "request": "I need to hand in the assignment3 folder. Could you zip it into assignment3.zip?"}
+{"id": "pwriter-0074-p1", "of": "pwriter-0074", "request": "only the pdfs in the submission folder zipped into submission.zip"}
+{"id": "pwriter-0074-p2", "of": "pwriter-0074", "request": "Could you make submission.zip from the submission folder, with only the pdfs in it?"}
+{"id": "pwriter-0075-p1", "of": "pwriter-0075", "request": "portfolio folder zipped as portfolio.zip, without its drafts subfolder or any .bak files"}
+{"id": "pwriter-0075-p2", "of": "pwriter-0075", "request": "Could you zip the portfolio folder as portfolio.zip? Its drafts subfolder and any .bak files should be left out."}
+{"id": "pwriter-0076-p1", "of": "pwriter-0076", "request": "size of the thesis folder"}
+{"id": "pwriter-0076-p2", "of": "pwriter-0076", "request": "How much space does the thesis folder take up?"}
+{"id": "pwriter-0077-p1", "of": "pwriter-0077", "request": "course folder in Fall2026 taking the most space"}
+{"id": "pwriter-0077-p2", "of": "pwriter-0077", "request": "Which of the course folders in Fall2026 takes up the most space?"}
+{"id": "pwriter-0078-p1", "of": "pwriter-0078", "request": "files under my Documents folder bigger than 5 MB"}
+{"id": "pwriter-0078-p2", "of": "pwriter-0078", "request": "Could you show me which files under my Documents folder are bigger than 5 MB?"}
+{"id": "pwriter-0079-p1", "of": "pwriter-0079", "request": "free space left on the disk"}
+{"id": "pwriter-0079-p2", "of": "pwriter-0079", "request": "Could you tell me how much free space is left on the disk?"}
+{"id": "pwriter-0080-p1", "of": "pwriter-0080", "request": "5 biggest files in Downloads"}
+{"id": "pwriter-0080-p2", "of": "pwriter-0080", "request": "Which 5 files in Downloads are the biggest?"}
+{"id": "pwriter-0081-p1", "of": "pwriter-0081", "request": "total space taken by all the pdfs under my Documents folder"}
+{"id": "pwriter-0081-p2", "of": "pwriter-0081", "request": "All the pdfs under my Documents folder together, how much space do they take up?"}
+{"id": "pwriter-0082-p1", "of": "pwriter-0082", "request": "show whats inside handouts.zip without unpacking it"}
+{"id": "pwriter-0082-p2", "of": "pwriter-0082", "request": "Could you show me what's inside handouts.zip? Please don't unpack it, I only want to see."}
+{"id": "pwriter-0083-p1", "of": "pwriter-0083", "request": "readings.zip, unpack it here"}
+{"id": "pwriter-0083-p2", "of": "pwriter-0083", "request": "Could you unpack readings.zip here for me?"}
+{"id": "pwriter-0084-p1", "of": "pwriter-0084", "request": "slides.zip unzipped into a new folder called week7-slides, not straight into this folder"}
+{"id": "pwriter-0084-p2", "of": "pwriter-0084", "request": "Could you unzip slides.zip for me? It should go into a new folder called week7-slides and not straight into this folder."}
+{"id": "pwriter-0085-p1", "of": "pwriter-0085", "request": "only syllabus.pdf out of course-pack.zip into this folder, leave the rest zipped"}
+{"id": "pwriter-0085-p2", "of": "pwriter-0085", "request": "I only need syllabus.pdf from course-pack.zip. Could you pull it out into this folder and leave the rest zipped?"}
+{"id": "pwriter-0086-p1", "of": "pwriter-0086", "request": "forgot one file, add appendix.pdf to hand-in.zip which i already made"}
+{"id": "pwriter-0086-p2", "of": "pwriter-0086", "request": "I already made hand-in.zip but I forgot one file. Could you add appendix.pdf to it?"}
+{"id": "pwriter-0087-p1", "of": "pwriter-0087", "request": "web page (html) version of newsletter.rtf"}
+{"id": "pwriter-0087-p2", "of": "pwriter-0087", "request": "Could you make a version of newsletter.rtf as a web page (html)?"}
+{"id": "pwriter-0088-p1", "of": "pwriter-0088", "request": "essays in old-essays are in the old .doc format, make a .docx of each next to it, keep the .doc files"}
+{"id": "pwriter-0088-p2", "of": "pwriter-0088", "request": "The essays in old-essays are in the old .doc format. Could you make a .docx of each one next to it? The .doc files should be kept."}
+{"id": "pwriter-0089-p1", "of": "pwriter-0089", "request": "word count of \"personal statement.docx\""}
+{"id": "pwriter-0089-p2", "of": "pwriter-0089", "request": "Could you tell me how many words \"personal statement.docx\" has?"}
+{"id": "pwriter-0090-p1", "of": "pwriter-0090", "request": "rename the folder Untitled Folder to Poetry Workshop"}
+{"id": "pwriter-0090-p2", "of": "pwriter-0090", "request": "There is a folder named Untitled Folder. Could you name it Poetry Workshop instead?"}
+{"id": "pwriter-0091-p1", "of": "pwriter-0091", "request": "some notes in here have names like \"week 2 copy.md\", take the \" copy\" off the end of the name for each .md like that, unless a note with the shorter name is already there"}
+{"id": "pwriter-0091-p2", "of": "pwriter-0091", "request": "Some notes in here are named like \"week 2 copy.md\". For each .md like that, could you take the \" copy\" off the end of the name? Skip it when a note with the shorter name is already there."}
+{"id": "pwriter-0092-p1", "of": "pwriter-0092", "request": "contents of title.md at the very top of chapter-01.md, so chapter-01.md starts with the title page then carries on as before"}
+{"id": "pwriter-0092-p2", "of": "pwriter-0092", "request": "Could you put the contents of title.md at the very top of chapter-01.md? chapter-01.md should start with the title page and then carry on as before."}
+{"id": "pwriter-0093-p1", "of": "pwriter-0093", "request": "move lab report final.docx into the BIO101 folder"}
+{"id": "pwriter-0093-p2", "of": "pwriter-0093", "request": "The file lab report final.docx belongs in the BIO101 folder. Could you move it there?"}
+{"id": "pwriter-0094-p1", "of": "pwriter-0094", "request": "sort the scans folder by type, each file in scans moves into a subfolder of scans named after its extension, like scans/pdf and scans/jpg"}
+{"id": "pwriter-0094-p2", "of": "pwriter-0094", "request": "I'd like the scans folder sorted by type. Could you move each file in scans into a subfolder of scans that is named after its extension, like scans/pdf and scans/jpg?"}
+{"id": "pwriter-0095-p1", "of": "pwriter-0095", "request": "does the name Okonkwo appear anywhere in chapter-04.md"}
+{"id": "pwriter-0095-p2", "of": "pwriter-0095", "request": "I'm wondering whether the name Okonkwo is anywhere in chapter-04.md. Could you check?"}
+{"id": "pwriter-0096-p1", "of": "pwriter-0096", "request": "all pdf under my Documents folder with thesis in the name"}
+{"id": "pwriter-0096-p2", "of": "pwriter-0096", "request": "Could you find all the pdf under my Documents folder that have thesis in the name?"}
+{"id": "pwriter-0097-p1", "of": "pwriter-0097", "request": "compressed backup of the poems folder, called poems.tar.gz"}
+{"id": "pwriter-0097-p2", "of": "pwriter-0097", "request": "Could you make a compressed backup of the poems folder and call it poems.tar.gz?"}
+{"id": "pwriter-0098-p1", "of": "pwriter-0098", "request": "how many files in my Downloads folder"}
+{"id": "pwriter-0098-p2", "of": "pwriter-0098", "request": "Could you tell me the number of files in my Downloads folder?"}
+{"id": "pwriter-0099-p1", "of": "pwriter-0099", "request": "shortest chapter in novel by word count, chapters are the .md files"}
+{"id": "pwriter-0099-p2", "of": "pwriter-0099", "request": "The chapters in novel are the .md files. Which chapter is the shortest by word count?"}
+{"id": "pwriter-0100-p1", "of": "pwriter-0100", "request": "space each thing in my Documents folder takes up, biggest first"}
+{"id": "pwriter-0100-p2", "of": "pwriter-0100", "request": "How much space does each thing in my Documents folder take up? Show the biggest first."}

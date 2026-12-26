@@ -1,0 +1,200 @@
+{"id": "t3-0001-p1", "of": "t3-0001", "request": "shared.txt and notes.txt - no more writing by others"}
+{"id": "t3-0001-p2", "of": "t3-0001", "request": "I'd like others to lose the ability to write to shared.txt and notes.txt, please."}
+{"id": "t3-0002-p1", "of": "t3-0002", "request": "budget.xlsx and plan.md: group and others shouldnt be able to write to them"}
+{"id": "t3-0002-p2", "of": "t3-0002", "request": "Could you take away write access to budget.xlsx and plan.md for both group and others?"}
+{"id": "t3-0003-p1", "of": "t3-0003", "request": "roster.csv no more group write, leave everybody elses access alone"}
+{"id": "t3-0003-p2", "of": "t3-0003", "request": "The group shouldn't be allowed to write to roster.csv any more. Please don't change anybody else's access."}
+{"id": "t3-0004-p1", "of": "t3-0004", "request": "ledger.db not writable by anyone anymore, me included"}
+{"id": "t3-0004-p2", "of": "t3-0004", "request": "I want ledger.db closed to writing for everybody from now on, and that includes myself."}
+{"id": "t3-0005-p1", "of": "t3-0005", "request": "payroll.csv should be readable by the group"}
+{"id": "t3-0005-p2", "of": "t3-0005", "request": "Could you give the group read access to payroll.csv?"}
+{"id": "t3-0006-p1", "of": "t3-0006", "request": "handout.pdf is readable only by me, open reading up to everyone else (group and others)"}
+{"id": "t3-0006-p2", "of": "t3-0006", "request": "At the moment I'm the only one who can read handout.pdf. I'd like everyone else, meaning group and others, to be able to read it too."}
+{"id": "t3-0007-p1", "of": "t3-0007", "request": "public.html readable by others, others only, nothing for the group"}
+{"id": "t3-0007-p2", "of": "t3-0007", "request": "Please let others read public.html. I mean just others, the group shouldn't gain anything."}
+{"id": "t3-0008-p1", "of": "t3-0008", "request": "run.sh should be executable, only for me"}
+{"id": "t3-0008-p2", "of": "t3-0008", "request": "I want to be able to execute run.sh, and that should apply to me only."}
+{"id": "t3-0009-p1", "of": "t3-0009", "request": "everybody should be able to execute build.sh"}
+{"id": "t3-0009-p2", "of": "t3-0009", "request": "Can you set build.sh so that it's executable for everybody?"}
+{"id": "t3-0010-p1", "of": "t3-0010", "request": "deploy.sh executable for owner and group, not for others"}
+{"id": "t3-0010-p2", "of": "t3-0010", "request": "I'd like the owner and the group to be able to execute deploy.sh. Others should not get that."}
+{"id": "t3-0011-p1", "of": "t3-0011", "request": "data.csv is marked executable for some reason, drop the x for everyone"}
+{"id": "t3-0011-p2", "of": "t3-0011", "request": "Somehow data.csv ended up executable. Would you remove the x for everyone?"}
+{"id": "t3-0012-p1", "of": "t3-0012", "request": "tool.bin: no running it for others, group still can"}
+{"id": "t3-0012-p2", "of": "t3-0012", "request": "I don't want others to be able to run tool.bin any more, though the group should still be able to."}
+{"id": "t3-0013-p1", "of": "t3-0013", "request": "others get no access at all to secrets.env, group keeps what it has"}
+{"id": "t3-0013-p2", "of": "t3-0013", "request": "Please strip all access to secrets.env from others, and leave the group with whatever it has now."}
+{"id": "t3-0014-p1", "of": "t3-0014", "request": "id_backup: group and others lose all access"}
+{"id": "t3-0014-p2", "of": "t3-0014", "request": "Could you remove all access to id_backup for group and others?"}
+{"id": "t3-0015-p1", "of": "t3-0015", "request": "no write for others on anything under shared, the shared folder itself too"}
+{"id": "t3-0015-p2", "of": "t3-0015", "request": "Others shouldn't have write on anything under shared, and that goes for the folder itself as well. Can you remove it?"}
+{"id": "t3-0016-p1", "of": "t3-0016", "request": "group and others lose write on everything under team, and on the team folder itself"}
+{"id": "t3-0016-p2", "of": "t3-0016", "request": "Please take write away from group and others for everything under team, including the folder itself."}
+{"id": "t3-0017-p1", "of": "t3-0017", "request": "drafts folder itself needs group write, not the files in it"}
+{"id": "t3-0017-p2", "of": "t3-0017", "request": "I'd like the group to have write access on the drafts folder, just the folder itself and not the files in it."}
+{"id": "t3-0018-p1", "of": "t3-0018", "request": "group write on the wiki folder and everthing in it"}
+{"id": "t3-0018-p2", "of": "t3-0018", "request": "Could the group get write access to the wiki folder along with everything in it?"}
+{"id": "t3-0019-p1", "of": "t3-0019", "request": "all the .md files here should be writable by the group"}
+{"id": "t3-0019-p2", "of": "t3-0019", "request": "I want the group to be able to write to all the .md files here, can you do that?"}
+{"id": "t3-0020-p1", "of": "t3-0020", "request": "csv files here: only I can read them, let group and others read too"}
+{"id": "t3-0020-p2", "of": "t3-0020", "request": "Right now the csv files here are readable only by me. Would you make them readable by group and others as well?"}
+{"id": "t3-0021-p1", "of": "t3-0021", "request": "key.pem should be read and write for me and nothing at all for group or others"}
+{"id": "t3-0021-p2", "of": "t3-0021", "request": "For key.pem I want read and write for myself, and group or others should get nothing at all."}
+{"id": "t3-0022-p1", "of": "t3-0022", "request": "locked.txt is read-only, give me write on it again, only me"}
+{"id": "t3-0022-p2", "of": "t3-0022", "request": "I can't write to locked.txt because it's read-only. Can you let me write to it again? Only me, nobody else."}
+{"id": "t3-0023-p1", "of": "t3-0023", "request": "frozen.cfg is read-only, everyone should be able to write to it"}
+{"id": "t3-0023-p2", "of": "t3-0023", "request": "frozen.cfg is read-only at the moment. Could you make it writable by everyone?"}
+{"id": "t3-0024-p1", "of": "t3-0024", "request": "shared.db needs read and write for group, leave others as they are"}
+{"id": "t3-0024-p2", "of": "t3-0024", "request": "Please give the group read and write on shared.db, without changing anything for others."}
+{"id": "t3-0025-p1", "of": "t3-0025", "request": "others need to read and enter the bin folder, just the folder, files in it stay as they are"}
+{"id": "t3-0025-p2", "of": "t3-0025", "request": "Would you allow others to read and enter the bin folder? I only mean the folder itself, the files in it should stay as they are."}
+{"id": "t3-0026-p1", "of": "t3-0026", "request": "diary.txt and journal.txt shouldnt be readable by others"}
+{"id": "t3-0026-p2", "of": "t3-0026", "request": "Could you take read permission away from others on diary.txt and journal.txt?"}
+{"id": "t3-0027-p1", "of": "t3-0027", "request": "vault.kdbx: no more read or write for the group, others keep their read"}
+{"id": "t3-0027-p2", "of": "t3-0027", "request": "The group shouldn't be able to read or write vault.kdbx any longer. Others should keep their read."}
+{"id": "t3-0028-p1", "of": "t3-0028", "request": "files under tools at any depth: not executable by others anymore, leave the folders as they are"}
+{"id": "t3-0028-p2", "of": "t3-0028", "request": "Can you stop others from executing the files under tools, at any depth? The folders should stay as they are."}
+{"id": "t3-0029-p1", "of": "t3-0029", "request": "report.txt needs todays date (YYYY-MM-DD) at the front of its name, then a dash, then the old name"}
+{"id": "t3-0029-p2", "of": "t3-0029", "request": "Could you rename report.txt so that it starts with today's date (YYYY-MM-DD), followed by a dash and then the old name?"}
+{"id": "t3-0030-p1", "of": "t3-0030", "request": "summary.txt rename, todays date (YYYY-MM-DD) at the end of the name after a dash, before the .txt"}
+{"id": "t3-0030-p2", "of": "t3-0030", "request": "I'd like summary.txt renamed so that its name ends with a dash and today's date (YYYY-MM-DD), just before the .txt."}
+{"id": "t3-0031-p1", "of": "t3-0031", "request": "copy hosts.conf, the copy gets todays date after the extension: hosts.conf.YYYY-MM-DD"}
+{"id": "t3-0031-p2", "of": "t3-0031", "request": "I want a copy of hosts.conf where today's date comes after the extension, so the copy is named hosts.conf.YYYY-MM-DD."}
+{"id": "t3-0032-p1", "of": "t3-0032", "request": "folder for todays shoot, named with the date as YYYY-MM-DD first and then -photos"}
+{"id": "t3-0032-p2", "of": "t3-0032", "request": "I need a new folder for today's shoot. Its name should begin with the date as YYYY-MM-DD, and -photos comes after that."}
+{"id": "t3-0033-p1", "of": "t3-0033", "request": "new folder, name is meeting- and then todays date as YYYYMMDD"}
+{"id": "t3-0033-p2", "of": "t3-0033", "request": "Could you create a new folder named meeting- with today's date, written as YYYYMMDD, right after it?"}
+{"id": "t3-0034-p1", "of": "t3-0034", "request": "every .csv here gets todays date (YYYY-MM-DD) and an underscore in front of its name"}
+{"id": "t3-0034-p2", "of": "t3-0034", "request": "Can you rename every .csv here so its name starts with today's date (YYYY-MM-DD) and then an underscore?"}
+{"id": "t3-0035-p1", "of": "t3-0035", "request": "each .log file here: todays date at the end of the name, just before the extension, so app.log turns into app-YYYY-MM-DD.log"}
+{"id": "t3-0035-p2", "of": "t3-0035", "request": "For each .log file here, I'd like today's date added at the end of the name, right before the extension. For example app.log would become app-YYYY-MM-DD.log."}
+{"id": "t3-0036-p1", "of": "t3-0036", "request": "every .conf file here gets todays date after the extension, like name.conf.YYYYMMDD. rename them, no copies"}
+{"id": "t3-0036-p2", "of": "t3-0036", "request": "I want every .conf file here stamped with today's date after the extension, as in name.conf.YYYYMMDD. Please rename them instead of copying."}
+{"id": "t3-0037-p1", "of": "t3-0037", "request": "each .jpg here gets a prefix: the date that file was last modified as YYYY-MM-DD, then an underscore"}
+{"id": "t3-0037-p2", "of": "t3-0037", "request": "Would you put the date each .jpg here was last modified in front of its name, as YYYY-MM-DD followed by an underscore?"}
+{"id": "t3-0038-p1", "of": "t3-0038", "request": "each .wav here: name ends with the date that file was last modified, an underscore and YYYY-MM-DD right before the .wav"}
+{"id": "t3-0038-p2", "of": "t3-0038", "request": "I'd like each .wav here renamed so the date that file was last modified is at the end: an underscore and YYYY-MM-DD, placed right before the .wav."}
+{"id": "t3-0039-p1", "of": "t3-0039", "request": "site folder zipped, zip name begins with todays date: YYYY-MM-DD-site.zip"}
+{"id": "t3-0039-p2", "of": "t3-0039", "request": "Please zip the site folder. I want the zip name to start with today's date, as in YYYY-MM-DD-site.zip."}
+{"id": "t3-0040-p1", "of": "t3-0040", "request": "docs folder into a tar.gz, todays date at the end of the name like docs-YYYYMMDD.tar.gz"}
+{"id": "t3-0040-p2", "of": "t3-0040", "request": "Could you pack the docs folder into a tar.gz whose name ends with today's date, i.e. docs-YYYYMMDD.tar.gz?"}
+{"id": "t3-0041-p1", "of": "t3-0041", "request": "empty file for todays journal entry, name is the date first (YYYY-MM-DD) and then -journal.md"}
+{"id": "t3-0041-p2", "of": "t3-0041", "request": "I want to begin today's journal entry with an empty file. Its name should have the date first (YYYY-MM-DD), followed by -journal.md."}
+{"id": "t3-0042-p1", "of": "t3-0042", "request": "empty file standup-<todays date>.md with the date as YYYY-MM-DD"}
+{"id": "t3-0042-p2", "of": "t3-0042", "request": "Could you create an empty file named standup-<todays date>.md for me, where the date is written as YYYY-MM-DD?"}
+{"id": "t3-0043-p1", "of": "t3-0043", "request": "draft.docx goes into archive with todays date in front of its name there, like YYYYMMDD_draft.docx"}
+{"id": "t3-0043-p2", "of": "t3-0043", "request": "Please move draft.docx into archive, and once it's there its name should have today's date in front, as in YYYYMMDD_draft.docx."}
+{"id": "t3-0044-p1", "of": "t3-0044", "request": "final.docx goes into vault, with todays date at the end of its name there, before the extension: final_YYYYMMDD.docx"}
+{"id": "t3-0044-p2", "of": "t3-0044", "request": "Could you move final.docx into vault and give it today's date at the end of its name there, before the extension, so it's final_YYYYMMDD.docx?"}
+{"id": "t3-0045-p1", "of": "t3-0045", "request": "scan.pdf should be renamed to start with the date it was last modified (YYYY-MM-DD) and an underscore"}
+{"id": "t3-0045-p2", "of": "t3-0045", "request": "I'd like scan.pdf renamed so the date it was last modified (YYYY-MM-DD) comes first in the name, followed by an underscore."}
+{"id": "t3-0046-p1", "of": "t3-0046", "request": "contract.pdf rename: name ends with the date it was last modified, an underscore and YYYY-MM-DD before .pdf"}
+{"id": "t3-0046-p2", "of": "t3-0046", "request": "Can you rename contract.pdf so that the date it was last modified goes at the end of its name, as an underscore and YYYY-MM-DD before .pdf?"}
+{"id": "t3-0047-p1", "of": "t3-0047", "request": "budget.xlsx copied to a new file with the current year and month in front, like YYYY-MM-budget.xlsx"}
+{"id": "t3-0047-p2", "of": "t3-0047", "request": "I need a copy of budget.xlsx as a new file whose name has the current year and month in front, for example YYYY-MM-budget.xlsx."}
+{"id": "t3-0048-p1", "of": "t3-0048", "request": "this months copy of timesheet.xlsx, called timesheet- plus the current year and month (YYYY-MM) and then .xlsx"}
+{"id": "t3-0048-p2", "of": "t3-0048", "request": "Please copy timesheet.xlsx for this month. The copy should be called timesheet- followed by the current year and month (YYYY-MM), and then .xlsx."}
+{"id": "t3-0049-p1", "of": "t3-0049", "request": "folder inside backups named with todays date, YYYY-MM-DD"}
+{"id": "t3-0049-p2", "of": "t3-0049", "request": "Could you create a folder inside backups whose name is today's date, YYYY-MM-DD?"}
+{"id": "t3-0050-p1", "of": "t3-0050", "request": "folder next to snapshots called snapshots-YYYY-MM-DD, using todays date"}
+{"id": "t3-0050-p2", "of": "t3-0050", "request": "I'd like a folder next to snapshots, called snapshots-YYYY-MM-DD with today's date filled in."}
+{"id": "t3-0051-p1", "of": "t3-0051", "request": "need a folder called tests next to src"}
+{"id": "t3-0051-p2", "of": "t3-0051", "request": "Would you create a folder called tests for me? It goes next to src."}
+{"id": "t3-0052-p1", "of": "t3-0052", "request": "need a folder called fixtures inside lib"}
+{"id": "t3-0052-p2", "of": "t3-0052", "request": "Would you create a folder called fixtures for me? It goes inside lib."}
+{"id": "t3-0053-p1", "of": "t3-0053", "request": "folder named assets beside projects/blog"}
+{"id": "t3-0053-p2", "of": "t3-0053", "request": "I'd like a new folder named assets, placed beside projects/blog."}
+{"id": "t3-0054-p1", "of": "t3-0054", "request": "folder named uploads within projects/shop"}
+{"id": "t3-0054-p2", "of": "t3-0054", "request": "I'd like a new folder named uploads, placed within projects/shop."}
+{"id": "t3-0055-p1", "of": "t3-0055", "request": "notes.md should be copied into the docs folder"}
+{"id": "t3-0055-p2", "of": "t3-0055", "request": "Can you put a copy of notes.md into the docs folder?"}
+{"id": "t3-0056-p1", "of": "t3-0056", "request": "copy of docs/guide.md beside the docs folder, not in it"}
+{"id": "t3-0056-p2", "of": "t3-0056", "request": "I want a copy of docs/guide.md, and the copy should sit beside the docs folder and not in it."}
+{"id": "t3-0057-p1", "of": "t3-0057", "request": "docs/intro.md duplicated as intro-copy.md in the same docs folder"}
+{"id": "t3-0057-p2", "of": "t3-0057", "request": "Could you duplicate docs/intro.md as intro-copy.md? Keep it in the same docs folder."}
+{"id": "t3-0058-p1", "of": "t3-0058", "request": "folder called scratch next to this folder, same level as the one I'm in"}
+{"id": "t3-0058-p2", "of": "t3-0058", "request": "I'd like a folder called scratch next to this folder. To be clear, it goes at the same level as the folder I'm in."}
+{"id": "t3-0059-p1", "of": "t3-0059", "request": "folder called sandbox in this folder"}
+{"id": "t3-0059-p2", "of": "t3-0059", "request": "I'd like a folder called sandbox in this folder, could you create it?"}
+{"id": "t3-0060-p1", "of": "t3-0060", "request": "build.log out of output, up into the folder that output is in"}
+{"id": "t3-0060-p2", "of": "t3-0060", "request": "Please take build.log out of output and move it up into the folder that output is in."}
+{"id": "t3-0061-p1", "of": "t3-0061", "request": "trace.log from here into output"}
+{"id": "t3-0061-p2", "of": "t3-0061", "request": "Please take trace.log from here and move it into output."}
+{"id": "t3-0062-p1", "of": "t3-0062", "request": "fonts folder copied into assets"}
+{"id": "t3-0062-p2", "of": "t3-0062", "request": "I'd like a copy of the fonts folder placed into assets."}
+{"id": "t3-0063-p1", "of": "t3-0063", "request": "copy whats inside icons into static, the files themselves, hidden ones too, not the icons folder"}
+{"id": "t3-0063-p2", "of": "t3-0063", "request": "Can you copy what is inside icons into static? I mean the files themselves, including hidden ones, and not the icons folder."}
+{"id": "t3-0064-p1", "of": "t3-0064", "request": "empty file CHANGELOG.md beside the docs folder"}
+{"id": "t3-0064-p2", "of": "t3-0064", "request": "I need a new empty file called CHANGELOG.md. It goes beside the docs folder."}
+{"id": "t3-0065-p1", "of": "t3-0065", "request": "empty file index.md in the docs folder"}
+{"id": "t3-0065-p2", "of": "t3-0065", "request": "I need a new empty file called index.md. It goes in the docs folder."}
+{"id": "t3-0066-p1", "of": "t3-0066", "request": "folder named backup beside ~/Documents/taxes"}
+{"id": "t3-0066-p2", "of": "t3-0066", "request": "Could you add a folder named backup beside ~/Documents/taxes?"}
+{"id": "t3-0067-p1", "of": "t3-0067", "request": "folder named receipts in ~/Documents/taxes"}
+{"id": "t3-0067-p2", "of": "t3-0067", "request": "Could you add a folder named receipts in ~/Documents/taxes?"}
+{"id": "t3-0068-p1", "of": "t3-0068", "request": "api is in services, it needs a sibling folder called api-v2"}
+{"id": "t3-0068-p2", "of": "t3-0068", "request": "api lives in services, and I'd like it to have a sibling folder called api-v2."}
+{"id": "t3-0069-p1", "of": "t3-0069", "request": "auth is in services, it needs a folder called v2 inside it"}
+{"id": "t3-0069-p2", "of": "t3-0069", "request": "auth lives in services, and I'd like a folder called v2 created inside it."}
+{"id": "t3-0070-p1", "of": "t3-0070", "request": "photo.png should sit next to the gallery folder in site, move it"}
+{"id": "t3-0070-p2", "of": "t3-0070", "request": "Would you move photo.png so that it ends up next to the gallery folder in site?"}
+{"id": "t3-0071-p1", "of": "t3-0071", "request": "banner.png goes into the gallery folder in site"}
+{"id": "t3-0071-p2", "of": "t3-0071", "request": "Would you move banner.png so that it ends up in the gallery folder in site?"}
+{"id": "t3-0072-p1", "of": "t3-0072", "request": "logs folder as logs.tar.gz (tar and gzip), archive stays beside the folder, not in it"}
+{"id": "t3-0072-p2", "of": "t3-0072", "request": "Please tar and gzip the logs folder as logs.tar.gz, and leave the archive beside the folder instead of in it."}
+{"id": "t3-0073-p1", "of": "t3-0073", "request": "reports folder zipped as reports.zip, zip ends up inside exports"}
+{"id": "t3-0073-p2", "of": "t3-0073", "request": "Can you zip the reports folder as reports.zip? The zip should end up inside exports."}
+{"id": "t3-0074-p1", "of": "t3-0074", "request": "empty files page1.txt up to page12.txt"}
+{"id": "t3-0074-p2", "of": "t3-0074", "request": "I need empty files from page1.txt up to page12.txt, could you create them?"}
+{"id": "t3-0075-p1", "of": "t3-0075", "request": "empty files slide01.md through slide12.md"}
+{"id": "t3-0075-p2", "of": "t3-0075", "request": "I need empty files from slide01.md through slide12.md, could you create them?"}
+{"id": "t3-0076-p1", "of": "t3-0076", "request": "folders week1 to week10"}
+{"id": "t3-0076-p2", "of": "t3-0076", "request": "Would you set up folders week1 to week10 for me?"}
+{"id": "t3-0077-p1", "of": "t3-0077", "request": "folders day01 to day15, two digits always"}
+{"id": "t3-0077-p2", "of": "t3-0077", "request": "Would you set up folders day01 to day15 for me? The number always has two digits."}
+{"id": "t3-0078-p1", "of": "t3-0078", "request": "twenty folders shot001 up to shot020, three digits in every name"}
+{"id": "t3-0078-p2", "of": "t3-0078", "request": "Could you create twenty folders, from shot001 up to shot020? Every name should have three digits."}
+{"id": "t3-0079-p1", "of": "t3-0079", "request": "need ten empty files, part-0.dat through part-9.dat"}
+{"id": "t3-0079-p2", "of": "t3-0079", "request": "Could you create ten empty files for me, part-0.dat through part-9.dat?"}
+{"id": "t3-0080-p1", "of": "t3-0080", "request": "the .png files should become icon-1.png, icon-2.png and so on in alphabetical order"}
+{"id": "t3-0080-p2", "of": "t3-0080", "request": "Could you rename the .png files, going in alphabetical order, to icon-1.png, icon-2.png and so on?"}
+{"id": "t3-0081-p1", "of": "t3-0081", "request": "the .gif files should become frame-01.gif, frame-02.gif and so on in alphabetical order"}
+{"id": "t3-0081-p2", "of": "t3-0081", "request": "Could you rename the .gif files, going in alphabetical order, to frame-01.gif, frame-02.gif and so on?"}
+{"id": "t3-0082-p1", "of": "t3-0082", "request": "the .wav files become take-001.wav, take-002.wav and so on, oldest file gets 001"}
+{"id": "t3-0082-p2", "of": "t3-0082", "request": "I'd like the .wav files renamed to take-001.wav, take-002.wav and so on, with 001 going to the oldest file."}
+{"id": "t3-0083-p1", "of": "t3-0083", "request": "each .md file gets a number and a dash in front, alphabetical order: 1-, 2-, 3- ..."}
+{"id": "t3-0083-p2", "of": "t3-0083", "request": "Can you go through the .md files in alphabetical order and put a number and a dash in front of each one, so 1-, 2-, 3- ...?"}
+{"id": "t3-0084-p1", "of": "t3-0084", "request": "each .md file gets a two digit number and a dash in front, alphabetical order: 01-, 02-, 03- ..."}
+{"id": "t3-0084-p2", "of": "t3-0084", "request": "Can you go through the .md files in alphabetical order and put a two digit number and a dash in front of each one, so 01-, 02-, 03- ...?"}
+{"id": "t3-0085-p1", "of": "t3-0085", "request": "tracks run track1.mp3 to track11.mp3, numbers need padding to two digits so they sort right"}
+{"id": "t3-0085-p2", "of": "t3-0085", "request": "My tracks are named track1.mp3 to track11.mp3. Could you pad the numbers to two digits so that they sort right?"}
+{"id": "t3-0086-p1", "of": "t3-0086", "request": "files are img001.png, img002.png ... img012.png. lose the leading zeros: img1.png, img2.png ... img12.png"}
+{"id": "t3-0086-p2", "of": "t3-0086", "request": "I have files named img001.png, img002.png ... img012.png. Could you remove the leading zeros so they turn into img1.png, img2.png ... img12.png?"}
+{"id": "t3-0087-p1", "of": "t3-0087", "request": "numbers 1 to 15, one per line"}
+{"id": "t3-0087-p2", "of": "t3-0087", "request": "Could you show me the numbers 1 to 15, one per line?"}
+{"id": "t3-0088-p1", "of": "t3-0088", "request": "numbers 01 to 15 one per line, two digits on every one"}
+{"id": "t3-0088-p2", "of": "t3-0088", "request": "Could you show me the numbers 01 to 15, one per line, each of them with two digits?"}
+{"id": "t3-0089-p1", "of": "t3-0089", "request": "one folder per month inside 2026, named 1 through 12"}
+{"id": "t3-0089-p2", "of": "t3-0089", "request": "Inside 2026 I'd like a folder for each month, with the names 1 through 12."}
+{"id": "t3-0090-p1", "of": "t3-0090", "request": "one folder per month inside 2027, named 01 through 12"}
+{"id": "t3-0090-p2", "of": "t3-0090", "request": "Inside 2027 I'd like a folder for each month, with the names 01 through 12."}
+{"id": "t3-0091-p1", "of": "t3-0091", "request": "five copies of template.html: page1.html, page2.html, and so on up to page5.html"}
+{"id": "t3-0091-p2", "of": "t3-0091", "request": "I need template.html copied five times. The copies are page1.html, page2.html, and so on up to page5.html."}
+{"id": "t3-0092-p1", "of": "t3-0092", "request": "eight copies of form.pdf named form-01.pdf, form-02.pdf and so on to form-08.pdf"}
+{"id": "t3-0092-p2", "of": "t3-0092", "request": "Could you copy form.pdf eight times, calling the copies form-01.pdf, form-02.pdf and so on to form-08.pdf?"}
+{"id": "t3-0093-p1", "of": "t3-0093", "request": "the .txt files become note-10.txt, note-11.txt and so on in alphabetical order, numbering starts at 10"}
+{"id": "t3-0093-p2", "of": "t3-0093", "request": "I'd like the .txt files renamed in alphabetical order to note-10.txt, note-11.txt and so on. The numbering starts at 10."}
+{"id": "t3-0094-p1", "of": "t3-0094", "request": "the .csv files become region-00.csv, region-01.csv and so on in alphabetical order, two digits, numbering starts at zero"}
+{"id": "t3-0094-p2", "of": "t3-0094", "request": "I'd like the .csv files renamed in alphabetical order to region-00.csv, region-01.csv and so on. Use two digits, and the numbering starts at zero."}
+{"id": "t3-0095-p1", "of": "t3-0095", "request": "need empty files q1.txt through q4.txt in the reports folder"}
+{"id": "t3-0095-p2", "of": "t3-0095", "request": "Could you create empty files q1.txt through q4.txt in the reports folder?"}
+{"id": "t3-0096-p1", "of": "t3-0096", "request": "empty csv for every month of 2025 in the data folder: 2025-01.csv, 2025-02.csv ... 2025-12.csv"}
+{"id": "t3-0096-p2", "of": "t3-0096", "request": "I'd like an empty csv for every month of 2025, created in the data folder. They'd be 2025-01.csv, 2025-02.csv ... 2025-12.csv."}
+{"id": "t3-0097-p1", "of": "t3-0097", "request": "the .mkv files in the shows folder become s01e01.mkv, s01e02.mkv and so on, in name order"}
+{"id": "t3-0097-p2", "of": "t3-0097", "request": "Could you rename the .mkv files in the shows folder, in name order, to s01e01.mkv, s01e02.mkv and so on?"}
+{"id": "t3-0098-p1", "of": "t3-0098", "request": "the .srt files in the subs folder become sub1.srt, sub2.srt and so on, in name order"}
+{"id": "t3-0098-p2", "of": "t3-0098", "request": "Could you rename the .srt files in the subs folder, in name order, to sub1.srt, sub2.srt and so on?"}
+{"id": "t3-0099-p1", "of": "t3-0099", "request": "file1.txt, file2.txt and so on up to file20.txt should be here, which ones are missing"}
+{"id": "t3-0099-p2", "of": "t3-0099", "request": "This folder is supposed to have file1.txt, file2.txt and so on up to file20.txt. Can you tell me which of them are missing?"}
+{"id": "t3-0100-p1", "of": "t3-0100", "request": "log_01.txt, log_02.txt and so on up to log_20.txt should be here, which ones are missing"}
+{"id": "t3-0100-p2", "of": "t3-0100", "request": "This folder is supposed to have log_01.txt, log_02.txt and so on up to log_20.txt. Can you tell me which of them are missing?"}

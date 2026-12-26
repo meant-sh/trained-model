@@ -1,0 +1,200 @@
+{"id": "cleanup-0001-p1", "of": "cleanup-0001", "request": "remove all files older than 30 days under ~/Downloads incl subfolders, folders themselves stay"}
+{"id": "cleanup-0001-p2", "of": "cleanup-0001", "request": "Could you delete every file under ~/Downloads, subfolders included, that is more than 30 days old? The folders themselves should be kept."}
+{"id": "cleanup-0002-p1", "of": "cleanup-0002", "request": "delete screenshots on my desktop taken before 2026"}
+{"id": "cleanup-0002-p2", "of": "cleanup-0002", "request": "There are screenshots on my desktop that were taken before 2026. Could you get rid of those?"}
+{"id": "cleanup-0003-p1", "of": "cleanup-0003", "request": "top level files in this folder not modified in over a year -> archive/, dont overwrite anything already in archive"}
+{"id": "cleanup-0003-p2", "of": "cleanup-0003", "request": "Could you take the files at the top level of this folder that haven't been modified in over a year and move them into archive/? Nothing that is already in archive should be overwritten."}
+{"id": "cleanup-0004-p1", "of": "cleanup-0004", "request": "files here changed in the last 24 hours"}
+{"id": "cleanup-0004-p2", "of": "cleanup-0004", "request": "Could you show me which of the files here have been changed within the last 24 hours?"}
+{"id": "cleanup-0005-p1", "of": "cleanup-0005", "request": "remove log files in logs/ older than a week, never touch current.log"}
+{"id": "cleanup-0005-p2", "of": "cleanup-0005", "request": "Could you delete the log files in logs/ that are older than a week? Whatever happens, current.log must never be touched."}
+{"id": "cleanup-0006-p1", "of": "cleanup-0006", "request": "backups folder: keep only the five most recent .tar.gz files, drop the rest of them"}
+{"id": "cleanup-0006-p2", "of": "cleanup-0006", "request": "Could you trim the backups folder down so that only the five most recent .tar.gz files are left in it?"}
+{"id": "cleanup-0007-p1", "of": "cleanup-0007", "request": "~/Downloads: anything older than 60 days goes into ~/Downloads/old. top level files and folders only, judged by their own date not whats inside them"}
+{"id": "cleanup-0007-p2", "of": "cleanup-0007", "request": "In ~/Downloads, could you move whatever is older than 60 days into ~/Downloads/old? I mean the files and folders at the top level, going by their own date rather than by what's inside them."}
+{"id": "cleanup-0008-p1", "of": "cleanup-0008", "request": "how many files in this folder tree are older than 90 days"}
+{"id": "cleanup-0008-p2", "of": "cleanup-0008", "request": "Could you count the files in this folder tree that are older than 90 days?"}
+{"id": "cleanup-0009-p1", "of": "cleanup-0009", "request": "remove files bigger than 1MB anywhere under this folder"}
+{"id": "cleanup-0009-p2", "of": "cleanup-0009", "request": "Anywhere under this folder, could you delete the files that are bigger than 1MB?"}
+{"id": "cleanup-0010-p1", "of": "cleanup-0010", "request": "3 biggest files under ~/Movies, biggest first"}
+{"id": "cleanup-0010-p2", "of": "cleanup-0010", "request": "Could you list the 3 biggest files under ~/Movies for me, starting with the biggest?"}
+{"id": "cleanup-0011-p1", "of": "cleanup-0011", "request": "any .mp4 or .mov over 10 megs in ~/Downloads goes to ~/Movies"}
+{"id": "cleanup-0011-p2", "of": "cleanup-0011", "request": "Could you move every .mp4 or .mov that's bigger than 10 megs out of ~/Downloads and into ~/Movies?"}
+{"id": "cleanup-0012-p1", "of": "cleanup-0012", "request": "top-level folders here using more than 1 MB in total"}
+{"id": "cleanup-0012-p2", "of": "cleanup-0012", "request": "Of the top-level folders here, which ones take up more than 1 MB in total?"}
+{"id": "cleanup-0013-p1", "of": "cleanup-0013", "request": "gzip every .log in logs/ over 500K, smaller ones stay as they are"}
+{"id": "cleanup-0013-p2", "of": "cleanup-0013", "request": "Could you gzip each .log in logs/ that is over 500K and leave the smaller ones as they are?"}
+{"id": "cleanup-0014-p1", "of": "cleanup-0014", "request": "remove all .tmp files in this directory and below"}
+{"id": "cleanup-0014-p2", "of": "cleanup-0014", "request": "Could you delete all of the .tmp files in this directory and everything below it?"}
+{"id": "cleanup-0015-p1", "of": "cleanup-0015", "request": "delete .jpg and .jpeg files from pics, any capitalization of the extension"}
+{"id": "cleanup-0015-p2", "of": "cleanup-0015", "request": "Could you remove the .jpg and .jpeg files from pics? It shouldn't matter how the extension is capitalized."}
+{"id": "cleanup-0016-p1", "of": "cleanup-0016", "request": "put the pdfs from here in docs/"}
+{"id": "cleanup-0016-p2", "of": "cleanup-0016", "request": "Could the pdfs from here go into docs/, please?"}
+{"id": "cleanup-0017-p1", "of": "cleanup-0017", "request": "number of csv files under data/, subfolders included"}
+{"id": "cleanup-0017-p2", "of": "cleanup-0017", "request": "Could you count the csv files under data/ for me, including the ones in subfolders?"}
+{"id": "cleanup-0018-p1", "of": "cleanup-0018", "request": "every .jpeg under photos renamed to .jpg, skip any where the .jpg already exists"}
+{"id": "cleanup-0018-p2", "of": "cleanup-0018", "request": "Could you rename all the .jpeg files under photos to .jpg? If the .jpg already exists for one, skip it."}
+{"id": "cleanup-0019-p1", "of": "cleanup-0019", "request": "top level of ~/Downloads: remove files with no extension at all, folders not to be deleted"}
+{"id": "cleanup-0019-p2", "of": "cleanup-0019", "request": "Could you delete the files in the top level of ~/Downloads that have no extension at all? Folders are not to be deleted."}
+{"id": "cleanup-0020-p1", "of": "cleanup-0020", "request": "all markdown files in this folder copied to ~/notes-backup"}
+{"id": "cleanup-0020-p2", "of": "cleanup-0020", "request": "Could you copy all of the markdown files in this folder over to ~/notes-backup?"}
+{"id": "cleanup-0021-p1", "of": "cleanup-0021", "request": "erase all empty folders under this one"}
+{"id": "cleanup-0021-p2", "of": "cleanup-0021", "request": "I'd like all the folders under this one that are empty to be erased, please."}
+{"id": "cleanup-0022-p1", "of": "cleanup-0022", "request": "delete zero-byte files here and in subfolders, except the .gitkeep ones"}
+{"id": "cleanup-0022-p2", "of": "cleanup-0022", "request": "Could you remove the zero-byte files in here and in subfolders? The .gitkeep ones should not be removed."}
+{"id": "cleanup-0023-p1", "of": "cleanup-0023", "request": "remove empty directories from this tree, also ones that only become empty after their empty children are gone. no files deleted"}
+{"id": "cleanup-0023-p2", "of": "cleanup-0023", "request": "Could you prune the empty directories out of this tree, including the ones that only become empty once their empty children are gone? Do not delete any files."}
+{"id": "cleanup-0024-p1", "of": "cleanup-0024", "request": "which files in this folder are empty"}
+{"id": "cleanup-0024-p2", "of": "cleanup-0024", "request": "Are there any empty files in this folder? Could you show me them?"}
+{"id": "cleanup-0025-p1", "of": "cleanup-0025", "request": "count of empty directories under ~/Projects"}
+{"id": "cleanup-0025-p2", "of": "cleanup-0025", "request": "Could you tell me how many empty directories there are under ~/Projects?"}
+{"id": "cleanup-0026-p1", "of": "cleanup-0026", "request": "delete everything in this folder, keep.txt excepted"}
+{"id": "cleanup-0026-p2", "of": "cleanup-0026", "request": "Could you remove everything in this folder apart from keep.txt?"}
+{"id": "cleanup-0027-p1", "of": "cleanup-0027", "request": "empty build/ but the .gitignore thats in it and the cache folder stay"}
+{"id": "cleanup-0027-p2", "of": "cleanup-0027", "request": "Could you clear out build/ for me? The .gitignore that's in it and the cache folder should be kept."}
+{"id": "cleanup-0028-p1", "of": "cleanup-0028", "request": "delete all files here that arent .py, only the files in this dir, folders and whats in them left alone"}
+{"id": "cleanup-0028-p2", "of": "cleanup-0028", "request": "Could you remove all the files here that aren't .py? I only mean the files in this dir, so leave the folders and what's in them alone."}
+{"id": "cleanup-0029-p1", "of": "cleanup-0029", "request": "remove every folder in ~/Projects except the three most recently modified ones"}
+{"id": "cleanup-0029-p2", "of": "cleanup-0029", "request": "In ~/Projects, could you delete every folder apart from the three most recently modified ones?"}
+{"id": "cleanup-0030-p1", "of": "cleanup-0030", "request": "remove all images (png, jpg, gif) in assets except logo.png"}
+{"id": "cleanup-0030-p2", "of": "cleanup-0030", "request": "Could you delete all of the images (png, jpg, gif) in assets, with the exception of logo.png?"}
+{"id": "cleanup-0031-p1", "of": "cleanup-0031", "request": "everything from inbox/ goes into processed/, except files ending in .part"}
+{"id": "cleanup-0031-p2", "of": "cleanup-0031", "request": "Could you move everything from inbox/ into processed/, leaving behind the files ending in .part?"}
+{"id": "cleanup-0032-p1", "of": "cleanup-0032", "request": "delete everything in ~/site except src, package.json and anything whose name starts with .git"}
+{"id": "cleanup-0032-p2", "of": "cleanup-0032", "request": "Could you wipe ~/site clean for me? The only things to keep are src, package.json and anything whose name starts with .git."}
+{"id": "cleanup-0033-p1", "of": "cleanup-0033", "request": "everything in this folder thats not a .txt file"}
+{"id": "cleanup-0033-p2", "of": "cleanup-0033", "request": "I'd like to see everything in this folder that is not a .txt file, please."}
+{"id": "cleanup-0034-p1", "of": "cleanup-0034", "request": "under thesis/ keep only the .tex and .bib files, delete all other files at any depth, dont remove any directories"}
+{"id": "cleanup-0034-p2", "of": "cleanup-0034", "request": "Under thesis/ I only want to keep the .tex and .bib files. Could you delete all other files at any depth, without removing any directories?"}
+{"id": "cleanup-0035-p1", "of": "cleanup-0035", "request": "rm .log files in this folder only, not the ones in subfolders"}
+{"id": "cleanup-0035-p2", "of": "cleanup-0035", "request": "Could you rm the .log files of this folder only? The ones in subfolders should not be removed."}
+{"id": "cleanup-0036-p1", "of": "cleanup-0036", "request": "loose files (not folders) at the top of ~/Desktop go into ~/Desktop/Loose"}
+{"id": "cleanup-0036-p2", "of": "cleanup-0036", "request": "Could you move the files sitting loose at the top of ~/Desktop into ~/Desktop/Loose? Just the files, not the folders."}
+{"id": "cleanup-0037-p1", "of": "cleanup-0037", "request": "number of items directly inside ~/Downloads, hidden ones and anything nested not counted"}
+{"id": "cleanup-0037-p2", "of": "cleanup-0037", "request": "Could you tell me how many items sit directly inside ~/Downloads? Please don't count hidden ones or anything nested."}
+{"id": "cleanup-0038-p1", "of": "cleanup-0038", "request": "delete node_modules from each package under packages/, root node_modules left alone"}
+{"id": "cleanup-0038-p2", "of": "cleanup-0038", "request": "Could you remove node_modules from each of the packages under packages/? The root node_modules should be left alone."}
+{"id": "cleanup-0039-p1", "of": "cleanup-0039", "request": "flatten scans/: every file in its subfolders, however deep, moves up into scans/ itself, never overwrite a file already there"}
+{"id": "cleanup-0039-p2", "of": "cleanup-0039", "request": "I'd like scans/ flattened. Could you move every file from its subfolders, however deep, up into scans/ itself, and never overwrite a file that is already there?"}
+{"id": "cleanup-0040-p1", "of": "cleanup-0040", "request": "only the top-level files of config/ copied to ~/backup-config, no subdirectories"}
+{"id": "cleanup-0040-p2", "of": "cleanup-0040", "request": "Could you copy the top-level files of config/ to ~/backup-config? Just those files, no subdirectories."}
+{"id": "cleanup-0041-p1", "of": "cleanup-0041", "request": "remove folders in this directory with names starting with tmp, top level only, nested tmp dirs are still needed"}
+{"id": "cleanup-0041-p2", "of": "cleanup-0041", "request": "Could you delete the folders in this directory whose names start with tmp? Only the ones here at the top, because there are nested tmp dirs I still need."}
+{"id": "cleanup-0042-p1", "of": "cleanup-0042", "request": "folders exactly two levels down from here (like a/b), nothing shallower, nothing deeper"}
+{"id": "cleanup-0042-p2", "of": "cleanup-0042", "request": "Could you list the folders that sit exactly two levels down from here, like a/b? I don't want anything shallower or anything deeper."}
+{"id": "cleanup-0043-p1", "of": "cleanup-0043", "request": "delete everything inside the cache folder, folder itself stays"}
+{"id": "cleanup-0043-p2", "of": "cleanup-0043", "request": "Could you empty out the cache folder? The folder itself should stay."}
+{"id": "cleanup-0044-p1", "of": "cleanup-0044", "request": "all .log files in logs/ truncated to zero length, not deleted"}
+{"id": "cleanup-0044-p2", "of": "cleanup-0044", "request": "Could you truncate all of the .log files in logs/ to zero length? They shouldn't be deleted."}
+{"id": "cleanup-0045-p1", "of": "cleanup-0045", "request": "remove the contents of dist and of build, both folders still there afterwards"}
+{"id": "cleanup-0045-p2", "of": "cleanup-0045", "request": "Could you delete what's inside dist and what's inside build? Both folders should still be there afterwards."}
+{"id": "cleanup-0046-p1", "of": "cleanup-0046", "request": "delete all files under uploads/, whole folder structure stays intact"}
+{"id": "cleanup-0046-p2", "of": "cleanup-0046", "request": "Could you remove all the files under uploads/ while keeping the whole folder structure intact?"}
+{"id": "cleanup-0047-p1", "of": "cleanup-0047", "request": "empty ~/Downloads/Telegram Desktop, folder stays"}
+{"id": "cleanup-0047-p2", "of": "cleanup-0047", "request": "Could you clear out ~/Downloads/Telegram Desktop for me and leave the folder there?"}
+{"id": "cleanup-0048-p1", "of": "cleanup-0048", "request": "empty the .staging folder of every project under ~/code, keep each .staging folder itself"}
+{"id": "cleanup-0048-p2", "of": "cleanup-0048", "request": "Each project under ~/code has a .staging folder. Could you empty all of those out while keeping each .staging folder itself?"}
+{"id": "cleanup-0049-p1", "of": "cleanup-0049", "request": "remove hidden files at the top level of this folder, not hidden folders, not regular files"}
+{"id": "cleanup-0049-p2", "of": "cleanup-0049", "request": "Could you delete the hidden files at the top level of this folder? The hidden folders and the regular files should not be deleted."}
+{"id": "cleanup-0050-p1", "of": "cleanup-0050", "request": "everything in old-home/ over to new-home/, dotfiles too"}
+{"id": "cleanup-0050-p2", "of": "cleanup-0050", "request": "Could you get the contents of old-home/ into new-home/, including dotfiles?"}
+{"id": "cleanup-0051-p1", "of": "cleanup-0051", "request": "names of the hidden files and folders in my home directory"}
+{"id": "cleanup-0051-p2", "of": "cleanup-0051", "request": "Could you show me which hidden files and folders are in my home directory? I only need the names."}
+{"id": "cleanup-0052-p1", "of": "cleanup-0052", "request": "remove every .DS_Store and every ._ AppleDouble file from the USB copy in ./usb, any depth"}
+{"id": "cleanup-0052-p2", "of": "cleanup-0052", "request": "The USB copy in ./usb has .DS_Store files and ._ AppleDouble files in it. Could you delete every one of them, at any depth?"}
+{"id": "cleanup-0053-p1", "of": "cleanup-0053", "request": "every file in this folder, hidden ones included, copied to ../snapshot"}
+{"id": "cleanup-0053-p2", "of": "cleanup-0053", "request": "Could you copy all the files in this folder to ../snapshot, and make sure the hidden ones are included?"}
+{"id": "cleanup-0054-p1", "of": "cleanup-0054", "request": "remove everything visible in this folder, anything with a name starting with a dot stays"}
+{"id": "cleanup-0054-p2", "of": "cleanup-0054", "request": "Could you delete everything that's visible in this folder and leave anything whose name starts with a dot?"}
+{"id": "cleanup-0055-p1", "of": "cleanup-0055", "request": "~/dotfiles-backup: drop the leading dot from every top-level hidden file (.zshrc -> zshrc) unless that name is already taken, files only, hidden folders left"}
+{"id": "cleanup-0055-p2", "of": "cleanup-0055", "request": "In ~/dotfiles-backup, could you rename each top-level hidden file so it loses its leading dot (.zshrc -> zshrc)? Don't do it when that name is already taken, and it's files only, so leave hidden folders."}
+{"id": "cleanup-0056-p1", "of": "cleanup-0056", "request": "jpgs into a folder called images, pdfs into one called documents"}
+{"id": "cleanup-0056-p2", "of": "cleanup-0056", "request": "I'd like the jpgs to go in a folder called images and the pdfs to go in one called documents. Could you do that?"}
+{"id": "cleanup-0057-p1", "of": "cleanup-0057", "request": "files in this folder into subfolders named after their extension (txt, png, ...)"}
+{"id": "cleanup-0057-p2", "of": "cleanup-0057", "request": "Could you sort the files in this folder so each one ends up in a subfolder named after its extension (txt, png, ...)?"}
+{"id": "cleanup-0058-p1", "of": "cleanup-0058", "request": "photos in camera/ into folders by year last modified, e.g. camera/2024/"}
+{"id": "cleanup-0058-p2", "of": "cleanup-0058", "request": "Could you organize the photos in camera/ into folders according to the year they were last modified, e.g. camera/2024/?"}
+{"id": "cleanup-0059-p1", "of": "cleanup-0059", "request": "each .pdf in statements/ goes under statements/YYYY-MM/ by its modification date, so a January 2026 one goes in statements/2026-01/"}
+{"id": "cleanup-0059-p2", "of": "cleanup-0059", "request": "Could you file every .pdf in statements/ under statements/YYYY-MM/ based on its modification date? One from January 2026 would go in statements/2026-01/, for example."}
+{"id": "cleanup-0060-p1", "of": "cleanup-0060", "request": "files here into folders by first letter, lowercase folder names (a, b, c ...)"}
+{"id": "cleanup-0060-p2", "of": "cleanup-0060", "request": "Could you group the files here into folders according to their first letter? The folder names should be lowercase (a, b, c ...)."}
+{"id": "cleanup-0061-p1", "of": "cleanup-0061", "request": "top level of ~/Downloads: images (png, jpg, gif) to ~/Pictures, pdfs to ~/Documents, everything else stays, never overwrite something already there"}
+{"id": "cleanup-0061-p2", "of": "cleanup-0061", "request": "Could you tidy the top level of ~/Downloads? Images (png, jpg, gif) should go to ~/Pictures and pdfs to ~/Documents, while everything else stays. Never overwrite something that's already there."}
+{"id": "cleanup-0062-p1", "of": "cleanup-0062", "request": "new folder named 2025, every file with 2025 in its name goes into it"}
+{"id": "cleanup-0062-p2", "of": "cleanup-0062", "request": "Could you create a folder named 2025 and then move every file that has 2025 in its name into it?"}
+{"id": "cleanup-0063-p1", "of": "cleanup-0063", "request": "files in dump/ by size: over 1 MB to dump/large, the rest to dump/small"}
+{"id": "cleanup-0063-p2", "of": "cleanup-0063", "request": "Could you split up the files in dump/ by size? Anything over 1 MB should go to dump/large and the rest to dump/small."}
+{"id": "cleanup-0064-p1", "of": "cleanup-0064", "request": "mp3s in music/ are all named 'Artist - Title.mp3', each one goes into a folder inside music/ named after its artist"}
+{"id": "cleanup-0064-p2", "of": "cleanup-0064", "request": "All the mp3s in music/ are named 'Artist - Title.mp3'. Could you move each one into a folder inside music/ that's named after its artist?"}
+{"id": "cleanup-0065-p1", "of": "cleanup-0065", "request": "top-level files in reports/ last modified during 2024 go into reports/2024"}
+{"id": "cleanup-0065-p2", "of": "cleanup-0065", "request": "Could you move the top-level files in reports/ that were last modified during 2024 into reports/2024?"}
+{"id": "cleanup-0066-p1", "of": "cleanup-0066", "request": "put the csv files in data/raw, create the folder if it isnt there"}
+{"id": "cleanup-0066-p2", "of": "cleanup-0066", "request": "Could you move the csv files into data/raw, making the folder if it's not there?"}
+{"id": "cleanup-0067-p1", "of": "cleanup-0067", "request": "every .txt file in notes/ has a one-word tag on its first line (work, home ...), each goes into notes/<tag>/, folders created as needed"}
+{"id": "cleanup-0067-p2", "of": "cleanup-0067", "request": "The first line of each .txt file in notes/ is a one-word tag (work, home ...). Could you move every one into notes/<tag>/ and create the folders as needed?"}
+{"id": "cleanup-0068-p1", "of": "cleanup-0068", "request": "pdfs here into archive/, skipping ones that already exist there"}
+{"id": "cleanup-0068-p2", "of": "cleanup-0068", "request": "Could you move the pdfs here to archive/ and skip the ones which already exist there?"}
+{"id": "cleanup-0069-p1", "of": "cleanup-0069", "request": "everything from ~/usb-photos copied to ~/Pictures/2026, files already there not replaced"}
+{"id": "cleanup-0069-p2", "of": "cleanup-0069", "request": "Could you copy everything from ~/usb-photos to ~/Pictures/2026? Files that are already there shouldn't be replaced."}
+{"id": "cleanup-0070-p1", "of": "cleanup-0070", "request": ".conf files from defaults/ copied into etc/, only the ones etc/ doesnt have yet"}
+{"id": "cleanup-0070-p2", "of": "cleanup-0070", "request": "Could you copy the .conf files from defaults/ into etc/? Only the ones etc/ doesn't have yet should be copied."}
+{"id": "cleanup-0071-p1", "of": "cleanup-0071", "request": "files from new/ into all/, if a name is taken there keep both by adding -1 before the extension of the incoming one (photo.jpg becomes photo-1.jpg)"}
+{"id": "cleanup-0071-p2", "of": "cleanup-0071", "request": "Could you move the files from new/ into all/? When a name is already taken there, keep both by adding -1 before the extension of the incoming one, so photo.jpg becomes photo-1.jpg."}
+{"id": "cleanup-0072-p1", "of": "cleanup-0072", "request": "files in .trash-bin/ back into this folder, dont overwrite anything thats here now"}
+{"id": "cleanup-0072-p2", "of": "cleanup-0072", "request": "Could you bring the files in .trash-bin/ back into this folder? Anything that's here now must not be clobbered."}
+{"id": "cleanup-0073-p1", "of": "cleanup-0073", "request": "sync src/ into dest/, a file is copied only when dest doesnt have it or the src copy is newer, where dest's copy is newer it must stay"}
+{"id": "cleanup-0073-p2", "of": "cleanup-0073", "request": "Could you sync src/ into dest/? A file should be copied over only when dest doesn't have it or the src copy is newer. Where dest's copy is newer it must stay."}
+{"id": "cleanup-0074-p1", "of": "cleanup-0074", "request": "template/.env.example copied to .env in each service folder (svc-a, svc-b, svc-c), unless the service already has a .env"}
+{"id": "cleanup-0074-p2", "of": "cleanup-0074", "request": "Could you copy template/.env.example to .env in each of the service folders (svc-a, svc-b, svc-c)? Skip any service that already has a .env."}
+{"id": "cleanup-0075-p1", "of": "cleanup-0075", "request": "every .docx in ~/Documents incl subfolders backed up into ~/Backup, same folder layout, skipping ones ~/Backup already has"}
+{"id": "cleanup-0075-p2", "of": "cleanup-0075", "request": "Could you back up every .docx in ~/Documents, subfolders too, into ~/Backup with the same folder layout? The ones ~/Backup already has should be skipped."}
+{"id": "cleanup-0076-p1", "of": "cleanup-0076", "request": "delete all the .DS_Store files under this folder"}
+{"id": "cleanup-0076-p2", "of": "cleanup-0076", "request": "Could you get rid of the .DS_Store files? All of them, anywhere under this folder."}
+{"id": "cleanup-0077-p1", "of": "cleanup-0077", "request": "delete every node_modules directory under ~/code, however deep"}
+{"id": "cleanup-0077-p2", "of": "cleanup-0077", "request": "Could you remove all the node_modules directories under ~/code, no matter how deep they are?"}
+{"id": "cleanup-0078-p1", "of": "cleanup-0078", "request": "python caches in this project: remove all __pycache__ folders and any stray .pyc files"}
+{"id": "cleanup-0078-p2", "of": "cleanup-0078", "request": "Could you clean up the python caches in this project? That means deleting all __pycache__ folders and any stray .pyc files."}
+{"id": "cleanup-0079-p1", "of": "cleanup-0079", "request": "delete the .orig and .rej files left behind by a failed patch, whole tree"}
+{"id": "cleanup-0079-p2", "of": "cleanup-0079", "request": "A failed patch left .orig and .rej files behind. Could you get rid of them across the whole tree?"}
+{"id": "cleanup-0080-p1", "of": "cleanup-0080", "request": "remove every node_modules and dist folder in this monorepo, dont touch anything inside vendor/"}
+{"id": "cleanup-0080-p2", "of": "cleanup-0080", "request": "Could you delete every node_modules and dist folder in this monorepo? The exception is vendor/, nothing inside it should be touched."}
+{"id": "cleanup-0081-p1", "of": "cleanup-0081", "request": "delete editor backup files (names ending in ~) and vim swap files (.swp), recursively"}
+{"id": "cleanup-0081-p2", "of": "cleanup-0081", "request": "Could you recursively remove the editor backup files, the ones with names ending in ~, as well as the vim swap files (.swp)?"}
+{"id": "cleanup-0082-p1", "of": "cleanup-0082", "request": "remove all *.log files in this tree, except those inside any folder named keep"}
+{"id": "cleanup-0082-p2", "of": "cleanup-0082", "request": "Could you delete all the *.log files in this tree? The ones inside any folder named keep should be left."}
+{"id": "cleanup-0083-p1", "of": "cleanup-0083", "request": "remove the Thumbs.db and desktop.ini files a Windows machine left all over ~/shared"}
+{"id": "cleanup-0083-p2", "of": "cleanup-0083", "request": "Someone's Windows machine scattered Thumbs.db and desktop.ini files all over ~/shared. Could you remove them?"}
+{"id": "cleanup-0084-p1", "of": "cleanup-0084", "request": "remove compiled leftovers: any .o file with a matching .c file next to it. a .o with no .c source beside it must stay"}
+{"id": "cleanup-0084-p2", "of": "cleanup-0084", "request": "Could you delete the compiled leftovers, meaning any .o file that has a matching .c file next to it? A .o with no .c source beside it must stay."}
+{"id": "cleanup-0085-p1", "of": "cleanup-0085", "request": "under infra/ remove the .terraform folders and the terraform.tfstate.backup files, terraform.tfstate and the lock files stay"}
+{"id": "cleanup-0085-p2", "of": "cleanup-0085", "request": "Under infra/, could you delete the .terraform folders and the terraform.tfstate.backup files? Please keep terraform.tfstate and the lock files."}
+{"id": "cleanup-0086-p1", "of": "cleanup-0086", "request": "every node_modules folder under here, not the ones nested inside another node_modules"}
+{"id": "cleanup-0086-p2", "of": "cleanup-0086", "request": "Could you list all the node_modules folders under here? Leave out the ones nested inside another node_modules."}
+{"id": "cleanup-0087-p1", "of": "cleanup-0087", "request": "remove LaTeX junk (.aux .log .out .toc) in paper/, only for names that have a .tex file. notes.log is a real log, keep it"}
+{"id": "cleanup-0087-p2", "of": "cleanup-0087", "request": "Could you clean up the LaTeX junk (.aux .log .out .toc) in paper/? Only do it for names that have a .tex file. notes.log is a real log, so keep it."}
+{"id": "cleanup-0088-p1", "of": "cleanup-0088", "request": "remove the Finder duplicates here, ones with ' copy' in the name like 'report copy.pdf' and 'report copy 2.pdf'"}
+{"id": "cleanup-0088-p2", "of": "cleanup-0088", "request": "Could you delete the Finder duplicates here? They're the ones with ' copy' in the name, like 'report copy.pdf' and 'report copy 2.pdf'."}
+{"id": "cleanup-0089-p1", "of": "cleanup-0089", "request": "~/Downloads: delete re-downloaded copies named like 'name (1).ext', 'name (2).ext', only when the original 'name.ext' is still there"}
+{"id": "cleanup-0089-p2", "of": "cleanup-0089", "request": "In ~/Downloads, could you remove the re-downloaded copies that are named like 'name (1).ext', 'name (2).ext'? Only do that when the original 'name.ext' is still there."}
+{"id": "cleanup-0090-p1", "of": "cleanup-0090", "request": "byte-identical duplicates in photos/: keep one of each, the one whose name sorts first, delete the extra copies"}
+{"id": "cleanup-0090-p2", "of": "cleanup-0090", "request": "photos/ contains byte-identical duplicates. Could you delete the extra copies so one of each is kept, and make the kept one the one whose name sorts first?"}
+{"id": "cleanup-0091-p1", "of": "cleanup-0091", "request": "any exact duplicate files in this folder? list them"}
+{"id": "cleanup-0091-p2", "of": "cleanup-0091", "request": "I'm wondering if any files in this folder are exact duplicates of each other. Could you list the ones that are?"}
+{"id": "cleanup-0092-p1", "of": "cleanup-0092", "request": "camera-roll/ has some photos as both X.heic and X.jpg, delete the jpg one wherever both exist"}
+{"id": "cleanup-0092-p2", "of": "cleanup-0092", "request": "Some photos in camera-roll/ exist as both X.heic and X.jpg. Where both exist, could you delete the jpg one?"}
+{"id": "cleanup-0093-p1", "of": "cleanup-0093", "request": "compare left/ and right/, delete from right/ every file identical to the same-named file in left/. files that differ or exist only in right/ stay"}
+{"id": "cleanup-0093-p2", "of": "cleanup-0093", "request": "Could you compare left/ and right/ and delete from right/ each file that is identical to the file of the same name in left/? Files that differ, or exist only in right/, stay."}
+{"id": "cleanup-0094-p1", "of": "cleanup-0094", "request": "remove .zip files in ~/Downloads that are both older than 14 days and bigger than 1MB"}
+{"id": "cleanup-0094-p2", "of": "cleanup-0094", "request": "Could you delete the .zip files in ~/Downloads that are older than 14 days and also bigger than 1MB? Both conditions have to hold."}
+{"id": "cleanup-0095-p1", "of": "cleanup-0095", "request": ".txt files in notes/ zipped into notes.zip, originals removed once theyre safely in the archive"}
+{"id": "cleanup-0095-p2", "of": "cleanup-0095", "request": "Could you zip up the .txt files in notes/ into notes.zip? Once they're safely in the archive, remove the originals."}
+{"id": "cleanup-0096-p1", "of": "cleanup-0096", "request": "delete the oldest file in this folder"}
+{"id": "cleanup-0096-p2", "of": "cleanup-0096", "request": "Could you find the oldest file in this folder and remove it?"}
+{"id": "cleanup-0097-p1", "of": "cleanup-0097", "request": "remove files in tmp/ older than 7 days at any depth, then remove every empty directory under tmp/, tmp/ itself has to stay"}
+{"id": "cleanup-0097-p2", "of": "cleanup-0097", "request": "Could you delete the files in tmp/ that are older than 7 days, at any depth, and then remove every empty directory under tmp/? tmp/ itself has to stay."}
+{"id": "cleanup-0098-p1", "of": "cleanup-0098", "request": "contents of ~/Downloads oldest first, top level only"}
+{"id": "cleanup-0098-p2", "of": "cleanup-0098", "request": "Could you show me what's in ~/Downloads, sorted so the oldest comes first? Top level only."}
+{"id": "cleanup-0099-p1", "of": "cleanup-0099", "request": "remove the files listed in remove-list.txt, one name per line, some have spaces"}
+{"id": "cleanup-0099-p2", "of": "cleanup-0099", "request": "remove-list.txt lists files, one name per line, and some have spaces. Could you delete the files it lists?"}
+{"id": "cleanup-0100-p1", "of": "cleanup-0100", "request": "csv files in exports/ are versioned like report_v1.csv, report_v2.csv, report_v10.csv. keep only the highest version for each name, delete the lower ones"}
+{"id": "cleanup-0100-p2", "of": "cleanup-0100", "request": "The csv files in exports/ are versioned like report_v1.csv, report_v2.csv, report_v10.csv. For each name, could you keep only the highest version and delete the lower ones?"}

@@ -1,0 +1,200 @@
+{"id": "measure-0001-p1", "of": "measure-0001", "request": "size of this folder"}
+{"id": "measure-0001-p2", "of": "measure-0001", "request": "Can you tell me how much space this folder takes up?"}
+{"id": "measure-0002-p1", "of": "measure-0002", "request": "Raw Footage folder size"}
+{"id": "measure-0002-p2", "of": "measure-0002", "request": "How big is the Raw Footage folder? I'd like to know its size."}
+{"id": "measure-0003-p1", "of": "measure-0003", "request": "sizes of the subfolders here, largest at the top"}
+{"id": "measure-0003-p2", "of": "measure-0003", "request": "Could you list how big each subfolder here is, starting with the biggest?"}
+{"id": "measure-0004-p1", "of": "measure-0004", "request": "space used by this project, not counting node_modules"}
+{"id": "measure-0004-p2", "of": "measure-0004", "request": "If node_modules is left out, how much space does this project take up?"}
+{"id": "measure-0005-p1", "of": "measure-0005", "request": "disk usage for everything directly inside projects, one line per item, largest last"}
+{"id": "measure-0005-p2", "of": "measure-0005", "request": "Could you show the disk usage of each thing sitting directly inside projects? One line each please, sorted so that the largest one comes last."}
+{"id": "measure-0006-p1", "of": "measure-0006", "request": "biggest subfolder in here"}
+{"id": "measure-0006-p2", "of": "measure-0006", "request": "Of the subfolders in here, can you tell me which one is the biggest?"}
+{"id": "measure-0007-p1", "of": "measure-0007", "request": "logs and cache folders, combined size"}
+{"id": "measure-0007-p2", "of": "measure-0007", "request": "How big are the logs and cache folders put together? I want the combined size."}
+{"id": "measure-0008-p1", "of": "measure-0008", "request": "exact byte total of all files under logs"}
+{"id": "measure-0008-p2", "of": "measure-0008", "request": "Could you add up all the files under logs and give me the exact number of bytes they come to?"}
+{"id": "measure-0009-p1", "of": "measure-0009", "request": "the 5 largest files under this folder, any depth"}
+{"id": "measure-0009-p2", "of": "measure-0009", "request": "Could you find the 5 largest files anywhere under this folder for me?"}
+{"id": "measure-0010-p1", "of": "measure-0010", "request": "single biggest file in here including subfolders"}
+{"id": "measure-0010-p2", "of": "measure-0010", "request": "Looking through here and the subfolders too, which single file is the biggest?"}
+{"id": "measure-0011-p1", "of": "measure-0011", "request": "three smallest files under assets"}
+{"id": "measure-0011-p2", "of": "measure-0011", "request": "Could you show me the three smallest files under assets?"}
+{"id": "measure-0012-p1", "of": "measure-0012", "request": "biggest file directly in this folder, not counting anything in subfolders"}
+{"id": "measure-0012-p2", "of": "measure-0012", "request": "Which file sitting directly in this folder is the biggest? Whatever is in subfolders should be ignored."}
+{"id": "measure-0013-p1", "of": "measure-0013", "request": "largest log file under var"}
+{"id": "measure-0013-p2", "of": "measure-0013", "request": "Could you find out which of the log files under var is the largest?"}
+{"id": "measure-0014-p1", "of": "measure-0014", "request": "2 biggest PDFs anywhere in Documents and their sizes"}
+{"id": "measure-0014-p2", "of": "measure-0014", "request": "Could you show me the top 2 biggest PDFs found anywhere in Documents, along with their sizes?"}
+{"id": "measure-0015-p1", "of": "measure-0015", "request": "all jpg files under here, total size"}
+{"id": "measure-0015-p2", "of": "measure-0015", "request": "What do all the jpg files under here add up to? I'd like the total size."}
+{"id": "measure-0016-p1", "of": "measure-0016", "request": "room taken by the photos, both .jpg and .JPG since some cameras write it uppercase"}
+{"id": "measure-0016-p2", "of": "measure-0016", "request": "Some cameras write the extension in uppercase, so counting both .jpg and .JPG, how much room do the photos take?"}
+{"id": "measure-0017-p1", "of": "measure-0017", "request": "size of the .log files in logs all together"}
+{"id": "measure-0017-p2", "of": "measure-0017", "request": "Taken altogether, how big are the .log files in logs?"}
+{"id": "measure-0018-p1", "of": "measure-0018", "request": "total bytes for the music in Music, only mp3 and flac files"}
+{"id": "measure-0018-p2", "of": "measure-0018", "request": "How many bytes in total does the music in Music use? By music I mean only the mp3 and flac files."}
+{"id": "measure-0019-p1", "of": "measure-0019", "request": "backup.tar.gz size, in bytes"}
+{"id": "measure-0019-p2", "of": "measure-0019", "request": "Can you tell me how many bytes backup.tar.gz is?"}
+{"id": "measure-0020-p1", "of": "measure-0020", "request": "size of Final Cut.mov"}
+{"id": "measure-0020-p2", "of": "measure-0020", "request": "Could you tell me how large Final Cut.mov is?"}
+{"id": "measure-0021-p1", "of": "measure-0021", "request": "node_modules or vendor, which is bigger"}
+{"id": "measure-0021-p2", "of": "measure-0021", "request": "Between node_modules and vendor, can you tell me which one is bigger?"}
+{"id": "measure-0022-p1", "of": "measure-0022", "request": "src vs tests, which has more files in it. show both counts"}
+{"id": "measure-0022-p2", "of": "measure-0022", "request": "Which has more files in it, src or tests? Please show the count for both of them."}
+{"id": "measure-0023-p1", "of": "measure-0023", "request": "number of files per extension in this tree"}
+{"id": "measure-0023-p2", "of": "measure-0023", "request": "Could you count how many files there are for each extension in this tree?"}
+{"id": "measure-0024-p1", "of": "measure-0024", "request": "file count for each folder here, including whats inside their subfolders"}
+{"id": "measure-0024-p2", "of": "measure-0024", "request": "For each folder here, how many files does it hold? Files inside their subfolders should be counted too."}
+{"id": "measure-0025-p1", "of": "measure-0025", "request": "number of markdown files in this whole tree"}
+{"id": "measure-0025-p2", "of": "measure-0025", "request": "Could you count the markdown files across this whole tree for me?"}
+{"id": "measure-0026-p1", "of": "measure-0026", "request": "total file count in here, with subfolders and hidden files"}
+{"id": "measure-0026-p2", "of": "measure-0026", "request": "How many files are in here altogether? Please include the ones in subfolders and the hidden ones as well."}
+{"id": "measure-0027-p1", "of": "measure-0027", "request": "how many folders sit directly inside this one"}
+{"id": "measure-0027-p2", "of": "measure-0027", "request": "Could you count the folders that are directly inside this one?"}
+{"id": "measure-0028-p1", "of": "measure-0028", "request": "total count of everything inside photos, files and folders at every level, hidden stuff too"}
+{"id": "measure-0028-p2", "of": "measure-0028", "request": "I'd like a total for how many things are inside photos. That means files and folders at every level, and the hidden stuff counts as well."}
+{"id": "measure-0029-p1", "of": "measure-0029", "request": "most common file extension under data"}
+{"id": "measure-0029-p2", "of": "measure-0029", "request": "Under data, can you tell me which file extension shows up the most?"}
+{"id": "measure-0030-p1", "of": "measure-0030", "request": "folder here with the most files directly in it, files further down dont count"}
+{"id": "measure-0030-p2", "of": "measure-0030", "request": "Among the folders here, which one has the most files directly inside it? Files that are further down shouldn't be counted."}
+{"id": "measure-0031-p1", "of": "measure-0031", "request": "total number of image files in here, png jpg and gif, in any subfolder"}
+{"id": "measure-0031-p2", "of": "measure-0031", "request": "Counting png, jpg and gif across any subfolder, how many image files are in here in total?"}
+{"id": "measure-0032-p1", "of": "measure-0032", "request": "count of hidden files in this folder, this level only"}
+{"id": "measure-0032-p2", "of": "measure-0032", "request": "Could you tell me how many hidden files this folder has? Only this level, please."}
+{"id": "measure-0033-p1", "of": "measure-0033", "request": "number of files git is tracking in this repo"}
+{"id": "measure-0033-p2", "of": "measure-0033", "request": "Can you tell me how many files git tracks in this repo?"}
+{"id": "measure-0034-p1", "of": "measure-0034", "request": "files larger than 1 MB"}
+{"id": "measure-0034-p2", "of": "measure-0034", "request": "Could you look for any files that are bigger than 1 MB?"}
+{"id": "measure-0035-p1", "of": "measure-0035", "request": "anything in config under 1 KB?"}
+{"id": "measure-0035-p2", "of": "measure-0035", "request": "Could you check config for me and see whether anything in there is smaller than 1 KB?"}
+{"id": "measure-0036-p1", "of": "measure-0036", "request": "anything under downloads, at any depth, thats between 100 KB and 500 KB"}
+{"id": "measure-0036-p2", "of": "measure-0036", "request": "Which files anywhere under downloads are between 100 KB and 500 KB in size?"}
+{"id": "measure-0037-p1", "of": "measure-0037", "request": "zip archives over 2 MB, subfolders included"}
+{"id": "measure-0037-p2", "of": "measure-0037", "request": "Are there any zip archives larger than 2 MB? Please look in the subfolders too."}
+{"id": "measure-0038-p1", "of": "measure-0038", "request": "files over 1 MB with their sizes, biggest first"}
+{"id": "measure-0038-p2", "of": "measure-0038", "request": "Could you list the files that are over 1 MB together with their sizes, with the largest first?"}
+{"id": "measure-0039-p1", "of": "measure-0039", "request": "most recent file in this folder"}
+{"id": "measure-0039-p2", "of": "measure-0039", "request": "Which file in this folder is the newest one?"}
+{"id": "measure-0040-p1", "of": "measure-0040", "request": "oldest file here"}
+{"id": "measure-0040-p2", "of": "measure-0040", "request": "Can you tell me which of the files here is the oldest?"}
+{"id": "measure-0041-p1", "of": "measure-0041", "request": "file under this folder, at any depth, that was modified most recently"}
+{"id": "measure-0041-p2", "of": "measure-0041", "request": "Looking anywhere under this folder, which file was modified most recently?"}
+{"id": "measure-0042-p1", "of": "measure-0042", "request": "3 most recently changed markdown notes in notes"}
+{"id": "measure-0042-p2", "of": "measure-0042", "request": "Which 3 markdown notes in notes were changed most recently? Please show them to me."}
+{"id": "measure-0043-p1", "of": "measure-0043", "request": "last modified time of budget-final.xlsx"}
+{"id": "measure-0043-p2", "of": "measure-0043", "request": "Can you tell me when budget-final.xlsx was last modified?"}
+{"id": "measure-0044-p1", "of": "measure-0044", "request": "draft.md or outline.md, which changed more recently"}
+{"id": "measure-0044-p2", "of": "measure-0044", "request": "Out of draft.md and outline.md, can you tell me which was changed more recently?"}
+{"id": "measure-0045-p1", "of": "measure-0045", "request": "everything here sorted by modification time, oldest first"}
+{"id": "measure-0045-p2", "of": "measure-0045", "request": "Could you list everything here ordered by modification time, so the oldest is at the top?"}
+{"id": "measure-0046-p1", "of": "measure-0046", "request": "most recently modified subfolder"}
+{"id": "measure-0046-p2", "of": "measure-0046", "request": "Can you tell me which of the subfolders was modified most recently?"}
+{"id": "measure-0047-p1", "of": "measure-0047", "request": "whats changed since March 1st 2026, files only"}
+{"id": "measure-0047-p2", "of": "measure-0047", "request": "Which files have been changed since March 1st 2026?"}
+{"id": "measure-0048-p1", "of": "measure-0048", "request": "files i changed in the last week"}
+{"id": "measure-0048-p2", "of": "measure-0048", "request": "Can you show me which files I've changed in the last week?"}
+{"id": "measure-0049-p1", "of": "measure-0049", "request": "files untouched for over a year"}
+{"id": "measure-0049-p2", "of": "measure-0049", "request": "Which files haven't been touched in over a year? Could you list them?"}
+{"id": "measure-0050-p1", "of": "measure-0050", "request": "files modified today"}
+{"id": "measure-0050-p2", "of": "measure-0050", "request": "Could you show me which files were modified today?"}
+{"id": "measure-0051-p1", "of": "measure-0051", "request": "files modified in the last 30 minutes"}
+{"id": "measure-0051-p2", "of": "measure-0051", "request": "Has anything been modified within the last 30 minutes? Show me what."}
+{"id": "measure-0052-p1", "of": "measure-0052", "request": "files in here last modified before 2025"}
+{"id": "measure-0052-p2", "of": "measure-0052", "request": "Could you find the files in here whose last modification was before 2025?"}
+{"id": "measure-0053-p1", "of": "measure-0053", "request": "only files modified during 2025"}
+{"id": "measure-0053-p2", "of": "measure-0053", "request": "I'd like to see just the files that were modified during 2025 and no others."}
+{"id": "measure-0054-p1", "of": "measure-0054", "request": "number of files under src changed in the past 14 days"}
+{"id": "measure-0054-p2", "of": "measure-0054", "request": "Could you count the files under src that have changed in the past 14 days?"}
+{"id": "measure-0055-p1", "of": "measure-0055", "request": "text files last modified in March 2026"}
+{"id": "measure-0055-p2", "of": "measure-0055", "request": "Which text files were last modified in March 2026? Could you list them?"}
+{"id": "measure-0056-p1", "of": "measure-0056", "request": "files modified since build.stamp was written"}
+{"id": "measure-0056-p2", "of": "measure-0056", "request": "Can you show me what has been modified since build.stamp was written?"}
+{"id": "measure-0057-p1", "of": "measure-0057", "request": ".c files in src that are newer than bin/app"}
+{"id": "measure-0057-p2", "of": "measure-0057", "request": "Could you find out which of the .c files in src are newer than bin/app?"}
+{"id": "measure-0058-p1", "of": "measure-0058", "request": "Makefile newer than build/out.bin, yes or no"}
+{"id": "measure-0058-p2", "of": "measure-0058", "request": "Can you tell me if Makefile is newer than build/out.bin? Just answer yes or no."}
+{"id": "measure-0059-p1", "of": "measure-0059", "request": "files that are in only one of old and new"}
+{"id": "measure-0059-p2", "of": "measure-0059", "request": "Which files exist in only one of old and new? Could you show me?"}
+{"id": "measure-0060-p1", "of": "measure-0060", "request": "files that exist in just one of v1 and v2, by name only, dont care if contents differ"}
+{"id": "measure-0060-p2", "of": "measure-0060", "request": "Could you tell me which files exist in just one of v1 and v2, going by name only? Whether the contents differ doesn't matter to me."}
+{"id": "measure-0061-p1", "of": "measure-0061", "request": "files of originals missing from backup"}
+{"id": "measure-0061-p2", "of": "measure-0061", "request": "Can you tell me which of the files of originals are not present in backup?"}
+{"id": "measure-0062-p1", "of": "measure-0062", "request": "site and site-copy folders identical all the way down? yes or no"}
+{"id": "measure-0062-p2", "of": "measure-0062", "request": "Could you check whether the site and site-copy folders are identical all the way down, and answer yes or no?"}
+{"id": "measure-0063-p1", "of": "measure-0063", "request": "files that differ between release-1.0 and release-1.1"}
+{"id": "measure-0063-p2", "of": "measure-0063", "request": "Could you show me which files differ between release-1.0 and release-1.1?"}
+{"id": "measure-0064-p1", "of": "measure-0064", "request": "every file thats in one of the trees projA and projB but not in the other, any depth"}
+{"id": "measure-0064-p2", "of": "measure-0064", "request": "Could you compare the trees projA and projB for me? I want to know every file that's in one but not in the other, at any depth."}
+{"id": "measure-0065-p1", "of": "measure-0065", "request": "report.pdf and report-copy.pdf exactly the same? yes or no"}
+{"id": "measure-0065-p2", "of": "measure-0065", "request": "Can you tell me whether report.pdf and report-copy.pdf are exactly the same? Please answer yes or no."}
+{"id": "measure-0066-p1", "of": "measure-0066", "request": "any difference at all between notes.txt and notes (1).txt"}
+{"id": "measure-0066-p2", "of": "measure-0066", "request": "Could you check whether notes.txt and notes (1).txt differ at all?"}
+{"id": "measure-0067-p1", "of": "measure-0067", "request": "verify backup.tar with the checksum saved in backup.tar.sha256"}
+{"id": "measure-0067-p2", "of": "measure-0067", "request": "There's a checksum saved in backup.tar.sha256. Could you check backup.tar against it?"}
+{"id": "measure-0068-p1", "of": "measure-0068", "request": "first line where config.prod.yml and config.staging.yml differ"}
+{"id": "measure-0068-p2", "of": "measure-0068", "request": "Can you tell me the line at which config.prod.yml and config.staging.yml first differ?"}
+{"id": "measure-0069-p1", "of": "measure-0069", "request": "duplicate files in here, matched by content not name"}
+{"id": "measure-0069-p2", "of": "measure-0069", "request": "Are there duplicate files in here? Please find them by content and not by name."}
+{"id": "measure-0070-p1", "of": "measure-0070", "request": "jpgs under photos that are duplicates of each other, same content"}
+{"id": "measure-0070-p2", "of": "measure-0070", "request": "Among the jpgs under photos, could you find the ones that are duplicates of each other, meaning they have the same content?"}
+{"id": "measure-0071-p1", "of": "measure-0071", "request": "another copy of invoice-0412.pdf anywhere under here? same bytes, name may be different"}
+{"id": "measure-0071-p2", "of": "measure-0071", "request": "Could you check whether there's another copy of invoice-0412.pdf somewhere under here? It would have the same bytes, though the name may be different."}
+{"id": "measure-0072-p1", "of": "measure-0072", "request": "empty files in here"}
+{"id": "measure-0072-p2", "of": "measure-0072", "request": "Can you show me which of the files in here are empty?"}
+{"id": "measure-0073-p1", "of": "measure-0073", "request": "empty folders"}
+{"id": "measure-0073-p2", "of": "measure-0073", "request": "Which folders are empty? Could you show them to me?"}
+{"id": "measure-0074-p1", "of": "measure-0074", "request": "number of empty files under logs"}
+{"id": "measure-0074-p2", "of": "measure-0074", "request": "Could you count the empty files under logs for me?"}
+{"id": "measure-0075-p1", "of": "measure-0075", "request": "everything empty in here, both files and folders"}
+{"id": "measure-0075-p2", "of": "measure-0075", "request": "Could you list everything in here that's empty? I mean files and folders both."}
+{"id": "measure-0076-p1", "of": "measure-0076", "request": "any empty folders under projects, at any depth"}
+{"id": "measure-0076-p2", "of": "measure-0076", "request": "Could you find the empty folders that are anywhere under projects?"}
+{"id": "measure-0077-p1", "of": "measure-0077", "request": "most deeply nested file in this tree"}
+{"id": "measure-0077-p2", "of": "measure-0077", "request": "Which file in this tree is nested the most deeply? Could you find it?"}
+{"id": "measure-0078-p1", "of": "measure-0078", "request": "max folder depth here, a folder directly in here is level 1"}
+{"id": "measure-0078-p2", "of": "measure-0078", "request": "At most, how many levels of folders deep does this go? Count a folder that's directly in here as level 1."}
+{"id": "measure-0079-p1", "of": "measure-0079", "request": "file under here with the longest name"}
+{"id": "measure-0079-p2", "of": "measure-0079", "request": "Can you find out which file under here has the longest name?"}
+{"id": "measure-0080-p1", "of": "measure-0080", "request": "files with names longer than 30 characters"}
+{"id": "measure-0080-p2", "of": "measure-0080", "request": "Could you list the files whose names run longer than 30 characters?"}
+{"id": "measure-0081-p1", "of": "measure-0081", "request": "line count of server.log"}
+{"id": "measure-0081-p2", "of": "measure-0081", "request": "Can you tell me how many lines server.log has?"}
+{"id": "measure-0082-p1", "of": "measure-0082", "request": "total line count for all python files in this project, all folders"}
+{"id": "measure-0082-p2", "of": "measure-0082", "request": "Across every folder of this project, how many lines do all the python files have in total?"}
+{"id": "measure-0083-p1", "of": "measure-0083", "request": "line totals for this repo by type, py js and css, one total each"}
+{"id": "measure-0083-p2", "of": "measure-0083", "request": "Could you give me the lines of code by type for this repo? I want py, js and css, each one with its total."}
+{"id": "measure-0084-p1", "of": "measure-0084", "request": "markdown file in this tree with the most lines"}
+{"id": "measure-0084-p2", "of": "measure-0084", "request": "Of the markdown files in this tree, can you tell me which one has the most lines?"}
+{"id": "measure-0085-p1", "of": "measure-0085", "request": "lines of Go code here, skipping anything in a vendor directory"}
+{"id": "measure-0085-p2", "of": "measure-0085", "request": "How many lines of Go code are there here? Please skip anything that's in a vendor directory."}
+{"id": "measure-0086-p1", "of": "measure-0086", "request": "total non-blank lines in the shell scripts in scripts"}
+{"id": "measure-0086-p2", "of": "measure-0086", "request": "Could you count the non-blank lines in the shell scripts in scripts and give me the total?"}
+{"id": "measure-0087-p1", "of": "measure-0087", "request": "combined word count of all the txt chapters in book"}
+{"id": "measure-0087-p2", "of": "measure-0087", "request": "Putting all the txt chapters in book together, what's the word count?"}
+{"id": "measure-0088-p1", "of": "measure-0088", "request": "python files in this tree over 100 lines"}
+{"id": "measure-0088-p2", "of": "measure-0088", "request": "Could you find out which python files in this tree are longer than 100 lines?"}
+{"id": "measure-0089-p1", "of": "measure-0089", "request": "total lines in python files tracked by git, untracked ones dont count"}
+{"id": "measure-0089-p2", "of": "measure-0089", "request": "How many lines in total are in the python files that git tracks? Please leave the untracked ones out."}
+{"id": "measure-0090-p1", "of": "measure-0090", "request": "anything under here, any depth, thats a file with no extension"}
+{"id": "measure-0090-p2", "of": "measure-0090", "request": "Could you find the files anywhere under here that have no extension?"}
+{"id": "measure-0091-p1", "of": "measure-0091", "request": "count of files in this tree without a file extension"}
+{"id": "measure-0091-p2", "of": "measure-0091", "request": "Can you count how many of the files in this tree have no file extension?"}
+{"id": "measure-0092-p1", "of": "measure-0092", "request": "files with no extension right here, not in subfolders"}
+{"id": "measure-0092-p2", "of": "measure-0092", "request": "Among the files right here, not the ones in subfolders, which have no extension?"}
+{"id": "measure-0093-p1", "of": "measure-0093", "request": "broken symlinks in this tree"}
+{"id": "measure-0093-p2", "of": "measure-0093", "request": "Could you show me which symlinks in this tree are broken?"}
+{"id": "measure-0094-p1", "of": "measure-0094", "request": "number of symlinks under links pointing at something that no longer exists"}
+{"id": "measure-0094-p2", "of": "measure-0094", "request": "Could you count the symlinks under links that point at something which no longer exists?"}
+{"id": "measure-0095-p1", "of": "measure-0095", "request": "target of the current symlink"}
+{"id": "measure-0095-p2", "of": "measure-0095", "request": "Can you tell me what the current symlink points to?"}
+{"id": "measure-0096-p1", "of": "measure-0096", "request": "all symlinks under here and what each points to"}
+{"id": "measure-0096-p2", "of": "measure-0096", "request": "Could you show me every symlink under here together with the thing it points to?"}
+{"id": "measure-0097-p1", "of": "measure-0097", "request": "files here im not allowed to read"}
+{"id": "measure-0097-p2", "of": "measure-0097", "request": "Are there files here that I'm not allowed to read? Which ones?"}
+{"id": "measure-0098-p1", "of": "measure-0098", "request": "count of items in this tree not owned by me"}
+{"id": "measure-0098-p2", "of": "measure-0098", "request": "Could you count the items in this tree that aren't owned by me?"}
+{"id": "measure-0099-p1", "of": "measure-0099", "request": "executable files under scripts"}
+{"id": "measure-0099-p2", "of": "measure-0099", "request": "Can you tell me which of the files under scripts are executable?"}
+{"id": "measure-0100-p1", "of": "measure-0100", "request": "files anyone on the machine can write to"}
+{"id": "measure-0100-p2", "of": "measure-0100", "request": "Are there any files that anyone on the machine is able to write to? Please find them."}

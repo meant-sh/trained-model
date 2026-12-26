@@ -1,0 +1,200 @@
+{"id": "t1-0001-p1", "of": "t1-0001", "request": "three newest log files, list them"}
+{"id": "t1-0001-p2", "of": "t1-0001", "request": "Which three log files are the newest? Please list them."}
+{"id": "t1-0002-p1", "of": "t1-0002", "request": "get rid of the three newest .tmp files"}
+{"id": "t1-0002-p2", "of": "t1-0002", "request": "Please remove the three .tmp files that are the newest."}
+{"id": "t1-0003-p1", "of": "t1-0003", "request": "two oldest pdfs here"}
+{"id": "t1-0003-p2", "of": "t1-0003", "request": "I'd like to know which two pdfs in here are the oldest."}
+{"id": "t1-0004-p1", "of": "t1-0004", "request": "put the two oldest csv files in archive"}
+{"id": "t1-0004-p2", "of": "t1-0004", "request": "Can you take the two oldest csv files and move them into archive?"}
+{"id": "t1-0005-p1", "of": "t1-0005", "request": "5 most recently modified files in incoming folder, show them"}
+{"id": "t1-0005-p2", "of": "t1-0005", "request": "In the incoming folder, which 5 files were modified most recently? Show them to me."}
+{"id": "t1-0006-p1", "of": "t1-0006", "request": "5 most recently modified jpgs in shots, copy to picks"}
+{"id": "t1-0006-p2", "of": "t1-0006", "request": "Could you copy the 5 jpgs in shots that were modified most recently over into picks?"}
+{"id": "t1-0007-p1", "of": "t1-0007", "request": "newest file here?"}
+{"id": "t1-0007-p2", "of": "t1-0007", "request": "Which file in here is the newest one?"}
+{"id": "t1-0008-p1", "of": "t1-0008", "request": "delete the most recent screenshot (the png ones)"}
+{"id": "t1-0008-p2", "of": "t1-0008", "request": "Please remove the most recent screenshot, I mean the png ones."}
+{"id": "t1-0009-p1", "of": "t1-0009", "request": "list .sql files in dumps that arent among the 4 newest"}
+{"id": "t1-0009-p2", "of": "t1-0009", "request": "Leaving out the 4 newest, what are the other .sql files in dumps? Just list them."}
+{"id": "t1-0010-p1", "of": "t1-0010", "request": "delete all .tar.gz files in snapshots except the 4 newest"}
+{"id": "t1-0010-p2", "of": "t1-0010", "request": "In snapshots I only want to keep the 4 newest .tar.gz files, so please remove the rest of them."}
+{"id": "t1-0011-p1", "of": "t1-0011", "request": "oldest modified file directly in reports, not the subfolder"}
+{"id": "t1-0011-p2", "of": "t1-0011", "request": "Looking only at files directly inside reports and not the subfolder, which one was modified the longest ago?"}
+{"id": "t1-0012-p1", "of": "t1-0012", "request": "oldest .eml in inbox, move to done"}
+{"id": "t1-0012-p2", "of": "t1-0012", "request": "Could you take the oldest .eml from inbox and put it in done?"}
+{"id": "t1-0013-p1", "of": "t1-0013", "request": "names only of the 6 most recently touched markdown files"}
+{"id": "t1-0013-p2", "of": "t1-0013", "request": "Which 6 markdown files did I touch most recently? Just the names, please."}
+{"id": "t1-0014-p1", "of": "t1-0014", "request": "latest .bak file, copy into restore folder"}
+{"id": "t1-0014-p2", "of": "t1-0014", "request": "I need the latest .bak file copied into the restore folder, please."}
+{"id": "t1-0015-p1", "of": "t1-0015", "request": "2 oldest wav files in session?"}
+{"id": "t1-0015-p2", "of": "t1-0015", "request": "Tell me which 2 wav files in session are the oldest."}
+{"id": "t1-0016-p1", "of": "t1-0016", "request": "delete 2 oldest mp4 files in footage"}
+{"id": "t1-0016-p2", "of": "t1-0016", "request": "In footage, please get rid of the 2 oldest mp4 files."}
+{"id": "t1-0017-p1", "of": "t1-0017", "request": "3 biggest files in this folder, show them"}
+{"id": "t1-0017-p2", "of": "t1-0017", "request": "Which 3 files in this folder are the biggest? Show them to me."}
+{"id": "t1-0018-p1", "of": "t1-0018", "request": "remove the 3 biggest .mov files from clips"}
+{"id": "t1-0018-p2", "of": "t1-0018", "request": "Could you delete the 3 biggest .mov files that are in clips?"}
+{"id": "t1-0019-p1", "of": "t1-0019", "request": "two smallest png images?"}
+{"id": "t1-0019-p2", "of": "t1-0019", "request": "Tell me which two of the png images are the smallest ones."}
+{"id": "t1-0020-p1", "of": "t1-0020", "request": "largest file here, move into big folder"}
+{"id": "t1-0020-p2", "of": "t1-0020", "request": "Please take the largest file in here and put it in the folder called big."}
+{"id": "t1-0021-p1", "of": "t1-0021", "request": "biggest file directly inside assets"}
+{"id": "t1-0021-p2", "of": "t1-0021", "request": "Which file sitting directly inside assets is the biggest one?"}
+{"id": "t1-0022-p1", "of": "t1-0022", "request": "remove smallest jpg in thumbs"}
+{"id": "t1-0022-p2", "of": "t1-0022", "request": "Could you delete the smallest jpg that's in thumbs?"}
+{"id": "t1-0023-p1", "of": "t1-0023", "request": "4 largest files under crash, with sizes"}
+{"id": "t1-0023-p2", "of": "t1-0023", "request": "Could I see the top 4 largest files under crash along with their sizes?"}
+{"id": "t1-0024-p1", "of": "t1-0024", "request": "two largest mbox files, move to cold"}
+{"id": "t1-0024-p2", "of": "t1-0024", "request": "Please take the two largest mbox files and move them over to cold."}
+{"id": "t1-0025-p1", "of": "t1-0025", "request": "text files listed biggest to smallest"}
+{"id": "t1-0025-p2", "of": "t1-0025", "request": "Could you list the text files in order from the biggest down to the smallest?"}
+{"id": "t1-0026-p1", "of": "t1-0026", "request": "largest log?"}
+{"id": "t1-0026-p2", "of": "t1-0026", "request": "I want to know which of the logs is the largest."}
+{"id": "t1-0027-p1", "of": "t1-0027", "request": "delete the single largest file directly in var, its eating my disk"}
+{"id": "t1-0027-p2", "of": "t1-0027", "request": "The var folder is eating my disk, so could you remove just the single largest file that sits directly in it?"}
+{"id": "t1-0028-p1", "of": "t1-0028", "request": "deploy.sh permissions as a number"}
+{"id": "t1-0028-p2", "of": "t1-0028", "request": "Can you tell me the permissions on deploy.sh in number form?"}
+{"id": "t1-0029-p1", "of": "t1-0029", "request": "make publish.sh permissions 750"}
+{"id": "t1-0029-p2", "of": "t1-0029", "request": "Please change the permissions on publish.sh so they are 750."}
+{"id": "t1-0030-p1", "of": "t1-0030", "request": "octal mode and name for every file here"}
+{"id": "t1-0030-p2", "of": "t1-0030", "request": "For each file in here, could you show its octal mode beside its name?"}
+{"id": "t1-0031-p1", "of": "t1-0031", "request": "mode 600 on every file here, dont touch the notes folder"}
+{"id": "t1-0031-p2", "of": "t1-0031", "request": "Please change every file here to mode 600, but leave the notes folder alone."}
+{"id": "t1-0032-p1", "of": "t1-0032", "request": "who can read or write secrets.env"}
+{"id": "t1-0032-p2", "of": "t1-0032", "request": "I'd like to check who has permission to read or write secrets.env."}
+{"id": "t1-0033-p1", "of": "t1-0033", "request": "lock vault.env so only i can read or write it"}
+{"id": "t1-0033-p2", "of": "t1-0033", "request": "Please change vault.env so that I am the only one allowed to read or write it."}
+{"id": "t1-0034-p1", "of": "t1-0034", "request": "names of files inside bin with the executable bit set"}
+{"id": "t1-0034-p2", "of": "t1-0034", "request": "Inside bin, which files have the executable bit set? I only need the names."}
+{"id": "t1-0035-p1", "of": "t1-0035", "request": "mark the files in tools executable"}
+{"id": "t1-0035-p2", "of": "t1-0035", "request": "Could you make the files in tools executable for me?"}
+{"id": "t1-0036-p1", "of": "t1-0036", "request": "backup.sh executable or not?"}
+{"id": "t1-0036-p2", "of": "t1-0036", "request": "Can you check whether backup.sh is executable?"}
+{"id": "t1-0037-p1", "of": "t1-0037", "request": "make nightly.sh executable"}
+{"id": "t1-0037-p2", "of": "t1-0037", "request": "Please make nightly.sh executable, it needs to be."}
+{"id": "t1-0038-p1", "of": "t1-0038", "request": "count of .log files in this folder"}
+{"id": "t1-0038-p2", "of": "t1-0038", "request": "Can you tell me how many .log files there are in this folder?"}
+{"id": "t1-0039-p1", "of": "t1-0039", "request": "remove .trace files in this foler"}
+{"id": "t1-0039-p2", "of": "t1-0039", "request": "Please get rid of the .trace files that are in this folder."}
+{"id": "t1-0040-p1", "of": "t1-0040", "request": "total number of files under src including subfolders"}
+{"id": "t1-0040-p2", "of": "t1-0040", "request": "Counting the subfolders too, how many files does src contain in total?"}
+{"id": "t1-0041-p1", "of": "t1-0041", "request": "delete everything inside build, keep the folder itself"}
+{"id": "t1-0041-p2", "of": "t1-0041", "request": "I want the build folder emptied out, but please leave the folder itself in place."}
+{"id": "t1-0042-p1", "of": "t1-0042", "request": "line count for each csv here"}
+{"id": "t1-0042-p2", "of": "t1-0042", "request": "Could you tell me how many lines each of the csv files here has?"}
+{"id": "t1-0043-p1", "of": "t1-0043", "request": "empty notes.log, keep the file"}
+{"id": "t1-0043-p2", "of": "t1-0043", "request": "Please wipe the contents of notes.log, but the file itself should stay."}
+{"id": "t1-0044-p1", "of": "t1-0044", "request": "size of server.log"}
+{"id": "t1-0044-p2", "of": "t1-0044", "request": "Can you tell me how big server.log is?"}
+{"id": "t1-0045-p1", "of": "t1-0045", "request": "how many empty files in this folder, no hidden ones, no subfolders"}
+{"id": "t1-0045-p2", "of": "t1-0045", "request": "Could you count the empty files in this folder, leaving out hidden ones and not going into subfolders?"}
+{"id": "t1-0046-p1", "of": "t1-0046", "request": "empty files in this folder, list them"}
+{"id": "t1-0046-p2", "of": "t1-0046", "request": "Which files in this folder are empty? Please list them."}
+{"id": "t1-0047-p1", "of": "t1-0047", "request": "remove empty files in this folder"}
+{"id": "t1-0047-p2", "of": "t1-0047", "request": "Please get rid of the files in this folder that are empty."}
+{"id": "t1-0048-p1", "of": "t1-0048", "request": "empty files anywhere under this folder?"}
+{"id": "t1-0048-p2", "of": "t1-0048", "request": "Could you find which files are empty anywhere beneath this folder?"}
+{"id": "t1-0049-p1", "of": "t1-0049", "request": "remove all empty files anywhere under this folder"}
+{"id": "t1-0049-p2", "of": "t1-0049", "request": "Anywhere under this folder, please delete each file that is empty."}
+{"id": "t1-0050-p1", "of": "t1-0050", "request": "show files in tmp not modified in more than 30 days"}
+{"id": "t1-0050-p2", "of": "t1-0050", "request": "Can you tell me which files in tmp have gone more than 30 days without being modified?"}
+{"id": "t1-0051-p1", "of": "t1-0051", "request": "remove files in cache not modified in more than 30 days"}
+{"id": "t1-0051-p2", "of": "t1-0051", "request": "Please delete any files in cache that have gone more than 30 days without being modified."}
+{"id": "t1-0052-p1", "of": "t1-0052", "request": "files under docs changed in the last 24 hours"}
+{"id": "t1-0052-p2", "of": "t1-0052", "request": "Which of the files under docs have been changed within the last 24 hours?"}
+{"id": "t1-0053-p1", "of": "t1-0053", "request": "everything in logs older than 90 days goes into old"}
+{"id": "t1-0053-p2", "of": "t1-0053", "request": "Could you move everything in logs that is older than 90 days into old?"}
+{"id": "t1-0054-p1", "of": "t1-0054", "request": "files in uploads bigger than 1 MB, list them"}
+{"id": "t1-0054-p2", "of": "t1-0054", "request": "Which files in uploads are bigger than 1 MB? Please list them."}
+{"id": "t1-0055-p1", "of": "t1-0055", "request": "remove files in attachments bigger than 1 MB"}
+{"id": "t1-0055-p2", "of": "t1-0055", "request": "Please delete whichever files in attachments are bigger than 1 MB."}
+{"id": "t1-0056-p1", "of": "t1-0056", "request": "lines in app.log mentioning ERROR"}
+{"id": "t1-0056-p2", "of": "t1-0056", "request": "Can you show me the lines in app.log that mention ERROR?"}
+{"id": "t1-0057-p1", "of": "t1-0057", "request": "delete lines mentioning DEBUG from server.log"}
+{"id": "t1-0057-p2", "of": "t1-0057", "request": "Please take out the lines in server.log that mention DEBUG."}
+{"id": "t1-0058-p1", "of": "t1-0058", "request": "hosts.txt sorted, duplicates dropped, just show it"}
+{"id": "t1-0058-p2", "of": "t1-0058", "request": "Could you show me hosts.txt in sorted order with the duplicates dropped?"}
+{"id": "t1-0059-p1", "of": "t1-0059", "request": "sort names.txt, drop duplicates, save result back into names.txt"}
+{"id": "t1-0059-p2", "of": "t1-0059", "request": "I want names.txt sorted with its duplicates dropped, and the result written back into names.txt."}
+{"id": "t1-0060-p1", "of": "t1-0060", "request": "show first 5 lines of CHANGELOG.md"}
+{"id": "t1-0060-p2", "of": "t1-0060", "request": "What are the first 5 lines of CHANGELOG.md?"}
+{"id": "t1-0061-p1", "of": "t1-0061", "request": "trim HISTORY.md to just its first 5 lines"}
+{"id": "t1-0061-p2", "of": "t1-0061", "request": "Please cut HISTORY.md down so that only its first 5 lines remain in the file."}
+{"id": "t1-0062-p1", "of": "t1-0062", "request": "preview config.ini with 8080 replaced by 9090, dont change the file"}
+{"id": "t1-0062-p2", "of": "t1-0062", "request": "Without changing the file, could you show me how config.ini would look if 8080 were replaced by 9090?"}
+{"id": "t1-0063-p1", "of": "t1-0063", "request": "change 8080 to 9090 in settings.conf"}
+{"id": "t1-0063-p2", "of": "t1-0063", "request": "Could you go into settings.conf and replace 8080 with 9090?"}
+{"id": "t1-0064-p1", "of": "t1-0064", "request": "count lines with TODO in main.py"}
+{"id": "t1-0064-p2", "of": "t1-0064", "request": "In main.py, how many of the lines have TODO in them?"}
+{"id": "t1-0065-p1", "of": "t1-0065", "request": "every TODO in checklist.md becomes DONE"}
+{"id": "t1-0065-p2", "of": "t1-0065", "request": "Please go through checklist.md and change every TODO to DONE."}
+{"id": "t1-0066-p1", "of": "t1-0066", "request": "line numbers where the word timeout appears in nginx.conf"}
+{"id": "t1-0066-p2", "of": "t1-0066", "request": "Can you tell me the line numbers in nginx.conf on which the word timeout shows up?"}
+{"id": "t1-0067-p1", "of": "t1-0067", "request": "data.csv minus its header row, just show it"}
+{"id": "t1-0067-p2", "of": "t1-0067", "request": "Could you show me data.csv with its header row left off?"}
+{"id": "t1-0068-p1", "of": "t1-0068", "request": "remove header row from export.csv"}
+{"id": "t1-0068-p2", "of": "t1-0068", "request": "Please take the header row out of export.csv."}
+{"id": "t1-0069-p1", "of": "t1-0069", "request": "show notes.txt minus the blank lines"}
+{"id": "t1-0069-p2", "of": "t1-0069", "request": "Could you print notes.txt for me, leaving out the blank lines?"}
+{"id": "t1-0070-p1", "of": "t1-0070", "request": "delete blank lines from poem.txt"}
+{"id": "t1-0070-p2", "of": "t1-0070", "request": "Please get rid of the blank lines in poem.txt."}
+{"id": "t1-0071-p1", "of": "t1-0071", "request": "last line of journal.txt"}
+{"id": "t1-0071-p2", "of": "t1-0071", "request": "Can you show me what the last line of journal.txt is?"}
+{"id": "t1-0072-p1", "of": "t1-0072", "request": "remove last line of ledger.txt"}
+{"id": "t1-0072-p2", "of": "t1-0072", "request": "Please get rid of the last line in ledger.txt."}
+{"id": "t1-0073-p1", "of": "t1-0073", "request": "untracked files in this repo?"}
+{"id": "t1-0073-p2", "of": "t1-0073", "request": "Can you tell me which files in this repo are untracked?"}
+{"id": "t1-0074-p1", "of": "t1-0074", "request": "remove untracked files in this repo"}
+{"id": "t1-0074-p2", "of": "t1-0074", "request": "Please get rid of the files in this repo that are untracked."}
+{"id": "t1-0075-p1", "of": "t1-0075", "request": "what stashes do i have"}
+{"id": "t1-0075-p2", "of": "t1-0075", "request": "Could you show me what I currently have stashed?"}
+{"id": "t1-0076-p1", "of": "t1-0076", "request": "discard the most recent stash entry"}
+{"id": "t1-0076-p2", "of": "t1-0076", "request": "Could you get rid of the most recent stash entry for me?"}
+{"id": "t1-0077-p1", "of": "t1-0077", "request": "actual changes in my latest stash, show them"}
+{"id": "t1-0077-p2", "of": "t1-0077", "request": "Could I see the actual changes that are sitting in my latest stash?"}
+{"id": "t1-0078-p1", "of": "t1-0078", "request": "restore my stashed changes to the working tree and remove them from the stash"}
+{"id": "t1-0078-p2", "of": "t1-0078", "request": "Please put my stashed changes back into the working tree, and take them off the stash as well."}
+{"id": "t1-0079-p1", "of": "t1-0079", "request": "branches already merged into main?"}
+{"id": "t1-0079-p2", "of": "t1-0079", "request": "Can you tell me which branches have already been merged into main?"}
+{"id": "t1-0080-p1", "of": "t1-0080", "request": "remove old-login branch, already merged into main"}
+{"id": "t1-0080-p2", "of": "t1-0080", "request": "The old-login branch has already been merged into main, so please delete it."}
+{"id": "t1-0081-p1", "of": "t1-0081", "request": "changes in the last commit?"}
+{"id": "t1-0081-p2", "of": "t1-0081", "request": "Can you show me what the last commit changed?"}
+{"id": "t1-0082-p1", "of": "t1-0082", "request": "undo last commit, keep its changes in my files"}
+{"id": "t1-0082-p2", "of": "t1-0082", "request": "I'd like the last commit undone, but what it changed should stay in my files."}
+{"id": "t1-0083-p1", "of": "t1-0083", "request": "files staged for the next commit?"}
+{"id": "t1-0083-p2", "of": "t1-0083", "request": "Can you tell me which files are staged for the next commit?"}
+{"id": "t1-0084-p1", "of": "t1-0084", "request": "unstage everything staged for the next commit, keep my edits in the files"}
+{"id": "t1-0084-p2", "of": "t1-0084", "request": "Please take everything that is staged for the next commit out of staging, but my edits must stay in the files."}
+{"id": "t1-0085-p1", "of": "t1-0085", "request": "my changes to app.py since the last commit, show them"}
+{"id": "t1-0085-p2", "of": "t1-0085", "request": "Could I see what I have changed in app.py since the last commit?"}
+{"id": "t1-0086-p1", "of": "t1-0086", "request": "discard my changes to render.py since the last commit"}
+{"id": "t1-0086-p2", "of": "t1-0086", "request": "Please get rid of whatever I changed in render.py since the last commit."}
+{"id": "t1-0087-p1", "of": "t1-0087", "request": "empty folders under here?"}
+{"id": "t1-0087-p2", "of": "t1-0087", "request": "Can you tell me which folders under here have nothing in them?"}
+{"id": "t1-0088-p1", "of": "t1-0088", "request": "delete folders under here with nothing in them"}
+{"id": "t1-0088-p2", "of": "t1-0088", "request": "Please remove any folders under here that have nothing in them."}
+{"id": "t1-0089-p1", "of": "t1-0089", "request": "broken symlinks in this folder, list them"}
+{"id": "t1-0089-p2", "of": "t1-0089", "request": "Which symlinks in this folder are broken? Please list them."}
+{"id": "t1-0090-p1", "of": "t1-0090", "request": "remove broken symlinks in this folder"}
+{"id": "t1-0090-p2", "of": "t1-0090", "request": "Please get rid of the symlinks in this folder that are broken."}
+{"id": "t1-0091-p1", "of": "t1-0091", "request": ".txt files here containing the word DRAFT"}
+{"id": "t1-0091-p2", "of": "t1-0091", "request": "Can you tell me which of the .txt files here contain the word DRAFT?"}
+{"id": "t1-0092-p1", "of": "t1-0092", "request": "remove .txt files here containing the word OBSOLETE"}
+{"id": "t1-0092-p2", "of": "t1-0092", "request": "Please delete any of the .txt files here that contain the word OBSOLETE."}
+{"id": "t1-0093-p1", "of": "t1-0093", "request": "where are all the .DS_Store files below this folder"}
+{"id": "t1-0093-p2", "of": "t1-0093", "request": "Could you find all of the .DS_Store files below this folder for me?"}
+{"id": "t1-0094-p1", "of": "t1-0094", "request": "remove all .DS_Store files below this folder"}
+{"id": "t1-0094-p2", "of": "t1-0094", "request": "Please get rid of all the .DS_Store files below this folder."}
+{"id": "t1-0095-p1", "of": "t1-0095", "request": "list contents of bundle.zip"}
+{"id": "t1-0095-p2", "of": "t1-0095", "request": "Can you show me what is inside bundle.zip?"}
+{"id": "t1-0096-p1", "of": "t1-0096", "request": "extract site.zip into new folder called site"}
+{"id": "t1-0096-p2", "of": "t1-0096", "request": "Please unpack site.zip, putting everything into a new folder called site."}
+{"id": "t1-0097-p1", "of": "t1-0097", "request": "whats in backup.tar.gz"}
+{"id": "t1-0097-p2", "of": "t1-0097", "request": "Could you list what backup.tar.gz has in it?"}
+{"id": "t1-0098-p1", "of": "t1-0098", "request": "unpack logs.tar.gz right here"}
+{"id": "t1-0098-p2", "of": "t1-0098", "request": "Please extract logs.tar.gz right here where I am."}
+{"id": "t1-0099-p1", "of": "t1-0099", "request": "report.pdf last modified time?"}
+{"id": "t1-0099-p2", "of": "t1-0099", "request": "Can you tell me when report.pdf was last modified?"}
+{"id": "t1-0100-p1", "of": "t1-0100", "request": "make minutes.pdf last modified time March 1 2025 at 09:00"}
+{"id": "t1-0100-p2", "of": "t1-0100", "request": "Please change the last modified time of minutes.pdf so it is March 1 2025 at 09:00."}

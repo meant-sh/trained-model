@@ -1,0 +1,200 @@
+{"id": "blind1-0001", "listing": ["docs/", "misc/", "notes.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0002", "listing": ["assets/", "screenshot.png"], "git": null, "first_lines": {}}
+{"id": "blind1-0003", "listing": ["db/", "media/", "readme.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0004", "listing": ["README.md", "TODO", "src/", "tests/"], "git": null, "first_lines": {}}
+{"id": "blind1-0005", "listing": ["drafts/", "refs/", "style.css"], "git": null, "first_lines": {}}
+{"id": "blind1-0006", "listing": ["CHANGES.txt", "app/"], "git": null, "first_lines": {}}
+{"id": "blind1-0007", "listing": ["LICENSE", "credits.txt", "poster.psd", "raw-audio.wav", "render-final.mp4", "slides.key"], "git": null, "first_lines": {}}
+{"id": "blind1-0008", "listing": ["bin/", "current-tool", "lib/"], "git": null, "first_lines": {}}
+{"id": "blind1-0009", "listing": ["old-thing.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0010", "listing": ["memo.txt", "receipt-old.txt", "scans/"], "git": null, "first_lines": {}}
+{"id": "blind1-0011", "listing": ["scripts/", "setup.sh"], "git": null, "first_lines": {}}
+{"id": "blind1-0012", "listing": ["2024/", "2025/", "misc/"], "git": null, "first_lines": {}}
+{"id": "blind1-0013", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0014", "listing": [".env", ".eslintrc.json", ".gitignore", "index.js", "package.json", "src/"], "git": null, "first_lines": {}}
+{"id": "blind1-0015", "listing": ["HOWTO.txt", "client/", "tools/"], "git": null, "first_lines": {}}
+{"id": "blind1-0016", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0017", "listing": ["apps/", "docs/", "packages/"], "git": null, "first_lines": {}}
+{"id": "blind1-0018", "listing": ["archive.txt", "journal/", "scratch.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0019", "listing": ["figures/", "lee et al 2019.pdf", "notes.txt", "refs.bib", "smith2021.pdf", "survey.pdf"], "git": null, "first_lines": {}}
+{"id": "blind1-0020", "listing": ["IMG_2041.jpeg", "beach.jpeg", "family dinner.jpeg", "jpeg-notes.txt", "sunset.jpg"], "git": null, "first_lines": {}}
+{"id": "blind1-0021", "listing": ["Budget_Q1.XLSX", "Photo.JPG", "README.TXT", "notes.md"], "git": null, "first_lines": {}}
+{"id": "blind1-0022", "listing": ["already_fine.txt", "final  draft.docx", "meeting notes march.txt", "to do.md"], "git": null, "first_lines": {}}
+{"id": "blind1-0023", "listing": ["archive/", "inbox/", "keep.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0024", "listing": ["go.mod", "src/"], "git": null, "first_lines": {}}
+{"id": "blind1-0025", "listing": ["center.png", "left.png", "right.png"], "git": null, "first_lines": {"left.png": "LEFTDATA", "right.png": "RIGHTDATA"}}
+{"id": "blind1-0026", "listing": ["cat.jpg", "dog.jpg", "lease.pdf", "song.mp3", "taxes.pdf", "todo.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0027", "listing": ["aurora.mp3", "blackbird.mp3", "come together.mp3", "cover.jpg", "drive.mp3"], "git": null, "first_lines": {}}
+{"id": "blind1-0028", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0029", "listing": ["data.json", "docs/", "ideas.md", "notes.md", "todo.md"], "git": null, "first_lines": {}}
+{"id": "blind1-0030", "listing": ["day1/", "day2/", "day3/", "index.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0031", "listing": ["Old/", "Old Projects/", "Old Projects 2/", "Projects/"], "git": null, "first_lines": {}}
+{"id": "blind1-0032", "listing": ["notes/", "outside.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0033", "listing": ["chapter0.docx", "template.docx"], "git": null, "first_lines": {"template.docx": "TEMPLATE BODY"}}
+{"id": "blind1-0034", "listing": ["db-2025-01-01.sqlite", "db.sqlite"], "git": null, "first_lines": {"db.sqlite": "SQLITEDATA"}}
+{"id": "blind1-0035", "listing": ["logs/"], "git": null, "first_lines": {}}
+{"id": "blind1-0036", "listing": ["copyright.txt", "cover letter copy.docx", "headshot copy.jpg", "portfolio.pdf", "resume copy.pdf"], "git": null, "first_lines": {"resume copy.pdf": "1"}}
+{"id": "blind1-0037", "listing": ["2025/"], "git": null, "first_lines": {}}
+{"id": "blind1-0038", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0039", "listing": [".DS_Store", ".DS_Store.bak", "docs/", "photos/"], "git": null, "first_lines": {".DS_Store": "x"}}
+{"id": "blind1-0040", "listing": ["api/", "node_modules.md", "tools/", "web/"], "git": null, "first_lines": {}}
+{"id": "blind1-0041", "listing": ["tmp/", "tmp.txt", "tmp2/"], "git": null, "first_lines": {}}
+{"id": "blind1-0042", "listing": ["logs/", "old.log"], "git": null, "first_lines": {}}
+{"id": "blind1-0043", "listing": ["a/", "drafts/", "empty1/", "full/"], "git": null, "first_lines": {}}
+{"id": "blind1-0044", "listing": [".tmpfile", "build.log", "cache/", "chapter1.md", "chapter2.md", "out.pdf"], "git": null, "first_lines": {}}
+{"id": "blind1-0045", "listing": ["Makefile", "Makefile~", "notes~draft.txt", "src/"], "git": null, "first_lines": {}}
+{"id": "blind1-0046", "listing": ["-keep", "-rf", "important.txt", "project/"], "git": null, "first_lines": {"-rf": "oops"}}
+{"id": "blind1-0047", "listing": ["copy-edits.docx", "copyright.txt", "hard copy scans.zip", "report copy 2.pdf", "report copy.pdf", "report.pdf", "slides copy.key", "slides.key"], "git": null, "first_lines": {}}
+{"id": "blind1-0048", "listing": ["pkg/", "pyc-notes.txt", "tests/"], "git": null, "first_lines": {}}
+{"id": "blind1-0049", "listing": ["app.conf", "app.log", "app.log.1"], "git": null, "first_lines": {"app.log": "2026-02-01 INFO started job 1"}}
+{"id": "blind1-0050", "listing": ["app.log", "other.log"], "git": null, "first_lines": {"app.log": "09:00 INFO boot"}}
+{"id": "blind1-0051", "listing": ["backups/", "backups-readme.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0052", "listing": ["cache/", "master.psd"], "git": null, "first_lines": {}}
+{"id": "blind1-0053", "listing": ["My/", "My Old Stuff/", "My Old Stuff 2/", "Old/", "Stuff/"], "git": null, "first_lines": {}}
+{"id": "blind1-0054", "listing": ["notes.txt"], "git": null, "first_lines": {"notes.txt": "Shopping list   "}}
+{"id": "blind1-0055", "listing": ["keep.txt", "out/"], "git": null, "first_lines": {"keep.txt": "final.png"}}
+{"id": "blind1-0056", "listing": ["current", "previous", "readme.txt", "releases/"], "git": null, "first_lines": {}}
+{"id": "blind1-0057", "listing": ["server.log", "server.log.old"], "git": null, "first_lines": {"server.log": "2026-04-02 10:00:01 GET /api/items req-0001 200"}}
+{"id": "blind1-0058", "listing": ["main.py"], "git": null, "first_lines": {"main.py": "value_001 = compute(1)"}}
+{"id": "blind1-0059", "listing": ["app.log"], "git": null, "first_lines": {"app.log": "12:00:1 INFO ok 1"}}
+{"id": "blind1-0060", "listing": ["conf/"], "git": null, "first_lines": {}}
+{"id": "blind1-0061", "listing": ["HISTORY.md", "config/"], "git": null, "first_lines": {}}
+{"id": "blind1-0062", "listing": ["access.log"], "git": null, "first_lines": {"access.log": "10.0.0.5 - - [02/Mar/2026] \"GET /p1\" 200"}}
+{"id": "blind1-0063", "listing": ["tags.txt"], "git": null, "first_lines": {"tags.txt": "design"}}
+{"id": "blind1-0064", "listing": ["new.conf", "old.conf"], "git": null, "first_lines": {"new.conf": "name = web", "old.conf": "name = web"}}
+{"id": "blind1-0065", "listing": ["names.txt"], "git": null, "first_lines": {"names.txt": "Priya"}}
+{"id": "blind1-0066", "listing": ["chapters/"], "git": null, "first_lines": {}}
+{"id": "blind1-0067", "listing": ["other.txt", "windows.txt"], "git": null, "first_lines": {"windows.txt": "first line"}}
+{"id": "blind1-0068", "listing": ["src/", "test.js"], "git": null, "first_lines": {}}
+{"id": "blind1-0069", "listing": ["a.txt", "b.txt"], "git": null, "first_lines": {"a.txt": "apple", "b.txt": "banana"}}
+{"id": "blind1-0070", "listing": ["contacts.txt"], "git": null, "first_lines": {"contacts.txt": "Dana Whitfield <dana.whitfield@example.org>, Phone 555-0101"}}
+{"id": "blind1-0071", "listing": ["shout.txt", "whisper.txt"], "git": null, "first_lines": {"shout.txt": "please stand clear of the doors"}}
+{"id": "blind1-0072", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0073", "listing": ["users.csv"], "git": null, "first_lines": {"users.csv": "1,Ana Lima,ana@example.com"}}
+{"id": "blind1-0074", "listing": ["errors.log"], "git": null, "first_lines": {"errors.log": "2026-03-02 13:41:07 WARN disk at 81pct ev-a1"}}
+{"id": "blind1-0075", "listing": ["data.txt"], "git": null, "first_lines": {"data.txt": "short"}}
+{"id": "blind1-0076", "listing": ["sshd_config"], "git": null, "first_lines": {"sshd_config": "# This is the sshd server config"}}
+{"id": "blind1-0077", "listing": ["requests.log"], "git": null, "first_lines": {"requests.log": "10.1.1.4 /checkout 500 812ms"}}
+{"id": "blind1-0078", "listing": ["latin1.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0079", "listing": ["README.md"], "git": null, "first_lines": {"README.md": "# Widget"}}
+{"id": "blind1-0080", "listing": ["sales.csv"], "git": null, "first_lines": {"sales.csv": "region,product,units,price"}}
+{"id": "blind1-0081", "listing": ["orders.csv"], "git": null, "first_lines": {"orders.csv": "order_id,customer,total"}}
+{"id": "blind1-0082", "listing": ["sales.csv"], "git": null, "first_lines": {"sales.csv": "region,product,units,price"}}
+{"id": "blind1-0083", "listing": ["package.json"], "git": null, "first_lines": {"package.json": "{\"name\":\"storefront\",\"version\":\"2.4.1\",\"private\":true,\"scripts\":{\"dev\":\"vite\",\"build\":\"vite build\"},\"dependencies\":{\"react\":\"^19.0.0\",\"zod\":\"^3.23.0\"}}"}}
+{"id": "blind1-0084", "listing": ["package.json"], "git": null, "first_lines": {"package.json": "{"}}
+{"id": "blind1-0085", "listing": ["customers.csv"], "git": null, "first_lines": {"customers.csv": "id,name,country"}}
+{"id": "blind1-0086", "listing": ["data.csv"], "git": null, "first_lines": {"data.csv": "sku,name,qty"}}
+{"id": "blind1-0087", "listing": ["times.txt"], "git": null, "first_lines": {"times.txt": "38"}}
+{"id": "blind1-0088", "listing": ["results.csv"], "git": null, "first_lines": {"results.csv": "name,score"}}
+{"id": "blind1-0089", "listing": ["orders.csv"], "git": null, "first_lines": {"orders.csv": "order_id,customer,total"}}
+{"id": "blind1-0090", "listing": ["data.csv"], "git": null, "first_lines": {"data.csv": "id,ssn,name,city"}}
+{"id": "blind1-0091", "listing": ["apr.csv", "feb.csv", "jan.csv", "mar.csv"], "git": null, "first_lines": {"feb.csv": "date,amount", "jan.csv": "date,amount", "mar.csv": "date,amount"}}
+{"id": "blind1-0092", "listing": ["config.json"], "git": null, "first_lines": {"config.json": "{"}}
+{"id": "blind1-0093", "listing": ["lines.txt"], "git": null, "first_lines": {"lines.txt": "record 1"}}
+{"id": "blind1-0094", "listing": ["emails.csv"], "git": null, "first_lines": {"emails.csv": "zoe@example.com"}}
+{"id": "blind1-0095", "listing": ["a/", "c/", "top1.txt", "top2.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0096", "listing": ["assets/", "other.bin"], "git": null, "first_lines": {}}
+{"id": "blind1-0097", "listing": ["clip.mov", "doc1.pdf", "doc2.pdf", "doc3.pdf", "img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "notes.txt", "todo.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0098", "listing": ["docs/", "music/", "photos/", "videos/"], "git": null, "first_lines": {}}
+{"id": "blind1-0099", "listing": ["README.md", "docs/"], "git": null, "first_lines": {}}
+{"id": "blind1-0100", "listing": ["tweet.txt"], "git": null, "first_lines": {"tweet.txt": "Shipping the new release today. Thanks to everyone who tested the beta and filed bugs over the past month"}}
+{"id": "blind1-0101", "listing": ["cache/", "notes.txt", "project.blend", "renders/"], "git": null, "first_lines": {}}
+{"id": "blind1-0102", "listing": ["video.mp4", "video2.mp4"], "git": null, "first_lines": {}}
+{"id": "blind1-0103", "listing": ["utils.py"], "git": null, "first_lines": {"utils.py": "import os"}}
+{"id": "blind1-0104", "listing": ["access.log"], "git": null, "first_lines": {"access.log": "10.0.0.5 GET /p1 200"}}
+{"id": "blind1-0105", "listing": ["photos/"], "git": null, "first_lines": {}}
+{"id": "blind1-0106", "listing": ["code.c"], "git": null, "first_lines": {"code.c": "#include <stdio.h>"}}
+{"id": "blind1-0107", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0108", "listing": ["drafts/", "reports/"], "git": null, "first_lines": {}}
+{"id": "blind1-0109", "listing": ["backup.tar.gz", "unrelated.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0110", "listing": ["beach.jpg", "photos.zip"], "git": null, "first_lines": {}}
+{"id": "blind1-0111", "listing": ["release.tar.gz"], "git": null, "first_lines": {}}
+{"id": "blind1-0112", "listing": ["src/"], "git": null, "first_lines": {}}
+{"id": "blind1-0113", "listing": ["site.tar.gz"], "git": null, "first_lines": {}}
+{"id": "blind1-0114", "listing": ["access.log", "access.log.1"], "git": null, "first_lines": {"access.log": "GET /page/1 200"}}
+{"id": "blind1-0115", "listing": ["archive.zip", "notes.txt"], "git": null, "first_lines": {"notes.txt": "editor notes"}}
+{"id": "blind1-0116", "listing": ["exports/"], "git": null, "first_lines": {}}
+{"id": "blind1-0117", "listing": ["archive.tar.bz2"], "git": null, "first_lines": {}}
+{"id": "blind1-0118", "listing": ["budget-2025.xlsx", "budget-2026.xlsx", "notes/"], "git": null, "first_lines": {}}
+{"id": "blind1-0119", "listing": [".env", ".env.example", ".git/", "README.md", "app/"], "git": null, "first_lines": {".env": "KEY=supersecret"}}
+{"id": "blind1-0120", "listing": ["download.zip"], "git": null, "first_lines": {}}
+{"id": "blind1-0121", "listing": ["old.zip"], "git": null, "first_lines": {}}
+{"id": "blind1-0122", "listing": ["logs/", "top.log"], "git": null, "first_lines": {}}
+{"id": "blind1-0123", "listing": ["docs.zip"], "git": null, "first_lines": {}}
+{"id": "blind1-0124", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "feature/login-form", "branches": ["feature/login-form", "main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0125", "listing": [".git/", "log.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0126", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0127", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0128", "listing": [".git/", "README.md", "config.yml", "docs/", "notes.tmp", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"src/app.js": "export const run = () => 1;"}}
+{"id": "blind1-0129", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"config.yml": "env: prod"}}
+{"id": "blind1-0130", "listing": [".git/", "README.md", "config.yml", "docs/", "src/", "untracked.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0131", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0132", "listing": [".git/", "README.md", "config.yml", "docs/", "later.txt", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0133", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["keep-me", "main", "old-experiment", "old-experiment-2"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0134", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "feature-export", "branches": ["feature-export", "main"], "remotes": ["origin"]}, "first_lines": {}}
+{"id": "blind1-0135", "listing": [".git/", "README.md", "config.yml", "docs/", "scratch.txt", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": ["origin"]}, "first_lines": {}}
+{"id": "blind1-0136", "listing": [".git/", "pricing.py"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"pricing.py": "BASE = 10"}}
+{"id": "blind1-0137", "listing": [".git/", ".gitignore", "README.md", "config.yml", "debug.log", "dist/", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0138", "listing": [".git/", "a.txt"], "git": {"branch": "master", "branches": ["dev", "master"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0139", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["dev", "main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0140", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0141", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0142", "listing": [".git/", "hist.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0143", "listing": [".git/", "README.md", "config.yml", "docs/", "secrets.env", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"secrets.env": "API_KEY=abc123"}}
+{"id": "blind1-0144", "listing": ["tools-old/"], "git": null, "first_lines": {}}
+{"id": "blind1-0145", "listing": [".git/", "counter.txt", "side.txt"], "git": {"branch": "side", "branches": ["main", "side"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0146", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["feature-search", "main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0147", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["experiments", "main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0148", "listing": [".git/", "app.txt", "export.py", "untracked.md"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0149", "listing": [".git/", "settings.py"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0150", "listing": [".git/", "index.js"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0151", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0152", "listing": [".git/", "assets/", "main.py", "model.bin", "untracked-dump.sql"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0153", "listing": [".git/", "README.md"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"README.md": "Version four of the readme"}}
+{"id": "blind1-0154", "listing": [".git/", "DOCS.md", "app.txt", "parser.cfg"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0155", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["done-cart", "done-login", "main", "wip-search"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0156", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0157", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0158", "listing": [".env", ".git/", ".gitignore", "README.md", "config.yml", "docs/", "node_modules/", "scratch/", "src/", "temp.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0159", "listing": [".git/", "f.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0160", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0161", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0162", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "feature-tags", "branches": ["feature-tags", "main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0163", "listing": [".git/", "README.md", "config.yml", "docs/", "scratch.txt", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0164", "listing": [".git/", "README.md", "config.yml", "docs/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": ["backup", "origin"]}, "first_lines": {}}
+{"id": "blind1-0165", "listing": [".git/", "README.md", "config.yml", "docs/", "src/", "untracked-notes.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "blind1-0166", "listing": ["notes.rtf", "other.rtf"], "git": null, "first_lines": {"notes.rtf": "{\\rtf1\\ansi\\deff0 {\\fonttbl {\\f0 Helvetica;}}"}}
+{"id": "blind1-0167", "listing": ["other.png", "photo.png"], "git": null, "first_lines": {}}
+{"id": "blind1-0168", "listing": ["logo.png", "logo.svg"], "git": null, "first_lines": {}}
+{"id": "blind1-0169", "listing": ["banner.png", "thumb.png"], "git": null, "first_lines": {}}
+{"id": "blind1-0170", "listing": ["Info.plist"], "git": null, "first_lines": {"Info.plist": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"}}
+{"id": "blind1-0171", "listing": ["settings.plist"], "git": null, "first_lines": {"settings.plist": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"}}
+{"id": "blind1-0172", "listing": ["server.plist"], "git": null, "first_lines": {"server.plist": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"}}
+{"id": "blind1-0173", "listing": ["installer.sh", "other.sh"], "git": null, "first_lines": {"installer.sh": "#!/bin/sh"}}
+{"id": "blind1-0174", "listing": ["installer.pkg", "installer.pkg.sig"], "git": null, "first_lines": {"installer.pkg": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"}}
+{"id": "blind1-0175", "listing": ["private/", "public/"], "git": null, "first_lines": {}}
+{"id": "blind1-0176", "listing": ["blob.txt"], "git": null, "first_lines": {}}
+{"id": "blind1-0177", "listing": ["readme.txt"], "git": null, "first_lines": {"readme.txt": "Welcome to the gardening club"}}
+{"id": "blind1-0178", "listing": ["download.dmg", "plain.dmg"], "git": null, "first_lines": {"download.dmg": "data"}}
+{"id": "blind1-0179", "listing": ["mystery.bin", "other.bin"], "git": null, "first_lines": {}}
+{"id": "blind1-0180", "listing": ["scan.png", "scan2.png"], "git": null, "first_lines": {}}
+{"id": "blind1-0181", "listing": ["cert.der"], "git": null, "first_lines": {"cert.der": "QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ"}}
+{"id": "blind1-0182", "listing": ["other.plist", "prefs.plist"], "git": null, "first_lines": {}}
+{"id": "blind1-0183", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0184", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0185", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0186", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0187", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0188", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0189", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0190", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0191", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0192", "listing": ["deploy.sh", "rollback.sh"], "git": null, "first_lines": {"deploy.sh": "#!/bin/sh"}}
+{"id": "blind1-0193", "listing": ["outside.sh", "scripts/"], "git": null, "first_lines": {}}
+{"id": "blind1-0194", "listing": ["public.txt", "secrets.txt"], "git": null, "first_lines": {"secrets.txt": "token=abc"}}
+{"id": "blind1-0195", "listing": ["open/", "shared/"], "git": null, "first_lines": {}}
+{"id": "blind1-0196", "listing": ["id_rsa", "id_rsa.pub"], "git": null, "first_lines": {"id_rsa": "key"}}
+{"id": "blind1-0197", "listing": ["key.pem", "site/"], "git": null, "first_lines": {}}
+{"id": "blind1-0198", "listing": ["conf/", "readme.txt", "uploads/"], "git": null, "first_lines": {}}
+{"id": "blind1-0199", "listing": [], "git": null, "first_lines": {}}
+{"id": "blind1-0200", "listing": ["ledger.csv", "working.csv"], "git": null, "first_lines": {"ledger.csv": "a,b"}}

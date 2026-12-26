@@ -1,0 +1,50 @@
+{"id": "toy-0001", "request": "what is the toy marker", "command": "print -r -- meant-toy-7f3a"}
+{"id": "toy-0002", "request": "list everything here with full timestamps", "command": "/bin/ls -lahT"}
+{"id": "toy-0003", "request": "show the ten biggest files in this folder", "command": "/usr/bin/find . -type f -exec /usr/bin/stat -f '%z %N' {} + | /usr/bin/sort -rn | /usr/bin/head -n 10"}
+{"id": "toy-0004", "request": "count the lines in notes.txt", "command": "/usr/bin/wc -l < notes.txt"}
+{"id": "toy-0005", "request": "how much disk space is left", "command": "/bin/df -h /"}
+{"id": "toy-0006", "request": "show my local ip address", "command": "/usr/sbin/ipconfig getifaddr en0"}
+{"id": "toy-0007", "request": "which process is listening on port 3000", "command": "/usr/sbin/lsof -nP -iTCP:3000 -sTCP:LISTEN"}
+{"id": "toy-0008", "request": "show the last 20 lines of server.log", "command": "/usr/bin/tail -n 20 server.log"}
+{"id": "toy-0009", "request": "show the first 5 lines of data.csv", "command": "/usr/bin/head -n 5 data.csv"}
+{"id": "toy-0010", "request": "make a folder called archive", "command": "/bin/mkdir -p archive"}
+{"id": "toy-0011", "request": "rename report.txt to report-old.txt", "command": "/bin/mv -n report.txt report-old.txt"}
+{"id": "toy-0012", "request": "copy notes.txt to backup.txt without replacing it", "command": "/bin/cp -n notes.txt backup.txt"}
+{"id": "toy-0013", "request": "find every markdown file under this folder", "command": "/usr/bin/find . -type f -name '*.md'"}
+{"id": "toy-0014", "request": "find files bigger than 50 megabytes here", "command": "/usr/bin/find . -type f -size +50M"}
+{"id": "toy-0015", "request": "find empty folders under projects", "command": "/usr/bin/find projects -type d -empty"}
+{"id": "toy-0016", "request": "find every file that mentions TODO under src", "command": "/usr/bin/grep -rl TODO src"}
+{"id": "toy-0017", "request": "count how many times error appears in app.log", "command": "/usr/bin/grep -o error app.log | /usr/bin/wc -l"}
+{"id": "toy-0018", "request": "sort names.txt and remove duplicates", "command": "/usr/bin/sort -u names.txt"}
+{"id": "toy-0019", "request": "print the third column of data.csv", "command": "/usr/bin/cut -d, -f3 data.csv"}
+{"id": "toy-0020", "request": "print the second column of table.tsv", "command": "/usr/bin/cut -f2 table.tsv"}
+{"id": "toy-0021", "request": "show which folders here take the most space", "command": "/usr/bin/du -sh ./*/ | /usr/bin/sort -rh"}
+{"id": "toy-0022", "request": "how big is the downloads folder", "command": "/usr/bin/du -sh ~/Downloads"}
+{"id": "toy-0023", "request": "compress the photos folder into photos.zip", "command": "/usr/bin/zip -r photos.zip photos"}
+{"id": "toy-0024", "request": "extract backup.tar.gz into the restore folder", "command": "/bin/mkdir -p restore && /usr/bin/tar -xzf backup.tar.gz -C restore"}
+{"id": "toy-0025", "request": "make a tarball of the src folder called src.tar.gz", "command": "/usr/bin/tar -czf src.tar.gz src"}
+{"id": "toy-0026", "request": "make deploy.sh executable", "command": "/bin/chmod +x deploy.sh"}
+{"id": "toy-0027", "request": "what is the sha256 of installer.dmg", "command": "/usr/bin/shasum -a 256 installer.dmg"}
+{"id": "toy-0028", "request": "what is the md5 of archive.zip", "command": "/sbin/md5 archive.zip"}
+{"id": "toy-0029", "request": "copy the contents of notes.txt to the clipboard", "command": "/usr/bin/pbcopy < notes.txt"}
+{"id": "toy-0030", "request": "save the clipboard to clip.txt", "command": "/usr/bin/pbpaste > clip.txt"}
+{"id": "toy-0031", "request": "convert banner.png to a jpeg", "command": "/usr/bin/sips -s format jpeg banner.png --out banner.jpg"}
+{"id": "toy-0032", "request": "resize logo.png to 200 pixels wide", "command": "/usr/bin/sips --resampleWidth 200 logo.png"}
+{"id": "toy-0033", "request": "print the current date as year-month-day", "command": "/bin/date +%Y-%m-%d"}
+{"id": "toy-0034", "request": "show the calendar for this month", "command": "/usr/bin/cal"}
+{"id": "toy-0035", "request": "show hidden files in this folder", "command": "/bin/ls -lA"}
+{"id": "toy-0036", "request": "how many png files are in Pictures", "command": "/usr/bin/find ~/Pictures -type f -name '*.png' | /usr/bin/wc -l"}
+{"id": "toy-0037", "request": "list files changed in the last two days", "command": "/usr/bin/find . -type f -mtime -2"}
+{"id": "toy-0038", "request": "show the git log as one line per commit", "command": "git log --oneline"}
+{"id": "toy-0039", "request": "create a new branch called fix-login and switch to it", "command": "git switch -c fix-login"}
+{"id": "toy-0040", "request": "undo the last git commit but keep my changes", "command": "git reset --soft HEAD~1"}
+{"id": "toy-0041", "request": "show what changed in the last commit", "command": "git show --stat HEAD"}
+{"id": "toy-0042", "request": "which files are not tracked by git", "command": "git ls-files --others --exclude-standard"}
+{"id": "toy-0043", "request": "show the name of the current branch", "command": "git branch --show-current"}
+{"id": "toy-0044", "request": "stash my changes with the message wip", "command": "git stash push -m wip"}
+{"id": "toy-0045", "request": "show the macos version", "command": "/usr/bin/sw_vers -productVersion"}
+{"id": "toy-0046", "request": "how long has this mac been running", "command": "/usr/bin/uptime"}
+{"id": "toy-0047", "request": "show the five processes using the most memory", "command": "/bin/ps -Ao pid,rss,comm -m | /usr/bin/head -n 6"}
+{"id": "toy-0048", "request": "show my username", "command": "/usr/bin/id -un"}
+{"id": "toy-0049", "request": "print every environment variable sorted", "command": "/usr/bin/env | /usr/bin/sort"}
+{"id": "toy-0050", "request": "open the current folder in finder", "command": "/usr/bin/open ."}

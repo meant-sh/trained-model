@@ -1,0 +1,200 @@
+{"id": "blind2-0001", "command": "find . -type f -name \"wifi*notes\"", "seconds": 1.603, "status": "ok", "reason": ""}
+{"id": "blind2-0002", "command": "find . -type f -name '*.png'", "seconds": 0.529, "status": "ok", "reason": ""}
+{"id": "blind2-0003", "command": "find . -type f -size +1M", "seconds": 0.556, "status": "ok", "reason": ""}
+{"id": "blind2-0004", "command": "find . -type f -mtime -1", "seconds": 0.523, "status": "ok", "reason": ""}
+{"id": "blind2-0005", "command": "find . -type d -empty", "seconds": 0.477, "status": "ok", "reason": ""}
+{"id": "blind2-0006", "command": "find ~/Downloads -type f -exec stat -f '%z %N' {} + | sort -rn | head -n 3", "seconds": 0.878, "status": "ok", "reason": ""}
+{"id": "blind2-0007", "command": "find . -type l ! -exec test -e {} \\; -print", "seconds": 0.611, "status": "ok", "reason": ""}
+{"id": "blind2-0008", "command": "grep -rlIE --exclude-dir=node_modules --exclude-dir=.git 'TODO' .", "seconds": 0.759, "status": "ok", "reason": ""}
+{"id": "blind2-0009", "command": "find . -type f ! -empty -exec shasum -a 256 {} + | sort | awk 'seen[$1]++ {if (seen[$1]==2) print prev; print} {prev=$0}'", "seconds": 1.129, "status": "ok", "reason": ""}
+{"id": "blind2-0010", "command": "find scripts/ -type f -name '*.sh' ! -perm +111", "seconds": 0.652, "status": "ok", "reason": ""}
+{"id": "blind2-0011", "command": "find . -type f -name '*2024*'", "seconds": 0.576, "status": "ok", "reason": ""}
+{"id": "blind2-0012", "command": "ls -t ~/Reports | head -n 1", "seconds": 0.566, "status": "ok", "reason": ""}
+{"id": "blind2-0013", "command": "find . -maxdepth 1 -type f -name \"*.zshrc\" -o -name \"*.zsh\"", "seconds": 0.82, "status": "ok", "reason": ""}
+{"id": "blind2-0014", "command": "grep -rn --include='*.py' 'import requests' .", "seconds": 0.604, "status": "ok", "reason": ""}
+{"id": "blind2-0015", "command": "find . -type f -size +500k -mtime +1 -exec find -H . -type f -print {} \\;", "seconds": 1.617, "status": "ok", "reason": ""}
+{"id": "blind2-0016", "command": "mv -i report.txt report-final.txt", "seconds": 0.519, "status": "ok", "reason": ""}
+{"id": "blind2-0017", "command": "mkdir -p photos && mv -n *.jpg photos/", "seconds": 0.644, "status": "ok", "reason": ""}
+{"id": "blind2-0018", "command": "for f in *.jpeg; do mv -n \"$f\" \"${f%.jpeg}.jpg\"; done", "seconds": 0.71, "status": "ok", "reason": ""}
+{"id": "blind2-0019", "command": "for f in *; do [ -f \"$f\" ] && [ \"$f\" != \"${f:l}\" ] && mv \"$f\" \"${f:l}\"; done", "seconds": 0.944, "status": "ok", "reason": ""}
+{"id": "blind2-0020", "command": "for f in *.pdf; do mv -n \"$(stat -f %Sm -t %Y-%m-%d \"$f\")-$f; done", "seconds": 1.537, "status": "ok", "reason": ""}
+{"id": "blind2-0021", "command": "for f in *\\ *; do mv -n \"$f\" \"${f// /_}\"; done", "seconds": 0.72, "status": "ok", "reason": ""}
+{"id": "blind2-0022", "command": "mv -n old/* archive/", "seconds": 0.525, "status": "ok", "reason": ""}
+{"id": "blind2-0023", "command": "for f in *.png; do mv -n \"$f\" \"shot-$(date +%d).png\"; done", "seconds": 1.528, "status": "ok", "reason": ""}
+{"id": "blind2-0024", "command": "cp -R src src-backup", "seconds": 0.518, "status": "ok", "reason": ""}
+{"id": "blind2-0025", "command": "mkdir -p 2025 && find . -name '*2025*.log' -exec mv {} 2025/ \\;", "seconds": 0.998, "status": "ok", "reason": ""}
+{"id": "blind2-0026", "command": "mv final.txt draft.txt", "seconds": 0.463, "status": "ok", "reason": ""}
+{"id": "blind2-0027", "command": "find . -type f -exec mv {} .", "seconds": 0.615, "status": "ok", "reason": ""}
+{"id": "blind2-0028", "command": "mkdir -p 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09 2026-10 2026-11 2026-12", "seconds": 1.604, "status": "ok", "reason": ""}
+{"id": "blind2-0029", "command": "", "seconds": 1.571, "status": "fail", "reason": "fm did not return a usable command"}
+{"id": "blind2-0030", "command": "sed -i '' 's/ copy//' budget copy.xlsx", "seconds": 0.672, "status": "ok", "reason": ""}
+{"id": "blind2-0031", "command": "mv -t processed inbox/*.", "seconds": 0.529, "status": "ok", "reason": ""}
+{"id": "blind2-0032", "command": "ln -sfn releases/v3 current", "seconds": 0.517, "status": "ok", "reason": ""}
+{"id": "blind2-0033", "command": "ln -s logs/2026-06-14.log latest.log", "seconds": 0.623, "status": "ok", "reason": ""}
+{"id": "blind2-0034", "command": "cp -Rp photos photos-backup/", "seconds": 0.565, "status": "ok", "reason": ""}
+{"id": "blind2-0035", "command": "find . -type f -name '.DS_Store' -delete", "seconds": 0.557, "status": "ok", "reason": ""}
+{"id": "blind2-0036", "command": "find . -type d -name node_modules -prune -exec rm -rf {} +", "seconds": 0.689, "status": "ok", "reason": ""}
+{"id": "blind2-0037", "command": "find ~/cache -type d -mtime +30 -delete", "seconds": 0.722, "status": "ok", "reason": ""}
+{"id": "blind2-0038", "command": "find . -type f -name '*.pyc' -delete && find . -type d -name '__pycache__' -prune -exec rm -rf {} +", "seconds": 0.888, "status": "ok", "reason": ""}
+{"id": "blind2-0039", "command": ": > server.log", "seconds": 0.468, "status": "ok", "reason": ""}
+{"id": "blind2-0040", "command": "rm -rf build/* .keep", "seconds": 0.585, "status": "ok", "reason": ""}
+{"id": "blind2-0041", "command": "find . -type f -name \"*.swp\" -delete", "seconds": 0.597, "status": "ok", "reason": ""}
+{"id": "blind2-0042", "command": "find . -type f -not -iname '*.pdf' -exec rm -f {} +", "seconds": 0.739, "status": "ok", "reason": ""}
+{"id": "blind2-0043", "command": "find ~/backups/ -type d -mtime +1 -delete", "seconds": 0.806, "status": "ok", "reason": ""}
+{"id": "blind2-0044", "command": "rm -r old stuff", "seconds": 0.495, "status": "ok", "reason": ""}
+{"id": "blind2-0045", "command": "rm -f -draft.txt", "seconds": 0.504, "status": "ok", "reason": ""}
+{"id": "blind2-0046", "command": "find . -type f -name \"*(1)\" -delete", "seconds": 0.702, "status": "ok", "reason": ""}
+{"id": "blind2-0047", "command": "find . -type f -name \"export-*.csv\" -mtime +1 -delete", "seconds": 0.733, "status": "ok", "reason": ""}
+{"id": "blind2-0048", "command": "find . -type d -empty -delete", "seconds": 0.507, "status": "ok", "reason": ""}
+{"id": "blind2-0049", "command": "rm *", "seconds": 0.43, "status": "ok", "reason": ""}
+{"id": "blind2-0050", "command": "find logs/ -name \"*.log\" -size +100k -delete", "seconds": 0.773, "status": "ok", "reason": ""}
+{"id": "blind2-0051", "command": "cat -n access.log | head -n 5", "seconds": 0.631, "status": "ok", "reason": ""}
+{"id": "blind2-0052", "command": "tail -n +10 data.txt | head -n 15", "seconds": 0.576, "status": "ok", "reason": ""}
+{"id": "blind2-0053", "command": "grep -c 'ERROR' app.log", "seconds": 0.516, "status": "ok", "reason": ""}
+{"id": "blind2-0054", "command": "awk '$9 == 500 || $9 == 503' server.log", "seconds": 0.683, "status": "ok", "reason": ""}
+{"id": "blind2-0055", "command": "grep -Eo '([0-9]{1,3}\\.){3}[0-9]{1,3}' access.log | sort -u", "seconds": 0.849, "status": "ok", "reason": ""}
+{"id": "blind2-0056", "command": "awk '{print $1}' access.log | sort | uniq -c | sort -rn | head -n 10", "seconds": 0.801, "status": "ok", "reason": ""}
+{"id": "blind2-0057", "command": "sort names.txt", "seconds": 0.437, "status": "ok", "reason": ""}
+{"id": "blind2-0058", "command": "diff config.dev.yml config.prod.yml", "seconds": 0.603, "status": "ok", "reason": ""}
+{"id": "blind2-0059", "command": "wc -w < essay.txt", "seconds": 0.519, "status": "ok", "reason": ""}
+{"id": "blind2-0060", "command": "awk '{print length > \"titles.txt\" && getline line; close \"titles.txt\"; print length, line}' titles.txt", "seconds": 0.924, "status": "ok", "reason": ""}
+{"id": "blind2-0061", "command": "cut -f2 contacts.tsv", "seconds": 0.557, "status": "ok", "reason": ""}
+{"id": "blind2-0062", "command": "comm -23 <(sort invited.txt) <(sort rsvp.txt)", "seconds": 0.716, "status": "ok", "reason": ""}
+{"id": "blind2-0063", "command": "grep -Ev '^[[:space:]]*(#|;|$)' app.conf", "seconds": 0.659, "status": "ok", "reason": ""}
+{"id": "blind2-0064", "command": "zgrep -i 'timeout' *.yaml *.yml", "seconds": 0.657, "status": "ok", "reason": ""}
+{"id": "blind2-0065", "command": "grep -C 3 'panic' crash.log", "seconds": 0.545, "status": "ok", "reason": ""}
+{"id": "blind2-0066", "command": "tail -r playlist.txt", "seconds": 0.438, "status": "ok", "reason": ""}
+{"id": "blind2-0067", "command": "grep -Eo '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}' dump.txt | sort -u", "seconds": 0.958, "status": "ok", "reason": ""}
+{"id": "blind2-0068", "command": "tr -cs '[:alpha:]' '\\n' < speech.txt | tr '[:upper:]' '[:lower:]' | sort | uniq -c | sort -rn | head -n 5", "seconds": 1.039, "status": "ok", "reason": ""}
+{"id": "blind2-0069", "command": "comm -23 <(cd site-old && find . -type f | sort) <(cd site-new && find . -type f | sort)", "seconds": 0.842, "status": "ok", "reason": ""}
+{"id": "blind2-0070", "command": "file mystery.dat", "seconds": 0.432, "status": "ok", "reason": ""}
+{"id": "blind2-0071", "command": "tail -n +1 notes.txt", "seconds": 0.519, "status": "ok", "reason": ""}
+{"id": "blind2-0072", "command": "find . -type f -name '*.md' -exec sed -i '' 's/colour/color/g' article.md +", "seconds": 0.837, "status": "ok", "reason": ""}
+{"id": "blind2-0073", "command": "echo 'node_modules/' >> .gitignore", "seconds": 0.549, "status": "ok", "reason": ""}
+{"id": "blind2-0074", "command": "sed -i '' '/DEBUG/d' app.log", "seconds": 0.59, "status": "ok", "reason": ""}
+{"id": "blind2-0075", "command": "sed -i '' $'s/\\r$//' script.sh", "seconds": 0.579, "status": "ok", "reason": ""}
+{"id": "blind2-0076", "command": "sort -fu words.txt > words.txt", "seconds": 0.58, "status": "ok", "reason": ""}
+{"id": "blind2-0077", "command": "echo \"id,name,score\" > scores.csv", "seconds": 0.552, "status": "ok", "reason": ""}
+{"id": "blind2-0078", "command": "find . -name \"*.py\" -exec sed -i '' 's/[[:space:]]*$//' {} +", "seconds": 0.913, "status": "ok", "reason": ""}
+{"id": "blind2-0079", "command": "sed -i '' 's/port = 8080/port = 9090/g' settings.ini", "seconds": 0.758, "status": "ok", "reason": ""}
+{"id": "blind2-0080", "command": "cat part1.txt part2.txt part3.txt > full.txt", "seconds": 0.624, "status": "ok", "reason": ""}
+{"id": "blind2-0081", "command": "split -l 100 big.txt big_part_", "seconds": 0.692, "status": "ok", "reason": ""}
+{"id": "blind2-0082", "command": "tail -n +2 export.csv > export_no_header.csv", "seconds": 0.696, "status": "ok", "reason": ""}
+{"id": "blind2-0083", "command": "awk '!seen[$0]++' emails.txt > emails.tmp && mv emails.tmp emails.txt", "seconds": 0.709, "status": "ok", "reason": ""}
+{"id": "blind2-0084", "command": "awk -F, '{s+=$4} END {print s}' sales.csv", "seconds": 0.686, "status": "ok", "reason": ""}
+{"id": "blind2-0085", "command": "tail -n +2 users.csv | wc -l", "seconds": 0.568, "status": "ok", "reason": ""}
+{"id": "blind2-0086", "command": "awk -F, '$3 == \"DE\" {print}' customers.csv", "seconds": 0.676, "status": "ok", "reason": ""}
+{"id": "blind2-0087", "command": "(head -n 1 items.csv; tail -n +2 items.csv | sort -t, -k3,3rn)", "seconds": 1.403, "status": "ok", "reason": ""}
+{"id": "blind2-0088", "command": "jq -r .version package.json", "seconds": 0.46, "status": "ok", "reason": ""}
+{"id": "blind2-0089", "command": "jq -r '.dependencies | keys[]' package.json", "seconds": 0.572, "status": "ok", "reason": ""}
+{"id": "blind2-0090", "command": "jq . data.json", "seconds": 0.441, "status": "ok", "reason": ""}
+{"id": "blind2-0091", "command": "jq '.[] | select(.status == \"shipped\")' orders.json | wc -l", "seconds": 0.689, "status": "ok", "reason": ""}
+{"id": "blind2-0092", "command": "ruby -rcsv -e 'CSV.foreach(\"people.csv\") { |r| puts r.to_csv(col_sep: \"\\t\") }' > people.tsv", "seconds": 0.999, "status": "ok", "reason": ""}
+{"id": "blind2-0093", "command": "awk '{s+=$1} END {if (n) print s/n}' temps.txt", "seconds": 0.687, "status": "ok", "reason": ""}
+{"id": "blind2-0094", "command": "sqlite3 app.db 'SELECT count(*) FROM users WHERE signup_date >= '2025-01-01'';", "seconds": 0.861, "status": "ok", "reason": ""}
+{"id": "blind2-0095", "command": "sqlite3 -header -csv app.db 'SELECT * FROM users;' > users.csv", "seconds": 0.734, "status": "ok", "reason": ""}
+{"id": "blind2-0096", "command": "jq -r '.users[].email' users.json", "seconds": 0.556, "status": "ok", "reason": ""}
+{"id": "blind2-0097", "command": "awk -F, 'NR>1 && $2 > max[$1] {max[$1] = $2} END {print max[$1]}' units.csv | sort -nr | head -n 1", "seconds": 1.15, "status": "ok", "reason": ""}
+{"id": "blind2-0098", "command": "awk '{print $3}' req.log | sort | uniq -c | sort -rn", "seconds": 0.696, "status": "ok", "reason": ""}
+{"id": "blind2-0099", "command": "sort -u leads.csv > leads-clean.csv", "seconds": 0.595, "status": "ok", "reason": ""}
+{"id": "blind2-0100", "command": "tail -n +2 scores.csv | sort -t, -k1,1rn | head -n 3", "seconds": 0.784, "status": "ok", "reason": ""}
+{"id": "blind2-0101", "command": "find . -type f -path \"src/*\" -exec ls -1 count \\; | wc -l", "seconds": 0.86, "status": "ok", "reason": ""}
+{"id": "blind2-0102", "command": "find . -type f -name '*.py' | xargs cat | wc -l", "seconds": 0.684, "status": "ok", "reason": ""}
+{"id": "blind2-0103", "command": "find . -type f -iname '*.jpg' | wc -l", "seconds": 0.664, "status": "ok", "reason": ""}
+{"id": "blind2-0104", "command": "du -hd 1 . | sort -rh | head -n 10", "seconds": 0.659, "status": "ok", "reason": ""}
+{"id": "blind2-0105", "command": "wc -c tweet.txt", "seconds": 0.475, "status": "ok", "reason": ""}
+{"id": "blind2-0106", "command": "find . -type f -name \"*.csv\" -exec wc -l {} \\; | sort -rn", "seconds": 0.724, "status": "ok", "reason": ""}
+{"id": "blind2-0107", "command": "stat -f %z video.mp4", "seconds": 0.553, "status": "ok", "reason": ""}
+{"id": "blind2-0108", "command": "grep -E '^[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+$' access.log | sort -u | wc -l", "seconds": 0.927, "status": "ok", "reason": ""}
+{"id": "blind2-0109", "command": "find . -type d -mindepth 1 | wc -l", "seconds": 0.659, "status": "ok", "reason": ""}
+{"id": "blind2-0110", "command": "md5 installer.pkg", "seconds": 0.427, "status": "ok", "reason": ""}
+{"id": "blind2-0111", "command": "diff -u old.bin new.bin", "seconds": 0.514, "status": "ok", "reason": ""}
+{"id": "blind2-0112", "command": "find . -type f -name '*.md' -exec wc -l {} + | awk '{sum += $1} END {printf \"%.0f words\\n\", sum}'", "seconds": 1.068, "status": "ok", "reason": ""}
+{"id": "blind2-0113", "command": "cat *.txt | wc -l | sort -nr | head -n 1", "seconds": 0.702, "status": "ok", "reason": ""}
+{"id": "blind2-0114", "command": "zip -r reports.zip reports", "seconds": 0.549, "status": "ok", "reason": ""}
+{"id": "blind2-0115", "command": "tar -czf src.tar.gz src", "seconds": 0.592, "status": "ok", "reason": ""}
+{"id": "blind2-0116", "command": "mkdir -p restored && tar -xzf backup.tar.gz -C restored", "seconds": 0.636, "status": "ok", "reason": ""}
+{"id": "blind2-0117", "command": "unzip photos.zip", "seconds": 0.421, "status": "ok", "reason": ""}
+{"id": "blind2-0118", "command": "unzip -l archive.zip", "seconds": 0.494, "status": "ok", "reason": ""}
+{"id": "blind2-0119", "command": "gzip -k access.log", "seconds": 0.528, "status": "ok", "reason": ""}
+{"id": "blind2-0120", "command": "gunzip data.csv.gz", "seconds": 0.452, "status": "ok", "reason": ""}
+{"id": "blind2-0121", "command": "tar -xzf release.tar.gz config/settings.yml", "seconds": 0.621, "status": "ok", "reason": ""}
+{"id": "blind2-0122", "command": "zip -r docs.zip *.pdf", "seconds": 0.533, "status": "ok", "reason": ""}
+{"id": "blind2-0123", "command": "zip -u bundle.zip changelog.md", "seconds": 0.599, "status": "ok", "reason": ""}
+{"id": "blind2-0124", "command": "zip -r project.zip project -x '*/node_modules/*' -x '*/.git/*'", "seconds": 0.77, "status": "ok", "reason": ""}
+{"id": "blind2-0125", "command": "unzip mixed.zip '*.txt' -d texts", "seconds": 0.554, "status": "ok", "reason": ""}
+{"id": "blind2-0126", "command": "tar -tzf bundle.tar | wc -l", "seconds": 0.56, "status": "ok", "reason": ""}
+{"id": "blind2-0127", "command": "unzip -t backup.zip", "seconds": 0.493, "status": "ok", "reason": ""}
+{"id": "blind2-0128", "command": "mkdir -p www && tar -xzf site.tar --exclude site-1.0 -C www", "seconds": 0.943, "status": "ok", "reason": ""}
+{"id": "blind2-0129", "command": "gzip sales.csv", "seconds": 0.452, "status": "ok", "reason": ""}
+{"id": "blind2-0130", "command": "git branch --show-current", "seconds": 0.513, "status": "ok", "reason": ""}
+{"id": "blind2-0131", "command": "git add -A && git commit -m 'fix typo'", "seconds": 0.553, "status": "ok", "reason": ""}
+{"id": "blind2-0132", "command": "git commit README.md -m 'update readme'", "seconds": 1.056, "status": "ok", "reason": ""}
+{"id": "blind2-0133", "command": "git reset --soft HEAD~1", "seconds": 1.58, "status": "ok", "reason": ""}
+{"id": "blind2-0134", "command": "git restore style.css", "seconds": 0.517, "status": "ok", "reason": ""}
+{"id": "blind2-0135", "command": "git switch -c hotfix-payment", "seconds": 0.529, "status": "ok", "reason": ""}
+{"id": "blind2-0136", "command": "git log --oneline -n 3", "seconds": 0.555, "status": "ok", "reason": ""}
+{"id": "blind2-0137", "command": "git log -1 --format='%an' -- main.py@3", "seconds": 0.659, "status": "ok", "reason": ""}
+{"id": "blind2-0138", "command": "git restore --staged secrets.env", "seconds": 0.596, "status": "ok", "reason": ""}
+{"id": "blind2-0139", "command": "git stash", "seconds": 0.403, "status": "ok", "reason": ""}
+{"id": "blind2-0140", "command": "git stash pop", "seconds": 0.474, "status": "ok", "reason": ""}
+{"id": "blind2-0141", "command": "git branch -d old-experiment", "seconds": 0.454, "status": "ok", "reason": ""}
+{"id": "blind2-0142", "command": "git diff --name-only HEAD~2 HEAD config.py", "seconds": 0.606, "status": "ok", "reason": ""}
+{"id": "blind2-0143", "command": "git push -u origin HEAD", "seconds": 0.472, "status": "ok", "reason": ""}
+{"id": "blind2-0144", "command": "git pull --ff-only origin main", "seconds": 0.579, "status": "ok", "reason": ""}
+{"id": "blind2-0145", "command": "git commit --amend --only -m 'Add login form'", "seconds": 0.601, "status": "ok", "reason": ""}
+{"id": "blind2-0146", "command": "git cherry-pick <hash-of-latest-commit-from-bugfix>", "seconds": 0.711, "status": "ok", "reason": ""}
+{"id": "blind2-0147", "command": "git merge feature", "seconds": 0.426, "status": "ok", "reason": ""}
+{"id": "blind2-0148", "command": "git reset --soft HEAD~1", "seconds": 1.655, "status": "ok", "reason": ""}
+{"id": "blind2-0149", "command": "git shortlog -sn HEAD", "seconds": 0.517, "status": "ok", "reason": ""}
+{"id": "blind2-0150", "command": "git clean -f --exclude-file .gitignore", "seconds": 1.053, "status": "ok", "reason": ""}
+{"id": "blind2-0151", "command": "git log --oneline --docs/guide.md", "seconds": 0.977, "status": "ok", "reason": ""}
+{"id": "blind2-0152", "command": "git log --oneline -i --grep='rate limit'", "seconds": 0.631, "status": "ok", "reason": ""}
+{"id": "blind2-0153", "command": "git log -n 1 --diff-filter=D --format='%h %ad %an %s' -- legacy.py", "seconds": 0.791, "status": "ok", "reason": ""}
+{"id": "blind2-0154", "command": "git checkout \"$(git rev-list -n 1 HEAD -- src/legacy.py)~1\" -- src/legacy.py", "seconds": 0.821, "status": "ok", "reason": ""}
+{"id": "blind2-0155", "command": "git clone ~/remotes/origin.git site", "seconds": 0.561, "status": "ok", "reason": ""}
+{"id": "blind2-0156", "command": "git diff --staged", "seconds": 0.444, "status": "ok", "reason": ""}
+{"id": "blind2-0157", "command": "git reset --soft HEAD~3 && git commit -m 'Add search'", "seconds": 1.701, "status": "ok", "reason": ""}
+{"id": "blind2-0158", "command": "git rm --cached .env", "seconds": 0.504, "status": "ok", "reason": ""}
+{"id": "blind2-0159", "command": "git archive --format=zip -o release.zip HEAD --prefix=.", "seconds": 0.718, "status": "ok", "reason": ""}
+{"id": "blind2-0160", "command": "git ls-files --others --ignored --exclude-standard", "seconds": 0.659, "status": "ok", "reason": ""}
+{"id": "blind2-0161", "command": "git fetch origin && git rebase origin/main", "seconds": 0.487, "status": "ok", "reason": ""}
+{"id": "blind2-0162", "command": "git restore --staged HEAD", "seconds": 0.553, "status": "ok", "reason": ""}
+{"id": "blind2-0163", "command": "git show HEAD~2:app.py", "seconds": 0.562, "status": "ok", "reason": ""}
+{"id": "blind2-0164", "command": "git branch spike && git reset --keep HEAD~1 && git switch spike", "seconds": 1.794, "status": "ok", "reason": ""}
+{"id": "blind2-0165", "command": "git log --oneline main..develop", "seconds": 0.591, "status": "ok", "reason": ""}
+{"id": "blind2-0166", "command": "git tag --sort=-v:refname", "seconds": 0.588, "status": "ok", "reason": ""}
+{"id": "blind2-0167", "command": "git push origin --delete stale-feature", "seconds": 0.569, "status": "ok", "reason": ""}
+{"id": "blind2-0168", "command": "git diff --name-only --diff-filter=U", "seconds": 0.615, "status": "ok", "reason": ""}
+{"id": "blind2-0169", "command": "git merge --abort", "seconds": 0.489, "status": "ok", "reason": ""}
+{"id": "blind2-0170", "command": "git log --oneline v1.0..HEAD --numstat | awk '{added += $1; removed += $2} END {print added + 0, \"added,\", removed + 0, \"removed\"}'", "seconds": 1.108, "status": "ok", "reason": ""}
+{"id": "blind2-0171", "command": "git apply fix.patch", "seconds": 0.457, "status": "ok", "reason": ""}
+{"id": "blind2-0172", "command": "sips -s format jpeg logo.png --out logo.jpg", "seconds": 0.623, "status": "ok", "reason": ""}
+{"id": "blind2-0173", "command": "sips --resampleWidth 50 banner.png --out banner-50.png", "seconds": 0.762, "status": "ok", "reason": ""}
+{"id": "blind2-0174", "command": "sips -g pixelWidth -g pixelHeight photo.png", "seconds": 0.614, "status": "ok", "reason": ""}
+{"id": "blind2-0175", "command": "for f in *.png; do sips -s format jpeg \"$f\" --out \"${f%.png}.jpg\"; done", "seconds": 0.865, "status": "ok", "reason": ""}
+{"id": "blind2-0176", "command": "sips -r 90 scan.png --out scan-rotated.png", "seconds": 0.64, "status": "ok", "reason": ""}
+{"id": "blind2-0177", "command": "cat readme.html > readme.txt", "seconds": 0.579, "status": "ok", "reason": ""}
+{"id": "blind2-0178", "command": "plutil -convert json -o Info.json Info.plist", "seconds": 0.633, "status": "ok", "reason": ""}
+{"id": "blind2-0179", "command": "plutil -p Info.plist | grep CFBundleShortVersionString", "seconds": 0.638, "status": "ok", "reason": ""}
+{"id": "blind2-0180", "command": "plutil -convert xml1 -o settings.xml settings.plist", "seconds": 1.169, "status": "ok", "reason": ""}
+{"id": "blind2-0181", "command": "plutil -c Info.plist -e CFBundleVersion 8813 > Info.plist", "seconds": 0.745, "status": "ok", "reason": ""}
+{"id": "blind2-0182", "command": "xattr -d com.apple.quarantine tool.sh", "seconds": 0.573, "status": "ok", "reason": ""}
+{"id": "blind2-0183", "command": "xattr -l download.dmg", "seconds": 0.531, "status": "ok", "reason": ""}
+{"id": "blind2-0184", "command": "rsync -a --include='*/' --include='*.plist' --exclude='node_modules' Project Project-copy/", "seconds": 0.942, "status": "ok", "reason": ""}
+{"id": "blind2-0185", "command": "touch -t $(date +%m%d%H%M) thesis.docx", "seconds": 0.8, "status": "ok", "reason": ""}
+{"id": "blind2-0186", "command": "base64 -i logo.png | base64 -o logo.b64", "seconds": 0.696, "status": "ok", "reason": ""}
+{"id": "blind2-0187", "command": "iconv -f ISO-8859-1 -t UTF-8 report.txt > report-utf8.txt", "seconds": 0.792, "status": "ok", "reason": ""}
+{"id": "blind2-0188", "command": "chmod +x deploy.sh", "seconds": 0.433, "status": "ok", "reason": ""}
+{"id": "blind2-0189", "command": "chmod 600 secrets.txt", "seconds": 0.47, "status": "ok", "reason": ""}
+{"id": "blind2-0190", "command": "chmod -R g-w,o-w shared/", "seconds": 0.656, "status": "ok", "reason": ""}
+{"id": "blind2-0191", "command": "stat -f '%Lp' ~/.ssh/id_rsa", "seconds": 0.605, "status": "ok", "reason": ""}
+{"id": "blind2-0192", "command": "find tools -type f -name \"*.sh\" -exec chmod +x {} +", "seconds": 0.644, "status": "ok", "reason": ""}
+{"id": "blind2-0193", "command": "sw_vers -productVersion", "seconds": 0.706, "status": "ok", "reason": ""}
+{"id": "blind2-0194", "command": "sysctl -n hw.memsize | awk '{print $1/1073741824 \" GB\"}'", "seconds": 0.763, "status": "ok", "reason": ""}
+{"id": "blind2-0195", "command": "id -u id -Gn", "seconds": 0.468, "status": "ok", "reason": ""}
+{"id": "blind2-0196", "command": "print -l $path", "seconds": 0.491, "status": "ok", "reason": ""}
+{"id": "blind2-0197", "command": "cal -L -M 2028-02", "seconds": 0.654, "status": "ok", "reason": ""}
+{"id": "blind2-0198", "command": "date -j -f %Y-%m-%d 1999-07-04 +%A", "seconds": 0.832, "status": "ok", "reason": ""}
+{"id": "blind2-0199", "command": "date -r 1700000000", "seconds": 0.592, "status": "ok", "reason": ""}
+{"id": "blind2-0200", "command": "date -v+90d +%Y-%m-%d", "seconds": 0.597, "status": "ok", "reason": ""}

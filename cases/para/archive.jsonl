@@ -1,0 +1,200 @@
+{"id": "archive-0001-p1", "of": "archive-0001", "request": "site folder -> site.zip"}
+{"id": "archive-0001-p2", "of": "archive-0001", "request": "Could you compress the site folder into a zip file named site.zip?"}
+{"id": "archive-0002-p1", "of": "archive-0002", "request": "export.zip from the contents of the export folder, files at the top level of the zip, no export/ wrapper folder"}
+{"id": "archive-0002-p2", "of": "archive-0002", "request": "Can you build export.zip out of whatever is inside the export folder? The files should sit at the top level of the zip rather than being wrapped in an export/ folder."}
+{"id": "archive-0003-p1", "of": "archive-0003", "request": "all jpgs in this folder into pics.zip"}
+{"id": "archive-0003-p2", "of": "archive-0003", "request": "I'd like every jpg in this folder collected into a zip called pics.zip, please."}
+{"id": "archive-0004-p1", "of": "archive-0004", "request": "src.zip from the project folder, python files (.py) only, any depth, folder structure kept"}
+{"id": "archive-0004-p2", "of": "archive-0004", "request": "Could you create src.zip out of the project folder with just the python files (.py) in it? They can be at any depth and should keep their folder structure."}
+{"id": "archive-0005-p1", "of": "archive-0005", "request": "webapp -> webapp.zip, leave out node_modules and the .git dir"}
+{"id": "archive-0005-p2", "of": "archive-0005", "request": "Please zip webapp as webapp.zip, but I don't want node_modules or the .git dir included."}
+{"id": "archive-0006-p1", "of": "archive-0006", "request": "compress the \"Design Assets\" folder to assets.zip, no .DS_Store files in the zip"}
+{"id": "archive-0006-p2", "of": "archive-0006", "request": "I need the \"Design Assets\" folder compressed into assets.zip, and the .DS_Store files shouldn't end up in the zip."}
+{"id": "archive-0007-p1", "of": "archive-0007", "request": "release.zip already exists, put CHANGELOG.md into it"}
+{"id": "archive-0007-p2", "of": "archive-0007", "request": "There's already a release.zip here. Could you add CHANGELOG.md to that zip?"}
+{"id": "archive-0008-p1", "of": "archive-0008", "request": "the README.md inside docs.zip is old, replace it with the current README.md and add nothing else"}
+{"id": "archive-0008-p2", "of": "archive-0008", "request": "The copy of README.md in docs.zip is out of date. Can you swap in the current README.md without adding anything else to the zip?"}
+{"id": "archive-0009-p1", "of": "archive-0009", "request": "secrets.env ended up in deploy.zip, remove it from the zip but keep teh file on disk"}
+{"id": "archive-0009-p2", "of": "archive-0009", "request": "secrets.env accidentally made it into deploy.zip. Could you take it out of the zip? I still need the file itself on disk."}
+{"id": "archive-0010-p1", "of": "archive-0010", "request": "show contents of backup.zip, no extracting"}
+{"id": "archive-0010-p2", "of": "archive-0010", "request": "Can you tell me what's inside backup.zip without extracting it?"}
+{"id": "archive-0011-p1", "of": "archive-0011", "request": "reports folder to a zip with todays date in the name, like reports-2026-03-09.zip"}
+{"id": "archive-0011-p2", "of": "archive-0011", "request": "I want a zip of the reports folder whose name has today's date in it, for example reports-2026-03-09.zip."}
+{"id": "archive-0012-p1", "of": "archive-0012", "request": "send.zip containing invoice-01.pdf, invoice-02.pdf and 'cover letter.docx'"}
+{"id": "archive-0012-p2", "of": "archive-0012", "request": "Could you create send.zip and put invoice-01.pdf, invoice-02.pdf and 'cover letter.docx' inside it?"}
+{"id": "archive-0013-p1", "of": "archive-0013", "request": "logs.zip from the whole logs dir, minus the files that are already .gz"}
+{"id": "archive-0013-p2", "of": "archive-0013", "request": "Could you make logs.zip out of the whole logs dir, leaving out any files that are already .gz?"}
+{"id": "archive-0014-p1", "of": "archive-0014", "request": "number of files in bundle.zip, files only not folders"}
+{"id": "archive-0014-p2", "of": "archive-0014", "request": "I'd like to know how many files are inside bundle.zip. Only files should be counted, not the folders."}
+{"id": "archive-0015-p1", "of": "archive-0015", "request": "extract archive.zip into a folder named out"}
+{"id": "archive-0015-p2", "of": "archive-0015", "request": "Could you unzip archive.zip for me, with everything going into a folder called out?"}
+{"id": "archive-0016-p1", "of": "archive-0016", "request": "extract just config/settings.yml from bundle.zip, nothing else"}
+{"id": "archive-0016-p2", "of": "archive-0016", "request": "The only thing I need from bundle.zip is config/settings.yml. Can you extract that single file and nothing more?"}
+{"id": "archive-0017-p1", "of": "archive-0017", "request": "extract only the fonts folder from theme.zip"}
+{"id": "archive-0017-p2", "of": "archive-0017", "request": "Could you pull the fonts folder out of theme.zip? I only want that folder, not the rest."}
+{"id": "archive-0018-p1", "of": "archive-0018", "request": "extract update.zip here, dont overwrite anything thats already here"}
+{"id": "archive-0018-p2", "of": "archive-0018", "request": "Please unpack update.zip in this folder, but make sure nothing I already have gets clobbered."}
+{"id": "archive-0019-p1", "of": "archive-0019", "request": "extract patch.zip here, overwrite existing files, no asking per file"}
+{"id": "archive-0019-p2", "of": "archive-0019", "request": "Could you extract patch.zip in this directory? Existing files should just be overwritten, and I don't want to be asked about each one."}
+{"id": "archive-0020-p1", "of": "archive-0020", "request": "show the VERSION file inside app.zip, dont unpack the zip"}
+{"id": "archive-0020-p2", "of": "archive-0020", "request": "Can you print out the VERSION file that's in app.zip without unpacking the zip?"}
+{"id": "archive-0021-p1", "of": "archive-0021", "request": "only the csv files from exports.zip, extracted into a folder named data"}
+{"id": "archive-0021-p2", "of": "archive-0021", "request": "exports.zip has csv files in it along with other stuff. Could you extract just the csv's and put them in a folder named data?"}
+{"id": "archive-0022-p1", "of": "archive-0022", "request": "largest file inside media.zip?"}
+{"id": "archive-0022-p2", "of": "archive-0022", "request": "Could you tell me which of the files inside media.zip is the biggest one?"}
+{"id": "archive-0023-p1", "of": "archive-0023", "request": "notes folder into a gzipped tarball named notes.tar.gz"}
+{"id": "archive-0023-p2", "of": "archive-0023", "request": "Could you bundle the notes folder into a gzipped tarball called notes.tar.gz?"}
+{"id": "archive-0024-p1", "of": "archive-0024", "request": "dumps directory -> db.tar.bz2, bzip2 compresion not gzip"}
+{"id": "archive-0024-p2", "of": "archive-0024", "request": "I'd like the dumps directory archived as db.tar.bz2. Please use bzip2 compression rather than gzip."}
+{"id": "archive-0025-p1", "of": "archive-0025", "request": "fonts folder into fonts.tar.xz, tar with xz compression"}
+{"id": "archive-0025-p2", "of": "archive-0025", "request": "Can you tar up the fonts folder using xz compression so I end up with fonts.tar.xz?"}
+{"id": "archive-0026-p1", "of": "archive-0026", "request": "tar.gz backup of the site dir with todays date in the name, format site-YYYYMMDD.tar.gz, like site-20260309.tar.gz"}
+{"id": "archive-0026-p2", "of": "archive-0026", "request": "I'd like to back up the site dir into a tar.gz whose name includes today's date in the format site-YYYYMMDD.tar.gz, so for example site-20260309.tar.gz."}
+{"id": "archive-0027-p1", "of": "archive-0027", "request": "app folder into app.tgz, skipping .git and node_modules since they're huge"}
+{"id": "archive-0027-p2", "of": "archive-0027", "request": "Could you make app.tgz out of the app folder? .git and node_modules are huge, so leave those out."}
+{"id": "archive-0028-p1", "of": "archive-0028", "request": "show contents of release.tar.gz, no unpacking"}
+{"id": "archive-0028-p2", "of": "archive-0028", "request": "What's inside release.tar.gz? I'd like a listing without unpacking it."}
+{"id": "archive-0029-p1", "of": "archive-0029", "request": "extract vendor.tar.gz into the third_party folder"}
+{"id": "archive-0029-p2", "of": "archive-0029", "request": "Could you untar vendor.tar.gz so that its contents land in the third_party folder?"}
+{"id": "archive-0030-p1", "of": "archive-0030", "request": "data.tar.bz2 unpacked into a new folder named unpacked, no files spilled into the current directory"}
+{"id": "archive-0030-p2", "of": "archive-0030", "request": "I want data.tar.bz2 unpacked into a new folder named unpacked. None of its files should spill into the current directory."}
+{"id": "archive-0031-p1", "of": "archive-0031", "request": "extract etc/nginx/nginx.conf from conf.tar.gz, only that"}
+{"id": "archive-0031-p2", "of": "archive-0031", "request": "Could you get etc/nginx/nginx.conf out of conf.tar.gz for me? That's the only thing I want pulled out."}
+{"id": "archive-0032-p1", "of": "archive-0032", "request": "project-1.2.tar.gz has everything under project-1.2/, extract only its docs folder here as ./docs with no project-1.2 prefix"}
+{"id": "archive-0032-p2", "of": "archive-0032", "request": "All the contents of project-1.2.tar.gz live under project-1.2/. Could you extract only the docs folder from it, so it lands here as ./docs without the project-1.2 prefix?"}
+{"id": "archive-0033-p1", "of": "archive-0033", "request": "extract restore.tar here, only bring back whats missing, existing files stay as they are"}
+{"id": "archive-0033-p2", "of": "archive-0033", "request": "Could you extract restore.tar here so that it only brings back what's missing? Any files that already exist must stay exactly as they are."}
+{"id": "archive-0034-p1", "of": "archive-0034", "request": "print the text of pkg/LICENSE in pkg.tgz, dont extract it to disk"}
+{"id": "archive-0034-p2", "of": "archive-0034", "request": "Can I see the text of pkg/LICENSE from inside pkg.tgz? I don't want it extracted to disk."}
+{"id": "archive-0035-p1", "of": "archive-0035", "request": "src.tar.gz = snapshot of the src folder from last week. which files in src differ from the snapshot or are new since then, dont change src"}
+{"id": "archive-0035-p2", "of": "archive-0035", "request": "I took a snapshot of the src folder last week and it's in src.tar.gz. Can you tell me which files in src are new since then or different from the snapshot, without changing src?"}
+{"id": "archive-0036-p1", "of": "archive-0036", "request": "which photos in the photos folder arent in photos.zip yet (zip was made from that folder's files a while back)"}
+{"id": "archive-0036-p2", "of": "archive-0036", "request": "A while ago I made photos.zip from the files in the photos folder. Could you show me which photos in the folder aren't in the zip yet?"}
+{"id": "archive-0037-p1", "of": "archive-0037", "request": "add CHANGES.txt to the existing release.tar, keep whats already in it"}
+{"id": "archive-0037-p2", "of": "archive-0037", "request": "There's an existing release.tar. Could you append CHANGES.txt to it and keep everything that's already in there?"}
+{"id": "archive-0038-p1", "of": "archive-0038", "request": "md.tar, uncompressed, with only the markdown files (.md) from anywhere under notes"}
+{"id": "archive-0038-p2", "of": "archive-0038", "request": "The notes folder has subfolders full of all kinds of files. Could you gather just the markdown files (.md) from everywhere under notes into md.tar, with no compression?"}
+{"id": "archive-0039-p1", "of": "archive-0039", "request": "any id_rsa in backup.tar.gz? show its path if there is"}
+{"id": "archive-0039-p2", "of": "archive-0039", "request": "I'm wondering whether backup.tar.gz has an id_rsa anywhere inside it. If it does, please show me the path."}
+{"id": "archive-0040-p1", "of": "archive-0040", "request": "extract toolchain.tar.xz"}
+{"id": "archive-0040-p2", "of": "archive-0040", "request": "Could you unpack toolchain.tar.xz for me, please?"}
+{"id": "archive-0041-p1", "of": "archive-0041", "request": "gzip every .log file in this folder separately, uncompressed originals not needed after"}
+{"id": "archive-0041-p2", "of": "archive-0041", "request": "Could you gzip the .log files in this folder, each one individually? I don't need to keep the uncompressed originals afterwards."}
+{"id": "archive-0042-p1", "of": "archive-0042", "request": "gzip access.log and error.log, keep the originals as well"}
+{"id": "archive-0042-p2", "of": "archive-0042", "request": "Please compress access.log and error.log with gzip, and leave the original files in place too."}
+{"id": "archive-0043-p1", "of": "archive-0043", "request": "a .gz next to every .log under var including subfolders, keep the logs, leave non-log files alone"}
+{"id": "archive-0043-p2", "of": "archive-0043", "request": "For each .log under var, including the ones in subfolders, I'd like a .gz created next to it. The logs themselves should stay, and files that aren't logs shouldn't be touched."}
+{"id": "archive-0044-p1", "of": "archive-0044", "request": "decompress dump.sql.gz, keep the .gz too"}
+{"id": "archive-0044-p2", "of": "archive-0044", "request": "Could you decompress dump.sql.gz while also leaving the .gz where it is?"}
+{"id": "archive-0045-p1", "of": "archive-0045", "request": "decompress all the bz2 files here, .bz2 versions can go after"}
+{"id": "archive-0045-p2", "of": "archive-0045", "request": "Could you decompress every bz2 file here? Once they're unpacked the .bz2 versions don't need to stay."}
+{"id": "archive-0046-p1", "of": "archive-0046", "request": "decompressed size of big.csv.gz in bytes, without decompressing it to disk"}
+{"id": "archive-0046-p2", "of": "archive-0046", "request": "Once big.csv.gz is decompressed, how many bytes will it take up? Please don't actually decompress it to disk."}
+{"id": "archive-0047-p1", "of": "archive-0047", "request": "show contents of errors.log.gz, leave it compressed"}
+{"id": "archive-0047-p2", "of": "archive-0047", "request": "Could you print out what's in errors.log.gz while leaving the file compressed?"}
+{"id": "archive-0048-p1", "of": "archive-0048", "request": "the .gz logs here that contain the word timeout"}
+{"id": "archive-0048-p2", "of": "archive-0048", "request": "Some of the .gz logs here should have the word timeout in them. Can you tell me which ones do?"}
+{"id": "archive-0049-p1", "of": "archive-0049", "request": "need archive.tar.gz as archive.tar.bz2, same tarball, keep the gz one too"}
+{"id": "archive-0049-p2", "of": "archive-0049", "request": "I've got archive.tar.gz and I need the same tarball as archive.tar.bz2. Could you make that and keep the gz one as well?"}
+{"id": "archive-0050-p1", "of": "archive-0050", "request": "split video.bin into 1 MB pieces named video.part-aa, video.part-ab and so on, original stays"}
+{"id": "archive-0050-p2", "of": "archive-0050", "request": "Could you break video.bin up into 1 MB pieces? They should be named video.part-aa, video.part-ab and so on, and the original should be kept."}
+{"id": "archive-0051-p1", "of": "archive-0051", "request": "put the backup.tar.gz.part-aa, -ab, -ac... pieces back into one backup.tar.gz"}
+{"id": "archive-0051-p2", "of": "archive-0051", "request": "I have pieces named backup.tar.gz.part-aa, -ab, -ac and so on. Could you reassemble them into backup.tar.gz?"}
+{"id": "archive-0052-p1", "of": "archive-0052", "request": "big.csv into 1000 line files named chunk_aa, chunk_ab, etc"}
+{"id": "archive-0052-p2", "of": "archive-0052", "request": "Could you break big.csv up into files that each hold 1000 lines? I'd like them named chunk_aa, chunk_ab, etc."}
+{"id": "archive-0053-p1", "of": "archive-0053", "request": "dump.sql split into 4 equal parts, numbered endings: dump.sql.00 dump.sql.01 dump.sql.02 dump.sql.03"}
+{"id": "archive-0053-p2", "of": "archive-0053", "request": "I need dump.sql divided into 4 equal parts that end in numbers, so the results are dump.sql.00 dump.sql.01 dump.sql.02 dump.sql.03."}
+{"id": "archive-0054-p1", "of": "archive-0054", "request": "sha256 of the movie.part-* pieces joined in order, just print it, dont write the joined file anywhere"}
+{"id": "archive-0054-p2", "of": "archive-0054", "request": "If the movie.part-* pieces were joined in order, what would the sha256 of the result be? Only print it, please, and don't write the joined file anywhere."}
+{"id": "archive-0055-p1", "of": "archive-0055", "request": "Templates -> Templates-backup copy, everything preserved: modification dates, permissions, extended attributes"}
+{"id": "archive-0055-p2", "of": "archive-0055", "request": "Could you copy Templates to Templates-backup so that everything is preserved, meaning modification dates, permissions and extended attributes?"}
+{"id": "archive-0056-p1", "of": "archive-0056", "request": "merge the contents of incoming into library, files directly in library, no library/incoming folder, incoming stays put"}
+{"id": "archive-0056-p2", "of": "archive-0056", "request": "I'd like what's in incoming merged into library. The files should end up directly in library rather than in a library/incoming folder, and incoming should stay where it is."}
+{"id": "archive-0057-p1", "of": "archive-0057", "request": "MyApp.app to MyApp.zip like Finder's Compress, so unzipping gives a MyApp.app folder back with its metadata"}
+{"id": "archive-0057-p2", "of": "archive-0057", "request": "Could you zip MyApp.app into MyApp.zip the same way Finder's Compress would? When it's unzipped I should get a MyApp.app folder back with its metadata."}
+{"id": "archive-0058-p1", "of": "archive-0058", "request": "deploy.sh executable for me only, not group, not anyone else"}
+{"id": "archive-0058-p2", "of": "archive-0058", "request": "Could you make deploy.sh executable just for me? Group and everyone else shouldn't get execute permission."}
+{"id": "archive-0059-p1", "of": "archive-0059", "request": "let everybody on this machine run bin/run"}
+{"id": "archive-0059-p2", "of": "archive-0059", "request": "I need bin/run to be something that everybody on this machine is able to run. Could you set that up?"}
+{"id": "archive-0060-p1", "of": "archive-0060", "request": "final.pdf read-only, no write permission for anyone including me, everyone can still read it"}
+{"id": "archive-0060-p2", "of": "archive-0060", "request": "Could you make final.pdf read-only? Nobody should have write permission, not even me, but everyone should still be able to read it."}
+{"id": "archive-0061-p1", "of": "archive-0061", "request": "make secrets.txt private, read and write for me only, nothing for anyone else"}
+{"id": "archive-0061-p2", "of": "archive-0061", "request": "I want secrets.txt to be private. Could you set it so that only I can read and write it and nobody else gets any access?"}
+{"id": "archive-0062-p1", "of": "archive-0062", "request": "remove all access for group and others on the keys folder and everything in it, my own permisions stay exactly as they are"}
+{"id": "archive-0062-p2", "of": "archive-0062", "request": "On the keys folder and everything inside it, could you take away all access for group and others? My own permissions need to stay exactly as they are now."}
+{"id": "archive-0063-p1", "of": "archive-0063", "request": "fix the messy permissions under site, recursively: every folder 755, every file 644"}
+{"id": "archive-0063-p2", "of": "archive-0063", "request": "The permissions under site are a mess. Could you go through it recursively and set every folder to 755 and every file to 644?"}
+{"id": "archive-0064-p1", "of": "archive-0064", "request": "no write permission for group and others on everything in shared, the folder itself too, change nothing else about the modes"}
+{"id": "archive-0064-p2", "of": "archive-0064", "request": "For everything in shared, and the folder itself too, could you remove write permission for group and others? Nothing else about the modes should change."}
+{"id": "archive-0065-p1", "of": "archive-0065", "request": "new.sh should get the same permissions as template.sh"}
+{"id": "archive-0065-p2", "of": "archive-0065", "request": "Could you set the permissions on new.sh so they match whatever template.sh has?"}
+{"id": "archive-0066-p1", "of": "archive-0066", "request": "some files under www are writable by everyone, drop the write bit for others on those files, leave directories alone (uploads is meant to be open)"}
+{"id": "archive-0066-p2", "of": "archive-0066", "request": "There are a few files under www that everyone can write to. Could you remove the write bit for others on those files? Directories should be left alone, since uploads is supposed to be open."}
+{"id": "archive-0067-p1", "of": "archive-0067", "request": "world-writable files below this folder (anyone can write to them), files only, no directories"}
+{"id": "archive-0067-p2", "of": "archive-0067", "request": "Which files below this folder can anyone write to, i.e. are world-writable? I only want files, not directories."}
+{"id": "archive-0068-p1", "of": "archive-0068", "request": "mode of run.sh as a number, like 644"}
+{"id": "archive-0068-p2", "of": "archive-0068", "request": "Can you show me the mode of run.sh as a number, something like 644?"}
+{"id": "archive-0069-p1", "of": "archive-0069", "request": "for each file in conf, octal permissions next to the name"}
+{"id": "archive-0069-p2", "of": "archive-0069", "request": "For each file in conf, could you show its octal permissions next to its name?"}
+{"id": "archive-0070-p1", "of": "archive-0070", "request": "chmod +x every .sh file under scripts incl. subfolders, other files must not become executable"}
+{"id": "archive-0070-p2", "of": "archive-0070", "request": "Could you chmod +x all of the .sh files under scripts, including the ones in subfolders? No other files should become executable."}
+{"id": "archive-0071-p1", "of": "archive-0071", "request": "take the x off the .txt and .md files directly in docs, for everyone. build.sh must stay executable"}
+{"id": "archive-0071-p2", "of": "archive-0071", "request": "Somehow the .txt and .md files directly in docs got marked executable. Could you remove the x from them for everyone? build.sh has to stay executable."}
+{"id": "archive-0072-p1", "of": "archive-0072", "request": "group should be able to write to shared.xlsx too"}
+{"id": "archive-0072-p2", "of": "archive-0072", "request": "Could you give the group write access to shared.xlsx as well?"}
+{"id": "archive-0073-p1", "of": "archive-0073", "request": "ssh says my key permissions are too open, fix ~/.ssh: folder 700, id_ed25519 600, id_ed25519.pub 644"}
+{"id": "archive-0073-p2", "of": "archive-0073", "request": "ssh is complaining that my key permissions are too open. Could you fix ~/.ssh so the folder is 700, id_ed25519 is 600 and id_ed25519.pub is 644?"}
+{"id": "archive-0074-p1", "of": "archive-0074", "request": "files in bin i cant execute, the ones missing the x bit for the owner"}
+{"id": "archive-0074-p2", "of": "archive-0074", "request": "Could you tell me which files in bin I'm not able to execute? Those would be the ones missing the x bit for the owner."}
+{"id": "archive-0075-p1", "of": "archive-0075", "request": "all of public readable by everyone, and its folders enterable, but plain files must not become executable"}
+{"id": "archive-0075-p2", "of": "archive-0075", "request": "I'd like everyone to be able to read all of public and go into its folders. Plain files must not turn executable in the process, though."}
+{"id": "archive-0076-p1", "of": "archive-0076", "request": "make the Scratch folder hidden in Finder, no renaming"}
+{"id": "archive-0076-p2", "of": "archive-0076", "request": "Could you hide the Scratch folder from Finder? I don't want it renamed."}
+{"id": "archive-0077-p1", "of": "archive-0077", "request": "Archive folder has the hidden flag so Finder doesnt show it, make it visible again. \"Archive 2\" should stay hidden"}
+{"id": "archive-0077-p2", "of": "archive-0077", "request": "Finder doesn't show the Archive folder because the hidden flag is set on it. Could you make it visible again? (\"Archive 2\" should stay hidden.)"}
+{"id": "archive-0078-p1", "of": "archive-0078", "request": "lock contract.pdf, same as the Locked checkbox in Get Info"}
+{"id": "archive-0078-p2", "of": "archive-0078", "request": "Could you lock contract.pdf in the same way that ticking the Locked checkbox in Get Info would?"}
+{"id": "archive-0079-p1", "of": "archive-0079", "request": "unlock every locked file in drafts incl subfolders, no other flags changed, files outside drafts stay locked"}
+{"id": "archive-0079-p2", "of": "archive-0079", "request": "Could you unlock all of the locked files in drafts, including subfolders? Please don't change any other flags, and files outside drafts should stay locked."}
+{"id": "archive-0080-p1", "of": "archive-0080", "request": "locked files in here, any depth?"}
+{"id": "archive-0080-p2", "of": "archive-0080", "request": "Could you show me which files in here are locked, looking at any depth?"}
+{"id": "archive-0081-p1", "of": "archive-0081", "request": "extended attributes on photo.jpg?"}
+{"id": "archive-0081-p2", "of": "archive-0081", "request": "Could you show me which extended attributes photo.jpg has?"}
+{"id": "archive-0082-p1", "of": "archive-0082", "request": "macOS calls Tool.app unidentified developer. remove the quarantine attribute from Tool.app and everything in it, other attributes left alone"}
+{"id": "archive-0082-p2", "of": "archive-0082", "request": "I'm getting the macOS message that Tool.app is from an unidentified developer. Could you remove the quarantine attribute from Tool.app and everything in it, while leaving other attributes alone?"}
+{"id": "archive-0083-p1", "of": "archive-0083", "request": "remove the quarantine flag from installer.pkg, only that attribute and only that file"}
+{"id": "archive-0083-p2", "of": "archive-0083", "request": "Could you clear the quarantine flag on installer.pkg? Just that one attribute, please, and just that one file."}
+{"id": "archive-0084-p1", "of": "archive-0084", "request": "remove every extended attribute from all files in export, subfolders included"}
+{"id": "archive-0084-p2", "of": "archive-0084", "request": "Could you strip all the extended attributes off every file in export, including the ones in subfolders?"}
+{"id": "archive-0085-p1", "of": "archive-0085", "request": "files under dl that still have the com.apple.quarantine attribute"}
+{"id": "archive-0085-p2", "of": "archive-0085", "request": "Which files under dl still carry the com.apple.quarantine attribute? Could you list them?"}
+{"id": "archive-0086-p1", "of": "archive-0086", "request": "symlink named current pointing to releases/v2.3, relative link"}
+{"id": "archive-0086-p2", "of": "archive-0086", "request": "Could you create a symlink called current that points to releases/v2.3? It should be a relative link."}
+{"id": "archive-0087-p1", "of": "archive-0087", "request": "want tools/mytool.sh runnable from anywhere as mytool: symlink to it at ~/bin/mytool, absolute path as the target"}
+{"id": "archive-0087-p2", "of": "archive-0087", "request": "I'd like to be able to run tools/mytool.sh from anywhere as mytool. Could you put a symlink to it at ~/bin/mytool, using the absolute path as the target?"}
+{"id": "archive-0088-p1", "of": "archive-0088", "request": "current symlinks to releases/v1 right now, point it at releases/v2 instead"}
+{"id": "archive-0088-p2", "of": "archive-0088", "request": "Right now current is a symlink to releases/v1. Could you repoint it so it goes to releases/v2?"}
+{"id": "archive-0089-p1", "of": "archive-0089", "request": "hard link to ledger.db named ledger-mirror.db (hard link, not a symlink, not a copy)"}
+{"id": "archive-0089-p2", "of": "archive-0089", "request": "Could you create a hard link to ledger.db called ledger-mirror.db? It needs to be a hard link, not a symlink and not a copy."}
+{"id": "archive-0090-p1", "of": "archive-0090", "request": "broken symlinks in this folder and below"}
+{"id": "archive-0090-p2", "of": "archive-0090", "request": "Could you look through this folder and everything below it and show me the broken symlinks?"}
+{"id": "archive-0091-p1", "of": "archive-0091", "request": "remove the dangling symlinks under links (target is gone), working links must stay"}
+{"id": "archive-0091-p2", "of": "archive-0091", "request": "Under links there are some dangling symlinks, meaning the ones whose target is gone. Could you delete those? The working links have to stay."}
+{"id": "archive-0092-p1", "of": "archive-0092", "request": "target of the latest symlink?"}
+{"id": "archive-0092-p2", "of": "archive-0092", "request": "Could you tell me where the latest symlink is pointing to?"}
+{"id": "archive-0093-p1", "of": "archive-0093", "request": "bin/tool is a link to a link, print the full path of the real file it ends up at"}
+{"id": "archive-0093-p2", "of": "archive-0093", "request": "bin/tool is a link that points to another link. Could you print the full path of the real file it ends up at?"}
+{"id": "archive-0094-p1", "of": "archive-0094", "request": "bundle folder copied to bundle-flat, symlinks inside turned into real copies of the files they point to"}
+{"id": "archive-0094-p2", "of": "archive-0094", "request": "Could you copy the bundle folder to bundle-flat? The symlinks inside it should become real copies of the files they point to."}
+{"id": "archive-0095-p1", "of": "archive-0095", "request": "copy the env folder to env2, symlinks in it stay symlinks in the copy, not turned into files"}
+{"id": "archive-0095-p2", "of": "archive-0095", "request": "Could you duplicate the env folder as env2? Any symlinks in it must remain symlinks in the copy rather than being turned into files."}
+{"id": "archive-0096-p1", "of": "archive-0096", "request": "docs/latest symlinks to docs/v3 but with an absolute path, redo it as a relative link so it still works if the docs folder gets moved"}
+{"id": "archive-0096-p2", "of": "archive-0096", "request": "docs/latest is a symlink to docs/v3, but it was created with an absolute path. Could you redo it as a relative link so that it still works if I move the docs folder?"}
+{"id": "archive-0097-p1", "of": "archive-0097", "request": "every .conf in available symlinked into enabled, links must actually resolve"}
+{"id": "archive-0097-p2", "of": "archive-0097", "request": "Could you symlink each .conf from available into enabled? The links must actually resolve."}
+{"id": "archive-0098-p1", "of": "archive-0098", "request": "other names for data.bin? it has hard links somewhere under this folder"}
+{"id": "archive-0098-p2", "of": "archive-0098", "request": "There are some hard links to data.bin somewhere under this folder. Could you tell me what its other names are?"}
+{"id": "archive-0099-p1", "of": "archive-0099", "request": "symlinks in this directory with their targets, only the links, no regular files"}
+{"id": "archive-0099-p2", "of": "archive-0099", "request": "Could you show the symlinks in this directory along with their targets? I only want the links, not the regular files."}
+{"id": "archive-0100-p1", "of": "archive-0100", "request": "config.yml here is a symlink, replace the link with a real independent copy of the file it points to, original in shared stays"}
+{"id": "archive-0100-p2", "of": "archive-0100", "request": "The config.yml here is a symlink. Could you replace the link with a real, independent copy of the file it points to? The original in shared stays."}

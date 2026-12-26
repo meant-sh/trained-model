@@ -1,0 +1,200 @@
+{"id": "t4-0001-p1", "of": "t4-0001", "request": "jpgs go in photos"}
+{"id": "t4-0001-p2", "of": "t4-0001", "request": "Could you move the jpgs into photos for me?"}
+{"id": "t4-0002-p1", "of": "t4-0002", "request": "pngs go in icons"}
+{"id": "t4-0002-p2", "of": "t4-0002", "request": "Could you move the pngs into icons for me?"}
+{"id": "t4-0003-p1", "of": "t4-0003", "request": "get rid of the pdfs"}
+{"id": "t4-0003-p2", "of": "t4-0003", "request": "I don't need the pdfs any more, please delete them."}
+{"id": "t4-0004-p1", "of": "t4-0004", "request": "number of csv files in this folder"}
+{"id": "t4-0004-p2", "of": "t4-0004", "request": "Can you tell me how many csv files this folder has?"}
+{"id": "t4-0005-p1", "of": "t4-0005", "request": "what text files are there"}
+{"id": "t4-0005-p2", "of": "t4-0005", "request": "Would you show me a list of the text files?"}
+{"id": "t4-0006-p1", "of": "t4-0006", "request": "docx files zipped into docs.zip"}
+{"id": "t4-0006-p2", "of": "t4-0006", "request": "Please zip up the docx files into docs.zip."}
+{"id": "t4-0007-p1", "of": "t4-0007", "request": "mp3s copied into the mix folder"}
+{"id": "t4-0007-p2", "of": "t4-0007", "request": "I'd like a copy of the mp3s in the mix folder."}
+{"id": "t4-0008-p1", "of": "t4-0008", "request": "mov clips go in footage, move them"}
+{"id": "t4-0008-p2", "of": "t4-0008", "request": "Can you move the mov clips to footage? That's where they belong."}
+{"id": "t4-0009-p1", "of": "t4-0009", "request": "mp4 clips go in footage, move them"}
+{"id": "t4-0009-p2", "of": "t4-0009", "request": "Can you move the mp4 clips to footage? That's where they belong."}
+{"id": "t4-0010-p1", "of": "t4-0010", "request": "log files here can go, delete them"}
+{"id": "t4-0010-p2", "of": "t4-0010", "request": "I want the log files here deleted, please."}
+{"id": "t4-0011-p1", "of": "t4-0011", "request": "how many png files in this folder"}
+{"id": "t4-0011-p2", "of": "t4-0011", "request": "Would you count the png files in this folder for me?"}
+{"id": "t4-0012-p1", "of": "t4-0012", "request": "sql dumps need gzipping"}
+{"id": "t4-0012-p2", "of": "t4-0012", "request": "Can you gzip the sql dumps for me?"}
+{"id": "t4-0013-p1", "of": "t4-0013", "request": "heic photos go into from-phone"}
+{"id": "t4-0013-p2", "of": "t4-0013", "request": "Would you move the heic photos into from-phone?"}
+{"id": "t4-0014-p1", "of": "t4-0014", "request": "show the markdown files"}
+{"id": "t4-0014-p2", "of": "t4-0014", "request": "Which markdown files are there? Please list them."}
+{"id": "t4-0015-p1", "of": "t4-0015", "request": "tmp files can go, delete them"}
+{"id": "t4-0015-p2", "of": "t4-0015", "request": "Please delete the tmp files, I don't want them."}
+{"id": "t4-0016-p1", "of": "t4-0016", "request": "all the txt files joined into one file, combined.md"}
+{"id": "t4-0016-p2", "of": "t4-0016", "request": "Could you combine all the txt files into a single file called combined.md?"}
+{"id": "t4-0017-p1", "of": "t4-0017", "request": "xlsx files go to the sheets folder"}
+{"id": "t4-0017-p2", "of": "t4-0017", "request": "Please move the xlsx files over to the sheets folder."}
+{"id": "t4-0018-p1", "of": "t4-0018", "request": "count of JPGs in this folder"}
+{"id": "t4-0018-p2", "of": "t4-0018", "request": "Can you tell me how many JPGs this folder has?"}
+{"id": "t4-0019-p1", "of": "t4-0019", "request": "the PDFs can go, delete them"}
+{"id": "t4-0019-p2", "of": "t4-0019", "request": "Please delete the PDFs for me."}
+{"id": "t4-0020-p1", "of": "t4-0020", "request": "csv files tarred into data.tar.gz"}
+{"id": "t4-0020-p2", "of": "t4-0020", "request": "Would you tar the csv files into data.tar.gz for me?"}
+{"id": "t4-0021-p1", "of": "t4-0021", "request": "json files read-only for everybody"}
+{"id": "t4-0021-p2", "of": "t4-0021", "request": "I'd like the json files to be read-only for everybody, can you set that?"}
+{"id": "t4-0022-p1", "of": "t4-0022", "request": "move the wav recordings into raw"}
+{"id": "t4-0022-p2", "of": "t4-0022", "request": "The wav recordings belong in raw, could you move them there?"}
+{"id": "t4-0023-p1", "of": "t4-0023", "request": "jpegs go into album"}
+{"id": "t4-0023-p2", "of": "t4-0023", "request": "Please move the jpegs into album."}
+{"id": "t4-0024-p1", "of": "t4-0024", "request": "yaml files can go, delete them"}
+{"id": "t4-0024-p2", "of": "t4-0024", "request": "Could you delete the yaml files for me?"}
+{"id": "t4-0025-p1", "of": "t4-0025", "request": "get rid of the yaml files in this folder"}
+{"id": "t4-0025-p2", "of": "t4-0025", "request": "I want the yaml files removed from this folder, please."}
+{"id": "t4-0026-p1", "of": "t4-0026", "request": "show the html pages"}
+{"id": "t4-0026-p2", "of": "t4-0026", "request": "Which html pages are there? Please list them."}
+{"id": "t4-0027-p1", "of": "t4-0027", "request": "how many tiff scans in here"}
+{"id": "t4-0027-p2", "of": "t4-0027", "request": "Can you tell me how many tiff scans are in here?"}
+{"id": "t4-0028-p1", "of": "t4-0028", "request": "markdown files zipped as notes.zip"}
+{"id": "t4-0028-p2", "of": "t4-0028", "request": "I'd like the markdown files zipped up as notes.zip."}
+{"id": "t4-0029-p1", "of": "t4-0029", "request": "mpeg videos go into vids"}
+{"id": "t4-0029-p2", "of": "t4-0029", "request": "Would you move the mpeg videos into vids?"}
+{"id": "t4-0030-p1", "of": "t4-0030", "request": "jpg files can go, delete them"}
+{"id": "t4-0030-p2", "of": "t4-0030", "request": "Please delete the jpg files for me."}
+{"id": "t4-0031-p1", "of": "t4-0031", "request": "images go to pics"}
+{"id": "t4-0031-p2", "of": "t4-0031", "request": "Can you move the images to pics for me?"}
+{"id": "t4-0032-p1", "of": "t4-0032", "request": "get rid of the videos"}
+{"id": "t4-0032-p2", "of": "t4-0032", "request": "I'd like the videos deleted, please."}
+{"id": "t4-0033-p1", "of": "t4-0033", "request": "number of pictures in here"}
+{"id": "t4-0033-p2", "of": "t4-0033", "request": "Can you count how many pictures are in here?"}
+{"id": "t4-0034-p1", "of": "t4-0034", "request": "show the audio files"}
+{"id": "t4-0034-p2", "of": "t4-0034", "request": "Which audio files are there? Please list them."}
+{"id": "t4-0035-p1", "of": "t4-0035", "request": "word documents copied to handin"}
+{"id": "t4-0035-p2", "of": "t4-0035", "request": "Would you copy the word documents over to handin?"}
+{"id": "t4-0036-p1", "of": "t4-0036", "request": "archives are all unpacked, delete them"}
+{"id": "t4-0036-p2", "of": "t4-0036", "request": "I've unpacked all the archives, so please delete them."}
+{"id": "t4-0037-p1", "of": "t4-0037", "request": "excel files go into finance"}
+{"id": "t4-0037-p2", "of": "t4-0037", "request": "Can you move the excel files into finance for me?"}
+{"id": "t4-0038-p1", "of": "t4-0038", "request": "show the gzipped tarballs"}
+{"id": "t4-0038-p2", "of": "t4-0038", "request": "Which gzipped tarballs are there? Please list them."}
+{"id": "t4-0039-p1", "of": "t4-0039", "request": "powerpoint files go in decks"}
+{"id": "t4-0039-p2", "of": "t4-0039", "request": "Please move the powerpoint files into decks."}
+{"id": "t4-0040-p1", "of": "t4-0040", "request": "C++ source files, not the headers, list them"}
+{"id": "t4-0040-p2", "of": "t4-0040", "request": "Could you list the C++ source files? I don't want the headers."}
+{"id": "t4-0041-p1", "of": "t4-0041", "request": "jpeg pictures go into nature"}
+{"id": "t4-0041-p2", "of": "t4-0041", "request": "Please move the jpeg pictures into nature."}
+{"id": "t4-0042-p1", "of": "t4-0042", "request": "scripts need to be executable"}
+{"id": "t4-0042-p2", "of": "t4-0042", "request": "Would you make the scripts executable for me?"}
+{"id": "t4-0043-p1", "of": "t4-0043", "request": "number of html pages in this folder"}
+{"id": "t4-0043-p2", "of": "t4-0043", "request": "Can you tell me how many html pages I have in this folder?"}
+{"id": "t4-0044-p1", "of": "t4-0044", "request": "fonts go into typefaces"}
+{"id": "t4-0044-p2", "of": "t4-0044", "request": "I'd like the fonts moved into typefaces."}
+{"id": "t4-0045-p1", "of": "t4-0045", "request": "invoices zipped into invoices.zip"}
+{"id": "t4-0045-p2", "of": "t4-0045", "request": "Could you zip the invoices up into invoices.zip?"}
+{"id": "t4-0046-p1", "of": "t4-0046", "request": "bills zipped into bills.zip"}
+{"id": "t4-0046-p2", "of": "t4-0046", "request": "Could you zip the bills up into bills.zip?"}
+{"id": "t4-0047-p1", "of": "t4-0047", "request": "screenshots go into archive"}
+{"id": "t4-0047-p2", "of": "t4-0047", "request": "Please move the screenshots into archive for me."}
+{"id": "t4-0048-p1", "of": "t4-0048", "request": "screenshots go into the archive"}
+{"id": "t4-0048-p2", "of": "t4-0048", "request": "Please move the screenshots into the archive for me."}
+{"id": "t4-0049-p1", "of": "t4-0049", "request": "how many recordings"}
+{"id": "t4-0049-p2", "of": "t4-0049", "request": "Would you count the recordings for me?"}
+{"id": "t4-0050-p1", "of": "t4-0050", "request": "how many files in recordings"}
+{"id": "t4-0050-p2", "of": "t4-0050", "request": "Would you count the files in recordings for me?"}
+{"id": "t4-0051-p1", "of": "t4-0051", "request": "drafts can go, delete them"}
+{"id": "t4-0051-p2", "of": "t4-0051", "request": "Please delete the drafts for me."}
+{"id": "t4-0052-p1", "of": "t4-0052", "request": "exports copied to the usb folder"}
+{"id": "t4-0052-p2", "of": "t4-0052", "request": "Can you copy the exports to the usb folder for me?"}
+{"id": "t4-0053-p1", "of": "t4-0053", "request": "exports copied over to the usb folder"}
+{"id": "t4-0053-p2", "of": "t4-0053", "request": "Can you copy the exports over to the usb folder for me?"}
+{"id": "t4-0054-p1", "of": "t4-0054", "request": "logs into logs.tar.gz, tar and gzip"}
+{"id": "t4-0054-p2", "of": "t4-0054", "request": "Could you tar and gzip the logs into logs.tar.gz?"}
+{"id": "t4-0055-p1", "of": "t4-0055", "request": "logs folder into logs.tar.gz, tar and gzip"}
+{"id": "t4-0055-p2", "of": "t4-0055", "request": "Could you tar and gzip the logs folder into logs.tar.gz?"}
+{"id": "t4-0056-p1", "of": "t4-0056", "request": "list the reports"}
+{"id": "t4-0056-p2", "of": "t4-0056", "request": "Can I see the reports?"}
+{"id": "t4-0057-p1", "of": "t4-0057", "request": "list what is in reports"}
+{"id": "t4-0057-p2", "of": "t4-0057", "request": "Can I see what is in reports?"}
+{"id": "t4-0058-p1", "of": "t4-0058", "request": "tickets 101, 102 and 107 are done, move all the ticket txt files to done"}
+{"id": "t4-0058-p2", "of": "t4-0058", "request": "I've finished tickets 101, 102 and 107, so all the ticket txt files can be moved to done."}
+{"id": "t4-0059-p1", "of": "t4-0059", "request": "tickets are finished, tickets folder goes into done"}
+{"id": "t4-0059-p2", "of": "t4-0059", "request": "The tickets are finished now. Could you move the tickets folder into done?"}
+{"id": "t4-0060-p1", "of": "t4-0060", "request": "thumbnails can go, delete them"}
+{"id": "t4-0060-p2", "of": "t4-0060", "request": "I'd like the thumbnails deleted, please."}
+{"id": "t4-0061-p1", "of": "t4-0061", "request": "receipts go in taxes/2025"}
+{"id": "t4-0061-p2", "of": "t4-0061", "request": "Would you move the receipts into taxes/2025?"}
+{"id": "t4-0062-p1", "of": "t4-0062", "request": "receipts folder goes in taxes/2024"}
+{"id": "t4-0062-p2", "of": "t4-0062", "request": "Would you move the receipts folder into taxes/2024?"}
+{"id": "t4-0063-p1", "of": "t4-0063", "request": "number of chapters so far"}
+{"id": "t4-0063-p2", "of": "t4-0063", "request": "Can you tell me how many chapters I have so far?"}
+{"id": "t4-0064-p1", "of": "t4-0064", "request": "number of files in chapters"}
+{"id": "t4-0064-p2", "of": "t4-0064", "request": "Can you tell me how many files chapters holds?"}
+{"id": "t4-0065-p1", "of": "t4-0065", "request": "hooks need to be executable"}
+{"id": "t4-0065-p2", "of": "t4-0065", "request": "Could you make the hooks executable for me?"}
+{"id": "t4-0066-p1", "of": "t4-0066", "request": "files in hooks need to be executable"}
+{"id": "t4-0066-p2", "of": "t4-0066", "request": "Could you make the files in hooks executable for me?"}
+{"id": "t4-0067-p1", "of": "t4-0067", "request": "gzip the logs"}
+{"id": "t4-0067-p2", "of": "t4-0067", "request": "Would you compress the logs using gzip?"}
+{"id": "t4-0068-p1", "of": "t4-0068", "request": "backups are stale, delete them"}
+{"id": "t4-0068-p2", "of": "t4-0068", "request": "The backups are stale by now, so please delete them."}
+{"id": "t4-0069-p1", "of": "t4-0069", "request": "pictures go into album"}
+{"id": "t4-0069-p2", "of": "t4-0069", "request": "Can you move the pictures into album for me?"}
+{"id": "t4-0070-p1", "of": "t4-0070", "request": "editor backup files ending in a tilde, delete them"}
+{"id": "t4-0070-p2", "of": "t4-0070", "request": "Could you delete the editor backup files? I mean the ones that end in a tilde."}
+{"id": "t4-0071-p1", "of": "t4-0071", "request": "show the spreadsheets"}
+{"id": "t4-0071-p2", "of": "t4-0071", "request": "Which spreadsheets are there? Please list them."}
+{"id": "t4-0072-p1", "of": "t4-0072", "request": "ebooks go into library"}
+{"id": "t4-0072-p2", "of": "t4-0072", "request": "I'd like the ebooks moved into library."}
+{"id": "t4-0073-p1", "of": "t4-0073", "request": "rotated logs (the numbered ones) can go, current app.log and db.log stay"}
+{"id": "t4-0073-p2", "of": "t4-0073", "request": "Please delete the rotated logs, meaning the numbered ones, but keep the current app.log and db.log."}
+{"id": "t4-0074-p1", "of": "t4-0074", "request": "C sources and headers zipped into src.zip"}
+{"id": "t4-0074-p2", "of": "t4-0074", "request": "Would you zip the C sources and headers into src.zip for me?"}
+{"id": "t4-0075-p1", "of": "t4-0075", "request": "checksum files that came with the isos can go, but not checksums.txt"}
+{"id": "t4-0075-p2", "of": "t4-0075", "request": "Please delete the checksum files that came with the isos. Don't delete checksums.txt."}
+{"id": "t4-0076-p1", "of": "t4-0076", "request": "certificates go into certs, only the certificates, key stays here"}
+{"id": "t4-0076-p2", "of": "t4-0076", "request": "Could you move the certificates into certs? Just the certificates, the key should stay here."}
+{"id": "t4-0077-p1", "of": "t4-0077", "request": "compiled python files can go, delete them"}
+{"id": "t4-0077-p2", "of": "t4-0077", "request": "Please delete the compiled python files for me."}
+{"id": "t4-0078-p1", "of": "t4-0078", "request": "list the conf files in here"}
+{"id": "t4-0078-p2", "of": "t4-0078", "request": "Can you tell me which conf files are in here?"}
+{"id": "t4-0079-p1", "of": "t4-0079", "request": "subtitles go into subs"}
+{"id": "t4-0079-p2", "of": "t4-0079", "request": "Would you move the subtitles into subs?"}
+{"id": "t4-0080-p1", "of": "t4-0080", "request": "icon files can go, both the windows and the mac ones"}
+{"id": "t4-0080-p2", "of": "t4-0080", "request": "Please delete the icon files, the windows ones and the mac ones both."}
+{"id": "t4-0081-p1", "of": "t4-0081", "request": "patches go into applied"}
+{"id": "t4-0081-p2", "of": "t4-0081", "request": "I'd like the patches moved into applied."}
+{"id": "t4-0082-p1", "of": "t4-0082", "request": "core dumps can go, delete them"}
+{"id": "t4-0082-p2", "of": "t4-0082", "request": "Could you delete the core dumps for me?"}
+{"id": "t4-0083-p1", "of": "t4-0083", "request": "jpgs in camera can go, delete them"}
+{"id": "t4-0083-p2", "of": "t4-0083", "request": "Please delete the jpgs in camera for me."}
+{"id": "t4-0084-p1", "of": "t4-0084", "request": "pdfs in scans go to archive"}
+{"id": "t4-0084-p2", "of": "t4-0084", "request": "Can you move the pdfs in scans to archive for me?"}
+{"id": "t4-0085-p1", "of": "t4-0085", "request": "number of yaml files directly in config"}
+{"id": "t4-0085-p2", "of": "t4-0085", "request": "Can you tell me how many yaml files are directly in config?"}
+{"id": "t4-0086-p1", "of": "t4-0086", "request": "html files in site, not the ones in its subfolders, list them"}
+{"id": "t4-0086-p2", "of": "t4-0086", "request": "Could you list the html files in site? Leave out the ones in its subfolders."}
+{"id": "t4-0087-p1", "of": "t4-0087", "request": "jpegs from card copied into sorted"}
+{"id": "t4-0087-p2", "of": "t4-0087", "request": "Would you copy the jpegs from card into sorted?"}
+{"id": "t4-0088-p1", "of": "t4-0088", "request": "csv files in exports zipped into exports.zip"}
+{"id": "t4-0088-p2", "of": "t4-0088", "request": "Please zip the csv files that are in exports into exports.zip for me."}
+{"id": "t4-0089-p1", "of": "t4-0089", "request": "tiffs in masters can go, delete them"}
+{"id": "t4-0089-p2", "of": "t4-0089", "request": "I'd like the tiffs in masters deleted, please."}
+{"id": "t4-0090-p1", "of": "t4-0090", "request": "how many png files directly inside assets"}
+{"id": "t4-0090-p2", "of": "t4-0090", "request": "Would you count the png files that are directly inside assets?"}
+{"id": "t4-0091-p1", "of": "t4-0091", "request": "mov files from dcim go into clips"}
+{"id": "t4-0091-p2", "of": "t4-0091", "request": "Can you move the mov files from dcim into clips for me?"}
+{"id": "t4-0092-p1", "of": "t4-0092", "request": "markdown files in wiki, top level only, list them"}
+{"id": "t4-0092-p2", "of": "t4-0092", "request": "Can you tell me which markdown files are in wiki? Only the top level."}
+{"id": "t4-0093-p1", "of": "t4-0093", "request": "txt files in dump can go, but nothing in its subfolders"}
+{"id": "t4-0093-p2", "of": "t4-0093", "request": "Please delete the txt files in dump, and don't delete anything in its subfolders."}
+{"id": "t4-0094-p1", "of": "t4-0094", "request": "the .log files in var need gzipping, top level only"}
+{"id": "t4-0094-p2", "of": "t4-0094", "request": "Would you gzip the .log files in var? Top level only."}
+{"id": "t4-0095-p1", "of": "t4-0095", "request": "pdfs in handouts read-only for everyone"}
+{"id": "t4-0095-p2", "of": "t4-0095", "request": "I'd like the pdfs in handouts to be read-only for everyone, can you set that?"}
+{"id": "t4-0096-p1", "of": "t4-0096", "request": "number of jpeg images in roll, not counting what is in subfolders"}
+{"id": "t4-0096-p2", "of": "t4-0096", "request": "Can you tell me how many jpeg images are in roll? Don't count what is in subfolders."}
+{"id": "t4-0097-p1", "of": "t4-0097", "request": "mp3s in rips go to music"}
+{"id": "t4-0097-p2", "of": "t4-0097", "request": "Please move the mp3s in rips to music for me."}
+{"id": "t4-0098-p1", "of": "t4-0098", "request": "show the docx files in letters"}
+{"id": "t4-0098-p2", "of": "t4-0098", "request": "Which docx files are in letters? Please list them."}
+{"id": "t4-0099-p1", "of": "t4-0099", "request": "yaml files from deploy copied into staging"}
+{"id": "t4-0099-p2", "of": "t4-0099", "request": "Would you copy the yaml files from deploy into staging?"}
+{"id": "t4-0100-p1", "of": "t4-0100", "request": "pdfs in inbox are printed, move them to printed"}
+{"id": "t4-0100-p2", "of": "t4-0100", "request": "I've printed the pdfs in inbox. Could you move them to printed?"}

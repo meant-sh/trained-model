@@ -1,0 +1,200 @@
+{"id": "pvague-0001-p1", "of": "pvague-0001", "request": "Create a folder named drafts and move notes.txt into it."}
+{"id": "pvague-0001-p2", "of": "pvague-0001", "request": "so i need a drafts folder and notes.txt shoud go inside it"}
+{"id": "pvague-0002-p1", "of": "pvague-0002", "request": "Rename the file \"old report.docx\" to report-2023.docx."}
+{"id": "pvague-0002-p2", "of": "pvague-0002", "request": "hey the file \"old report.docx\" needs to be called report-2023.docx insted"}
+{"id": "pvague-0003-p1", "of": "pvague-0003", "request": "Copy the entire photos directory to photos-backup, preserving the dates on the files."}
+{"id": "pvague-0003-p2", "of": "pvague-0003", "request": "i want a photos-backup thats a full copy of the photos dir, and dont mess up the file dates they have to stay the same"}
+{"id": "pvague-0004-p1", "of": "pvague-0004", "request": "Create a new folder designs-flat and copy into it only the files directly inside designs, not anything from its subfolders."}
+{"id": "pvague-0004-p2", "of": "pvague-0004", "request": "new folder designs-flat, and copy in just the files right at the top of designs.. nothing from the subfolders tho"}
+{"id": "pvague-0005-p1", "of": "pvague-0005", "request": "Delete all .tmp files in the current directory only."}
+{"id": "pvague-0005-p2", "of": "pvague-0005", "request": "all the .tmp files right here need to go, only this dir not anywere else"}
+{"id": "pvague-0006-p1", "of": "pvague-0006", "request": "Delete every .bak file, including those deeper down in subfolders."}
+{"id": "pvague-0006-p2", "of": "pvague-0006", "request": "remove all .bak files plz, and i mean the ones burried down in subfolders as well"}
+{"id": "pvague-0007-p1", "of": "pvague-0007", "request": "The files in logs have names like app-2024-01-05.log. Rename them all so they end in .txt instead of .log."}
+{"id": "pvague-0007-p2", "of": "pvague-0007", "request": "logs has files like app-2024-01-05.log.. change the ending on all of em from .log to .txt"}
+{"id": "pvague-0008-p1", "of": "pvague-0008", "request": "Copy all the yml files into deploy, but do not overwrite any that are already there."}
+{"id": "pvague-0008-p2", "of": "pvague-0008", "request": "yml files need to get copied to deploy, except if one alredy exists in there then dont touch that one"}
+{"id": "pvague-0009-p1", "of": "pvague-0009", "request": "Put all the toml files into the staging folder, replacing whatever is already there."}
+{"id": "pvague-0009-p2", "of": "pvague-0009", "request": "all toml files go in the staging folder.. overwrite whats in there, thats fine"}
+{"id": "pvague-0010-p1", "of": "pvague-0010", "request": "In the scans folder, rename the files that have spaces in their names so the spaces become underscores."}
+{"id": "pvague-0010-p2", "of": "pvague-0010", "request": "scans folder has a load of files w/ spaces in the names, change the spaces to underscores plz"}
+{"id": "pvague-0011-p1", "of": "pvague-0011", "request": "Move each txt file in notes into its own folder named after the file without the extension. For example, notes/ideas.txt becomes notes/ideas/ideas.txt."}
+{"id": "pvague-0011-p2", "of": "pvague-0011", "request": "for the txt files in notes, every one needs its own folder (same name as the file minus extension) and gets moved in there.. like notes/ideas.txt would end up at notes/ideas/ideas.txt"}
+{"id": "pvague-0012-p1", "of": "pvague-0012", "request": "old-stuff is an empty directory. Please remove it."}
+{"id": "pvague-0012-p2", "of": "pvague-0012", "request": "can u delete old-stuff, its a dir with nothing in it"}
+{"id": "pvague-0013-p1", "of": "pvague-0013", "request": "Delete the cache folder along with everything inside it."}
+{"id": "pvague-0013-p2", "of": "pvague-0013", "request": "dont need the cache folder anymore or anyhting in it, get rid of it all"}
+{"id": "pvague-0014-p1", "of": "pvague-0014", "request": "Find the file named settings.json. It is somewhere under the current folder."}
+{"id": "pvague-0014-p2", "of": "pvague-0014", "request": "theres a file settings.json somwhere under this folder, where exactly"}
+{"id": "pvague-0015-p1", "of": "pvague-0015", "request": "List the files anywhere under the current folder that are larger than 5 megabytes."}
+{"id": "pvague-0015-p2", "of": "pvague-0015", "request": "any files over 5 megs under here? all the way down i mean"}
+{"id": "pvague-0016-p1", "of": "pvague-0016", "request": "Which files under src were modified in the last 2 days?"}
+{"id": "pvague-0016-p2", "of": "pvague-0016", "request": "what got changed under src in the last 2 days, files i mean"}
+{"id": "pvague-0017-p1", "of": "pvague-0017", "request": "List the files in the reports folder whose last modification was before March 1 2024."}
+{"id": "pvague-0017-p2", "of": "pvague-0017", "request": "reports folder.. i want the files that were last modifed earlier than march 1 2024"}
+{"id": "pvague-0018-p1", "of": "pvague-0018", "request": "Show the 3 largest files in downloads."}
+{"id": "pvague-0018-p2", "of": "pvague-0018", "request": "so in downloads which are the 3 largest files"}
+{"id": "pvague-0019-p1", "of": "pvague-0019", "request": "Use grep to show the lines containing TODO in the py files, with line numbers."}
+{"id": "pvague-0019-p2", "of": "pvague-0019", "request": "grep for TODO in the py files but with the line numbrs showing, how does that go"}
+{"id": "pvague-0020-p1", "of": "pvague-0020", "request": "Which folders under project are empty?"}
+{"id": "pvague-0020-p2", "of": "pvague-0020", "request": "any empty folders under project? list em"}
+{"id": "pvague-0021-p1", "of": "pvague-0021", "request": "Find files in the photos directory that have identical content even though their names differ."}
+{"id": "pvague-0021-p2", "of": "pvague-0021", "request": "photos dir - are some files the same content just named diffrently, which ones are dupes"}
+{"id": "pvague-0022-p1", "of": "pvague-0022", "request": "Show what is taking up space in the current folder."}
+{"id": "pvague-0022-p2", "of": "pvague-0022", "request": "whats eating all the space in here, how do i check"}
+{"id": "pvague-0023-p1", "of": "pvague-0023", "request": "Find anything with invoice in its name, ignoring upper and lower case."}
+{"id": "pvague-0023-p2", "of": "pvague-0023", "request": "search for stuff that has invoice in the name.. case shouldnt matter, caps or not"}
+{"id": "pvague-0024-p1", "of": "pvague-0024", "request": "Find files whose names start with Draft, with exactly a capital D, in any subfolder."}
+{"id": "pvague-0024-p2", "of": "pvague-0024", "request": "files with names begining with Draft (capital D, has to match exactly), any subfolder"}
+{"id": "pvague-0025-p1", "of": "pvague-0025", "request": "Of the folders directly under the current one, which contains the most files, counting files in its subfolders as well?"}
+{"id": "pvague-0025-p2", "of": "pvague-0025", "request": "which of the folders right in here has the most files.. count whats in the subfolders of each too"}
+{"id": "pvague-0026-p1", "of": "pvague-0026", "request": "Which symlinks under this folder point to something that no longer exists?"}
+{"id": "pvague-0026-p2", "of": "pvague-0026", "request": "need the symlinks under this folder where the thing they point at is gone, wich ones"}
+{"id": "pvague-0027-p1", "of": "pvague-0027", "request": "How many lines are in access.log?"}
+{"id": "pvague-0027-p2", "of": "pvague-0027", "request": "quick q whats the number of lines in access.log"}
+{"id": "pvague-0028-p1", "of": "pvague-0028", "request": "In hosts.conf, replace every occurrence of localhost with 127.0.0.1."}
+{"id": "pvague-0028-p2", "of": "pvague-0028", "request": "hosts.conf - swap localhost for 127.0.0.1 everywhere it shows up, dont miss any"}
+{"id": "pvague-0029-p1", "of": "pvague-0029", "request": "Show only the email column from people.csv."}
+{"id": "pvague-0029-p2", "of": "pvague-0029", "request": "only the email column out of people.csv plz, nothing more"}
+{"id": "pvague-0030-p1", "of": "pvague-0030", "request": "What is the sum of the amount column in sales.csv?"}
+{"id": "pvague-0030-p2", "of": "pvague-0030", "request": "sales.csv, add up evrything in the amount column, what does it come to"}
+{"id": "pvague-0031-p1", "of": "pvague-0031", "request": "Sort orders.csv by total, which is the 3rd column, largest first. Keep the header line at the top and save the result as orders-sorted.csv."}
+{"id": "pvague-0031-p2", "of": "pvague-0031", "request": "need orders.csv sorted on total, the 3rd column, highest first.. keep the header line on top tho and write it out to orders-sorted.csv"}
+{"id": "pvague-0032-p1", "of": "pvague-0032", "request": "List the distinct IP addresses in visits.log, each one once. The IP is the first item on every line."}
+{"id": "pvague-0032-p2", "of": "pvague-0032", "request": "visits.log starts every line with an ip.. which diffrent ip addresses are in there, no repeats"}
+{"id": "pvague-0033-p1", "of": "pvague-0033", "request": "Show only the lines in app.log that contain ERROR."}
+{"id": "pvague-0033-p2", "of": "pvague-0033", "request": "just the lines with ERROR in them from app.log, dont need the rest"}
+{"id": "pvague-0034-p1", "of": "pvague-0034", "request": "Count the lines in worker.log that contain WARN."}
+{"id": "pvague-0034-p2", "of": "pvague-0034", "request": "worker.log - whats the number of lines with WARN in em"}
+{"id": "pvague-0035-p1", "of": "pvague-0035", "request": "In every .md file under docs, replace the word colour with color. Match only the whole word, so colourful stays unchanged."}
+{"id": "pvague-0035-p2", "of": "pvague-0035", "request": "under docs, all the .md files: colour should become color but whole word only ok, dont touch colourful"}
+{"id": "pvague-0036-p1", "of": "pvague-0036", "request": "Remove the repeated lines from names.txt, keeping the lines in the order they first appear."}
+{"id": "pvague-0036-p2", "of": "pvague-0036", "request": "names.txt is full of repeats, dedupe it.. but dont reorder, each line stays where it first apeared"}
+{"id": "pvague-0037-p1", "of": "pvague-0037", "request": "Sort words.txt alphabetically, remove duplicates, and write the result back to the same file."}
+{"id": "pvague-0037-p2", "of": "pvague-0037", "request": "words.txt should be sorted alphabeticaly, no duplicates, saved back into the same file"}
+{"id": "pvague-0038-p1", "of": "pvague-0038", "request": "Print the value of the top-level version field in package.json."}
+{"id": "pvague-0038-p2", "of": "pvague-0038", "request": "whats the version in package.json, the top level version field i mean not a nested one, just the value"}
+{"id": "pvague-0039-p1", "of": "pvague-0039", "request": "users.tsv is tab separated, with name in column 1 and age in column 3. Print the names of everyone older than 30."}
+{"id": "pvague-0039-p2", "of": "pvague-0039", "request": "in users.tsv (tabs between columns) column 1 is name, column 3 is age.. who is over 30, names only"}
+{"id": "pvague-0040-p1", "of": "pvague-0040", "request": "Commit everything with the message fix login redirect."}
+{"id": "pvague-0040-p2", "of": "pvague-0040", "request": "everything needs to be commited, message is fix login redirect"}
+{"id": "pvague-0041-p1", "of": "pvague-0041", "request": "Commit only my changes to api.py with the message handle empty payload. Leave the other edits alone, they are not ready."}
+{"id": "pvague-0041-p2", "of": "pvague-0041", "request": "only api.py gets commited right now, msg is handle empty payload.. rest of my edits arent done so dont touch those"}
+{"id": "pvague-0042-p1", "of": "pvague-0042", "request": "Create a new branch named feature-search and switch to it."}
+{"id": "pvague-0042-p2", "of": "pvague-0042", "request": "i need to be on a new branch, feature-search, make it and swtich over"}
+{"id": "pvague-0043-p1", "of": "pvague-0043", "request": "Remove my most recent commit while keeping its changes."}
+{"id": "pvague-0043-p2", "of": "pvague-0043", "request": "oops, take back the last commit i made.. the changes should stay tho"}
+{"id": "pvague-0044-p1", "of": "pvague-0044", "request": "The last commit on this branch was a mistake. It has already been pushed, so I cannot rewrite it. Create a new commit that undoes it."}
+{"id": "pvague-0044-p2", "of": "pvague-0044", "request": "last commit on this branch is wrong but its pushed alredy so no rewriting.. need a new commit that reverses it"}
+{"id": "pvague-0045-p1", "of": "pvague-0045", "request": "Discard the last commit completely. I do not need any of its changes."}
+{"id": "pvague-0045-p2", "of": "pvague-0045", "request": "last commit can go entirely, changes and all, dont want any of it"}
+{"id": "pvague-0046-p1", "of": "pvague-0046", "request": "Show the message of the commit that added the file legacy/parser.py."}
+{"id": "pvague-0046-p2", "of": "pvague-0046", "request": "legacy/parser.py - what commit added that file, i want to see the commit mesage"}
+{"id": "pvague-0047-p1", "of": "pvague-0047", "request": "I committed on main by accident. Move that last commit to a new branch called hotfix-cache and reset main to where origin is."}
+{"id": "pvague-0047-p2", "of": "pvague-0047", "request": "ugh my last commit went on main by mistake.. it should live on a new branch hotfix-cache, and main needs to go back to wherever origin is"}
+{"id": "pvague-0048-p1", "of": "pvague-0048", "request": "Which branch am I currently on?"}
+{"id": "pvague-0048-p2", "of": "pvague-0048", "request": "hang on, whats the branch im on at the momment"}
+{"id": "pvague-0049-p1", "of": "pvague-0049", "request": "Stash my changes, including the new files I have not added yet."}
+{"id": "pvague-0049-p2", "of": "pvague-0049", "request": "stash everything ive changed, and the brand new files that arent added yet need to go in the stash too"}
+{"id": "pvague-0050-p1", "of": "pvague-0050", "request": "Unstage secrets.env, which I added by mistake. Do not delete the file, and leave the other thing I staged as staged."}
+{"id": "pvague-0050-p2", "of": "pvague-0050", "request": "i staged secrets.env by accident, take it out of staging.. file itself stays on disk tho, and dont unstage the other thing i staged"}
+{"id": "pvague-0051-p1", "of": "pvague-0051", "request": "Create a tag v1.4.0 on the commit before the last one, not on the newest commit."}
+{"id": "pvague-0051-p2", "of": "pvague-0051", "request": "tag v1.4.0 needs to go on the second to last commit, so one before the newest, not the newest itself"}
+{"id": "pvague-0052-p1", "of": "pvague-0052", "request": "Who last changed config.yml, and when?"}
+{"id": "pvague-0052-p2", "of": "pvague-0052", "request": "config.yml - who was the last persn to change it and when did they"}
+{"id": "pvague-0053-p1", "of": "pvague-0053", "request": "Zip the report folder into report.zip."}
+{"id": "pvague-0053-p2", "of": "pvague-0053", "request": "need the report foldr zipped into report.zip"}
+{"id": "pvague-0054-p1", "of": "pvague-0054", "request": "Zip myapp as myapp.zip, leaving the tests folder out of the zip."}
+{"id": "pvague-0054-p2", "of": "pvague-0054", "request": "zip up myapp to myapp.zip, but w/o the tests folder in there plz"}
+{"id": "pvague-0055-p1", "of": "pvague-0055", "request": "List the contents of backup.tar.gz without extracting it."}
+{"id": "pvague-0055-p2", "of": "pvague-0055", "request": "backup.tar.gz, what files are in it.. just show me dont unpack anyhting"}
+{"id": "pvague-0056-p1", "of": "pvague-0056", "request": "Extract site.tar.gz into a folder named site-old."}
+{"id": "pvague-0056-p2", "of": "pvague-0056", "request": "site.tar.gz needs unpacking, contents should go in a folder site-old"}
+{"id": "pvague-0057-p1", "of": "pvague-0057", "request": "Extract only config/app.ini from release.zip and nothing else."}
+{"id": "pvague-0057-p2", "of": "pvague-0057", "request": "from release.zip i only need config/app.ini, get that one file out and none of the othr stuff"}
+{"id": "pvague-0058-p1", "of": "pvague-0058", "request": "Create a gzipped tarball of the src folder named src-2024-06-01.tar.gz."}
+{"id": "pvague-0058-p2", "of": "pvague-0058", "request": "src folder -> gzipped tarball, call it src-2024-06-01.tar.gz"}
+{"id": "pvague-0059-p1", "of": "pvague-0059", "request": "Gzip each .log file in logs separately, keeping the original files as well."}
+{"id": "pvague-0059-p2", "of": "pvague-0059", "request": "every .log in logs should get compressed on its own with gzip.. originals have to stay tho dont remove them"}
+{"id": "pvague-0060-p1", "of": "pvague-0060", "request": "Add changelog.md to the existing docs.zip without rebuilding the whole archive."}
+{"id": "pvague-0060-p2", "of": "pvague-0060", "request": "docs.zip is already there, just stick changelog.md in it, no rebuilding it from scrach"}
+{"id": "pvague-0061-p1", "of": "pvague-0061", "request": "Create project.tgz from the project directory, excluding node_modules and the .git folder."}
+{"id": "pvague-0061-p2", "of": "pvague-0061", "request": "project dir needs to be tarred into project.tgz.. leave out node_modules, and the .git folder too"}
+{"id": "pvague-0062-p1", "of": "pvague-0062", "request": "How many files does photos.zip contain?"}
+{"id": "pvague-0062-p2", "of": "pvague-0062", "request": "photos.zip, number of files inside it?? need a count"}
+{"id": "pvague-0063-p1", "of": "pvague-0063", "request": "Extract only the .csv files from export.tar into a directory named csvs."}
+{"id": "pvague-0063-p2", "of": "pvague-0063", "request": "from export.tar get just the .csv files out, they go in a dir csvs, nothing else extracted"}
+{"id": "pvague-0064-p1", "of": "pvague-0064", "request": "Unzip fonts.zip into the fonts folder."}
+{"id": "pvague-0064-p2", "of": "pvague-0064", "request": "fonts.zip shoud be extracted to the fonts folder"}
+{"id": "pvague-0065-p1", "of": "pvague-0065", "request": "deploy.sh fails to run with a permission denied error. Make it executable."}
+{"id": "pvague-0065-p2", "of": "pvague-0065", "request": "getting permission denied when i try running deploy.sh.. fix it so its executible"}
+{"id": "pvague-0066-p1", "of": "pvague-0066", "request": "Make report.pdf not editable by anyone other than me."}
+{"id": "pvague-0066-p2", "of": "pvague-0066", "request": "report.pdf.. other poeple shouldnt be able to edit it, only me"}
+{"id": "pvague-0067-p1", "of": "pvague-0067", "request": "Make diary.txt so that nobody except me can even read it."}
+{"id": "pvague-0067-p2", "of": "pvague-0067", "request": "diary.txt is private, other users shoudnt get to read it at all, just me"}
+{"id": "pvague-0068-p1", "of": "pvague-0068", "request": "Make minutes.md read-only for everyone, including me."}
+{"id": "pvague-0068-p2", "of": "pvague-0068", "request": "lock minutes.md so nobdy can write to it, not even me, read only"}
+{"id": "pvague-0069-p1", "of": "pvague-0069", "request": "Make all the .sh files in scripts executable."}
+{"id": "pvague-0069-p2", "of": "pvague-0069", "request": "scripts has .sh files and every one of them has to be runable"}
+{"id": "pvague-0070-p1", "of": "pvague-0070", "request": "Set every folder under site, including site itself, to 755 and every file to 644."}
+{"id": "pvague-0070-p2", "of": "pvague-0070", "request": "perms under site: folders all 755 (site too), files all 644, fix em up"}
+{"id": "pvague-0071-p1", "of": "pvague-0071", "request": "Give the group write access to everything inside shared, including the folders."}
+{"id": "pvague-0071-p2", "of": "pvague-0071", "request": "group needs to be able to write to all the stuff in shared.. folders as well not only files"}
+{"id": "pvague-0072-p1", "of": "pvague-0072", "request": "Show the permissions on id_rsa."}
+{"id": "pvague-0072-p2", "of": "pvague-0072", "request": "id_rsa, what perms does it have rn"}
+{"id": "pvague-0073-p1", "of": "pvague-0073", "request": "Which files in this folder are writable by anyone?"}
+{"id": "pvague-0073-p2", "of": "pvague-0073", "request": "files in this folder that any user at all can write to, wich are they"}
+{"id": "pvague-0074-p1", "of": "pvague-0074", "request": "Remove execute permission from every regular file in uploads. The folders must stay enterable."}
+{"id": "pvague-0074-p2", "of": "pvague-0074", "request": "nothing in uploads that is a regular file should be executable, strip that off.. but folders still need to be enterable so leave those"}
+{"id": "pvague-0075-p1", "of": "pvague-0075", "request": "Make welcome.txt readable by everybody. At the moment only I can read it."}
+{"id": "pvague-0075-p2", "of": "pvague-0075", "request": "welcome.txt is only readable by me rn, it needs to be readable for evryone"}
+{"id": "pvague-0076-p1", "of": "pvague-0076", "request": "Give live.conf the same permissions as template.conf, whatever they are."}
+{"id": "pvague-0076-p2", "of": "pvague-0076", "request": "copy the perms from template.conf onto live.conf, dunno what they are but they should match"}
+{"id": "pvague-0077-p1", "of": "pvague-0077", "request": "Make smaller copies of all the pngs, 800 wide, in a new folder called web."}
+{"id": "pvague-0077-p2", "of": "pvague-0077", "request": "all the pngs need resized versons, 800 wide or so, saved into a new folder web"}
+{"id": "pvague-0078-p1", "of": "pvague-0078", "request": "What are the pixel dimensions of banner.png?"}
+{"id": "pvague-0078-p2", "of": "pvague-0078", "request": "banner.png - whats the width and height in pixels"}
+{"id": "pvague-0079-p1", "of": "pvague-0079", "request": "Convert logo.png to jpg, keeping the png as well."}
+{"id": "pvague-0079-p2", "of": "pvague-0079", "request": "logo.png, need a jpg of it too, in adition to the png"}
+{"id": "pvague-0080-p1", "of": "pvague-0080", "request": "Convert every jpg in the shots folder to a png with the same name. I do not need the jpgs afterwards."}
+{"id": "pvague-0080-p2", "of": "pvague-0080", "request": "shots folder: each jpg becomes a png, same name.. jpgs arent needed once thats done"}
+{"id": "pvague-0081-p1", "of": "pvague-0081", "request": "The tiffs in the scans folder are very large. Create jpg versions alongside them and keep the tiffs."}
+{"id": "pvague-0081-p2", "of": "pvague-0081", "request": "scans folder has giant tiffs, i want jpg versions sitting next to each one, dont delete the tiffs tho"}
+{"id": "pvague-0082-p1", "of": "pvague-0082", "request": "scan-04.jpg is sideways. Rotate it 90 degrees clockwise."}
+{"id": "pvague-0082-p2", "of": "pvague-0082", "request": "scan-04.jpg came out sideways, needs to be turnd 90 degrees clockwise"}
+{"id": "pvague-0083-p1", "of": "pvague-0083", "request": "Make a copy of poster.png called thumb.png that is exactly 300 by 300. It is fine if the image gets squashed."}
+{"id": "pvague-0083-p2", "of": "pvague-0083", "request": "need thumb.png, a copy of poster.png at exactly 300 by 300.. dont care if it looks squashed"}
+{"id": "pvague-0084-p1", "of": "pvague-0084", "request": "Shrink cover.jpg so its longest side is 500px, keeping the proportions, and overwrite the file."}
+{"id": "pvague-0084-p2", "of": "pvague-0084", "request": "cover.jpg needs shrinking, longest side should be 500px with proportions kept.. just overwrite the file"}
+{"id": "pvague-0085-p1", "of": "pvague-0085", "request": "Turn letter.docx into plain text."}
+{"id": "pvague-0085-p2", "of": "pvague-0085", "request": "letter.docx, i need it as plain text, convert plz"}
+{"id": "pvague-0086-p1", "of": "pvague-0086", "request": "What type of file is mystery.bin actually?"}
+{"id": "pvague-0086-p2", "of": "pvague-0086", "request": "mystery.bin - whats it realy, what sort of file"}
+{"id": "pvague-0087-p1", "of": "pvague-0087", "request": "Merge intro.txt and body.txt, in that order, into a single rtf named full.rtf."}
+{"id": "pvague-0087-p2", "of": "pvague-0087", "request": "combine intro.txt then body.txt (intro first) into one rtf, full.rtf"}
+{"id": "pvague-0088-p1", "of": "pvague-0088", "request": "How many words are in thesis.docx?"}
+{"id": "pvague-0088-p2", "of": "pvague-0088", "request": "thesis.docx how many words is it, need the count"}
+{"id": "pvague-0089-p1", "of": "pvague-0089", "request": "Which macOS version is this machine running?"}
+{"id": "pvague-0089-p2", "of": "pvague-0089", "request": "what macos is on this machine, the version i mean"}
+{"id": "pvague-0090-p1", "of": "pvague-0090", "request": "How many CPU cores does this machine have?"}
+{"id": "pvague-0090-p2", "of": "pvague-0090", "request": "cpu cores on this machine, whats the count"}
+{"id": "pvague-0091-p1", "of": "pvague-0091", "request": "Is this an Intel Mac or an Apple silicon Mac?"}
+{"id": "pvague-0091-p2", "of": "pvague-0091", "request": "this mac, intel or apple silicon?? wich one"}
+{"id": "pvague-0092-p1", "of": "pvague-0092", "request": "How much RAM does this machine have?"}
+{"id": "pvague-0092-p2", "of": "pvague-0092", "request": "ram on this thing, how much has it got"}
+{"id": "pvague-0093-p1", "of": "pvague-0093", "request": "How much free space is left on the disk I am on?"}
+{"id": "pvague-0093-p2", "of": "pvague-0093", "request": "disk im on right now, hows the free space lookin"}
+{"id": "pvague-0094-p1", "of": "pvague-0094", "request": "What is my username on this machine?"}
+{"id": "pvague-0094-p2", "of": "pvague-0094", "request": "my username on here, what is it agian"}
+{"id": "pvague-0095-p1", "of": "pvague-0095", "request": "Which version of zsh do I have?"}
+{"id": "pvague-0095-p2", "of": "pvague-0095", "request": "zsh version ive got, wich one is it"}
+{"id": "pvague-0096-p1", "of": "pvague-0096", "request": "Print the contents of PATH with one entry per line."}
+{"id": "pvague-0096-p2", "of": "pvague-0096", "request": "show me whats in PATH but split up, one entry on each line"}
+{"id": "pvague-0097-p1", "of": "pvague-0097", "request": "Which day of the week was 2023-07-04?"}
+{"id": "pvague-0097-p2", "of": "pvague-0097", "request": "2023-07-04.. what weekday did that land on"}
+{"id": "pvague-0098-p1", "of": "pvague-0098", "request": "What will the date be 45 days from now? Give it in yyyy-mm-dd."}
+{"id": "pvague-0098-p2", "of": "pvague-0098", "request": "date 45 days from now, in yyyy-mm-dd format plz"}
+{"id": "pvague-0099-p1", "of": "pvague-0099", "request": "What is 2024-02-29 12:00:00 utc as seconds since the epoch?"}
+{"id": "pvague-0099-p2", "of": "pvague-0099", "request": "need 2024-02-29 12:00:00 utc as epoch seconds, whats the numbr"}
+{"id": "pvague-0100-p1", "of": "pvague-0100", "request": "Convert the unix timestamp 1700000000 to a human-readable date."}
+{"id": "pvague-0100-p2", "of": "pvague-0100", "request": "unix timestamp 1700000000 - what date is that in normal readable form"}

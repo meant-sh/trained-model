@@ -1,0 +1,200 @@
+{"id": "rename-0001-p1", "of": "rename-0001", "request": "'Meeting Notes (final).txt' should be meeting-notes.txt"}
+{"id": "rename-0001-p2", "of": "rename-0001", "request": "Could you change the name of the file 'Meeting Notes (final).txt' so it's called meeting-notes.txt?"}
+{"id": "rename-0002-p1", "of": "rename-0002", "request": "-draft.md needs to be named draft.md"}
+{"id": "rename-0002-p2", "of": "rename-0002", "request": "I've got a file whose name is -draft.md, could you give it the name draft.md instead?"}
+{"id": "rename-0003-p1", "of": "rename-0003", "request": "résumé_final.pdf -> resume.pdf"}
+{"id": "rename-0003-p2", "of": "rename-0003", "request": "I'd like the file résumé_final.pdf to be called resume.pdf, can you do that?"}
+{"id": "rename-0004-p1", "of": "rename-0004", "request": "call 🎉party pics🎉.zip party-pics.zip instead"}
+{"id": "rename-0004-p2", "of": "rename-0004", "request": "Please rename the file 🎉party pics🎉.zip so its name is simply party-pics.zip."}
+{"id": "rename-0005-p1", "of": "rename-0005", "request": "dave's notes.txt shoud be daves_notes.txt"}
+{"id": "rename-0005-p2", "of": "rename-0005", "request": "Could you please change the name of dave's notes.txt to daves_notes.txt?"}
+{"id": "rename-0006-p1", "of": "rename-0006", "request": "file is named \"final\" $price list.csv, double quotes and dollar sign are actually in the name. make it price_list.csv"}
+{"id": "rename-0006-p2", "of": "rename-0006", "request": "There's a file whose name is literally \"final\" $price list.csv, and yes the double quotes and the dollar sign belong to the name itself. Could you rename that one to price_list.csv?"}
+{"id": "rename-0007-p1", "of": "rename-0007", "request": "report[1].txt needs the name report-1.txt"}
+{"id": "rename-0007-p2", "of": "rename-0007", "request": "Would you mind changing the name of report[1].txt so that it becomes report-1.txt?"}
+{"id": "rename-0008-p1", "of": "rename-0008", "request": "what? why!.md -> faq.md"}
+{"id": "rename-0008-p2", "of": "rename-0008", "request": "I want the file what? why!.md to be named faq.md, please rename it."}
+{"id": "rename-0009-p1", "of": "rename-0009", "request": "file with a leading space in its name, ' todo.txt', rename to todo-old.txt"}
+{"id": "rename-0009-p2", "of": "rename-0009", "request": "There's a file in this folder whose name begins with a space, ' todo.txt'. Could you rename it to todo-old.txt?"}
+{"id": "rename-0010-p1", "of": "rename-0010", "request": "theres a file whose actual name is C:\\temp\\export.log, backslashes included. name it export.log"}
+{"id": "rename-0010-p2", "of": "rename-0010", "request": "Somebody dropped a file in this folder whose name is literally C:\\temp\\export.log, with the backslashes as part of the name. Please rename it to export.log."}
+{"id": "rename-0011-p1", "of": "rename-0011", "request": "change every txt file in this folder to md"}
+{"id": "rename-0011-p2", "of": "rename-0011", "request": "Can you rename all of the txt files here so they're md files instead?"}
+{"id": "rename-0012-p1", "of": "rename-0012", "request": ".jpeg files to .jpg, dont clobber a .jpg that already exists"}
+{"id": "rename-0012-p2", "of": "rename-0012", "request": "Please change every .jpeg file so it ends in .jpg, and if a .jpg with that name is already there, leave it alone rather than overwriting it."}
+{"id": "rename-0013-p1", "of": "rename-0013", "request": "lowercase the extension on the JPG files, just the extension, leave the rest of each name alone"}
+{"id": "rename-0013-p2", "of": "rename-0013", "request": "The JPG files have their extension in capital letters. Could you make the extension lowercase and keep the rest of every name exactly as it is?"}
+{"id": "rename-0014-p1", "of": "rename-0014", "request": "make the tar.gz files end in .tgz"}
+{"id": "rename-0014-p2", "of": "rename-0014", "request": "I'd rather the tar.gz files had a .tgz ending, can you rename them that way?"}
+{"id": "rename-0015-p1", "of": "rename-0015", "request": "files here without an extension are plain text, add .txt to them"}
+{"id": "rename-0015-p2", "of": "rename-0015", "request": "All the files in here that have no extension are really plain text, so could you put a .txt ending on each of them?"}
+{"id": "rename-0016-p1", "of": "rename-0016", "request": "drop .bak from these file names, but skip ones where the name minus .bak already exists"}
+{"id": "rename-0016-p2", "of": "rename-0016", "request": "Please remove the .bak ending from these files. If the name without .bak is already in use, leave that file as it is."}
+{"id": "rename-0017-p1", "of": "rename-0017", "request": "all .htm under site/ -> .html, including subfolders"}
+{"id": "rename-0017-p2", "of": "rename-0017", "request": "Please rename each .htm file inside site/ so it ends in .html, and do the same in the subfolders."}
+{"id": "rename-0018-p1", "of": "rename-0018", "request": "data export.txt needs a csv extension instead"}
+{"id": "rename-0018-p2", "of": "rename-0018", "request": "Can you switch the extension on the file data export.txt over to csv?"}
+{"id": "rename-0019-p1", "of": "rename-0019", "request": "markdown files ending in .markdown or .mdown should all end in .md"}
+{"id": "rename-0019-p2", "of": "rename-0019", "request": "I want the markdown files normalised, so could you make everything that ends in .markdown or .mdown end in .md instead?"}
+{"id": "rename-0020-p1", "of": "rename-0020", "request": "all file names here to lowercase, leave folders as is"}
+{"id": "rename-0020-p2", "of": "rename-0020", "request": "Would you make the name of every file in this folder lowercase? The folders should stay exactly as they are."}
+{"id": "rename-0021-p1", "of": "rename-0021", "request": "uppercase the .sql file names, the .sql ending stays lowercase"}
+{"id": "rename-0021-p2", "of": "rename-0021", "request": "I'd like the names of the .sql files in capitals, but the .sql ending itself should remain lowercase. Can you do that?"}
+{"id": "rename-0022-p1", "of": "rename-0022", "request": "every file name under photos/ to lowercase, subfolders too, but leave the folder names themselves alone"}
+{"id": "rename-0022-p2", "of": "rename-0022", "request": "Please make all the file names under photos/ lowercase, going into the subfolders as well, without renaming any of the folders themselves."}
+{"id": "rename-0023-p1", "of": "rename-0023", "request": "folder Documents should be called documents"}
+{"id": "rename-0023-p2", "of": "rename-0023", "request": "Can you change the name of the folder Documents to documents?"}
+{"id": "rename-0024-p1", "of": "rename-0024", "request": "first letter of each .txt file name shoud be a capital"}
+{"id": "rename-0024-p2", "of": "rename-0024", "request": "I'd like you to make every .txt file name start with a capital letter."}
+{"id": "rename-0025-p1", "of": "rename-0025", "request": ".CSV files in exports/ are named in ALL CAPS, make them lowercase including the extension. leave exports/raw alone"}
+{"id": "rename-0025-p2", "of": "rename-0025", "request": "In exports/ the .CSV files have ALL CAPS names. Could you lowercase those names, the extension as well, and not touch exports/raw?"}
+{"id": "rename-0026-p1", "of": "rename-0026", "request": "everything under Assets to lowercase, files and folders at every level, but Assets itself keeps the capital A"}
+{"id": "rename-0026-p2", "of": "rename-0026", "request": "Can you please make every file and folder name under Assets lowercase, however deep it is? Assets itself should keep its capital A."}
+{"id": "rename-0027-p1", "of": "rename-0027", "request": "all filenames in this folder, turn spaces into underscores"}
+{"id": "rename-0027-p2", "of": "rename-0027", "request": "Would you replace the spaces with underscores in all the filenames in this folder?"}
+{"id": "rename-0028-p1", "of": "rename-0028", "request": "dashes instead of spaces in these filenames, leave a file alone if the dashed name already exists"}
+{"id": "rename-0028-p2", "of": "rename-0028", "request": "Could you please change the spaces in these filenames to dashes? Where the dashed name is already there, leave that one untouched."}
+{"id": "rename-0029-p1", "of": "rename-0029", "request": "underscores in the mp3 names shoud become spaces"}
+{"id": "rename-0029-p2", "of": "rename-0029", "request": "Can you turn the underscores in the mp3 names into spaces for me?"}
+{"id": "rename-0030-p1", "of": "rename-0030", "request": "under docs/, any depth, every file and folder name gets underscores in place of spaces"}
+{"id": "rename-0030-p2", "of": "rename-0030", "request": "Please go through docs/ at every depth and swap the spaces for underscores in all the file and folder names."}
+{"id": "rename-0031-p1", "of": "rename-0031", "request": "dots in these file names become dashes, except the last dot before the extension"}
+{"id": "rename-0031-p2", "of": "rename-0031", "request": "Could you turn the dots in these file names into dashes, but keep the final one that comes before the extension?"}
+{"id": "rename-0032-p1", "of": "rename-0032", "request": "Project Plan v2 FINAL.docx needs dashes in place of its spaces"}
+{"id": "rename-0032-p2", "of": "rename-0032", "request": "Can you give Project Plan v2 FINAL.docx a new name where the spaces are dashes instead?"}
+{"id": "rename-0033-p1", "of": "rename-0033", "request": "url friendly names for the .md files, meaning all lowercase and dashes instead of spaces, and never overwrite a file thats already there"}
+{"id": "rename-0033-p2", "of": "rename-0033", "request": "I'd like the .md file names to be url friendly, so all lowercase with dashes instead of spaces. Please never overwrite a file that is already there."}
+{"id": "rename-0034-p1", "of": "rename-0034", "request": "downloads here have ' (1)' before the extension, remove it but leave the file as is if the clean name is already used"}
+{"id": "rename-0034-p2", "of": "rename-0034", "request": "These downloaded files ended up with ' (1)' right before the extension. Could you take that out, and where the clean name is already used just keep the file as it is?"}
+{"id": "rename-0035-p1", "of": "rename-0035", "request": "dashes in the csv file names shoud be underscore"}
+{"id": "rename-0035-p2", "of": "rename-0035", "request": "The csv files have dashes in their names, could you turn those dashes into underscore?"}
+{"id": "rename-0036-p1", "of": "rename-0036", "request": "every .docx file here gets draft_ on the front"}
+{"id": "rename-0036-p2", "of": "rename-0036", "request": "I'd like each .docx file in here to have draft_ at the start of its name, please."}
+{"id": "rename-0037-p1", "of": "rename-0037", "request": "photo names start with IMG_, take that off"}
+{"id": "rename-0037-p2", "of": "rename-0037", "request": "Please strip the IMG_ off the start of the photo names."}
+{"id": "rename-0038-p1", "of": "rename-0038", "request": "each .psd name gets _v2 on the end, right before the .psd"}
+{"id": "rename-0038-p2", "of": "rename-0038", "request": "Would you add _v2 to the end of every .psd name so it sits just before the .psd?"}
+{"id": "rename-0039-p1", "of": "rename-0039", "request": "these names end in -final right before the extension, remove that bit"}
+{"id": "rename-0039-p2", "of": "rename-0039", "request": "I'd like you to take the -final off the end of these names. I mean the part that comes right before the extension."}
+{"id": "rename-0040-p1", "of": "rename-0040", "request": "files directly inside invoices/2025 get a 2025- prefix, not the ones in its scans subfolder"}
+{"id": "rename-0040-p2", "of": "rename-0040", "request": "Can you please put 2025- at the front of the files that sit directly inside invoices/2025, leaving out the ones in its scans subfolder?"}
+{"id": "rename-0041-p1", "of": "rename-0041", "request": "config.yml and settings.json each get .old on the end"}
+{"id": "rename-0041-p2", "of": "rename-0041", "request": "Could you please put .old at the end of the names of config.yml and settings.json?"}
+{"id": "rename-0042-p1", "of": "rename-0042", "request": "take 'Copy of ' off the start of the file names here. leave the folder alone, dont replace a file that already has the shorter name"}
+{"id": "rename-0042-p2", "of": "rename-0042", "request": "A few files in here have names beginning with 'Copy of '. Please remove that part from their names, but leave the folder alone and don't replace any file that already has the shorter name."}
+{"id": "rename-0043-p1", "of": "rename-0043", "request": "underscore in front of every folder name here, files stay"}
+{"id": "rename-0043-p2", "of": "rename-0043", "request": "Could you put an underscore at the start of each folder's name here and leave the files as they are?"}
+{"id": "rename-0044-p1", "of": "rename-0044", "request": "mp3s: remove the leading track number and dash, '01 - Intro.mp3' becomes 'Intro.mp3'"}
+{"id": "rename-0044-p2", "of": "rename-0044", "request": "Can you take the track number and dash off the front of the mp3s, so that for example '01 - Intro.mp3' becomes 'Intro.mp3'?"}
+{"id": "rename-0045-p1", "of": "rename-0045", "request": "jpgs in alphabetical order become photo-001.jpg, photo-002.jpg and so on"}
+{"id": "rename-0045-p2", "of": "rename-0045", "request": "Please go through the jpgs in alphabetical order and name them photo-001.jpg, photo-002.jpg and so on."}
+{"id": "rename-0046-p1", "of": "rename-0046", "request": "pdf scans numbered by date, oldest first, zero padded to two digits, as scan_01.pdf, scan_02.pdf ..."}
+{"id": "rename-0046-p2", "of": "rename-0046", "request": "I want the pdf scans numbered by date with the oldest first and the number padded to two digits, so scan_01.pdf, scan_02.pdf ... can you rename them like that?"}
+{"id": "rename-0047-p1", "of": "rename-0047", "request": ".md files in alphabetical order, put a two digit number and a dash in front, first one gets 01-"}
+{"id": "rename-0047-p2", "of": "rename-0047", "request": "Would you put a two digit number and a dash in front of each .md file name, going in alphabetical order, so the first one starts with 01-?"}
+{"id": "rename-0048-p1", "of": "rename-0048", "request": "episodes are ep1.mkv, ep2.mkv ... ep12.mkv, make the numbers three digits (ep001.mkv)"}
+{"id": "rename-0048-p2", "of": "rename-0048", "request": "My episodes are called ep1.mkv, ep2.mkv ... ep12.mkv. Could you pad the numbers out to three digits, like ep001.mkv?"}
+{"id": "rename-0049-p1", "of": "rename-0049", "request": "screenshots become shot-1.png, shot-2.png, ... newest one is 1, numbers without leading zeros"}
+{"id": "rename-0049-p2", "of": "rename-0049", "request": "Please rename the screenshots to shot-1.png, shot-2.png, ... with the newest one getting 1. The numbers should not be zero padded."}
+{"id": "rename-0050-p1", "of": "rename-0050", "request": "wav files in alphabetical order, numbered from 10: take10.wav, take11.wav and up"}
+{"id": "rename-0050-p2", "of": "rename-0050", "request": "I'd like you to number the wav files in alphabetical order starting from 10, so they become take10.wav, take11.wav and upward."}
+{"id": "rename-0051-p1", "of": "rename-0051", "request": "jpgs in each folder under albums/ become 001.jpg, 002.jpg and so on alphabetically, numbering restarts at 001 in every folder"}
+{"id": "rename-0051-p2", "of": "rename-0051", "request": "For every folder under albums/, could you rename its jpgs in alphabetical order to 001.jpg, 002.jpg and so on? Each folder should begin again at 001."}
+{"id": "rename-0052-p1", "of": "rename-0052", "request": "these txt notes get 1_, 2_, 3_ in front by last modified order, oldest is 1"}
+{"id": "rename-0052-p2", "of": "rename-0052", "request": "Can you please put 1_, 2_, 3_ in front of these txt notes according to when each was last modified, with the oldest one getting 1?"}
+{"id": "rename-0053-p1", "of": "rename-0053", "request": "report.pdf needs its modification date on the front, like 2025-03-14_report.pdf"}
+{"id": "rename-0053-p2", "of": "rename-0053", "request": "Could you please put the date report.pdf was modified at the start of its name, in the style of 2025-03-14_report.pdf?"}
+{"id": "rename-0054-p1", "of": "rename-0054", "request": "put the last modified date as YYYYMMDD plus a dash in front of every .log"}
+{"id": "rename-0054-p2", "of": "rename-0054", "request": "I'd like each .log to have the date it was last modified at the front of its name, written as YYYYMMDD and followed by a dash."}
+{"id": "rename-0055-p1", "of": "rename-0055", "request": "each jpg gets its modified date on the end of the name before .jpg, like sunset_2025-08-02.jpg"}
+{"id": "rename-0055-p2", "of": "rename-0055", "request": "Could you add the modified date of every jpg to the end of its name, just before .jpg, so it looks like sunset_2025-08-02.jpg?"}
+{"id": "rename-0056-p1", "of": "rename-0056", "request": "pdfs in receipts/ should be named by the date and time they were last modified, like 2025-06-01_1005.pdf"}
+{"id": "rename-0056-p2", "of": "rename-0056", "request": "Can you give every pdf in receipts/ a new name made from the date and time it was last modified, for example 2025-06-01_1005.pdf?"}
+{"id": "rename-0057-p1", "of": "rename-0057", "request": "backup.sql -> backup-<todays date>.sql, date written like 2026-01-31"}
+{"id": "rename-0057-p2", "of": "rename-0057", "request": "Please rename backup.sql to backup-<todays date>.sql, where the date is written in the form 2026-01-31."}
+{"id": "rename-0058-p1", "of": "rename-0058", "request": "exports are named like report_14-03-2025.csv (day-month-year), rename so the date is year-month-day: report_2025-03-14.csv"}
+{"id": "rename-0058-p2", "of": "rename-0058", "request": "My exports have names such as report_14-03-2025.csv, with the date as day-month-year. Could you rename them so the date reads year-month-day instead, like report_2025-03-14.csv?"}
+{"id": "rename-0059-p1", "of": "rename-0059", "request": "file names that start with a date (like '2025-01-09 '), strip that leading date off"}
+{"id": "rename-0059-p2", "of": "rename-0059", "request": "Some of the file names begin with a date, such as '2025-01-09 '. Could you remove that leading date from the ones that have it?"}
+{"id": "rename-0060-p1", "of": "rename-0060", "request": "keynote files: add the year and month of last modification to the name, 'pitch.key' would become 'pitch 2025-03.key'"}
+{"id": "rename-0060-p2", "of": "rename-0060", "request": "Would you add to each keynote file's name the year and month it was last modified? For example 'pitch.key' would become 'pitch 2025-03.key'."}
+{"id": "rename-0061-p1", "of": "rename-0061", "request": "draft in these filenames shoud be final"}
+{"id": "rename-0061-p2", "of": "rename-0061", "request": "The filenames in here have draft in them. Could you change that so they say final?"}
+{"id": "rename-0062-p1", "of": "rename-0062", "request": "2024 -> 2025 in the file names. files only, the folder called 2024 stays. skip a file if its 2025 name is already taken"}
+{"id": "rename-0062-p2", "of": "rename-0062", "request": "I'd like you to change 2024 to 2025 in the file names. Only the files please, the folder called 2024 stays as it is, and if the 2025 name is taken already then skip that file."}
+{"id": "rename-0063-p1", "of": "rename-0063", "request": "files starting with client_ need to start with customer_ instead"}
+{"id": "rename-0063-p2", "of": "rename-0063", "request": "Can you please rename the files whose names begin with client_ so that they begin with customer_ instead?"}
+{"id": "rename-0064-p1", "of": "rename-0064", "request": "under src/ everywhere, util in a file name becomes helper. file names only, the utils folder keeps its name"}
+{"id": "rename-0064-p2", "of": "rename-0064", "request": "Anywhere under src/, I'd like files that have util in their name to say helper instead. That's for file names only, so the utils folder keeps its name."}
+{"id": "rename-0065-p1", "of": "rename-0065", "request": "in the png names change screen to page"}
+{"id": "rename-0065-p2", "of": "rename-0065", "request": "Could you please rename the png files so that where the name says screen it says page instead?"}
+{"id": "rename-0066-p1", "of": "rename-0066", "request": "temp in the file names here becomes tmp, any capitalisation (Temp, TEMP, temp)"}
+{"id": "rename-0066-p2", "of": "rename-0066", "request": "In the names of the files here, could you change temp to tmp? It should match however it's capitalised, whether Temp, TEMP or temp."}
+{"id": "rename-0067-p1", "of": "rename-0067", "request": "New York in these file names shoud be NYC"}
+{"id": "rename-0067-p2", "of": "rename-0067", "request": "Could you fix these file names? They say New York and I want them to say NYC."}
+{"id": "rename-0068-p1", "of": "rename-0068", "request": "remove ' copy' from these names, 'plan copy.docx' goes back to 'plan.docx'"}
+{"id": "rename-0068-p2", "of": "rename-0068", "request": "Can you strip ' copy' out of these names, so that for instance 'plan copy.docx' is 'plan.docx' again?"}
+{"id": "rename-0069-p1", "of": "rename-0069", "request": "header.html and footer.html need to trade names with each other"}
+{"id": "rename-0069-p2", "of": "rename-0069", "request": "Please swap header.html and footer.html around, so that each one ends up with the name the other has now."}
+{"id": "rename-0070-p1", "of": "rename-0070", "request": "exchange the names of Plan A.docx and Plan B.docx, they got mixed up"}
+{"id": "rename-0070-p2", "of": "rename-0070", "request": "I mixed up Plan A.docx and Plan B.docx. Could you exchange their names?"}
+{"id": "rename-0071-p1", "of": "rename-0071", "request": "staging and production folders, swap their names"}
+{"id": "rename-0071-p2", "of": "rename-0071", "request": "Would you exchange the names of the staging folder and the production folder?"}
+{"id": "rename-0072-p1", "of": "rename-0072", "request": "swap en/index.md and fr/index.md, each is in the other's folder"}
+{"id": "rename-0072-p2", "of": "rename-0072", "request": "The files en/index.md and fr/index.md have ended up in each other's folder. Could you swap them?"}
+{"id": "rename-0073-p1", "of": "rename-0073", "request": "rotate these three names: first.png becomes second.png, second.png becomes third.png, third.png becomes first.png"}
+{"id": "rename-0073-p2", "of": "rename-0073", "request": "I'd like you to rotate these three files, so that first.png becomes second.png, second.png becomes third.png, and third.png becomes first.png."}
+{"id": "rename-0074-p1", "of": "rename-0074", "request": "folder 'New Folder' should be named invoices-2026"}
+{"id": "rename-0074-p2", "of": "rename-0074", "request": "Can you please change the name of the folder 'New Folder' to invoices-2026?"}
+{"id": "rename-0075-p1", "of": "rename-0075", "request": "dashes in place of spaces in the folder names here. dont rename files. if a folder with the dashed name already exists leave both as they are"}
+{"id": "rename-0075-p2", "of": "rename-0075", "request": "Could you please swap the spaces for dashes in the names of the folders here? Files must not be renamed, and when a folder with the dashed name already exists, both should be left as they are."}
+{"id": "rename-0076-p1", "of": "rename-0076", "request": "all folder names in here to lowercase, theyre a mix of caps. leave the files inside and beside them alone"}
+{"id": "rename-0076-p2", "of": "rename-0076", "request": "The folders in here have names with a mix of caps. Could you make all of them lowercase, without touching the files inside them or beside them?"}
+{"id": "rename-0077-p1", "of": "rename-0077", "request": "the img folder in website/static needs to be named images"}
+{"id": "rename-0077-p2", "of": "rename-0077", "request": "There's a folder img inside website/static, could you rename it so it's called images?"}
+{"id": "rename-0078-p1", "of": "rename-0078", "request": "any folder named node_modules.bak, wherever it is, becomes node_modules_old"}
+{"id": "rename-0078-p2", "of": "rename-0078", "request": "Could you find every folder called node_modules.bak, no matter where it is, and rename each one to node_modules_old?"}
+{"id": "rename-0079-p1", "of": "rename-0079", "request": "typo in a file name, src/components/Buton.tsx shoud be Button.tsx"}
+{"id": "rename-0079-p2", "of": "rename-0079", "request": "I made a typo in a file name: src/components/Buton.tsx is meant to be Button.tsx. Could you fix it?"}
+{"id": "rename-0080-p1", "of": "rename-0080", "request": "the file changelog in docs/api should be named CHANGELOG.md"}
+{"id": "rename-0080-p2", "of": "rename-0080", "request": "Inside docs/api there's a file called changelog. Could you rename it to CHANGELOG.md?"}
+{"id": "rename-0081-p1", "of": "rename-0081", "request": "README.txt anywhere in this tree -> README.md, every one of them"}
+{"id": "rename-0081-p2", "of": "rename-0081", "request": "Can you rename every file called README.txt, wherever it is in this tree, to README.md?"}
+{"id": "rename-0082-p1", "of": "rename-0082", "request": "every plugin.json under plugins/ at any depth gets .disabled on the end"}
+{"id": "rename-0082-p2", "of": "rename-0082", "request": "Please find every plugin.json under plugins/, no matter how deep, and add .disabled to the end of its name."}
+{"id": "rename-0083-p1", "of": "rename-0083", "request": "under notes/, name each untitled.txt after the folder it sits in, e.g. notes/recipes/untitled.txt becomes notes/recipes/recipes.txt"}
+{"id": "rename-0083-p2", "of": "rename-0083", "request": "Would you rename every file called untitled.txt under notes/ so it takes the name of the folder it sits in? So notes/recipes/untitled.txt would become notes/recipes/recipes.txt, for example."}
+{"id": "rename-0084-p1", "of": "rename-0084", "request": "config/env/prod/settings.yaml should be called settings.prod.yaml, same folder"}
+{"id": "rename-0084-p2", "of": "rename-0084", "request": "I'd like you to rename config/env/prod/settings.yaml to settings.prod.yaml and keep it in the same folder."}
+{"id": "rename-0085-p1", "of": "rename-0085", "request": "every jpg under trips/ gets its folder name plus an underscore in front, so trips/paris/1.jpg turns into trips/paris/paris_1.jpg"}
+{"id": "rename-0085-p2", "of": "rename-0085", "request": "For every jpg under trips/, could you put the name of the folder it's in and an underscore at the front of its name? That way trips/paris/1.jpg turns into trips/paris/paris_1.jpg."}
+{"id": "rename-0086-p1", "of": "rename-0086", "request": "old_ on the front of every file here, not the folders"}
+{"id": "rename-0086-p2", "of": "rename-0086", "request": "Can you please add old_ to the start of each file name here, while leaving the folders out of it?"}
+{"id": "rename-0087-p1", "of": "rename-0087", "request": "file names in this directory to uppercase, directories keep their lowercase names"}
+{"id": "rename-0087-p2", "of": "rename-0087", "request": "Could you please make the names of the files in this directory uppercase? The directories should keep the lowercase names they have."}
+{"id": "rename-0088-p1", "of": "rename-0088", "request": "regular files ending in .d should end in .disabled, the .d directories stay as they are"}
+{"id": "rename-0088-p2", "of": "rename-0088", "request": "Some regular files have names ending in .d, and I want those to end in .disabled instead. The .d directories should stay as they are."}
+{"id": "rename-0089-p1", "of": "rename-0089", "request": "remove the leading dot from .gitignore.template and .env.example so they arent hidden anymore"}
+{"id": "rename-0089-p2", "of": "rename-0089", "request": "Could you drop the dot at the start of .gitignore.template and .env.example, so that they stop being hidden?"}
+{"id": "rename-0090-p1", "of": "rename-0090", "request": "all pdfs in this folder go into a new folder named pdfs"}
+{"id": "rename-0090-p2", "of": "rename-0090", "request": "I'd like every pdf in this folder moved into a new folder named pdfs, please."}
+{"id": "rename-0091-p1", "of": "rename-0091", "request": "files here go into folders named after their extension (jpg, png, txt and so on), anything with no extension stays put"}
+{"id": "rename-0091-p2", "of": "rename-0091", "request": "Can you sort the files here into folders that are named after each file's extension, like jpg, png, txt and so on? Anything without an extension stays put."}
+{"id": "rename-0092-p1", "of": "rename-0092", "request": "each jpg goes into a folder for the year it was last modified (2023, 2024 ...), make the folders as needed"}
+{"id": "rename-0092-p2", "of": "rename-0092", "request": "Please move every jpg into a folder for the year it was last modified, like 2023, 2024 ..., creating the folders as needed."}
+{"id": "rename-0093-p1", "of": "rename-0093", "request": "notes are named like 2025-03-14-standup.md, move each into a folder for its month such as 2025-03/, file names stay the same"}
+{"id": "rename-0093-p2", "of": "rename-0093", "request": "My notes have names like 2025-03-14-standup.md. Could you put each one into a folder for its month, such as 2025-03/, and keep the file names?"}
+{"id": "rename-0094-p1", "of": "rename-0094", "request": "move the files in the subfolders of inbox/ up into inbox/ itself, each prefixed with its old folder name and a dash so they cant collide (alice/report.txt -> alice-report.txt). leave the emptied folders where they are"}
+{"id": "rename-0094-p2", "of": "rename-0094", "request": "Would you pull the files out of the subfolders of inbox/ and up into inbox/ itself? Prefix each one with its old folder name and a dash so they can't collide (alice/report.txt -> alice-report.txt), and leave the emptied folders where they are."}
+{"id": "rename-0095-p1", "of": "rename-0095", "request": "notes.txt goes into the archive folder, named notes-2025.txt there"}
+{"id": "rename-0095-p2", "of": "rename-0095", "request": "I'd like you to move notes.txt into the archive folder and give it the name notes-2025.txt there."}
+{"id": "rename-0096-p1", "of": "rename-0096", "request": "my file.txt -> my_file.txt"}
+{"id": "rename-0096-p2", "of": "rename-0096", "request": "Can you please change the name of my file.txt to my_file.txt, please?"}
+{"id": "rename-0097-p1", "of": "rename-0097", "request": "rename notes.txt to notes.md"}
+{"id": "rename-0097-p2", "of": "rename-0097", "request": "I'd like notes.txt to be called notes.md, could you rename it?"}
+{"id": "rename-0098-p1", "of": "rename-0098", "request": "readme.md in all caps but keep the .md lowercase, how"}
+{"id": "rename-0098-p2", "of": "rename-0098", "request": "What's the way to rename readme.md so it's in all caps, while the .md stays lowercase?"}
+{"id": "rename-0099-p1", "of": "rename-0099", "request": "rename folder '2024 reports' to reports-2024"}
+{"id": "rename-0099-p2", "of": "rename-0099", "request": "Could you please give the folder '2024 reports' a new name? It should be reports-2024."}
+{"id": "rename-0100-p1", "of": "rename-0100", "request": "database.sqlite needs .bak on the end. rename it, dont make a copy"}
+{"id": "rename-0100-p2", "of": "rename-0100", "request": "Could you add .bak to the end of database.sqlite? I want it renamed, I don't want a copy."}

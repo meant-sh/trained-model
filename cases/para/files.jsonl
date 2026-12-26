@@ -1,0 +1,200 @@
+{"id": "files-0001-p1", "of": "files-0001", "request": "new folder named invoices"}
+{"id": "files-0001-p2", "of": "files-0001", "request": "Can you please create a folder called invoices for me?"}
+{"id": "files-0002-p1", "of": "files-0002", "request": "create an empty file called todo.md"}
+{"id": "files-0002-p2", "of": "files-0002", "request": "I'd like a new file named todo.md with nothing in it, please."}
+{"id": "files-0003-p1", "of": "files-0003", "request": "create src/components/buttons, plus any missing folders on the way"}
+{"id": "files-0003-p2", "of": "files-0003", "request": "Can you make sure the folder src/components/buttons exists? Create anything along the way that's missing."}
+{"id": "files-0004-p1", "of": "files-0004", "request": "three new folders in reports: jan, feb, mar"}
+{"id": "files-0004-p2", "of": "files-0004", "request": "Please create three folders inside reports, named jan, feb, mar."}
+{"id": "files-0005-p1", "of": "files-0005", "request": "a directory for each weekday: mon tue wed thu fri"}
+{"id": "files-0005-p2", "of": "files-0005", "request": "I want one directory per weekday, so mon tue wed thu fri. Could you create them?"}
+{"id": "files-0006-p1", "of": "files-0006", "request": "report.pdf goes in the archive folder"}
+{"id": "files-0006-p2", "of": "files-0006", "request": "How do I move report.pdf into the archive folder?"}
+{"id": "files-0007-p1", "of": "files-0007", "request": "all .txt files into backup, no overwriting. if backup already has a file with the same name leave both copies where they are"}
+{"id": "files-0007-p2", "of": "files-0007", "request": "Please move all of the .txt files into backup. Do not overwrite anything: when backup already has a file with the same name, both copies should be left where they are."}
+{"id": "files-0008-p1", "of": "files-0008", "request": "config.yaml backup copy as config.yaml.bak"}
+{"id": "files-0008-p2", "of": "files-0008", "request": "I'd like you to make a backup of config.yaml named config.yaml.bak."}
+{"id": "files-0009-p1", "of": "files-0009", "request": "duplicate the whole photos folder as photos-backup"}
+{"id": "files-0009-p2", "of": "files-0009", "request": "I'd like a copy of the whole photos folder called photos-backup, can you make it?"}
+{"id": "files-0010-p1", "of": "files-0010", "request": "draft.docx should be named final.docx"}
+{"id": "files-0010-p2", "of": "files-0010", "request": "Would you change the name of draft.docx to final.docx?"}
+{"id": "files-0011-p1", "of": "files-0011", "request": "rename the folder New Folder to client-acme"}
+{"id": "files-0011-p2", "of": "files-0011", "request": "There's a folder named New Folder. Could you rename it to client-acme?"}
+{"id": "files-0012-p1", "of": "files-0012", "request": "remove old.log"}
+{"id": "files-0012-p2", "of": "files-0012", "request": "I need you to delete the file old.log for me."}
+{"id": "files-0013-p1", "of": "files-0013", "request": "delete the tmp folder with everything in it"}
+{"id": "files-0013-p2", "of": "files-0013", "request": "Can you please get rid of the tmp folder, along with everything in it?"}
+{"id": "files-0014-p1", "of": "files-0014", "request": "delete the .tmp files in this folder only, not in subfolders"}
+{"id": "files-0014-p2", "of": "files-0014", "request": "Can you remove the .tmp files that are in this folder? Please don't go into the subfolders."}
+{"id": "files-0015-p1", "of": "files-0015", "request": "delete every .pyc file, including in all subfolders"}
+{"id": "files-0015-p2", "of": "files-0015", "request": "Is there a way to remove every .pyc file, including the ones in all the subfolders?"}
+{"id": "files-0016-p1", "of": "files-0016", "request": "remove any empty folders under here"}
+{"id": "files-0016-p2", "of": "files-0016", "request": "Are there any empty folders under here? If so, please delete them."}
+{"id": "files-0017-p1", "of": "files-0017", "request": "delete all 0 byte files below this directory"}
+{"id": "files-0017-p2", "of": "files-0017", "request": "Could you look below this directory for all the 0 byte files and remove them?"}
+{"id": "files-0018-p1", "of": "files-0018", "request": "list whats in here, hidden files too"}
+{"id": "files-0018-p2", "of": "files-0018", "request": "I'd like you to list the files in here and include the hidden ones as well."}
+{"id": "files-0019-p1", "of": "files-0019", "request": "remove all .DS_Store files here and in every folder below"}
+{"id": "files-0019-p2", "of": "files-0019", "request": "I need to get rid of all the .DS_Store files, both here and in every folder below."}
+{"id": "files-0020-p1", "of": "files-0020", "request": "readme.md copied into each folder sitting directly in this one"}
+{"id": "files-0020-p2", "of": "files-0020", "request": "I need you to put a copy of readme.md into every folder that sits directly in this one."}
+{"id": "files-0021-p1", "of": "files-0021", "request": "delete the file called -rf that someone made in here, just that file"}
+{"id": "files-0021-p2", "of": "files-0021", "request": "There's a file called -rf in here that someone made. How can I delete it, and only that file?"}
+{"id": "files-0022-p1", "of": "files-0022", "request": "take the dash off the front of -draft.txt, it got there by mistake"}
+{"id": "files-0022-p2", "of": "files-0022", "request": "A dash ended up at the front of the file -draft.txt by mistake. Could you rename it so the dash is gone?"}
+{"id": "files-0023-p1", "of": "files-0023", "request": "café menu.pdf goes into Menüs"}
+{"id": "files-0023-p2", "of": "files-0023", "request": "Can you please put café menu.pdf in Menüs for me?"}
+{"id": "files-0024-p1", "of": "files-0024", "request": "get rid of it's done.txt, not needed"}
+{"id": "files-0024-p2", "of": "files-0024", "request": "I don't need it's done.txt any more. Could you delete it?"}
+{"id": "files-0025-p1", "of": "files-0025", "request": "everything in templates copied over to drafts, never replacing a file drafts already has"}
+{"id": "files-0025-p2", "of": "files-0025", "request": "Help me copy everything that's in templates over to drafts. If drafts already has a file, it must never be replaced."}
+{"id": "files-0026-p1", "of": "files-0026", "request": "rename all .jpeg files in this folder to .jpg"}
+{"id": "files-0026-p2", "of": "files-0026", "request": "Please change the extension of all the .jpeg files in this folder so they end in .jpg."}
+{"id": "files-0027-p1", "of": "files-0027", "request": "every pdf's name should start with 2024_, add it on the front"}
+{"id": "files-0027-p2", "of": "files-0027", "request": "Could you add 2024_ to the front of every pdf's name?"}
+{"id": "files-0028-p1", "of": "files-0028", "request": "lowercase every file name in here, files only, folder names stay as they are"}
+{"id": "files-0028-p2", "of": "files-0028", "request": "How would I change every file name in here to lowercase? Only do the files, and leave the folder names as they are."}
+{"id": "files-0029-p1", "of": "files-0029", "request": "all the filenames here: turn spaces into dashes"}
+{"id": "files-0029-p2", "of": "files-0029", "request": "Would you replace the spaces with dashes in all the filenames here?"}
+{"id": "files-0030-p1", "of": "files-0030", "request": "replace every space with an underscore in file and folder names at any depth, spaces in names keep breaking my scripts"}
+{"id": "files-0030-p2", "of": "files-0030", "request": "My scripts keep breaking on spaces in names. Could you change every space to an underscore, in the names of files and folders at any depth?"}
+{"id": "files-0031-p1", "of": "files-0031", "request": "rename the jpgs in alphabetical order to img_001.jpg, img_002.jpg and so on"}
+{"id": "files-0031-p2", "of": "files-0031", "request": "I need you to go through the jpgs in alphabetical order and number them img_001.jpg, img_002.jpg and so on."}
+{"id": "files-0032-p1", "of": "files-0032", "request": "file names that start with 'Copy of ': remove that part"}
+{"id": "files-0032-p2", "of": "files-0032", "request": "Some of the file names have 'Copy of ' at the start. Could you take it off those?"}
+{"id": "files-0033-p1", "of": "files-0033", "request": "rename everything under site ending in .htm so it ends in .html"}
+{"id": "files-0033-p2", "of": "files-0033", "request": "How do I change everything under site that ends in .htm so that it ends in .html instead?"}
+{"id": "files-0034-p1", "of": "files-0034", "request": "each csv gets _old before the extension, e.g. sales.csv -> sales_old.csv"}
+{"id": "files-0034-p2", "of": "files-0034", "request": "Can you put _old before the extension on each csv? So, e.g., sales.csv would become sales_old.csv."}
+{"id": "files-0035-p1", "of": "files-0035", "request": "put the .bak files back to their original names (drop the .bak). leave a .bak alone where the original file is still there"}
+{"id": "files-0035-p2", "of": "files-0035", "request": "Please restore the .bak files to their original names by dropping the .bak. The exception is where the original file is still there, and those should be left alone."}
+{"id": "files-0036-p1", "of": "files-0036", "request": "strip the ' (1)' from the downloaded files names unless the plain name is already taken"}
+{"id": "files-0036-p2", "of": "files-0036", "request": "The downloaded files have ' (1)' in their names. Could you remove it, except where the plain name is already taken?"}
+{"id": "files-0037-p1", "of": "files-0037", "request": "everything starting with the prefix draft- should start with final- instead"}
+{"id": "files-0037-p2", "of": "files-0037", "request": "I want to change the prefix draft- to final- on everything that starts with it."}
+{"id": "files-0038-p1", "of": "files-0038", "request": "add a leading zero to chapter1.txt through chapter9.txt (chapter01.txt ...) so they sort right with chapter10 to 12"}
+{"id": "files-0038-p2", "of": "files-0038", "request": "I'd like you to give chapter1.txt through chapter9.txt a leading zero (chapter01.txt ...). That way they will sort right with chapter10 to 12."}
+{"id": "files-0039-p1", "of": "files-0039", "request": "add .bak to the end of all the txt file names"}
+{"id": "files-0039-p2", "of": "files-0039", "request": "Would you append .bak to the end of the name of all the txt files?"}
+{"id": "files-0040-p1", "of": "files-0040", "request": "add scan- to the front of the name of every file in scans"}
+{"id": "files-0040-p2", "of": "files-0040", "request": "Is there a way to rename every file in scans so that its name has the prefix scan-?"}
+{"id": "files-0041-p1", "of": "files-0041", "request": "each .log file renamed to the date it was last modified, like 2024-03-05.log"}
+{"id": "files-0041-p2", "of": "files-0041", "request": "Can you please rename each .log file so its name is the date it was last modified, like 2024-03-05.log?"}
+{"id": "files-0042-p1", "of": "files-0042", "request": "mp3s are named like '01 - Song.mp3', remove the track number and dash so its just Song.mp3"}
+{"id": "files-0042-p2", "of": "files-0042", "request": "My mp3s have names like '01 - Song.mp3'. Could you remove the track number and dash, so that the name is just Song.mp3?"}
+{"id": "files-0043-p1", "of": "files-0043", "request": "underscores to spaces in folder names only, not the files"}
+{"id": "files-0043-p2", "of": "files-0043", "request": "Can you replace underscores with spaces in the folder names? Only the folder names, not the files."}
+{"id": "files-0044-p1", "of": "files-0044", "request": "pngs renamed shot-1.png, shot-2.png, shot-3.png ... with the oldest first, numbers not zero padded"}
+{"id": "files-0044-p2", "of": "files-0044", "request": "I need to rename the pngs to shot-1.png, shot-2.png, shot-3.png ... starting with the oldest. Use plain numbers, no leading zeros."}
+{"id": "files-0045-p1", "of": "files-0045", "request": "make the extensions lowercase (.PDF, .TXT, .Png and so on), rest of each name stays as is"}
+{"id": "files-0045-p2", "of": "files-0045", "request": "Could you change the extensions (.PDF, .TXT, .Png and so on) to lowercase and leave the rest of each name alone?"}
+{"id": "files-0046-p1", "of": "files-0046", "request": "remove log files that are older than 30 days"}
+{"id": "files-0046-p2", "of": "files-0046", "request": "I'd like you to delete the log files that are more than 30 days old."}
+{"id": "files-0047-p1", "of": "files-0047", "request": "every file over 1 MB in this folder goes into big (just this folder, not what's inside other folders)"}
+{"id": "files-0047-p2", "of": "files-0047", "request": "Would you move every file in this folder that is over 1 MB into big? I mean just this folder, not what's inside other folders."}
+{"id": "files-0048-p1", "of": "files-0048", "request": "files over 100k, biggest first"}
+{"id": "files-0048-p2", "of": "files-0048", "request": "I need you to show me the files that are over 100k, with the biggest first."}
+{"id": "files-0049-p1", "of": "files-0049", "request": "biggest file in here?"}
+{"id": "files-0049-p2", "of": "files-0049", "request": "Can you please tell me which file in here is the biggest?"}
+{"id": "files-0050-p1", "of": "files-0050", "request": "delete any file last modified before jan 1 2024, including in subfolders"}
+{"id": "files-0050-p2", "of": "files-0050", "request": "How would I delete any file that was last modified before jan 1 2024? Subfolders are included."}
+{"id": "files-0051-p1", "of": "files-0051", "request": "photos (jpg) last modified in March 2024 go into the march folder"}
+{"id": "files-0051-p2", "of": "files-0051", "request": "I'd like the photos (jpg) that were last modified in March 2024 moved into the march folder, please."}
+{"id": "files-0052-p1", "of": "files-0052", "request": "files in this folder changed after last-backup.stamp, copy them into backup/"}
+{"id": "files-0052-p2", "of": "files-0052", "request": "Which files in this folder have changed after last-backup.stamp? Could you copy those into backup/?"}
+{"id": "files-0053-p1", "of": "files-0053", "request": "in backups delete all .tar.gz except the three most recent"}
+{"id": "files-0053-p2", "of": "files-0053", "request": "Please delete the older .tar.gz files in backups, so that only the three most recent are kept."}
+{"id": "files-0054-p1", "of": "files-0054", "request": "delete the oldest file in cache, whichever it is"}
+{"id": "files-0054-p2", "of": "files-0054", "request": "Could you remove whichever file in cache is the oldest?"}
+{"id": "files-0055-p1", "of": "files-0055", "request": "most recently modified file here?"}
+{"id": "files-0055-p2", "of": "files-0055", "request": "I'd like you to tell me which file here was modified most recently."}
+{"id": "files-0056-p1", "of": "files-0056", "request": "empty files under this folder, list them"}
+{"id": "files-0056-p2", "of": "files-0056", "request": "Would you show me which files under this folder are empty?"}
+{"id": "files-0057-p1", "of": "files-0057", "request": "delete every node_modules directory under here"}
+{"id": "files-0057-p2", "of": "files-0057", "request": "I need you to get rid of every node_modules directory that's under here."}
+{"id": "files-0058-p1", "of": "files-0058", "request": "images (jpg, png, gif) go into pics"}
+{"id": "files-0058-p2", "of": "files-0058", "request": "Can you please put the images (jpg, png, gif) into pics for me?"}
+{"id": "files-0059-p1", "of": "files-0059", "request": "remove all files in here except the markdown ones, leave subfolders alone"}
+{"id": "files-0059-p2", "of": "files-0059", "request": "Can you delete every file in here that isn't a markdown one? Please don't touch the subfolders."}
+{"id": "files-0060-p1", "of": "files-0060", "request": "delete everything inside the cache folder, keep the folder itself"}
+{"id": "files-0060-p2", "of": "files-0060", "request": "Please clear out the cache folder. The folder itself should be kept."}
+{"id": "files-0061-p1", "of": "files-0061", "request": "delete files starting with temp_ except temp_config.json, keep that one"}
+{"id": "files-0061-p2", "of": "files-0061", "request": "Could you remove the files that start with temp_? I want to keep temp_config.json though."}
+{"id": "files-0062-p1", "of": "files-0062", "request": "everything in here goes into the archive folder, except archive itself obviously"}
+{"id": "files-0062-p2", "of": "files-0062", "request": "I'd like you to move everything that's in here into the archive folder. Obviously not archive itself."}
+{"id": "files-0063-p1", "of": "files-0063", "request": "delete thumbnails in thumbs smaller than 2 KB"}
+{"id": "files-0063-p2", "of": "files-0063", "request": "Some of the thumbnails in thumbs are smaller than 2 KB. Could you remove those?"}
+{"id": "files-0064-p1", "of": "files-0064", "request": "move the two largest files in this folder into heavy/"}
+{"id": "files-0064-p2", "of": "files-0064", "request": "Would you find the two largest files in this folder and move them into heavy/?"}
+{"id": "files-0065-p1", "of": "files-0065", "request": "only the folders in here, no files"}
+{"id": "files-0065-p2", "of": "files-0065", "request": "I need to list the folders in here without listing the files."}
+{"id": "files-0066-p1", "of": "files-0066", "request": "flatten inbox, move every file from its subfolders at any depth up into inbox itself"}
+{"id": "files-0066-p2", "of": "files-0066", "request": "I want inbox flattened. Could you move every file out of its subfolders, no matter how deep, up into inbox itself?"}
+{"id": "files-0067-p1", "of": "files-0067", "request": "make a pdf folder and a jpg folder and sort these, pdfs into pdf, jpgs into jpg"}
+{"id": "files-0067-p2", "of": "files-0067", "request": "Can you please sort these for me? The pdfs should go in a pdf folder and the jpgs in a jpg folder, and the folders need to be made."}
+{"id": "files-0068-p1", "of": "files-0068", "request": "every .txt file gets its own folder, same name minus the extension, file goes inside it"}
+{"id": "files-0068-p2", "of": "files-0068", "request": "Can you make a folder for each .txt file, with the same name minus the extension, and then put the file in that folder?"}
+{"id": "files-0069-p1", "of": "files-0069", "request": "mkdir one per year, 2020 through 2025. some may exist already"}
+{"id": "files-0069-p2", "of": "files-0069", "request": "Help me mkdir for each of the years 2020 through 2025. Some of them may exist already."}
+{"id": "files-0070-p1", "of": "files-0070", "request": "new folder projects-skeleton with the same folder tree as projects, folders only, no files"}
+{"id": "files-0070-p2", "of": "files-0070", "request": "Could you recreate the folder tree of projects inside a new folder called projects-skeleton? I only want the folders, no files."}
+{"id": "files-0071-p1", "of": "files-0071", "request": "move the txt files in notes up here into this folder"}
+{"id": "files-0071-p2", "of": "files-0071", "request": "The txt files are in notes, but I want them up here in this folder instead. Could you move them?"}
+{"id": "files-0072-p1", "of": "files-0072", "request": "everything in old-site goes into new-site, including dotfiles"}
+{"id": "files-0072-p2", "of": "files-0072", "request": "I'd like you to move everything from old-site into new-site. That includes the dotfiles too."}
+{"id": "files-0073-p1", "of": "files-0073", "request": "empty file at logs/2025/01/app.log please, folders arent there yet"}
+{"id": "files-0073-p2", "of": "files-0073", "request": "How would I create an empty file at logs/2025/01/app.log? The folders don't exist yet."}
+{"id": "files-0074-p1", "of": "files-0074", "request": "page1.html through page10.html, touch them all"}
+{"id": "files-0074-p2", "of": "files-0074", "request": "I need you to touch each of the files page1.html through page10.html."}
+{"id": "files-0075-p1", "of": "files-0075", "request": "delete the scratch directory, its empty"}
+{"id": "files-0075-p2", "of": "files-0075", "request": "The scratch directory is empty. Could you remove it?"}
+{"id": "files-0076-p1", "of": "files-0076", "request": "new folder called all, with the files from 2021, 2022 and 2023 moved into it"}
+{"id": "files-0076-p2", "of": "files-0076", "request": "Can you please collect the files from 2021, 2022 and 2023 together in one new folder called all?"}
+{"id": "files-0077-p1", "of": "files-0077", "request": "only the .conf files from etc-backup copied into restore, same subfolder paths kept"}
+{"id": "files-0077-p2", "of": "files-0077", "request": "How do I copy the .conf files, and only those, from etc-backup into restore while keeping the same subfolder paths?"}
+{"id": "files-0078-p1", "of": "files-0078", "request": "each project in apps has a build folder at its top, delete those"}
+{"id": "files-0078-p2", "of": "files-0078", "request": "Please remove the build folder that sits at the top of each project in apps."}
+{"id": "files-0079-p1", "of": "files-0079", "request": "new folder called Tax Docs 2024, with receipts and statements folders inside it"}
+{"id": "files-0079-p2", "of": "files-0079", "request": "Could you create a folder called Tax Docs 2024 and put two folders inside it, receipts and statements?"}
+{"id": "files-0080-p1", "of": "files-0080", "request": "three copies of the template folder: project-a, project-b and project-c"}
+{"id": "files-0080-p2", "of": "files-0080", "request": "I want to copy the template folder three times, naming the copies project-a, project-b and project-c."}
+{"id": "files-0081-p1", "of": "files-0081", "request": "copy every .conf file to the same name with .orig added"}
+{"id": "files-0081-p2", "of": "files-0081", "request": "Would you make a copy of every .conf file, where the copy's name is the same with .orig added?"}
+{"id": "files-0082-p1", "of": "files-0082", "request": "3 copies of notes.txt named notes-1.txt notes-2.txt notes-3.txt"}
+{"id": "files-0082-p2", "of": "files-0082", "request": "I need you to make me 3 copies of notes.txt. They should be notes-1.txt notes-2.txt notes-3.txt."}
+{"id": "files-0083-p1", "of": "files-0083", "request": "make secrets.txt a dotfile so its hidden"}
+{"id": "files-0083-p2", "of": "files-0083", "request": "I want secrets.txt hidden. Could you turn it into a dotfile?"}
+{"id": "files-0084-p1", "of": "files-0084", "request": "remove the leading dot from the hidden files in here so they show up, files only, not hidden folders"}
+{"id": "files-0084-p2", "of": "files-0084", "request": "Is there a way to unhide the hidden files in here by taking the leading dot off their names? Only do the files, not the hidden folders."}
+{"id": "files-0085-p1", "of": "files-0085", "request": "remove hidden files in this folder, leave the hidden folders"}
+{"id": "files-0085-p2", "of": "files-0085", "request": "Can you delete the hidden files that are in this folder? The hidden folders should not be deleted."}
+{"id": "files-0086-p1", "of": "files-0086", "request": "count of things in this folder, hidden ones included"}
+{"id": "files-0086-p2", "of": "files-0086", "request": "Please count how many things there are in this folder, including the hidden ones."}
+{"id": "files-0087-p1", "of": "files-0087", "request": "résumé (final).docx goes in sent"}
+{"id": "files-0087-p2", "of": "files-0087", "request": "I need to move the file résumé (final).docx into sent."}
+{"id": "files-0088-p1", "of": "files-0088", "request": "delete only the file literally named *.txt (with the star)"}
+{"id": "files-0088-p2", "of": "files-0088", "request": "One file in here is literally named *.txt, star and all. Could you delete that one and nothing else?"}
+{"id": "files-0089-p1", "of": "files-0089", "request": "the folder named -old- goes into archive"}
+{"id": "files-0089-p2", "of": "files-0089", "request": "I'd like you to move the folder named -old- into archive."}
+{"id": "files-0090-p1", "of": "files-0090", "request": "say \"cheese\".jpg should be called cheese.jpg"}
+{"id": "files-0090-p2", "of": "files-0090", "request": "Would you rename the file say \"cheese\".jpg so that it is cheese.jpg?"}
+{"id": "files-0091-p1", "of": "files-0091", "request": "make a copy of price$list.csv called price-list.csv"}
+{"id": "files-0091-p2", "of": "files-0091", "request": "Help me copy the file price$list.csv to a new one named price-list.csv."}
+{"id": "files-0092-p1", "of": "files-0092", "request": "写真 folder should be named photos"}
+{"id": "files-0092-p2", "of": "files-0092", "request": "Can you please change the name of the 写真 folder to photos?"}
+{"id": "files-0093-p1", "of": "files-0093", "request": "delete everything in dist except index.html, that is the only thing that should be left in there"}
+{"id": "files-0093-p2", "of": "files-0093", "request": "Can you empty dist for me, leaving index.html as the one thing that survives in there?"}
+{"id": "files-0094-p1", "of": "files-0094", "request": "delete every folder in here except src and docs, loose files stay"}
+{"id": "files-0094-p2", "of": "files-0094", "request": "How would I delete all the folders in here apart from src and docs? Please leave the loose files."}
+{"id": "files-0095-p1", "of": "files-0095", "request": "left.png and right.png, swap their names"}
+{"id": "files-0095-p2", "of": "files-0095", "request": "Could you exchange the names of left.png and right.png with each other?"}
+{"id": "files-0096-p1", "of": "files-0096", "request": "copy report.docx to report copy.docx"}
+{"id": "files-0096-p2", "of": "files-0096", "request": "I'd like you to make a duplicate of report.docx named report copy.docx."}
+{"id": "files-0097-p1", "of": "files-0097", "request": "remove files with no extension in this folder"}
+{"id": "files-0097-p2", "of": "files-0097", "request": "Some files in this folder have no extension. Could you delete them?"}
+{"id": "files-0098-p1", "of": "files-0098", "request": "move anything with invoice in the name to invoices, upper or lower case"}
+{"id": "files-0098-p2", "of": "files-0098", "request": "How do I move anything that has invoice in its name to invoices? It can be upper or lower case."}
+{"id": "files-0099-p1", "of": "files-0099", "request": "remove the Finder duplicates, the ones with ' copy' or ' copy 2' at the end of the name before the extension"}
+{"id": "files-0099-p2", "of": "files-0099", "request": "I need you to delete the Finder duplicates. Those are the ones that have ' copy' or ' copy 2' at the end of the name, before the extension."}
+{"id": "files-0100-p1", "of": "files-0100", "request": "clear the contents of debug.log, dont delete the file"}
+{"id": "files-0100-p2", "of": "files-0100", "request": "Can you please empty debug.log but leave the file itself in place, not deleted?"}

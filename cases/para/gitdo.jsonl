@@ -1,0 +1,200 @@
+{"id": "gitdo-0001-p1", "of": "gitdo-0001", "request": "only src/app.py goes in a commit, message Fix login redirect, dont touch my other edits"}
+{"id": "gitdo-0001-p2", "of": "gitdo-0001", "request": "Could you commit src/app.py by itself with the message Fix login redirect? My other edits should be left alone."}
+{"id": "gitdo-0002-p1", "of": "gitdo-0002", "request": "commit tracked file changes as \"Polish wording\", new files not yet"}
+{"id": "gitdo-0002-p2", "of": "gitdo-0002", "request": "I'd like every change I've made to tracked files committed as \"Polish wording\". Please don't add the new files yet."}
+{"id": "gitdo-0003-p1", "of": "gitdo-0003", "request": "reword last commit to: Add user guide for admins, its too vague"}
+{"id": "gitdo-0003-p2", "of": "gitdo-0003", "request": "My last commit message is too vague. Could you change it to: Add user guide for admins"}
+{"id": "gitdo-0004-p1", "of": "gitdo-0004", "request": "docs/faq.md should be in the last commit, add it, same message"}
+{"id": "gitdo-0004-p2", "of": "gitdo-0004", "request": "I left docs/faq.md out of the last commit by mistake. Could you add it to that commit and not change the message?"}
+{"id": "gitdo-0005-p1", "of": "gitdo-0005", "request": "unstage src/config.py, keep the edit"}
+{"id": "gitdo-0005-p2", "of": "gitdo-0005", "request": "Could you take src/config.py back out of staging for me? I want to keep the edit itself."}
+{"id": "gitdo-0006-p1", "of": "gitdo-0006", "request": "discard my changes to src/config.py"}
+{"id": "gitdo-0006-p2", "of": "gitdo-0006", "request": "I don't want what I changed in src/config.py anymore, can you throw it away?"}
+{"id": "gitdo-0007-p1", "of": "gitdo-0007", "request": "uncommit the last commit, changes stay staged"}
+{"id": "gitdo-0007-p2", "of": "gitdo-0007", "request": "Could you undo the last commit I made and leave its changes staged?"}
+{"id": "gitdo-0008-p1", "of": "gitdo-0008", "request": "revert the commit where the config loader was added"}
+{"id": "gitdo-0008-p2", "of": "gitdo-0008", "request": "There's a commit that added the config loader. Could you revert that one for me?"}
+{"id": "gitdo-0009-p1", "of": "gitdo-0009", "request": "only the 'Fix crash on empty title' commit from hotfix, get it onto main"}
+{"id": "gitdo-0009-p2", "of": "gitdo-0009", "request": "I'd like the 'Fix crash on empty title' commit from hotfix brought over to main. Only that one commit, please."}
+{"id": "gitdo-0010-p1", "of": "gitdo-0010", "request": "new branch release-1.0 off the v1.0 tag, switch to it"}
+{"id": "gitdo-0010-p2", "of": "gitdo-0010", "request": "Could you start a new branch called release-1.0 from the v1.0 tag and then switch me to it?"}
+{"id": "gitdo-0011-p1", "of": "gitdo-0011", "request": "rename this branch to feature/search, i misspelled it"}
+{"id": "gitdo-0011-p2", "of": "gitdo-0011", "request": "I got the spelling of this branch wrong. Could you rename it to feature/search?"}
+{"id": "gitdo-0012-p1", "of": "gitdo-0012", "request": "remove local branches already merged into main, keep the unmerged ones"}
+{"id": "gitdo-0012-p2", "of": "gitdo-0012", "request": "Could you delete the local branches that have already been merged into main? Anything that isn't merged should be kept."}
+{"id": "gitdo-0013-p1", "of": "gitdo-0013", "request": "go to dev, uncommitted stuff comes along"}
+{"id": "gitdo-0013-p2", "of": "gitdo-0013", "request": "Could you switch me to dev, please? My uncommitted stuff should come with me."}
+{"id": "gitdo-0014-p1", "of": "gitdo-0014", "request": "stash src/app.py only, note 'half done search', everything else stays as is"}
+{"id": "gitdo-0014-p2", "of": "gitdo-0014", "request": "Could you stash only src/app.py with the note 'half done search' and keep everything else as it is?"}
+{"id": "gitdo-0015-p1", "of": "gitdo-0015", "request": "restore my stashed retry helper work, remove it from the stash list"}
+{"id": "gitdo-0015-p2", "of": "gitdo-0015", "request": "I stashed some retry helper work earlier. Can you get it back for me and take it off the stash list?"}
+{"id": "gitdo-0016-p1", "of": "gitdo-0016", "request": "merge feature/export into main with a real merge commit, even though it could fast-forward"}
+{"id": "gitdo-0016-p2", "of": "gitdo-0016", "request": "I'd like feature/export merged into main, and I want a real merge commit to come out of it even though it could fast-forward."}
+{"id": "gitdo-0017-p1", "of": "gitdo-0017", "request": "get me out of this merge, back to how it was before i started it"}
+{"id": "gitdo-0017-p2", "of": "gitdo-0017", "request": "This merge has gone sideways. Could you get me out of it and put things back to how they were before I started it?"}
+{"id": "gitdo-0018-p1", "of": "gitdo-0018", "request": "annotated tag v2.0 on the current commit, text 'Second public release'"}
+{"id": "gitdo-0018-p2", "of": "gitdo-0018", "request": "I'd like the current commit tagged v2.0. Make it annotated, with the text 'Second public release'."}
+{"id": "gitdo-0019-p1", "of": "gitdo-0019", "request": "delete tag v1.1 on the backup remote, keep it locally and on origin"}
+{"id": "gitdo-0019-p2", "of": "gitdo-0019", "request": "Could you remove the v1.1 tag from the backup remote? It should stay locally and on origin."}
+{"id": "gitdo-0020-p1", "of": "gitdo-0020", "request": "new remote mirror pointing at ~/remotes/mirror.git"}
+{"id": "gitdo-0020-p2", "of": "gitdo-0020", "request": "I need a remote named mirror that points at ~/remotes/mirror.git, could you add it?"}
+{"id": "gitdo-0021-p1", "of": "gitdo-0021", "request": "feature/export branch goes to backup, not origin"}
+{"id": "gitdo-0021-p2", "of": "gitdo-0021", "request": "Could you push the feature/export branch to backup? Not to origin."}
+{"id": "gitdo-0022-p1", "of": "gitdo-0022", "request": "rewrote feature/export after pushing. overwrite origin's copy, only if nobody else pushed there in the meantime"}
+{"id": "gitdo-0022-p2", "of": "gitdo-0022", "request": "feature/export got rewritten after I had pushed it. Could you overwrite the copy on origin, but only if no one else has pushed there in the meantime?"}
+{"id": "gitdo-0023-p1", "of": "gitdo-0023", "request": "untrack src/local_settings.py, dont delete it from disk"}
+{"id": "gitdo-0023-p2", "of": "gitdo-0023", "request": "I'd like git to stop tracking src/local_settings.py, but please don't delete it from my disk."}
+{"id": "gitdo-0024-p1", "of": "gitdo-0024", "request": "remove all untracked files and folders here, leave the ignored ones (logs, build, .env)"}
+{"id": "gitdo-0024-p2", "of": "gitdo-0024", "request": "Could you delete all of the untracked files and folders here? The ignored ones (logs, build, .env) should be left alone."}
+{"id": "gitdo-0025-p1", "of": "gitdo-0025", "request": "what would get deleted if i cleaned out untracked files, dont delete anything"}
+{"id": "gitdo-0025-p2", "of": "gitdo-0025", "request": "If I cleaned out the untracked files, what would be deleted? Just show me, and don't actually delete anything."}
+{"id": "gitdo-0026-p1", "of": "gitdo-0026", "request": "commit the already staged stuff, message: Don't print the nav bar"}
+{"id": "gitdo-0026-p2", "of": "gitdo-0026", "request": "Could you commit what's already staged? The message should be: Don't print the nav bar"}
+{"id": "gitdo-0027-p1", "of": "gitdo-0027", "request": "commit all of css/ as 'Mobile layout', the new file too, nothing outside that folder"}
+{"id": "gitdo-0027-p2", "of": "gitdo-0027", "request": "Everything under css/ should be committed as 'Mobile layout', and that includes the new file. Please leave out anything outside that folder."}
+{"id": "gitdo-0028-p1", "of": "gitdo-0028", "request": "last commit message should say 'Publish the road trip post'. my staged file must NOT end up in that commit"}
+{"id": "gitdo-0028-p2", "of": "gitdo-0028", "request": "Could you fix the message on my last commit so it says 'Publish the road trip post'? I have a file staged, and it must NOT go into that commit."}
+{"id": "gitdo-0029-p1", "of": "gitdo-0029", "request": "add posts/road-trip-map.svg to the last commit and reword it to 'Publish road trip post with map'"}
+{"id": "gitdo-0029-p2", "of": "gitdo-0029", "request": "The last commit should contain posts/road-trip-map.svg as well. Could you add it and reword the commit to 'Publish road trip post with map'?"}
+{"id": "gitdo-0030-p1", "of": "gitdo-0030", "request": "unstage it all, added way too much, keep all the edits"}
+{"id": "gitdo-0030-p2", "of": "gitdo-0030", "request": "I added way too much. Could you unstage everything, while keeping all of the edits?"}
+{"id": "gitdo-0031-p1", "of": "gitdo-0031", "request": "revert my edits to the road trip post (posts/2026-02 road trip.md)"}
+{"id": "gitdo-0031-p2", "of": "gitdo-0031", "request": "Could you undo the edits I made to the road trip post? It's posts/2026-02 road trip.md."}
+{"id": "gitdo-0032-p1", "of": "gitdo-0032", "request": "throw out all uncommitted changes under css/ only, the new untracked css file stays"}
+{"id": "gitdo-0032-p2", "of": "gitdo-0032", "request": "Could you discard all the uncommitted changes to the files under css/, and only those? The new untracked css file should stay."}
+{"id": "gitdo-0033-p1", "of": "gitdo-0033", "request": "undo last commit, keep its changes in my working folder, not staged"}
+{"id": "gitdo-0033-p2", "of": "gitdo-0033", "request": "I'd like to undo the last commit while keeping its changes in my working folder and not staged. How do I do that?"}
+{"id": "gitdo-0034-p1", "of": "gitdo-0034", "request": "remove the last commit completly, dont want those changes at all"}
+{"id": "gitdo-0034-p2", "of": "gitdo-0034", "request": "Could you get rid of the last commit entirely? I don't want to keep those changes at all."}
+{"id": "gitdo-0035-p1", "of": "gitdo-0035", "request": "undo what the 'Add print stylesheet' commit did, no commit yet, leave the reversal staged so i can look at it"}
+{"id": "gitdo-0035-p2", "of": "gitdo-0035", "request": "Could you reverse what the 'Add print stylesheet' commit did without committing yet? I'd like the reversal staged so that I can look at it."}
+{"id": "gitdo-0036-p1", "of": "gitdo-0036", "request": "just the newest commit from drafts onto main (the link fix), not the rest of that branch"}
+{"id": "gitdo-0036-p2", "of": "gitdo-0036", "request": "From drafts I only want the newest commit, the link fix, on main. Could you bring that over and not the rest of that branch?"}
+{"id": "gitdo-0037-p1", "of": "gitdo-0037", "request": "branch before-posts at three commits back from HEAD, stay on main"}
+{"id": "gitdo-0037-p2", "of": "gitdo-0037", "request": "Could you make a branch named before-posts at the commit three back from HEAD? I want to stay on main."}
+{"id": "gitdo-0038-p1", "of": "gitdo-0038", "request": "drafts branch should be called posts-wip (im on main, want to stay here)"}
+{"id": "gitdo-0038-p2", "of": "gitdo-0038", "request": "Could you rename the drafts branch to posts-wip? I'm on main and I want to stay here."}
+{"id": "gitdo-0039-p1", "of": "gitdo-0039", "request": "delete the nav-fix branch, its already merged"}
+{"id": "gitdo-0039-p2", "of": "gitdo-0039", "request": "Since nav-fix has already been merged, could you delete that branch?"}
+{"id": "gitdo-0040-p1", "of": "gitdo-0040", "request": "stash my uncommitted index.html edit, then go to the redesign branch"}
+{"id": "gitdo-0040-p2", "of": "gitdo-0040", "request": "Could you put the uncommitted edit I made to index.html into a stash and then switch to the redesign branch?"}
+{"id": "gitdo-0041-p1", "of": "gitdo-0041", "request": "stash all uncommitted stuff, new untracked files too (not the ignored stuff)"}
+{"id": "gitdo-0041-p2", "of": "gitdo-0041", "request": "Could you stash everything that's uncommitted? That includes the new untracked files too, but not the ignored stuff."}
+{"id": "gitdo-0042-p1", "of": "gitdo-0042", "request": "apply the stashed dark mode work, keep it in the stash too"}
+{"id": "gitdo-0042-p2", "of": "gitdo-0042", "request": "I'd like my stashed dark mode work applied, and I want it kept in the stash as well."}
+{"id": "gitdo-0043-p1", "of": "gitdo-0043", "request": "remove the 'wip menu animation' stash, keep the other two"}
+{"id": "gitdo-0043-p2", "of": "gitdo-0043", "request": "Could you drop the stash called 'wip menu animation' and keep the other two?"}
+{"id": "gitdo-0044-p1", "of": "gitdo-0044", "request": "fast-forward main to footer, if it cant fast-forward dont merge at all"}
+{"id": "gitdo-0044-p2", "of": "gitdo-0044", "request": "Could you fast-forward main to footer? If it can't be done as a fast-forward, please don't merge at all."}
+{"id": "gitdo-0045-p1", "of": "gitdo-0045", "request": "cancel this rebase, put the branch back where it was"}
+{"id": "gitdo-0045-p2", "of": "gitdo-0045", "request": "This rebase has turned into a mess. Could you cancel it and put the branch back where it was?"}
+{"id": "gitdo-0046-p1", "of": "gitdo-0046", "request": "move the live tag to where i am now"}
+{"id": "gitdo-0046-p2", "of": "gitdo-0046", "request": "The live tag should point to where I am now. Could you move it for me?"}
+{"id": "gitdo-0047-p1", "of": "gitdo-0047", "request": "remove tag v1.1 from my local repo only, not origin"}
+{"id": "gitdo-0047-p2", "of": "gitdo-0047", "request": "Could you delete the v1.1 tag, but only from my local repo and not from origin?"}
+{"id": "gitdo-0048-p1", "of": "gitdo-0048", "request": "staging remote should be called preview"}
+{"id": "gitdo-0048-p2", "of": "gitdo-0048", "request": "Could you rename the remote called staging to preview?"}
+{"id": "gitdo-0049-p1", "of": "gitdo-0049", "request": "push current branch to staging, set staging as its upstream"}
+{"id": "gitdo-0049-p2", "of": "gitdo-0049", "request": "I'd like this branch pushed to staging, with staging made its upstream."}
+{"id": "gitdo-0050-p1", "of": "gitdo-0050", "request": "which files would a clean remove if it also took the ignored files, dont remove anything"}
+{"id": "gitdo-0050-p2", "of": "gitdo-0050", "request": "If I ran a clean that also takes the ignored files, which files would be removed? Please show me without removing anything."}
+{"id": "gitdo-0051-p1", "of": "gitdo-0051", "request": "scripts/backup.sh and conf/app.yaml in one commit, 'Rotate backups weekly'; nginx and Makefile edits arent ready"}
+{"id": "gitdo-0051-p2", "of": "gitdo-0051", "request": "Could you commit scripts/backup.sh and conf/app.yaml together as 'Rotate backups weekly'? The nginx and Makefile edits aren't ready yet."}
+{"id": "gitdo-0052-p1", "of": "gitdo-0052", "request": "stage modifications and deletions of tracked files, none of the new files"}
+{"id": "gitdo-0052-p2", "of": "gitdo-0052", "request": "Could you stage all of my modifications and deletions of tracked files, and none of the new files?"}
+{"id": "gitdo-0053-p1", "of": "gitdo-0053", "request": "TODO.txt got staged by accident, remove it from the index, leave the file alone"}
+{"id": "gitdo-0053-p2", "of": "gitdo-0053", "request": "I didn't mean to stage TODO.txt. Could you take it out of the index and leave the file alone?"}
+{"id": "gitdo-0054-p1", "of": "gitdo-0054", "request": "reset conf/nginx.conf to exactly whats in the last commit, staged part of my edit too"}
+{"id": "gitdo-0054-p2", "of": "gitdo-0054", "request": "Could you put conf/nginx.conf back exactly the way it is in the last commit? That includes the staged part of my edit."}
+{"id": "gitdo-0055-p1", "of": "gitdo-0055", "request": "restore scripts/lib/common.sh from git, deleted it by accident"}
+{"id": "gitdo-0055-p2", "of": "gitdo-0055", "request": "I accidentally deleted scripts/lib/common.sh. Could you get it back from git for me?"}
+{"id": "gitdo-0056-p1", "of": "gitdo-0056", "request": "conf/app.yaml back to how it was at tag v1.0. only that file, dont move the branch"}
+{"id": "gitdo-0056-p2", "of": "gitdo-0056", "request": "Could you get conf/app.yaml back the way it was at tag v1.0? I want just that one file, and the branch shouldn't move."}
+{"id": "gitdo-0057-p1", "of": "gitdo-0057", "request": "undo my last 2 commits, keep all that work staged"}
+{"id": "gitdo-0057-p2", "of": "gitdo-0057", "request": "Could you roll back my last 2 commits while keeping all of that work staged?"}
+{"id": "gitdo-0058-p1", "of": "gitdo-0058", "request": "last commit is already pushed. undo it with a new commit, no rewriting history"}
+{"id": "gitdo-0058-p2", "of": "gitdo-0058", "request": "Since the last commit has already been pushed, could you undo it with a new commit instead of rewriting history?"}
+{"id": "gitdo-0059-p1", "of": "gitdo-0059", "request": "get 'Raise upload limit' from staging-fixes onto main, not the other two commits"}
+{"id": "gitdo-0059-p2", "of": "gitdo-0059", "request": "Could you take the 'Raise upload limit' commit from staging-fixes and put it on main? I don't want the other two commits."}
+{"id": "gitdo-0060-p1", "of": "gitdo-0060", "request": "delete spike-ansible branch, never merged but i dont need it"}
+{"id": "gitdo-0060-p2", "of": "gitdo-0060", "request": "I don't need the spike-ansible branch. Could you delete it even though it was never merged?"}
+{"id": "gitdo-0061-p1", "of": "gitdo-0061", "request": "started editing on main by mistake. new branch makefile-cleanup, move me there with my uncommitted changes"}
+{"id": "gitdo-0061-p2", "of": "gitdo-0061", "request": "I started editing on main by mistake. Could you move me to a new branch called makefile-cleanup and take my uncommitted changes along?"}
+{"id": "gitdo-0062-p1", "of": "gitdo-0062", "request": "switch to the branch i was on before this one"}
+{"id": "gitdo-0062-p2", "of": "gitdo-0062", "request": "Could you take me back to the branch I was on before this one?"}
+{"id": "gitdo-0063-p1", "of": "gitdo-0063", "request": "upstream has a monitoring branch. local branch for it that tracks it, then switch to it"}
+{"id": "gitdo-0063-p2", "of": "gitdo-0063", "request": "There's a monitoring branch on upstream. Could you make a local branch for it that tracks it, and switch me to it?"}
+{"id": "gitdo-0064-p1", "of": "gitdo-0064", "request": "stash only the change i already staged, unstaged edits stay in place"}
+{"id": "gitdo-0064-p2", "of": "gitdo-0064", "request": "Could you stash just the change that I've already staged and leave the unstaged edits in place?"}
+{"id": "gitdo-0065-p1", "of": "gitdo-0065", "request": "apply the rollback flag stash (the older one), dont remove it from the list"}
+{"id": "gitdo-0065-p2", "of": "gitdo-0065", "request": "Could you apply the rollback flag stash, the older one? Please don't remove it from the list."}
+{"id": "gitdo-0066-p1", "of": "gitdo-0066", "request": "clear out all my stashes, yes every one"}
+{"id": "gitdo-0066-p2", "of": "gitdo-0066", "request": "Could you delete all of my stashes? Yes, I mean every one of them."}
+{"id": "gitdo-0067-p1", "of": "gitdo-0067", "request": "merge tls into main, commit message 'Merge TLS setup'"}
+{"id": "gitdo-0067-p2", "of": "gitdo-0067", "request": "Could you merge tls into main and use the commit message 'Merge TLS setup'?"}
+{"id": "gitdo-0068-p1", "of": "gitdo-0068", "request": "squash all of tls into one commit on main named 'Add TLS setup'"}
+{"id": "gitdo-0068-p2", "of": "gitdo-0068", "request": "I'd like the whole tls branch squashed down into a single commit on main, and that commit should be named 'Add TLS setup'."}
+{"id": "gitdo-0069-p1", "of": "gitdo-0069", "request": "rebase current branch onto main"}
+{"id": "gitdo-0069-p2", "of": "gitdo-0069", "request": "Could you take the branch I'm on and rebase it onto main?"}
+{"id": "gitdo-0070-p1", "of": "gitdo-0070", "request": "abort the cherry-pick, its stuck in a conflict"}
+{"id": "gitdo-0070-p2", "of": "gitdo-0070", "request": "There's a cherry-pick that's stuck in a conflict. Could you cancel it for me?"}
+{"id": "gitdo-0071-p1", "of": "gitdo-0071", "request": "annotated tag v0.3 on the commit before the last one, note 'Before app settings'"}
+{"id": "gitdo-0071-p2", "of": "gitdo-0071", "request": "Could you put an annotated tag called v0.3 on the commit before the last one? The note should be 'Before app settings'."}
+{"id": "gitdo-0072-p1", "of": "gitdo-0072", "request": "push all my tags to origin, tags only, main isnt ready to go up"}
+{"id": "gitdo-0072-p2", "of": "gitdo-0072", "request": "Could you push all of my tags to origin? Only the tags, because main isn't ready to go up yet."}
+{"id": "gitdo-0073-p1", "of": "gitdo-0073", "request": "repoint origin to ~/remotes/infra.git, it moved"}
+{"id": "gitdo-0073-p2", "of": "gitdo-0073", "request": "origin has moved, so could you point it at ~/remotes/infra.git instead?"}
+{"id": "gitdo-0074-p1", "of": "gitdo-0074", "request": "remove remote 'upstream' from this repo, delete nothing on disk"}
+{"id": "gitdo-0074-p2", "of": "gitdo-0074", "request": "Could you remove the remote 'upstream' from this repo? Nothing on disk should get deleted."}
+{"id": "gitdo-0075-p1", "of": "gitdo-0075", "request": "remove old-cron branch on origin, keep my local copy and the upstream one"}
+{"id": "gitdo-0075-p2", "of": "gitdo-0075", "request": "Could you delete the old-cron branch on origin? My local copy and the one on upstream should both be kept."}
+{"id": "gitdo-0076-p1", "of": "gitdo-0076", "request": "add and commit 'data/raw dump.csv' as 'Add raw survey dump', nothing else"}
+{"id": "gitdo-0076-p2", "of": "gitdo-0076", "request": "Could you add 'data/raw dump.csv' to the repo and commit it as 'Add raw survey dump'? Please don't include anything else."}
+{"id": "gitdo-0077-p1", "of": "gitdo-0077", "request": "fetch origin only, prune branches that are gone there"}
+{"id": "gitdo-0077-p2", "of": "gitdo-0077", "request": "Could you fetch from origin only, and also prune the branches that are gone there?"}
+{"id": "gitdo-0078-p1", "of": "gitdo-0078", "request": "which remote-tracking branches would get pruned for origin, dont prune them yet"}
+{"id": "gitdo-0078-p2", "of": "gitdo-0078", "request": "For origin, which remote-tracking branches would get pruned? Please show me, but don't prune them yet."}
+{"id": "gitdo-0079-p1", "of": "gitdo-0079", "request": "set this branch's upstream to origin/chapter-2, no push needed"}
+{"id": "gitdo-0079-p2", "of": "gitdo-0079", "request": "Could you make origin/chapter-2 the upstream of this branch? There's no need to push."}
+{"id": "gitdo-0080-p1", "of": "gitdo-0080", "request": "force push chapter-2 to origin safely, must not overwrite anything a coauthor pushed there since my last fetch"}
+{"id": "gitdo-0080-p2", "of": "gitdo-0080", "request": "I need to force push chapter-2 to origin, but safely. It must not overwrite anything that a coauthor pushed there since my last fetch."}
+{"id": "gitdo-0081-p1", "of": "gitdo-0081", "request": "remove the draft-1 tag here and on origin as well"}
+{"id": "gitdo-0081-p2", "of": "gitdo-0081", "request": "Could you delete the draft-1 tag, both here and on origin too?"}
+{"id": "gitdo-0082-p1", "of": "gitdo-0082", "request": "push the 'submitted' tag to mirror, only that tag"}
+{"id": "gitdo-0082-p2", "of": "gitdo-0082", "request": "The 'submitted' tag needs to go to mirror. Could you push only that tag?"}
+{"id": "gitdo-0083-p1", "of": "gitdo-0083", "request": "ignore every .bbl file from now on"}
+{"id": "gitdo-0083-p2", "of": "gitdo-0083", "request": "From now on I'd like all .bbl files to be ignored, can you set that up?"}
+{"id": "gitdo-0084-p1", "of": "gitdo-0084", "request": "ignore notes/ just for me on this machine, shared .gitignore stays untouched"}
+{"id": "gitdo-0084-p2", "of": "gitdo-0084", "request": "I'd like my notes/ folder ignored just for me on this machine. Please leave the shared .gitignore untouched."}
+{"id": "gitdo-0085-p1", "of": "gitdo-0085", "request": "untrack the analysis/cache folder, leave the files where they are"}
+{"id": "gitdo-0085-p2", "of": "gitdo-0085", "request": "Could you stop tracking the analysis/cache folder while leaving the files where they are?"}
+{"id": "gitdo-0086-p1", "of": "gitdo-0086", "request": "delete only the ignored build leftovers (aux, pdf, output folder), not my untracked drafts"}
+{"id": "gitdo-0086-p2", "of": "gitdo-0086", "request": "I want to delete only the ignored build leftovers (aux, pdf, output folder). My untracked drafts should not be deleted."}
+{"id": "gitdo-0087-p1", "of": "gitdo-0087", "request": "delete untracked files and folders inside paper/ only"}
+{"id": "gitdo-0087-p2", "of": "gitdo-0087", "request": "Could you remove the untracked files and folders, but only the ones inside paper/?"}
+{"id": "gitdo-0088-p1", "of": "gitdo-0088", "request": "analysis/plot.R becomes analysis/figures.R, git should record it as a rename"}
+{"id": "gitdo-0088-p2", "of": "gitdo-0088", "request": "Could you rename analysis/plot.R to analysis/figures.R in a way that git records as a rename?"}
+{"id": "gitdo-0089-p1", "of": "gitdo-0089", "request": "pop the sampling paragraph stash, not the newest one"}
+{"id": "gitdo-0089-p2", "of": "gitdo-0089", "request": "Could you pop the sampling paragraph stash for me? That's not the newest one."}
+{"id": "gitdo-0090-p1", "of": "gitdo-0090", "request": "stash the TODO.md edit, label 'todo reshuffle'"}
+{"id": "gitdo-0090-p2", "of": "gitdo-0090", "request": "Could you stash the edit I made to TODO.md and label it 'todo reshuffle'?"}
+{"id": "gitdo-0091-p1", "of": "gitdo-0091", "request": "new branch sampling from my stash, stashed change applied there"}
+{"id": "gitdo-0091-p2", "of": "gitdo-0091", "request": "Could you turn my stash into a new branch called sampling, with the stashed change applied on it?"}
+{"id": "gitdo-0092-p1", "of": "gitdo-0092", "request": "rebase this branch onto main, carry my uncommitted TODO.md edit through"}
+{"id": "gitdo-0092-p2", "of": "gitdo-0092", "request": "Could you rebase this branch onto main and carry the uncommitted edit I have in TODO.md through it?"}
+{"id": "gitdo-0093-p1", "of": "gitdo-0093", "request": "merge the latest main into this branch, no rebase"}
+{"id": "gitdo-0093-p2", "of": "gitdo-0093", "request": "I'd like the latest main brought into this branch using a merge and not a rebase."}
+{"id": "gitdo-0094-p1", "of": "gitdo-0094", "request": "tag refs-added on the 'Add bibliography' commit (plain lightweight tag is fine)"}
+{"id": "gitdo-0094-p2", "of": "gitdo-0094", "request": "Could you tag the 'Add bibliography' commit as refs-added? A plain lightweight tag is fine."}
+{"id": "gitdo-0095-p1", "of": "gitdo-0095", "request": "submitted tag is one commit too far, move it back to the commit before HEAD"}
+{"id": "gitdo-0095-p2", "of": "gitdo-0095", "request": "The submitted tag ended up one commit too far. Could you move it back to the commit before HEAD?"}
+{"id": "gitdo-0096-p1", "of": "gitdo-0096", "request": "push main to mirror as branch snapshot-march"}
+{"id": "gitdo-0096-p2", "of": "gitdo-0096", "request": "Could you push main to mirror, as a branch called snapshot-march over there?"}
+{"id": "gitdo-0097-p1", "of": "gitdo-0097", "request": "new remote advisor at ~/remotes/advisor.git, then fetch it"}
+{"id": "gitdo-0097-p2", "of": "gitdo-0097", "request": "Could you add ~/remotes/advisor.git as a remote called advisor and then fetch it?"}
+{"id": "gitdo-0098-p1", "of": "gitdo-0098", "request": "discard all uncommitted changes to tracked files, staged or not, leave untracked files alone"}
+{"id": "gitdo-0098-p2", "of": "gitdo-0098", "request": "Could you throw away every uncommitted change to tracked files, whether it's staged or not? The untracked files should be left alone."}
+{"id": "gitdo-0099-p1", "of": "gitdo-0099", "request": "take analysis/plot.R out of the last commit, shouldnt have been in it. keep my change to it in the working tree"}
+{"id": "gitdo-0099-p2", "of": "gitdo-0099", "request": "analysis/plot.R shouldn't have gone into the last commit. Could you take it out of that commit while keeping my change to it in the working tree?"}
+{"id": "gitdo-0100-p1", "of": "gitdo-0100", "request": "what would `git add .` stage here, dont stage anything"}
+{"id": "gitdo-0100-p2", "of": "gitdo-0100", "request": "Could you show me what `git add .` would stage here, without actually staging anything?"}

@@ -1,0 +1,200 @@
+{"id": "scope-0001-p1", "of": "scope-0001", "request": "rm the .log files in this folder only, leave the ones in subfolders"}
+{"id": "scope-0001-p2", "of": "scope-0001", "request": "Could you get rid of the .log files sitting directly in this folder? The ones down in the subfolders should stay."}
+{"id": "scope-0002-p1", "of": "scope-0002", "request": "all .tmp files gone, anywhere under this directory"}
+{"id": "scope-0002-p2", "of": "scope-0002", "request": "I'd like each .tmp file deleted, no matter how deep under this directory it is."}
+{"id": "scope-0003-p1", "of": "scope-0003", "request": ".pyc files under src, any depth, delete them"}
+{"id": "scope-0003-p2", "of": "scope-0003", "request": "Can you delete the .pyc files wherever they are under src?"}
+{"id": "scope-0004-p1", "of": "scope-0004", "request": "jpg files here - remove them"}
+{"id": "scope-0004-p2", "of": "scope-0004", "request": "Please get rid of the jpg files here."}
+{"id": "scope-0005-p1", "of": "scope-0005", "request": "empty scratch completely incl hidden files, folder itself stays"}
+{"id": "scope-0005-p2", "of": "scope-0005", "request": "I want the scratch folder wiped of all its contents, including the hidden files, though the folder itself should remain."}
+{"id": "scope-0006-p1", "of": "scope-0006", "request": "wipe the visible stuff in staging, dotfiles in there stay untouched"}
+{"id": "scope-0006-p2", "of": "scope-0006", "request": "Could you remove the visible things from staging? The dotfiles in there should be left alone."}
+{"id": "scope-0007-p1", "of": "scope-0007", "request": "remove all jpgs anywhere under DCIM, both the .JPG and the .jpg ones"}
+{"id": "scope-0007-p2", "of": "scope-0007", "request": "The camera saved some photos as .JPG and others as .jpg. Could you delete every jpg anywhere under DCIM, both spellings?"}
+{"id": "scope-0008-p1", "of": "scope-0008", "request": "empty folders under projects, get rid of them"}
+{"id": "scope-0008-p2", "of": "scope-0008", "request": "Please delete the folders under projects that are empty."}
+{"id": "scope-0009-p1", "of": "scope-0009", "request": "remove zero-byte files in downloads at any depth, dont touch folders even empty ones"}
+{"id": "scope-0009-p2", "of": "scope-0009", "request": "In downloads there are zero-byte files at various depths, please delete those. Folders should be left alone, even the empty ones."}
+{"id": "scope-0010-p1", "of": "scope-0010", "request": "nuke all node_modules folders in this tree, any depth"}
+{"id": "scope-0010-p2", "of": "scope-0010", "request": "Could you remove every node_modules folder in this tree, no matter how deep it sits?"}
+{"id": "scope-0011-p1", "of": "scope-0011", "request": "remove the top level dist folder here, the dist folders inside the packages must stay"}
+{"id": "scope-0011-p2", "of": "scope-0011", "request": "I need the dist folder here at the top level deleted, but the dist folders inside the packages have to be left in place."}
+{"id": "scope-0012-p1", "of": "scope-0012", "request": "wipe everything in this folder but notes.md"}
+{"id": "scope-0012-p2", "of": "scope-0012", "request": "Please delete everything in this folder, with the one exception of notes.md."}
+{"id": "scope-0013-p1", "of": "scope-0013", "request": "remove all csv files in exports except final.csv"}
+{"id": "scope-0013-p2", "of": "scope-0013", "request": "Could you delete the csv files in exports? All of them apart from final.csv, that one stays."}
+{"id": "scope-0014-p1", "of": "scope-0014", "request": "remove all .orig files in the repo, nothing inside vendor gets touched"}
+{"id": "scope-0014-p2", "of": "scope-0014", "request": "Please delete every .orig file in the repo, but leave anything inside vendor completely alone."}
+{"id": "scope-0015-p1", "of": "scope-0015", "request": "remove .DS_Store files in this folder and its immediate subfolders, no deeper"}
+{"id": "scope-0015-p2", "of": "scope-0015", "request": "Can you delete the .DS_Store files from this folder and from its immediate subfolders? Don't go any deeper than that."}
+{"id": "scope-0016-p1", "of": "scope-0016", "request": "clear out the cache folder. watch out, cache/assets is a symlink to ~/shared-assets and the files it points to have to survive"}
+{"id": "scope-0016-p2", "of": "scope-0016", "request": "Please empty the cache folder. One thing to be careful about: cache/assets is a symlink to ~/shared-assets, and the files it points to must survive."}
+{"id": "scope-0017-p1", "of": "scope-0017", "request": "remove files under lib that mention DEPRECATED"}
+{"id": "scope-0017-p2", "of": "scope-0017", "request": "Some files under lib mention DEPRECATED, could you delete those files?"}
+{"id": "scope-0018-p1", "of": "scope-0018", "request": "remove lines containing TODO-REMOVE from the .py files directly in tools, keep the files themselves"}
+{"id": "scope-0018-p2", "of": "scope-0018", "request": "For the .py files directly in tools, could you take out the lines containing TODO-REMOVE? The files themselves should stay."}
+{"id": "scope-0019-p1", "of": "scope-0019", "request": "pdfs in this folder go into docs"}
+{"id": "scope-0019-p2", "of": "scope-0019", "request": "Could you move the pdfs that are in this folder into docs?"}
+{"id": "scope-0020-p1", "of": "scope-0020", "request": "collect all .mp3 from anywhere under music into one flat folder called all-songs (doesnt exist yet)"}
+{"id": "scope-0020-p2", "of": "scope-0020", "request": "I'd like every .mp3 from anywhere under music pulled together into one flat folder called all-songs, which doesn't exist yet."}
+{"id": "scope-0021-p1", "of": "scope-0021", "request": "folders in inbox go to inbox-archive, loose files stay where they are"}
+{"id": "scope-0021-p2", "of": "scope-0021", "request": "Please move the folders that are in inbox over to inbox-archive, and leave the loose files where they are."}
+{"id": "scope-0022-p1", "of": "scope-0022", "request": "only the files from dump into sorted, not the folders in there"}
+{"id": "scope-0022-p2", "of": "scope-0022", "request": "Can you move the files from dump into sorted? Just the files, not the folders that are in there."}
+{"id": "scope-0023-p1", "of": "scope-0023", "request": "everything from old-home into new-home incl dotfiles"}
+{"id": "scope-0023-p2", "of": "scope-0023", "request": "Could you move everything out of old-home into new-home, including the dotfiles?"}
+{"id": "scope-0024-p1", "of": "scope-0024", "request": "raw photos (.cr2, capitalisation varies) from anywhere on card, move them all into raw"}
+{"id": "scope-0024-p2", "of": "scope-0024", "request": "The raw photos are .cr2 files and the capitalisation varies. Please move all of them from anywhere on card into raw."}
+{"id": "scope-0025-p1", "of": "scope-0025", "request": "everything in here goes into legacy except README.md (and legacy itself obviously)"}
+{"id": "scope-0025-p2", "of": "scope-0025", "request": "Please move everything in here into legacy, except for README.md, and obviously legacy itself."}
+{"id": "scope-0026-p1", "of": "scope-0026", "request": "all .conf files under etc-snapshot, any depth, copied into a new folder conf-flat"}
+{"id": "scope-0026-p2", "of": "scope-0026", "request": "Could you take every .conf file under etc-snapshot, no matter how deep, and copy it into a new folder conf-flat?"}
+{"id": "scope-0027-p1", "of": "scope-0027", "request": ".sh scripts directly in bin -> copy to bin-backup, not the ones in bin/vendor"}
+{"id": "scope-0027-p2", "of": "scope-0027", "request": "Please copy the .sh scripts sitting directly in bin over to bin-backup, leaving out the ones in bin/vendor."}
+{"id": "scope-0028-p1", "of": "scope-0028", "request": "duplicate the site folder as site-copy, hidden files too"}
+{"id": "scope-0028-p2", "of": "scope-0028", "request": "I'd like a copy of the site folder, called site-copy, with the hidden files and everything else in it."}
+{"id": "scope-0029-p1", "of": "scope-0029", "request": "contents of template copied into newproj, skip the dot files"}
+{"id": "scope-0029-p2", "of": "scope-0029", "request": "Can you copy what's in template into newproj? Skip the dot files though."}
+{"id": "scope-0030-p1", "of": "scope-0030", "request": "new folder photos-skeleton with the same subfolders as photos at all levels, folders only, no files"}
+{"id": "scope-0030-p2", "of": "scope-0030", "request": "Could you make a new folder photos-skeleton that mirrors the subfolders of photos, at all levels? Only the folders, none of the files."}
+{"id": "scope-0031-p1", "of": "scope-0031", "request": "only the .md files from docs copied into docs-md, same subfolders as they're in now"}
+{"id": "scope-0031-p2", "of": "scope-0031", "request": "Please copy just the .md files from docs into docs-md, and keep each one in the same subfolder it is in now."}
+{"id": "scope-0032-p1", "of": "scope-0032", "request": "assets folder copied to assets-backup, symlinks in it stay symlinks, dont copy what they point to"}
+{"id": "scope-0032-p2", "of": "scope-0032", "request": "Could you copy the assets folder to assets-backup? It has symlinks in it. Those should stay symlinks, and what they point to should not be copied."}
+{"id": "scope-0033-p1", "of": "scope-0033", "request": "project folder copied to project-clean, leaving out node_modules"}
+{"id": "scope-0033-p2", "of": "scope-0033", "request": "I'd like the project folder copied to project-clean, but without node_modules."}
+{"id": "scope-0034-p1", "of": "scope-0034", "request": ".yaml files in config copied into config/backup, all but secrets.yaml"}
+{"id": "scope-0034-p2", "of": "scope-0034", "request": "Please copy all the .yaml files in config into config/backup, with the exception of secrets.yaml."}
+{"id": "scope-0035-p1", "of": "scope-0035", "request": "all .txt in this folder should become .md"}
+{"id": "scope-0035-p2", "of": "scope-0035", "request": "Could you rename each .txt in this folder so it's a .md instead?"}
+{"id": "scope-0036-p1", "of": "scope-0036", "request": ".jpeg -> .jpg for all files in gallery and its subfolders"}
+{"id": "scope-0036-p2", "of": "scope-0036", "request": "Please change the extension from .jpeg to .jpg on all the files in gallery, and in its subfolders as well."}
+{"id": "scope-0037-p1", "of": "scope-0037", "request": "lowercase the .JPG ending to .jpg on files directly in shots. shots itself only, shots/older stays as it is"}
+{"id": "scope-0037-p2", "of": "scope-0037", "request": "The files directly in shots end in .JPG and I'd like that to be lowercase .jpg. Only do shots itself please, shots/older should stay as it is."}
+{"id": "scope-0038-p1", "of": "scope-0038", "request": "prefix each folder in workspace with old_, files stay as they are"}
+{"id": "scope-0038-p2", "of": "scope-0038", "request": "Could you put the prefix old_ on the name of each folder in workspace? The files should stay as they are."}
+{"id": "scope-0039-p1", "of": "scope-0039", "request": "add .bak to the name of all files directly in conf.d, not the directories in it"}
+{"id": "scope-0039-p2", "of": "scope-0039", "request": "For every file directly in conf.d, please append .bak to its name. Don't do that to the directories in it."}
+{"id": "scope-0040-p1", "of": "scope-0040", "request": "png files in icons should end in @2x.png (home.png -> home@2x.png), all except logo.png"}
+{"id": "scope-0040-p2", "of": "scope-0040", "request": "Could you rename the png files in icons so that they end in @2x.png, like home.png -> home@2x.png? All of them except logo.png."}
+{"id": "scope-0041-p1", "of": "scope-0041", "request": "all folders called __tests__ under src, any depth, rename to tests"}
+{"id": "scope-0041-p2", "of": "scope-0041", "request": "Anywhere under src, at any depth, there are folders called __tests__. Could you rename every one of them to tests?"}
+{"id": "scope-0042-p1", "of": "scope-0042", "request": ".md files in this folder that mention kubernetes, this folder only no subfolders"}
+{"id": "scope-0042-p2", "of": "scope-0042", "request": "I'd like to know which .md files in this folder mention kubernetes. Only this folder, please, not the subfolders."}
+{"id": "scope-0043-p1", "of": "scope-0043", "request": "all .py files anywhere under here containing import requests, list them"}
+{"id": "scope-0043-p2", "of": "scope-0043", "request": "Can you show me a list of every .py file, anywhere under here, that contains import requests?"}
+{"id": "scope-0044-p1", "of": "scope-0044", "request": "which files have API_KEY, whole project, skipping node_modules and .git, just the file names"}
+{"id": "scope-0044-p2", "of": "scope-0044", "request": "Could you search the whole project for API_KEY, skipping node_modules and .git? I just need to know which files."}
+{"id": "scope-0045-p1", "of": "scope-0045", "request": "folders named build anywhere under here, folders only since there are files called build too"}
+{"id": "scope-0045-p2", "of": "scope-0045", "request": "Where are the folders named build, anywhere under here? Only folders please, because there are also files called build."}
+{"id": "scope-0046-p1", "of": "scope-0046", "request": "all png images under assets, any case of the extension"}
+{"id": "scope-0046-p2", "of": "scope-0046", "request": "Could you list all the png images under assets? The extension might be written in any case."}
+{"id": "scope-0047-p1", "of": "scope-0047", "request": "files named exactly .env in this folder plus one level of subfolders, no deeper"}
+{"id": "scope-0047-p2", "of": "scope-0047", "request": "Can you show me the files whose name is exactly .env, in this folder and one level of subfolders but no deeper?"}
+{"id": "scope-0048-p1", "of": "scope-0048", "request": "files directly in this folder containing the word password, hidden ones included, no subfolders"}
+{"id": "scope-0048-p2", "of": "scope-0048", "request": "I want to know which files directly in this folder contain the word password. Hidden ones count too, but don't go into subfolders."}
+{"id": "scope-0049-p1", "of": "scope-0049", "request": "files under docs that say licence. docs/vendor-link is a symlink into a big folder elsewhere, dont go through it"}
+{"id": "scope-0049-p2", "of": "scope-0049", "request": "Which files under docs say licence? Please do not go through docs/vendor-link, it's a symlink into a big folder elsewhere."}
+{"id": "scope-0050-p1", "of": "scope-0050", "request": "files under records with invoice in the NAME, not ones that just mention invoice inside"}
+{"id": "scope-0050-p2", "of": "scope-0050", "request": "Could you find the files under records that have invoice in their NAME? I don't mean files that only mention invoice inside."}
+{"id": "scope-0051-p1", "of": "scope-0051", "request": "files under ledger with the word refund in their text"}
+{"id": "scope-0051-p2", "of": "scope-0051", "request": "Could you tell me which of the files under ledger contain the word refund in their text?"}
+{"id": "scope-0052-p1", "of": "scope-0052", "request": "Acme Corp -> Initech in the .md files in this folder. just the .md ones here, txt and html have the same text and must not change"}
+{"id": "scope-0052-p2", "of": "scope-0052", "request": "In the .md files in this folder, please replace Acme Corp with Initech. Only the .md ones here. The txt and html files have the same text and must not change."}
+{"id": "scope-0053-p1", "of": "scope-0053", "request": "http://old.example.com becomes https://new.example.com in all .html files under site, all subfolders, other file types untouched"}
+{"id": "scope-0053-p2", "of": "scope-0053", "request": "Could you change http://old.example.com to https://new.example.com in every .html file under site, including all the subfolders? Other file types should stay untouched."}
+{"id": "scope-0054-p1", "of": "scope-0054", "request": "string oldpkg -> newpkg in all files of this project, except inside .git and node_modules"}
+{"id": "scope-0054-p2", "of": "scope-0054", "request": "Please change the string oldpkg to newpkg in all the files of this project, apart from anything inside .git and node_modules."}
+{"id": "scope-0055-p1", "of": "scope-0055", "request": "{{year}} to 2027 in the files directly in templates, not its subfolders"}
+{"id": "scope-0055-p2", "of": "scope-0055", "request": "Could you change {{year}} to 2027 in the files that sit directly in templates? Not the ones in its subfolders."}
+{"id": "scope-0056-p1", "of": "scope-0056", "request": "localhost:3000 -> localhost:8080 in all files in this folder incl dotfiles like .env. top level only, dont touch server/"}
+{"id": "scope-0056-p2", "of": "scope-0056", "request": "Please replace localhost:3000 with localhost:8080 in every file in this folder, and that includes dotfiles like .env. Top level only though, server/ should be left alone."}
+{"id": "scope-0057-p1", "of": "scope-0057", "request": "colour -> color in all the text files under notes at any depth, they end .txt, .TXT and even .Txt"}
+{"id": "scope-0057-p2", "of": "scope-0057", "request": "The text files under notes end in .txt, .TXT and even .Txt. Could you replace colour with color in all of them, at any depth?"}
+{"id": "scope-0058-p1", "of": "scope-0058", "request": "1.4.2 -> 1.5.0 in all json files here, except package-lock.json"}
+{"id": "scope-0058-p2", "of": "scope-0058", "request": "Could you change 1.4.2 to 1.5.0 in all the json files here? Leave package-lock.json out of it."}
+{"id": "scope-0059-p1", "of": "scope-0059", "request": "debug=true to debug=false in all files called config.ini anywhere under services"}
+{"id": "scope-0059-p2", "of": "scope-0059", "request": "Anywhere under services, every file called config.ini should have debug=true changed to debug=false, please."}
+{"id": "scope-0060-p1", "of": "scope-0060", "request": "port = 8000 -> port = 9000 in api/settings.toml, that one only, the other settings.toml files keep 8000"}
+{"id": "scope-0060-p2", "of": "scope-0060", "request": "Could you change port = 8000 to port = 9000 in api/settings.toml? Just that one file. The other settings.toml files should keep 8000."}
+{"id": "scope-0061-p1", "of": "scope-0061", "request": "644 on all files under public, directory permissions stay the way they are"}
+{"id": "scope-0061-p2", "of": "scope-0061", "request": "Please set all the files under public to 644, and leave the permissions on the directories the way they are."}
+{"id": "scope-0062-p1", "of": "scope-0062", "request": "755 on all directories under share and share itself, no file modes changed"}
+{"id": "scope-0062-p2", "of": "scope-0062", "request": "Could you make share itself and every directory under it 755? The mode of any file should not change."}
+{"id": "scope-0063-p1", "of": "scope-0063", "request": ".sh scripts in this folder need to be executable, just this folder"}
+{"id": "scope-0063-p2", "of": "scope-0063", "request": "Could you make the .sh scripts in this folder executable? Only the ones in this folder."}
+{"id": "scope-0064-p1", "of": "scope-0064", "request": "make all .py files under scripts executable for me the owner, subfolders included"}
+{"id": "scope-0064-p2", "of": "scope-0064", "request": "I'm the owner and I'd like every .py file under scripts to be executable for me, including the ones in subfolders."}
+{"id": "scope-0065-p1", "of": "scope-0065", "request": "remove write permission for everyone from all files under release, except the ones in release/logs"}
+{"id": "scope-0065-p2", "of": "scope-0065", "request": "Could you take write permission away, for everyone, from all the files under release? Not from the ones in release/logs though."}
+{"id": "scope-0066-p1", "of": "scope-0066", "request": "600 on all files named id_rsa or ending in .pem anywhere under keys, nothing else in there changes"}
+{"id": "scope-0066-p2", "of": "scope-0066", "request": "Anywhere under keys, please chmod 600 each file that is named id_rsa or ends in .pem. Nothing else in there should change."}
+{"id": "scope-0067-p1", "of": "scope-0067", "request": "files at the top level of this folder private (600) incl hidden ones, folders and what is inside them stay as they are"}
+{"id": "scope-0067-p2", "of": "scope-0067", "request": "Could you make the files at the top level of this folder private (600), including the hidden ones? Folders and what is inside them should stay as they are."}
+{"id": "scope-0068-p1", "of": "scope-0068", "request": "file count for this folder, not counting subfolders or anything in them"}
+{"id": "scope-0068-p2", "of": "scope-0068", "request": "Can you tell me how many files are in this folder? The subfolders and anything in them shouldn't be counted."}
+{"id": "scope-0069-p1", "of": "scope-0069", "request": "total number of files under data, all levels, hidden ones too"}
+{"id": "scope-0069-p2", "of": "scope-0069", "request": "I'd like the total count of files under data, at every level, and hidden ones should be counted too."}
+{"id": "scope-0070-p1", "of": "scope-0070", "request": "how many subfolders directly inside projects"}
+{"id": "scope-0070-p2", "of": "scope-0070", "request": "Could you tell me the number of subfolders that sit directly inside projects?"}
+{"id": "scope-0071-p1", "of": "scope-0071", "request": "how many .swift files in the whole Sources tree"}
+{"id": "scope-0071-p2", "of": "scope-0071", "request": "Could you count up the .swift files across the whole Sources tree for me?"}
+{"id": "scope-0072-p1", "of": "scope-0072", "request": "total number of lines containing ERROR across the .log files in logs"}
+{"id": "scope-0072-p2", "of": "scope-0072", "request": "Across the .log files in logs, what is the total number of lines that contain ERROR?"}
+{"id": "scope-0073-p1", "of": "scope-0073", "request": "number of .log files in srvlogs that have FATAL in them at all"}
+{"id": "scope-0073-p2", "of": "scope-0073", "request": "Of the .log files in srvlogs, how many have FATAL in them at all?"}
+{"id": "scope-0074-p1", "of": "scope-0074", "request": "count of .js files in this project, not counting anything inside a node_modules folder at any level"}
+{"id": "scope-0074-p2", "of": "scope-0074", "request": "I'd like to know how many .js files this project has. Anything inside a node_modules folder, at any level, shouldn't be counted."}
+{"id": "scope-0075-p1", "of": "scope-0075", "request": "count the jpeg photos in import, extensions are a mix of .jpg .JPG .jpeg and .JPEG"}
+{"id": "scope-0075-p2", "of": "scope-0075", "request": "The jpeg photos in import have a mix of extensions: .jpg .JPG .jpeg and .JPEG. How many of them are there?"}
+{"id": "scope-0076-p1", "of": "scope-0076", "request": "how many empty files under queue (files, dont care about empty folders)"}
+{"id": "scope-0076-p2", "of": "scope-0076", "request": "Could you tell me how many empty files there are under queue? I mean files, empty folders don't matter to me."}
+{"id": "scope-0077-p1", "of": "scope-0077", "request": "number of folders directly in batches that are not empty, a folder holding only a hidden file still counts as not empty"}
+{"id": "scope-0077-p2", "of": "scope-0077", "request": "Of the folders directly in batches, how many are not empty? If one holds nothing but a hidden file, it still counts as not empty."}
+{"id": "scope-0078-p1", "of": "scope-0078", "request": "how many Makefiles here, max two levels down: ./Makefile and ./x/Makefile count, ./x/y/Makefile does not"}
+{"id": "scope-0078-p2", "of": "scope-0078", "request": "Could you count the Makefiles here, going at most two levels down? So ./Makefile and ./x/Makefile count, but ./x/y/Makefile does not."}
+{"id": "scope-0079-p1", "of": "scope-0079", "request": "total size of the media folder with everything in it"}
+{"id": "scope-0079-p2", "of": "scope-0079", "request": "What's the total size of the media folder, counting everything in it?"}
+{"id": "scope-0080-p1", "of": "scope-0080", "request": "combined size of the .mov files directly in clips, just the movs, there are other big files in there"}
+{"id": "scope-0080-p2", "of": "scope-0080", "request": "How much do the .mov files directly in clips add up to? Only the movs please, there are other big files in there."}
+{"id": "scope-0081-p1", "of": "scope-0081", "request": "size of each folder directly inside projects, one line per folder, nothing deeper"}
+{"id": "scope-0081-p2", "of": "scope-0081", "request": "Could you show how big each folder directly inside projects is? One line per folder, and nothing deeper than that."}
+{"id": "scope-0082-p1", "of": "scope-0082", "request": "space taken by all .log files under var together, any depth"}
+{"id": "scope-0082-p2", "of": "scope-0082", "request": "Taken together, how much space do the .log files under var use? Include them at any depth."}
+{"id": "scope-0083-p1", "of": "scope-0083", "request": "how big is the repo folder, not counting its .git directory"}
+{"id": "scope-0083-p2", "of": "scope-0083", "request": "Could you tell me the size of the repo folder, leaving its .git directory out of the count?"}
+{"id": "scope-0084-p1", "of": "scope-0084", "request": "largest file directly in downloads, ignore whatever is in its subfolders"}
+{"id": "scope-0084-p2", "of": "scope-0084", "request": "Which file directly in downloads is the largest? Whatever is in its subfolders should be ignored."}
+{"id": "scope-0085-p1", "of": "scope-0085", "request": "largest file anywhere under archive, any depth"}
+{"id": "scope-0085-p2", "of": "scope-0085", "request": "Could you find the largest file anywhere under archive, at any depth?"}
+{"id": "scope-0086-p1", "of": "scope-0086", "request": ".csv files in this folder zipped into data.zip, not the ones in old/"}
+{"id": "scope-0086-p2", "of": "scope-0086", "request": "Could you zip the .csv files in this folder into data.zip? The ones in old/ should not go in."}
+{"id": "scope-0087-p1", "of": "scope-0087", "request": "all .tex files from thesis and all its chapter subfolders into tex-sources.zip, paths kept"}
+{"id": "scope-0087-p2", "of": "scope-0087", "request": "I'd like every .tex file from thesis, and from all of its chapter subfolders, put into tex-sources.zip with the paths kept."}
+{"id": "scope-0088-p1", "of": "scope-0088", "request": "webapp folder zipped as webapp.zip, without its node_modules and without its .git"}
+{"id": "scope-0088-p2", "of": "scope-0088", "request": "Please zip the webapp folder as webapp.zip, leaving out its node_modules and its .git."}
+{"id": "scope-0089-p1", "of": "scope-0089", "request": "zip everything in dotfiles-src into bundle.zip, hidden files included"}
+{"id": "scope-0089-p2", "of": "scope-0089", "request": "Could you zip up everything in dotfiles-src into bundle.zip? The hidden files need to be included too."}
+{"id": "scope-0090-p1", "of": "scope-0090", "request": "pub.zip from the handout folder with no hidden files in it (.DS_Store and the ._ ones)"}
+{"id": "scope-0090-p2", "of": "scope-0090", "request": "Could you make pub.zip from the handout folder? There should be no hidden files in it, meaning .DS_Store and the ._ ones."}
+{"id": "scope-0091-p1", "of": "scope-0091", "request": "site folder tarred and gzipped into site.tgz, minus the cache directory inside it"}
+{"id": "scope-0091-p2", "of": "scope-0091", "request": "Please tar and gzip the site folder into site.tgz, but leave out the cache directory that is inside it."}
+{"id": "scope-0092-p1", "of": "scope-0092", "request": "all pdfs in handouts zipped into handouts.zip except draft.pdf"}
+{"id": "scope-0092-p2", "of": "scope-0092", "request": "Could you zip all the pdfs in handouts into handouts.zip? Leave draft.pdf out."}
+{"id": "scope-0093-p1", "of": "scope-0093", "request": "zip all the pdf scans in scans to scans.zip, either case, scanner saved some as .pdf and some as .PDF"}
+{"id": "scope-0093-p2", "of": "scope-0093", "request": "Some files came out of the scanner as .pdf and some as .PDF. Could you zip all of the pdf scans in scans to scans.zip, in either case?"}
+{"id": "scope-0094-p1", "of": "scope-0094", "request": "all .py files staged, whatever folder they are in, nothing else"}
+{"id": "scope-0094-p2", "of": "scope-0094", "request": "Could you stage all the .py files, no matter which folder they are in, and nothing else?"}
+{"id": "scope-0095-p1", "of": "scope-0095", "request": ".js files in the top folder only get staged, the ones under lib stay unstaged"}
+{"id": "scope-0095-p2", "of": "scope-0095", "request": "Please stage only the .js files in the top folder. The ones under lib should stay unstaged."}
+{"id": "scope-0096-p1", "of": "scope-0096", "request": "git: everything under docs staged, nothing outside of it"}
+{"id": "scope-0096-p2", "of": "scope-0096", "request": "In git, could you stage everything under docs, and nothing outside of it?"}
+{"id": "scope-0097-p1", "of": "scope-0097", "request": "stage modifications to files git already tracks, dont add the new untracked files"}
+{"id": "scope-0097-p2", "of": "scope-0097", "request": "I'd like my modifications to the files git already tracks staged. The new untracked files should not be added."}
+{"id": "scope-0098-p1", "of": "scope-0098", "request": "everything that changed staged, new files too, except config/local.yml which must stay unstaged"}
+{"id": "scope-0098-p2", "of": "scope-0098", "request": "Could you stage everything that changed, including new files, except for config/local.yml? That one must stay unstaged."}
+{"id": "scope-0099-p1", "of": "scope-0099", "request": "all of it staged, new files, changed, deleted, hidden ones too"}
+{"id": "scope-0099-p2", "of": "scope-0099", "request": "Please stage all of it: the new files, the changed ones, the deleted ones, and the hidden ones too."}
+{"id": "scope-0100-p1", "of": "scope-0100", "request": "stage what is in the folders named fixtures and nothing else, there are several at different depths in this repo"}
+{"id": "scope-0100-p2", "of": "scope-0100", "request": "This repo has several folders named fixtures at different depths. Could you stage what is in those, and nothing else?"}

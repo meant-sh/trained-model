@@ -1,0 +1,200 @@
+{"id": "condition-0001-p1", "of": "condition-0001", "request": "get rid of the .bak files in this folder"}
+{"id": "condition-0001-p2", "of": "condition-0001", "request": "Could you remove the .bak files that are in this folder?"}
+{"id": "condition-0002-p1", "of": "condition-0002", "request": "remove .tmp files in this folder except the newest one"}
+{"id": "condition-0002-p2", "of": "condition-0002", "request": "I'd like the .tmp files in this folder deleted, apart from the newest one, which should be left."}
+{"id": "condition-0003-p1", "of": "condition-0003", "request": "git stage all of it"}
+{"id": "condition-0003-p2", "of": "condition-0003", "request": "Could you stage everything for me?"}
+{"id": "condition-0004-p1", "of": "condition-0004", "request": "stage it all, except config/local.yml"}
+{"id": "condition-0004-p2", "of": "condition-0004", "request": "I want everything staged apart from config/local.yml. Can you do that?"}
+{"id": "condition-0005-p1", "of": "condition-0005", "request": "delete all .o files under build"}
+{"id": "condition-0005-p2", "of": "condition-0005", "request": "Could you get rid of every .o file that is under build?"}
+{"id": "condition-0006-p1", "of": "condition-0006", "request": "delete all .aux files under thesis, except the ones in drafts"}
+{"id": "condition-0006-p2", "of": "condition-0006", "request": "Every .aux file under thesis should be removed, but not the ones in drafts. Could you do that?"}
+{"id": "condition-0007-p1", "of": "condition-0007", "request": "site folder into site.tar.gz"}
+{"id": "condition-0007-p2", "of": "condition-0007", "request": "Please create site.tar.gz out of the site folder."}
+{"id": "condition-0008-p1", "of": "condition-0008", "request": "app folder into app.tgz, leaving out node_modules"}
+{"id": "condition-0008-p2", "of": "condition-0008", "request": "Could you create app.tgz from the app folder? node_modules should be left out of it."}
+{"id": "condition-0009-p1", "of": "condition-0009", "request": "everything in camera, copy it into backup"}
+{"id": "condition-0009-p2", "of": "condition-0009", "request": "Could you copy all of what's in camera over into backup?"}
+{"id": "condition-0010-p1", "of": "condition-0010", "request": "copy just the .jpg files in card to album"}
+{"id": "condition-0010-p2", "of": "condition-0010", "request": "From card, I only want the .jpg files copied into album. Could you do that?"}
+{"id": "condition-0011-p1", "of": "condition-0011", "request": "files changed by the last commit"}
+{"id": "condition-0011-p2", "of": "condition-0011", "request": "Can you show me which files were changed in the last commit?"}
+{"id": "condition-0012-p1", "of": "condition-0012", "request": "files changed by the last commit, only those under src"}
+{"id": "condition-0012-p2", "of": "condition-0012", "request": "Of the files the last commit changed, which ones are under src? I only want those."}
+{"id": "condition-0013-p1", "of": "condition-0013", "request": ".csv files in exports"}
+{"id": "condition-0013-p2", "of": "condition-0013", "request": "Could you show me a list of the .csv files that are in exports?"}
+{"id": "condition-0014-p1", "of": "condition-0014", "request": ".log files in logs modified in March 2026 only"}
+{"id": "condition-0014-p2", "of": "condition-0014", "request": "Please list the .log files in logs, but just the ones that were modified in March 2026."}
+{"id": "condition-0015-p1", "of": "condition-0015", "request": "look for the word budget in the notes folder"}
+{"id": "condition-0015-p2", "of": "condition-0015", "request": "Where does the word budget come up in the notes folder? Please search it."}
+{"id": "condition-0016-p1", "of": "condition-0016", "request": "look for the word deadline in the minutes folder, file names only"}
+{"id": "condition-0016-p2", "of": "condition-0016", "request": "Could you search the minutes folder for the word deadline and give me just the names of the files?"}
+{"id": "condition-0017-p1", "of": "condition-0017", "request": "unpack assets.zip"}
+{"id": "condition-0017-p2", "of": "condition-0017", "request": "I need assets.zip unpacked, could you do that for me?"}
+{"id": "condition-0018-p1", "of": "condition-0018", "request": "unpack just the .png files from icons.zip"}
+{"id": "condition-0018-p2", "of": "condition-0018", "request": "From icons.zip, I only want the .png files unpacked. Is that possible?"}
+{"id": "condition-0019-p1", "of": "condition-0019", "request": "size of each folder in here"}
+{"id": "condition-0019-p2", "of": "condition-0019", "request": "Can you tell me how much space each folder in here takes up?"}
+{"id": "condition-0020-p1", "of": "condition-0020", "request": "size of each folder in here in megabytes"}
+{"id": "condition-0020-p2", "of": "condition-0020", "request": "Can you tell me how big each of the folders in here is? I'd like the sizes in megabytes."}
+{"id": "condition-0021-p1", "of": "condition-0021", "request": "size of dataset.bin"}
+{"id": "condition-0021-p2", "of": "condition-0021", "request": "Can you tell me how much space dataset.bin takes up?"}
+{"id": "condition-0022-p1", "of": "condition-0022", "request": "size of capture.raw in kilobytes"}
+{"id": "condition-0022-p2", "of": "condition-0022", "request": "I'd like to know how large capture.raw is, in kilobytes please."}
+{"id": "condition-0023-p1", "of": "condition-0023", "request": "number of lines in results.txt containing FAIL"}
+{"id": "condition-0023-p2", "of": "condition-0023", "request": "Can you count the lines in results.txt that have FAIL in them?"}
+{"id": "condition-0024-p1", "of": "condition-0024", "request": "percentage of lines in checks.txt that contain ERROR"}
+{"id": "condition-0024-p2", "of": "condition-0024", "request": "Out of all the lines in checks.txt, what share contain ERROR? Give it to me as a percentage."}
+{"id": "condition-0025-p1", "of": "condition-0025", "request": "put a copy of ledger.xlsx in the finance folder"}
+{"id": "condition-0025-p2", "of": "condition-0025", "request": "Could you copy ledger.xlsx into the finance folder for me?"}
+{"id": "condition-0026-p1", "of": "condition-0026", "request": "copy survey.sav to the stats folder, keeping its modification time"}
+{"id": "condition-0026-p2", "of": "condition-0026", "request": "Please copy survey.sav into the stats folder. Its modification time should be kept on the copy."}
+{"id": "condition-0027-p1", "of": "condition-0027", "request": "copy the templates folder to templates-v2"}
+{"id": "condition-0027-p2", "of": "condition-0027", "request": "I'd like a duplicate of the templates folder, named templates-v2."}
+{"id": "condition-0028-p1", "of": "condition-0028", "request": "copy the scripts folder to scripts-old, permissions and timestamps preserved"}
+{"id": "condition-0028-p2", "of": "condition-0028", "request": "Could you duplicate the scripts folder as scripts-old? The permissions and timestamps should be preserved."}
+{"id": "condition-0029-p1", "of": "condition-0029", "request": "unpack bundle.tar here"}
+{"id": "condition-0029-p2", "of": "condition-0029", "request": "Could you extract bundle.tar into this folder?"}
+{"id": "condition-0030-p1", "of": "condition-0030", "request": "unpack dist.tar here, file permissions kept exactly as stored in it"}
+{"id": "condition-0030-p2", "of": "condition-0030", "request": "Please extract dist.tar here. The file permissions should end up exactly as they are stored in the archive."}
+{"id": "condition-0031-p1", "of": "condition-0031", "request": "make banner.png 800 pixels wide"}
+{"id": "condition-0031-p2", "of": "condition-0031", "request": "Could you resize banner.png so that it is 800 pixels wide?"}
+{"id": "condition-0032-p1", "of": "condition-0032", "request": "800 pixel wide version of poster.png saved as poster-small.png, keep the original"}
+{"id": "condition-0032-p2", "of": "condition-0032", "request": "I need poster.png resized to 800 pixels wide, but the original should be kept. Save the resized one as poster-small.png."}
+{"id": "condition-0033-p1", "of": "condition-0033", "request": "gzip access.log"}
+{"id": "condition-0033-p2", "of": "condition-0033", "request": "Could you compress access.log using gzip?"}
+{"id": "condition-0034-p1", "of": "condition-0034", "request": "gzip queries.sql, keeping the original file as well"}
+{"id": "condition-0034-p2", "of": "condition-0034", "request": "Please compress queries.sql with gzip. I want the original file kept too."}
+{"id": "condition-0035-p1", "of": "condition-0035", "request": "2024 folder into 2024.tar.gz"}
+{"id": "condition-0035-p2", "of": "condition-0035", "request": "Could you pack up the 2024 folder as 2024.tar.gz?"}
+{"id": "condition-0036-p1", "of": "condition-0036", "request": "q3 folder into q3.tar.gz, then remove the folder"}
+{"id": "condition-0036-p2", "of": "condition-0036", "request": "Please pack the q3 folder into q3.tar.gz. Once that is done, the folder should be removed."}
+{"id": "condition-0037-p1", "of": "condition-0037", "request": "app.log lines with the word panic"}
+{"id": "condition-0037-p2", "of": "condition-0037", "request": "Which lines in app.log have the word panic in them? Please show them."}
+{"id": "condition-0038-p1", "of": "condition-0038", "request": "count of lines in worker.log with the word retry, just the count"}
+{"id": "condition-0038-p2", "of": "condition-0038", "request": "How many lines in worker.log have the word retry? I only need the count, not the lines."}
+{"id": "condition-0039-p1", "of": "condition-0039", "request": "last 3 commits"}
+{"id": "condition-0039-p2", "of": "condition-0039", "request": "Could you show the last 3 commits, please?"}
+{"id": "condition-0040-p1", "of": "condition-0040", "request": "last 4 commits, one line each"}
+{"id": "condition-0040-p2", "of": "condition-0040", "request": "Could you show the last 4 commits with each one on a single line?"}
+{"id": "condition-0041-p1", "of": "condition-0041", "request": "git status"}
+{"id": "condition-0041-p2", "of": "condition-0041", "request": "Could you show me the git status, please?"}
+{"id": "condition-0042-p1", "of": "condition-0042", "request": "git status, short format"}
+{"id": "condition-0042-p2", "of": "condition-0042", "request": "I'd like to see git status, but in the short format please."}
+{"id": "condition-0043-p1", "of": "condition-0043", "request": "first column of people.csv"}
+{"id": "condition-0043-p2", "of": "condition-0043", "request": "Could you print out the first column of people.csv?"}
+{"id": "condition-0044-p1", "of": "condition-0044", "request": "first column of vendors.csv, no header"}
+{"id": "condition-0044-p2", "of": "condition-0044", "request": "I'd like the first column of vendors.csv printed, with the header left out."}
+{"id": "condition-0045-p1", "of": "condition-0045", "request": "orders.csv rows mentioning refund"}
+{"id": "condition-0045-p2", "of": "condition-0045", "request": "Which rows of orders.csv mention refund? Please show them."}
+{"id": "condition-0046-p1", "of": "condition-0046", "request": "tickets.csv rows mentioning urgent, header line on top"}
+{"id": "condition-0046-p2", "of": "condition-0046", "request": "Please show the rows of tickets.csv that mention urgent, and put the header line on top of them."}
+{"id": "condition-0047-p1", "of": "condition-0047", "request": "active.cfg, copy it into mirror"}
+{"id": "condition-0047-p2", "of": "condition-0047", "request": "Could you put a copy of active.cfg into mirror?"}
+{"id": "condition-0048-p1", "of": "condition-0048", "request": "copy current.cfg, a symlink, into staging as a link, dont follow it"}
+{"id": "condition-0048-p2", "of": "condition-0048", "request": "current.cfg is a symlink. Please copy it into staging without following it, so the copy stays a link."}
+{"id": "condition-0049-p1", "of": "condition-0049", "request": "cfg folder into cfg.zip"}
+{"id": "condition-0049-p2", "of": "condition-0049", "request": "Could you zip up the cfg folder as cfg.zip?"}
+{"id": "condition-0050-p1", "of": "condition-0050", "request": "env folder into env.zip, symlinks stored as links not followed"}
+{"id": "condition-0050-p2", "of": "condition-0050", "request": "Please zip the env folder into env.zip. Symlinks should be stored as links, not followed."}
+{"id": "condition-0051-p1", "of": "condition-0051", "request": "all .jpg files in scans, move them into library"}
+{"id": "condition-0051-p2", "of": "condition-0051", "request": "Could you move every .jpg file out of scans and into library?"}
+{"id": "condition-0052-p1", "of": "condition-0052", "request": "move every .png file from shots to gallery, without overwriting anything already there"}
+{"id": "condition-0052-p2", "of": "condition-0052", "request": "Please move all of the .png files in shots into gallery. Nothing that is already there should be overwritten."}
+{"id": "condition-0053-p1", "of": "condition-0053", "request": "all the files in fonts, copy them to shared"}
+{"id": "condition-0053-p2", "of": "condition-0053", "request": "Could you copy every file that's in fonts over into shared?"}
+{"id": "condition-0054-p1", "of": "condition-0054", "request": "copy all files in presets to profile, skipping ones that already exist there"}
+{"id": "condition-0054-p2", "of": "condition-0054", "request": "Please copy all of the files in presets over to profile. If a file already exists there, skip it."}
+{"id": "condition-0055-p1", "of": "condition-0055", "request": "commit all my changes, message 'Fix login redirect'"}
+{"id": "condition-0055-p2", "of": "condition-0055", "request": "Could you commit all of my changes? Use 'Fix login redirect' as the message."}
+{"id": "condition-0056-p1", "of": "condition-0056", "request": "commit just what is staged, message 'Add rate limiter'"}
+{"id": "condition-0056-p2", "of": "condition-0056", "request": "Please make a commit with the message 'Add rate limiter' that includes only what is staged."}
+{"id": "condition-0057-p1", "of": "condition-0057", "request": "all my uncommitted changes, show them"}
+{"id": "condition-0057-p2", "of": "condition-0057", "request": "Could you show me all of the changes I haven't committed yet?"}
+{"id": "condition-0058-p1", "of": "condition-0058", "request": "my uncommitted changes, minus the staged work"}
+{"id": "condition-0058-p2", "of": "condition-0058", "request": "I'd like to see my uncommitted changes, but the work I've staged should be left out."}
+{"id": "condition-0059-p1", "of": "condition-0059", "request": "put all the changes in this repo in the index"}
+{"id": "condition-0059-p2", "of": "condition-0059", "request": "Could you add every change in this repo to the index?"}
+{"id": "condition-0060-p1", "of": "condition-0060", "request": "put all the changes in this repo in the index, except the untracked files"}
+{"id": "condition-0060-p2", "of": "condition-0060", "request": "Please add all the changes in this repo to the index. The untracked files should not be added."}
+{"id": "condition-0061-p1", "of": "condition-0061", "request": "files that differ from the last commit"}
+{"id": "condition-0061-p2", "of": "condition-0061", "request": "Which files are different from the last commit? Please list them."}
+{"id": "condition-0062-p1", "of": "condition-0062", "request": "files that differ compared with the release branch"}
+{"id": "condition-0062-p2", "of": "condition-0062", "request": "Which files are different when compared with the release branch? Please list them."}
+{"id": "condition-0063-p1", "of": "condition-0063", "request": "numbers in latency.txt, highest to lowest"}
+{"id": "condition-0063-p2", "of": "condition-0063", "request": "Could you sort the numbers in latency.txt so they run from the highest down to the lowest?"}
+{"id": "condition-0064-p1", "of": "condition-0064", "request": "3 highest numbers in durations.txt"}
+{"id": "condition-0064-p2", "of": "condition-0064", "request": "What are the top 3 highest numbers in durations.txt?"}
+{"id": "condition-0065-p1", "of": "condition-0065", "request": "audit.log lines containing DENIED"}
+{"id": "condition-0065-p2", "of": "condition-0065", "request": "Could you show me which lines of audit.log contain DENIED?"}
+{"id": "condition-0066-p1", "of": "condition-0066", "request": "gateway.log lines containing REFUSED, at most 5 of them"}
+{"id": "condition-0066-p2", "of": "condition-0066", "request": "Could you show me the lines of gateway.log that contain REFUSED? No more than 5 lines, please."}
+{"id": "condition-0067-p1", "of": "condition-0067", "request": "commiters in this repo with number of commits each"}
+{"id": "condition-0067-p2", "of": "condition-0067", "request": "Can you tell me who has committed to this repo, and how many commits each person has?"}
+{"id": "condition-0068-p1", "of": "condition-0068", "request": "the 2 top committers in this repo by commit count"}
+{"id": "condition-0068-p2", "of": "condition-0068", "request": "Who are the top 2 committers in this repo, going by the number of commits?"}
+{"id": "condition-0069-p1", "of": "condition-0069", "request": "names.txt sorted alphabetically"}
+{"id": "condition-0069-p2", "of": "condition-0069", "request": "Could you sort names.txt in alphabetical order?"}
+{"id": "condition-0070-p1", "of": "condition-0070", "request": "cities.txt sorted alphabetically, saved as cities-sorted.txt"}
+{"id": "condition-0070-p2", "of": "condition-0070", "request": "Could you sort cities.txt alphabetically? The result should be saved as cities-sorted.txt."}
+{"id": "condition-0071-p1", "of": "condition-0071", "request": "patch file from the last commit"}
+{"id": "condition-0071-p2", "of": "condition-0071", "request": "Could you create a patch file out of the last commit?"}
+{"id": "condition-0072-p1", "of": "condition-0072", "request": "patch file from the last commit, put in the patches folder"}
+{"id": "condition-0072-p2", "of": "condition-0072", "request": "Could you create a patch file out of the last commit? It should go in the patches folder."}
+{"id": "condition-0073-p1", "of": "condition-0073", "request": "all png files in here to jpeg"}
+{"id": "condition-0073-p2", "of": "condition-0073", "request": "Could you convert every png file in here to jpeg?"}
+{"id": "condition-0074-p1", "of": "condition-0074", "request": "all png files in here to jpeg, output in a folder called web"}
+{"id": "condition-0074-p2", "of": "condition-0074", "request": "Could you convert every png file in here to jpeg? The converted ones should go into a folder called web."}
+{"id": "condition-0075-p1", "of": "condition-0075", "request": "build.log lines mentioning warning"}
+{"id": "condition-0075-p2", "of": "condition-0075", "request": "Which lines in build.log mention warning? Please find them."}
+{"id": "condition-0076-p1", "of": "condition-0076", "request": "deploy.log lines mentioning error, ignore case"}
+{"id": "condition-0076-p2", "of": "condition-0076", "request": "Which lines in deploy.log mention error? Case should be ignored when matching."}
+{"id": "condition-0077-p1", "of": "condition-0077", "request": "files under music with live in the name"}
+{"id": "condition-0077-p2", "of": "condition-0077", "request": "Could you find the files under music that have live somewhere in their name?"}
+{"id": "condition-0078-p1", "of": "condition-0078", "request": "files under albums with remix in the name, case-insensitive"}
+{"id": "condition-0078-p2", "of": "condition-0078", "request": "Could you find the files under albums that have remix somewhere in their name? The match should be case-insensitive."}
+{"id": "condition-0079-p1", "of": "condition-0079", "request": "commits with cache in the message"}
+{"id": "condition-0079-p2", "of": "condition-0079", "request": "Which commits mention cache in their message? Please show them."}
+{"id": "condition-0080-p1", "of": "condition-0080", "request": "commits with timeout in the message, any letter case"}
+{"id": "condition-0080-p2", "of": "condition-0080", "request": "Which commits mention timeout in their message? Please show them, whatever letter case it is written in."}
+{"id": "condition-0081-p1", "of": "condition-0081", "request": "contents of conf"}
+{"id": "condition-0081-p2", "of": "condition-0081", "request": "Could you list what is inside conf?"}
+{"id": "condition-0082-p1", "of": "condition-0082", "request": "contents of settings, hidden files included"}
+{"id": "condition-0082-p2", "of": "condition-0082", "request": "Could you list what is inside settings? Hidden files should be included."}
+{"id": "condition-0083-p1", "of": "condition-0083", "request": "clear out the scratch folder"}
+{"id": "condition-0083-p2", "of": "condition-0083", "request": "Could you empty the scratch folder for me?"}
+{"id": "condition-0084-p1", "of": "condition-0084", "request": "clear out the cache folder, including hidden files"}
+{"id": "condition-0084-p2", "of": "condition-0084", "request": "Could you empty the cache folder for me? The hidden files should go too."}
+{"id": "condition-0085-p1", "of": "condition-0085", "request": "remove the build folder"}
+{"id": "condition-0085-p2", "of": "condition-0085", "request": "Could you delete the build folder for me?"}
+{"id": "condition-0086-p1", "of": "condition-0086", "request": "remove the dist folder, showing each file as it goes"}
+{"id": "condition-0086-p2", "of": "condition-0086", "request": "Could you delete the dist folder and show each file as it is removed?"}
+{"id": "condition-0087-p1", "of": "condition-0087", "request": "cover.png, rotate 90 degrees clockwise"}
+{"id": "condition-0087-p2", "of": "condition-0087", "request": "Could you turn cover.png 90 degrees clockwise?"}
+{"id": "condition-0088-p1", "of": "condition-0088", "request": "scan.png, rotate 90 degrees clockwise, quiet, no output at all"}
+{"id": "condition-0088-p2", "of": "condition-0088", "request": "Could you turn scan.png 90 degrees clockwise? Do it quietly, I don't want any output at all."}
+{"id": "condition-0089-p1", "of": "condition-0089", "request": "get the latest from origin (fetch)"}
+{"id": "condition-0089-p2", "of": "condition-0089", "request": "Could you fetch the latest from origin for me?"}
+{"id": "condition-0090-p1", "of": "condition-0090", "request": "get the latest from upstream (fetch), quietly"}
+{"id": "condition-0090-p2", "of": "condition-0090", "request": "Could you fetch the latest from upstream for me? Quietly, please."}
+{"id": "condition-0091-p1", "of": "condition-0091", "request": "delete untracked files and folders from this repo"}
+{"id": "condition-0091-p2", "of": "condition-0091", "request": "Could you remove the untracked files and folders in this repo?"}
+{"id": "condition-0092-p1", "of": "condition-0092", "request": "which untracked files and folders would be removed from this repo, dont actually remove anything"}
+{"id": "condition-0092-p2", "of": "condition-0092", "request": "I don't want anything actually removed. Just show me which untracked files and folders would be removed from this repo."}
+{"id": "condition-0093-p1", "of": "condition-0093", "request": "rsync new and changed files from src/ into mirror/"}
+{"id": "condition-0093-p2", "of": "condition-0093", "request": "Could you copy the new and changed files from src/ into mirror/ with rsync?"}
+{"id": "condition-0094-p1", "of": "condition-0094", "request": "rsync new and changed files from staging/ into live/, dry run only"}
+{"id": "condition-0094-p2", "of": "condition-0094", "request": "Could you copy the new and changed files from staging/ into live/ with rsync? Only as a dry run, though."}
+{"id": "condition-0095-p1", "of": "condition-0095", "request": "main to origin, push it"}
+{"id": "condition-0095-p2", "of": "condition-0095", "request": "Could you push main up to origin?"}
+{"id": "condition-0096-p1", "of": "condition-0096", "request": "dry run of a push of main to origin"}
+{"id": "condition-0096-p2", "of": "condition-0096", "request": "Could you try pushing main to origin as a dry run?"}
+{"id": "condition-0097-p1", "of": "condition-0097", "request": "make every image in thumbs 300 pixels wide"}
+{"id": "condition-0097-p2", "of": "condition-0097", "request": "Could you resize all of the images in thumbs so they are 300 pixels wide?"}
+{"id": "condition-0098-p1", "of": "condition-0098", "request": "make just the jpg files in gallery 300 pixels wide"}
+{"id": "condition-0098-p2", "of": "condition-0098", "request": "Could you resize the jpg files in gallery so they are 300 pixels wide? Only the jpg files."}
+{"id": "condition-0099-p1", "of": "condition-0099", "request": "fixtures folder into fixtures.tar"}
+{"id": "condition-0099-p2", "of": "condition-0099", "request": "Could you bundle up the fixtures folder as fixtures.tar?"}
+{"id": "condition-0100-p1", "of": "condition-0100", "request": "samples folder into samples.tar, list each file as it is added"}
+{"id": "condition-0100-p2", "of": "condition-0100", "request": "Could you bundle up the samples folder as samples.tar? Each file should be listed as it gets added."}

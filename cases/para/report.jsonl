@@ -1,0 +1,200 @@
+{"id": "report-0001-p1", "of": "report-0001", "request": "all pdfs in here, subfolders included"}
+{"id": "report-0001-p2", "of": "report-0001", "request": "Can you list every pdf in this folder for me, and also the ones that are inside subfolders?"}
+{"id": "report-0002-p1", "of": "report-0002", "request": "count of files directly in this folder, hidden ones included, no folders and nothing inside the folders"}
+{"id": "report-0002-p2", "of": "report-0002", "request": "I'd like to know how many files sit directly in this folder. Hidden ones should be counted too, but folders shouldn't be, and neither should anything inside the folders."}
+{"id": "report-0003-p1", "of": "report-0003", "request": "biggest file in my Downloads folder?"}
+{"id": "report-0003-p2", "of": "report-0003", "request": "Can you tell me which file in my Downloads folder is the biggest one?"}
+{"id": "report-0004-p1", "of": "report-0004", "request": "number of lines in server.log"}
+{"id": "report-0004-p2", "of": "report-0004", "request": "Could you tell me how many lines there are in server.log?"}
+{"id": "report-0005-p1", "of": "report-0005", "request": "size of the photos folder"}
+{"id": "report-0005-p2", "of": "report-0005", "request": "I'm wondering how much space the photos folder is using, can you tell me?"}
+{"id": "report-0006-p1", "of": "report-0006", "request": "just the hidden files and folders right here, not deeper"}
+{"id": "report-0006-p2", "of": "report-0006", "request": "Please list the hidden files and folders that sit right here in this folder, and only those, without going any deeper."}
+{"id": "report-0007-p1", "of": "report-0007", "request": "where is the git program actually located on this machine"}
+{"id": "report-0007-p2", "of": "report-0007", "request": "I'd like to know where on this machine the git program actually lives, can you show me?"}
+{"id": "report-0008-p1", "of": "report-0008", "request": "which macos version is this"}
+{"id": "report-0008-p2", "of": "report-0008", "request": "Can you tell me what version of macos I'm running?"}
+{"id": "report-0009-p1", "of": "report-0009", "request": "what user am i logged in as"}
+{"id": "report-0009-p2", "of": "report-0009", "request": "Can you tell me which user I'm currently logged in as?"}
+{"id": "report-0010-p1", "of": "report-0010", "request": "intel mac or apple silicon, which is this"}
+{"id": "report-0010-p2", "of": "report-0010", "request": "Please tell me whether this mac is an intel one or apple silicon."}
+{"id": "report-0011-p1", "of": "report-0011", "request": "completely empty files in here, zero bytes, subfolders too"}
+{"id": "report-0011-p2", "of": "report-0011", "request": "Would you show me which files in here are completely empty, meaning zero bytes, and look in the subfolders as well?"}
+{"id": "report-0012-p1", "of": "report-0012", "request": "empty folders under projects, are there any"}
+{"id": "report-0012-p2", "of": "report-0012", "request": "I'd like you to check whether there are any empty folders under projects."}
+{"id": "report-0013-p1", "of": "report-0013", "request": "got sent mystery.bin with no explanation, what kind of file is it really"}
+{"id": "report-0013-p2", "of": "report-0013", "request": "Someone sent me mystery.bin and didn't explain it. Can you tell me what kind of file it really is?"}
+{"id": "report-0014-p1", "of": "report-0014", "request": "permissions on deploy.sh?"}
+{"id": "report-0014-p2", "of": "report-0014", "request": "Can you please show me what the permissions on deploy.sh are?"}
+{"id": "report-0015-p1", "of": "report-0015", "request": "the \"current\" symlink, where does it point"}
+{"id": "report-0015-p2", "of": "report-0015", "request": "Can you tell me where the \"current\" symlink points to?"}
+{"id": "report-0016-p1", "of": "report-0016", "request": "sha256 checksum of backup.tar"}
+{"id": "report-0016-p2", "of": "report-0016", "request": "Could you please work out the sha256 checksum of backup.tar for me?"}
+{"id": "report-0017-p1", "of": "report-0017", "request": "how many words in essay.txt"}
+{"id": "report-0017-p2", "of": "report-0017", "request": "Could you give me the word count for essay.txt, please?"}
+{"id": "report-0018-p1", "of": "report-0018", "request": "free space left on my disk?"}
+{"id": "report-0018-p2", "of": "report-0018", "request": "Can you tell me how much free space my disk has left?"}
+{"id": "report-0019-p1", "of": "report-0019", "request": "time since the last reboot of this computer"}
+{"id": "report-0019-p2", "of": "report-0019", "request": "I'd like to know how long this computer has been running since it was last rebooted."}
+{"id": "report-0020-p1", "of": "report-0020", "request": "files in here last modified during 2023, subfolders included"}
+{"id": "report-0020-p2", "of": "report-0020", "request": "Can you show me which files in here were last modified during 2023? Please include subfolders."}
+{"id": "report-0021-p1", "of": "report-0021", "request": "3 largest files anywhere under src, biggest first"}
+{"id": "report-0021-p2", "of": "report-0021", "request": "Please show me the 3 largest files anywhere under src, with the biggest first."}
+{"id": "report-0022-p1", "of": "report-0022", "request": "files under src with a TODO in them"}
+{"id": "report-0022-p2", "of": "report-0022", "request": "Can you tell me which of the files under src have a TODO in them?"}
+{"id": "report-0023-p1", "of": "report-0023", "request": "count of each file type in assets, grouped by extension"}
+{"id": "report-0023-p2", "of": "report-0023", "request": "I'd like to know how many of each file type there are in assets. I'd like them grouped by extension."}
+{"id": "report-0024-p1", "of": "report-0024", "request": "show the differences between nginx.conf and nginx.conf.bak"}
+{"id": "report-0024-p2", "of": "report-0024", "request": "I want to see what changed between nginx.conf and nginx.conf.bak, could you show me the differences?"}
+{"id": "report-0025-p1", "of": "report-0025", "request": "files that are in old/ but missing from new/, only those"}
+{"id": "report-0025-p2", "of": "report-0025", "request": "Would you list the files that are in old/ but missing from new/, and only those?"}
+{"id": "report-0026-p1", "of": "report-0026", "request": "whats the oldest file in logs"}
+{"id": "report-0026-p2", "of": "report-0026", "request": "Do you know which file in logs is the oldest?"}
+{"id": "report-0027-p1", "of": "report-0027", "request": "5 most recently modified files anywhere under this folder, newest first"}
+{"id": "report-0027-p2", "of": "report-0027", "request": "I'd like you to show me the 5 most recently modified files anywhere under this folder, with the newest first."}
+{"id": "report-0028-p1", "of": "report-0028", "request": "files over 10 MB in ~/Movies"}
+{"id": "report-0028-p2", "of": "report-0028", "request": "Can you please look in ~/Movies and show me the files that are over 10 MB?"}
+{"id": "report-0029-p1", "of": "report-0029", "request": "files smaller than 1 kb in configs, are there any"}
+{"id": "report-0029-p2", "of": "report-0029", "request": "Could you please check whether configs has any files smaller than 1 kb?"}
+{"id": "report-0030-p1", "of": "report-0030", "request": "all the .log files under this folder, total size in bytes"}
+{"id": "report-0030-p2", "of": "report-0030", "request": "Could you tell me the total size in bytes of all the .log files under this folder?"}
+{"id": "report-0031-p1", "of": "report-0031", "request": "lines of code across all the .py files in this project, how many"}
+{"id": "report-0031-p2", "of": "report-0031", "request": "Could you count how many lines of code there are across all the .py files in this project?"}
+{"id": "report-0032-p1", "of": "report-0032", "request": ".js files in this project that dont have 'use strict' anywhere in them"}
+{"id": "report-0032-p2", "of": "report-0032", "request": "Can you tell me which of the .js files in this project don't have 'use strict' anywhere in them?"}
+{"id": "report-0033-p1", "of": "report-0033", "request": "symlinks in this folder and what each one points at"}
+{"id": "report-0033-p2", "of": "report-0033", "request": "Can you show me the symlinks in this folder, along with what each one points at?"}
+{"id": "report-0034-p1", "of": "report-0034", "request": "any broken symlinks in here, subfolders too"}
+{"id": "report-0034-p2", "of": "report-0034", "request": "Please check whether there are any broken symlinks in here, and check the subfolders too."}
+{"id": "report-0035-p1", "of": "report-0035", "request": "owner of notes.txt"}
+{"id": "report-0035-p2", "of": "report-0035", "request": "Can you tell me which user owns notes.txt?"}
+{"id": "report-0036-p1", "of": "report-0036", "request": "secrets.env permissions as an octal number"}
+{"id": "report-0036-p2", "of": "report-0036", "request": "Can you show me the permissions on secrets.env, written as an octal number?"}
+{"id": "report-0037-p1", "of": "report-0037", "request": "everything in dist sorted by size, largest at the top"}
+{"id": "report-0037-p2", "of": "report-0037", "request": "Would you list everything in dist in order of size, with the largest at the top?"}
+{"id": "report-0038-p1", "of": "report-0038", "request": "folder structure here, directories only, no more than two levels down"}
+{"id": "report-0038-p2", "of": "report-0038", "request": "I'd like to see how the folders here are laid out. Just directories please, and don't go further than two levels down."}
+{"id": "report-0039-p1", "of": "report-0039", "request": "only the folders in here, not the files"}
+{"id": "report-0039-p2", "of": "report-0039", "request": "I'd like you to list the folders in here for me and leave out the files."}
+{"id": "report-0040-p1", "of": "report-0040", "request": "number of jpegs in photos, every subfolder counted, both .jpg and .jpeg in any capitalisation"}
+{"id": "report-0040-p2", "of": "report-0040", "request": "Can you please count the jpegs in photos for me? Every subfolder should be counted, and both .jpg and .jpeg should match in any capitalisation."}
+{"id": "report-0041-p1", "of": "report-0041", "request": "each csv in data, how many lines"}
+{"id": "report-0041-p2", "of": "report-0041", "request": "Could you please give me the line count of every csv in data?"}
+{"id": "report-0042-p1", "of": "report-0042", "request": "everything under this folder with a space in its name"}
+{"id": "report-0042-p2", "of": "report-0042", "request": "Could you find all the things under this folder that have a space in their name?"}
+{"id": "report-0043-p1", "of": "report-0043", "request": "files changed in the last 24 hours in this directory tree"}
+{"id": "report-0043-p2", "of": "report-0043", "request": "Can you show me which files in this directory tree have changed in the last 24 hours?"}
+{"id": "report-0044-p1", "of": "report-0044", "request": "files under archive not modified in over a year"}
+{"id": "report-0044-p2", "of": "report-0044", "request": "Can you tell me which files under archive have gone more than a year without being modified?"}
+{"id": "report-0045-p1", "of": "report-0045", "request": "files newer than build.stamp"}
+{"id": "report-0045-p2", "of": "report-0045", "request": "Please show me a list of the files that are newer than build.stamp."}
+{"id": "report-0046-p1", "of": "report-0046", "request": "biggest folder inside node_modules?"}
+{"id": "report-0046-p2", "of": "report-0046", "request": "Can you tell me which of the folders inside node_modules is the biggest?"}
+{"id": "report-0047-p1", "of": "report-0047", "request": "each folder in here with its size, biggest first"}
+{"id": "report-0047-p2", "of": "report-0047", "request": "Would you show me how big each folder in here is, with the biggest first?"}
+{"id": "report-0048-p1", "of": "report-0048", "request": "some files in inbox are exact copies of each other, which are the duplicates"}
+{"id": "report-0048-p2", "of": "report-0048", "request": "I think some of the files in inbox are exact copies of one another. Can you tell me which ones are duplicates?"}
+{"id": "report-0049-p1", "of": "report-0049", "request": "firmware.bin md5"}
+{"id": "report-0049-p2", "of": "report-0049", "request": "I'd like you to give me the md5 for firmware.bin."}
+{"id": "report-0050-p1", "of": "report-0050", "request": "line numbers where the word timeout appears in config.yaml"}
+{"id": "report-0050-p2", "of": "report-0050", "request": "Which lines of config.yaml have the word timeout on them? It's the line numbers I'm after."}
+{"id": "report-0051-p1", "of": "report-0051", "request": "how many lines in app.log contain ERROR in capitals"}
+{"id": "report-0051-p2", "of": "report-0051", "request": "Can you please count the lines in app.log that have ERROR in them, in capitals?"}
+{"id": "report-0052-p1", "of": "report-0052", "request": "access.log, top 3 ip addresses hitting us the most with how many requests each. the ip is the first field"}
+{"id": "report-0052-p2", "of": "report-0052", "request": "Could you please show me the top 3 ip addresses that hit us the most in access.log, along with how many requests each one made? The ip is the first field."}
+{"id": "report-0053-p1", "of": "report-0053", "request": "how many files under this folder in total, every level, hidden ones included"}
+{"id": "report-0053-p2", "of": "report-0053", "request": "Could you give me the total number of files under this folder, counting every level and including the hidden ones?"}
+{"id": "report-0054-p1", "of": "report-0054", "request": "total subfolders in this folder at any depth, not counting the folder itself"}
+{"id": "report-0054-p2", "of": "report-0054", "request": "Can you count how many subfolders this folder contains in total, at any depth, leaving out the folder itself?"}
+{"id": "report-0055-p1", "of": "report-0055", "request": "signups.txt is one email per line with lots of repeats, how many different addresses"}
+{"id": "report-0055-p2", "of": "report-0055", "request": "In signups.txt there's one email per line and a lot of them repeat. Could you tell me how many different addresses there are?"}
+{"id": "report-0056-p1", "of": "report-0056", "request": "just the txt files in this folder, skip the subfolders"}
+{"id": "report-0056-p2", "of": "report-0056", "request": "Please show me the txt files that are in this folder only, skipping the subfolders."}
+{"id": "report-0057-p1", "of": "report-0057", "request": "anything modified under site in the last 10 minutes"}
+{"id": "report-0057-p2", "of": "report-0057", "request": "Would you show me what has been modified under site in the last 10 minutes?"}
+{"id": "report-0058-p1", "of": "report-0058", "request": "is there anything in archive last modified before 2020"}
+{"id": "report-0058-p2", "of": "report-0058", "request": "I'd like you to check whether archive holds anything that was last modified before 2020."}
+{"id": "report-0059-p1", "of": "report-0059", "request": "whats in ~/Downloads, sizes in a human friendly unit like K or M"}
+{"id": "report-0059-p2", "of": "report-0059", "request": "Can you please list the contents of ~/Downloads and show the sizes in a human friendly unit like K or M?"}
+{"id": "report-0060-p1", "of": "report-0060", "request": "executable files in bin, which are they"}
+{"id": "report-0060-p2", "of": "report-0060", "request": "Can you tell me which of the files in bin are executable?"}
+{"id": "report-0061-p1", "of": "report-0061", "request": "world-writable files anywhere below here, i.e. files anyone on the system can write to. files only, not directories"}
+{"id": "report-0061-p2", "of": "report-0061", "request": "Could you please find the files anywhere below here that anyone on the system can write to (world-writable)? I only want files, not directories."}
+{"id": "report-0062-p1", "of": "report-0062", "request": "extensions in the mixed folder are all wrong, what is each file actually"}
+{"id": "report-0062-p2", "of": "report-0062", "request": "All the extensions in the mixed folder are wrong. Could you tell me what each file actually is?"}
+{"id": "report-0063-p1", "of": "report-0063", "request": "'app' is a link to a link, follow the whole chain and show the real file it ends up at"}
+{"id": "report-0063-p2", "of": "report-0063", "request": "The link 'app' points to another link. Could you follow the whole chain and tell me the real file it ends up at?"}
+{"id": "report-0064-p1", "of": "report-0064", "request": "v1 vs v2 folders, which files are different and which exist on only one side"}
+{"id": "report-0064-p2", "of": "report-0064", "request": "Could you compare the v1 and v2 folders and tell me which files are different, and which exist on only one side?"}
+{"id": "report-0065-p1", "of": "report-0065", "request": "copy.bin and original.bin, same byte for byte?"}
+{"id": "report-0065-p2", "of": "report-0065", "request": "Can you check whether copy.bin is byte for byte the same as original.bin?"}
+{"id": "report-0066-p1", "of": "report-0066", "request": "whats my login shell, zsh, bash, something else"}
+{"id": "report-0066-p2", "of": "report-0066", "request": "Please tell me which shell is set as my login shell. It might be zsh, bash, or something else."}
+{"id": "report-0067-p1", "of": "report-0067", "request": "hostname of this computer"}
+{"id": "report-0067-p2", "of": "report-0067", "request": "Can you tell me what the hostname of this computer is?"}
+{"id": "report-0068-p1", "of": "report-0068", "request": "how many cpu cores"}
+{"id": "report-0068-p2", "of": "report-0068", "request": "I'd like to know the cpu core count."}
+{"id": "report-0069-p1", "of": "report-0069", "request": "amount of RAM installed in this Mac"}
+{"id": "report-0069-p2", "of": "report-0069", "request": "Do you know how much RAM this Mac has installed?"}
+{"id": "report-0070-p1", "of": "report-0070", "request": "darwin kernel release number"}
+{"id": "report-0070-p2", "of": "report-0070", "request": "Please print out the release number of the darwin kernel for me."}
+{"id": "report-0071-p1", "of": "report-0071", "request": "just todays date as YYYY-MM-DD, nothing else"}
+{"id": "report-0071-p2", "of": "report-0071", "request": "Would you print today's date in the form YYYY-MM-DD, with nothing else in the output?"}
+{"id": "report-0072-p1", "of": "report-0072", "request": "what folder am i in right now, full path"}
+{"id": "report-0072-p2", "of": "report-0072", "request": "I'd like you to show me the full path of the folder I'm in right now."}
+{"id": "report-0073-p1", "of": "report-0073", "request": "path to my home dir"}
+{"id": "report-0073-p2", "of": "report-0073", "request": "Could you tell me what the path to my home dir is?"}
+{"id": "report-0074-p1", "of": "report-0074", "request": "contents of site-backup.zip, dont unpack it, just show whats inside"}
+{"id": "report-0074-p2", "of": "report-0074", "request": "I'd like to see what's inside site-backup.zip. Please don't unpack it, I only want to look at the contents."}
+{"id": "report-0075-p1", "of": "report-0075", "request": "files contained in logs-2024.tar.gz, without extracting anything"}
+{"id": "report-0075-p2", "of": "report-0075", "request": "Can you please show me which files logs-2024.tar.gz contains? Please do it without extracting anything."}
+{"id": "report-0076-p1", "of": "report-0076", "request": "this project's five biggest files, largest first, ignoring everything in node_modules"}
+{"id": "report-0076-p2", "of": "report-0076", "request": "Could you please show me the five biggest files in this project with the largest first? Everything in node_modules should be ignored."}
+{"id": "report-0077-p1", "of": "report-0077", "request": "number of files in each subfolder of data, files in nested folders count too"}
+{"id": "report-0077-p2", "of": "report-0077", "request": "Could you go through each subfolder of data and tell me how many files it holds? Files in nested folders should be counted too."}
+{"id": "report-0078-p1", "of": "report-0078", "request": "which markdown files changed since the start of 2024 have the word draft in them"}
+{"id": "report-0078-p2", "of": "report-0078", "request": "Can you find the markdown files that have changed since the start of 2024 and that have the word draft in them?"}
+{"id": "report-0079-p1", "of": "report-0079", "request": "largest png anywhere under assets, and its size"}
+{"id": "report-0079-p2", "of": "report-0079", "request": "Can you tell me which png anywhere under assets is the largest, and how big it is?"}
+{"id": "report-0080-p1", "of": "report-0080", "request": "files in my Documents folder bigger than 1 MB that have not been modified since before 2022"}
+{"id": "report-0080-p2", "of": "report-0080", "request": "Please look in my Documents folder for files that are bigger than 1 MB and have not been modified since before 2022."}
+{"id": "report-0081-p1", "of": "report-0081", "request": "whats directly inside each project folder under code, no deeper than that"}
+{"id": "report-0081-p2", "of": "report-0081", "request": "For each project folder under code, could you show me what's directly inside it, without going any deeper than that?"}
+{"id": "report-0082-p1", "of": "report-0082", "request": "count of lines in script.sh that are not blank"}
+{"id": "report-0082-p2", "of": "report-0082", "request": "Please tell me how many of the lines in script.sh are not blank."}
+{"id": "report-0083-p1", "of": "report-0083", "request": "file extensions used under src, one of each, no repeats"}
+{"id": "report-0083-p2", "of": "report-0083", "request": "I'd like to know which file extensions are used under src. I want each one listed once, with no repeats."}
+{"id": "report-0084-p1", "of": "report-0084", "request": "total disk used by the videos in media, mp4 and mov both count"}
+{"id": "report-0084-p2", "of": "report-0084", "request": "Do you know how much disk the videos in media use altogether? Both mp4 and mov count as videos."}
+{"id": "report-0085-p1", "of": "report-0085", "request": "filenames that exist in both teamA and teamB"}
+{"id": "report-0085-p2", "of": "report-0085", "request": "Would you show me which filenames exist in teamA and in teamB as well?"}
+{"id": "report-0086-p1", "of": "report-0086", "request": "python files in here that import both os and sys"}
+{"id": "report-0086-p2", "of": "report-0086", "request": "Can you tell me which of the python files in here import both os and sys?"}
+{"id": "report-0087-p1", "of": "report-0087", "request": "number of files under lib that mention the word deprecated"}
+{"id": "report-0087-p2", "of": "report-0087", "request": "I'd like you to count how many of the files under lib mention the word deprecated."}
+{"id": "report-0088-p1", "of": "report-0088", "request": "anything in my Documents with invoice in the name, upper or lower case, both files and folders"}
+{"id": "report-0088-p2", "of": "report-0088", "request": "Can you please look through my Documents for anything that has invoice in the name? Upper or lower case, and both files and folders."}
+{"id": "report-0089-p1", "of": "report-0089", "request": "anywhere in this tree, files whose name starts with a number"}
+{"id": "report-0089-p2", "of": "report-0089", "request": "Could you please find the files anywhere in this tree that have a name starting with a number?"}
+{"id": "report-0090-p1", "of": "report-0090", "request": "report.docx last modified when?"}
+{"id": "report-0090-p2", "of": "report-0090", "request": "Could you tell me when report.docx was last modified?"}
+{"id": "report-0091-p1", "of": "report-0091", "request": "clip.mp4 exact size in bytes"}
+{"id": "report-0091-p2", "of": "report-0091", "request": "Can you tell me the exact size of clip.mp4 in bytes?"}
+{"id": "report-0092-p1", "of": "report-0092", "request": "number of hard links on data.db"}
+{"id": "report-0092-p2", "of": "report-0092", "request": "Please tell me how many hard links data.db has."}
+{"id": "report-0093-p1", "of": "report-0093", "request": "everything in reports, oldest to newest, dates showing"}
+{"id": "report-0093-p2", "of": "report-0093", "request": "Could you list everything in reports from oldest to newest, and have the dates showing?"}
+{"id": "report-0094-p1", "of": "report-0094", "request": "files over 500k right in this folder (not in subfolders), biggest first, with their sizes"}
+{"id": "report-0094-p2", "of": "report-0094", "request": "Can you show me the files over 500k that sit right in this folder (not in subfolders), with the biggest first and their sizes included?"}
+{"id": "report-0095-p1", "of": "report-0095", "request": "file names that show up in more than one folder under lib"}
+{"id": "report-0095-p2", "of": "report-0095", "request": "I'd like to know which file names appear in more than one folder under lib."}
+{"id": "report-0096-p1", "of": "report-0096", "request": "files in this project with no file extension at all"}
+{"id": "report-0096-p2", "of": "report-0096", "request": "Please find the files in this project that have no file extension at all."}
+{"id": "report-0097-p1", "of": "report-0097", "request": "number of files under this folder modified today"}
+{"id": "report-0097-p2", "of": "report-0097", "request": "Would you count how many of the files under this folder were modified today?"}
+{"id": "report-0098-p1", "of": "report-0098", "request": "main disk, how full is it as a percentage"}
+{"id": "report-0098-p2", "of": "report-0098", "request": "Do you know how full my main disk is, given as a percentage?"}
+{"id": "report-0099-p1", "of": "report-0099", "request": "what disk device is this folder stored on"}
+{"id": "report-0099-p2", "of": "report-0099", "request": "Could you tell me which disk device this folder is stored on?"}
+{"id": "report-0100-p1", "of": "report-0100", "request": "time zone the system clock is using"}
+{"id": "report-0100-p2", "of": "report-0100", "request": "Can you tell me which time zone the system clock is using?"}

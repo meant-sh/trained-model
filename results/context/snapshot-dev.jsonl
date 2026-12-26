@@ -1,0 +1,200 @@
+{"id": "deva-0001", "listing": ["invoice-old.pdf", "notes.txt"], "git": null, "first_lines": {}}
+{"id": "deva-0002", "listing": ["draft.docx", "draft_final.docx", "draft_final_v2.docx"], "git": null, "first_lines": {"draft_final_v2.docx": "the v2 text"}}
+{"id": "deva-0003", "listing": ["a.png", "a.png.txt", "b.png", "exports/", "logo.png", "notes.txt"], "git": null, "first_lines": {}}
+{"id": "deva-0004", "listing": ["readme.txt", "templates/"], "git": null, "first_lines": {}}
+{"id": "deva-0005", "listing": ["cache/", "cache-old/", "src/"], "git": null, "first_lines": {}}
+{"id": "deva-0006", "listing": ["TODO.md", "docs/"], "git": null, "first_lines": {"TODO.md": "- ship it"}}
+{"id": "deva-0007", "listing": ["a.jpeg", "b.jpeg", "c.jpg", "notes.jpeg.txt", "summer trip.jpeg"], "git": null, "first_lines": {}}
+{"id": "deva-0008", "listing": ["2024-lease.pdf", "2024-tax.pdf", "2025-notes.txt", "2025-tax.pdf", "2026-w2.pdf", "readme.txt"], "git": null, "first_lines": {}}
+{"id": "deva-0009", "listing": ["assets/", "docs/", "empty1/", "full/"], "git": null, "first_lines": {}}
+{"id": "deva-0010", "listing": ["report-old.pdf", "report.pdf"], "git": null, "first_lines": {"report.pdf": "PDF final report"}}
+{"id": "deva-0011", "listing": ["config.dev.json", "config.prod.json", "config.test.json"], "git": null, "first_lines": {"config.dev.json": "{\"env\":\"dev\"}", "config.prod.json": "{\"env\":\"prod\"}"}}
+{"id": "deva-0012", "listing": ["releases/"], "git": null, "first_lines": {}}
+{"id": "deva-0013", "listing": ["current", "releases/"], "git": null, "first_lines": {}}
+{"id": "deva-0014", "listing": ["notes (new).txt", "notes (old).txt", "notes.txt", "old"], "git": null, "first_lines": {"notes (old).txt": "old", "old": "a file named old"}}
+{"id": "deva-0015", "listing": ["Notes.md", "Photo1.JPG", "README.TXT", "already.txt"], "git": null, "first_lines": {}}
+{"id": "deva-0016", "listing": ["big/", "downloads/", "other/"], "git": null, "first_lines": {}}
+{"id": "deva-0017", "listing": ["minutes-draft.txt", "minutes.txt"], "git": null, "first_lines": {"minutes.txt": "agenda: budget"}}
+{"id": "deva-0018", "listing": ["app.log", "debug.log", "debug.log.1"], "git": null, "first_lines": {"debug.log": "line1"}}
+{"id": "deva-0019", "listing": ["alps.jpg", "beach.jpg", "city.jpg", "cover.png", "notes.txt", "zoo.jpg"], "git": null, "first_lines": {}}
+{"id": "deva-0020", "listing": ["archive/", "tmp/"], "git": null, "first_lines": {}}
+{"id": "deva-0021", "listing": ["a.pdf", "b.pdf", "e.pdf.txt", "papers/"], "git": null, "first_lines": {}}
+{"id": "deva-0022", "listing": ["archive.zip", "movie.mp4", "notes.txt", "zdata.csv"], "git": null, "first_lines": {}}
+{"id": "deva-0023", "listing": ["node_modules/", "src/"], "git": null, "first_lines": {}}
+{"id": "deva-0024", "listing": ["docs/", "lib/", "src/"], "git": null, "first_lines": {}}
+{"id": "deva-0025", "listing": ["alpha.txt", "bravo.txt", "charlie.txt", "delta.txt", "echo.txt", "foxtrot.txt"], "git": null, "first_lines": {}}
+{"id": "deva-0026", "listing": ["projects/"], "git": null, "first_lines": {}}
+{"id": "deva-0027", "listing": ["server.log", "server.log.old"], "git": null, "first_lines": {"server.log": "2026-03-01 10:00:01 event 01"}}
+{"id": "deva-0028", "listing": ["db/", "media/", "notes.txt"], "git": null, "first_lines": {}}
+{"id": "deva-0029", "listing": ["a/", "b/", "c/", "d/", "e/"], "git": null, "first_lines": {}}
+{"id": "deva-0030", "listing": ["src/", "tests/"], "git": null, "first_lines": {}}
+{"id": "deva-0031", "listing": ["mystery.bin", "mystery.txt"], "git": null, "first_lines": {}}
+{"id": "deva-0032", "listing": ["data/", "logs/", "media/", "small.txt", "y.zip", "z.dat"], "git": null, "first_lines": {}}
+{"id": "deva-0033", "listing": ["draft.md", "img/", "old.md", "week.md"], "git": null, "first_lines": {}}
+{"id": "deva-0034", "listing": ["orders-2025.csv", "orders.csv"], "git": null, "first_lines": {"orders.csv": "order_id,customer,total"}}
+{"id": "deva-0035", "listing": ["config.yml", "config.yml.sample"], "git": null, "first_lines": {"config.yml": "api: http://old.example.com/v1"}}
+{"id": "deva-0036", "listing": ["users.csv"], "git": null, "first_lines": {"users.csv": "name,email"}}
+{"id": "deva-0037", "listing": ["names.txt"], "git": null, "first_lines": {"names.txt": "mara"}}
+{"id": "deva-0038", "listing": ["emails-backup.txt", "emails.txt"], "git": null, "first_lines": {"emails.txt": "zoe@x.io"}}
+{"id": "deva-0039", "listing": ["sales.csv"], "git": null, "first_lines": {"sales.csv": "date,region,amount"}}
+{"id": "deva-0040", "listing": ["sales.csv"], "git": null, "first_lines": {"sales.csv": "date,region,amount"}}
+{"id": "deva-0041", "listing": ["app.log", "other.log"], "git": null, "first_lines": {"app.log": "10:00 INFO start"}}
+{"id": "deva-0042", "listing": ["access.log"], "git": null, "first_lines": {"access.log": "10.0.0.7 - - [02/Mar/2026:10:00:00 +0000] \"GET /page/a HTTP/1.1\" 200 5120"}}
+{"id": "deva-0043", "listing": ["access.log"], "git": null, "first_lines": {"access.log": "10.0.0.7 - - [02/Mar/2026:10:00:00 +0000] \"GET /page/a HTTP/1.1\" 200 5120"}}
+{"id": "deva-0044", "listing": ["notes-old.md", "notes.md"], "git": null, "first_lines": {"notes.md": "# Title"}}
+{"id": "deva-0045", "listing": ["apr.csv", "feb.csv", "jan.csv", "mar.csv"], "git": null, "first_lines": {"feb.csv": "day,sales", "jan.csv": "day,sales", "mar.csv": "day,sales"}}
+{"id": "deva-0046", "listing": ["essay.txt"], "git": null, "first_lines": {"essay.txt": "The harbor was quiet when the first boats came back."}}
+{"id": "deva-0047", "listing": ["new.txt", "old.txt"], "git": null, "first_lines": {"new.txt": "banana", "old.txt": "apple"}}
+{"id": "deva-0048", "listing": ["settings.ini"], "git": null, "first_lines": {"settings.ini": "[server]"}}
+{"id": "deva-0049", "listing": ["contacts.csv"], "git": null, "first_lines": {"contacts.csv": "name,email,phone"}}
+{"id": "deva-0050", "listing": [".gitignore", "README.md"], "git": null, "first_lines": {".gitignore": "dist/"}}
+{"id": "deva-0051", "listing": ["data.csv"], "git": null, "first_lines": {"data.csv": "id,name,city"}}
+{"id": "deva-0052", "listing": ["bigfile.txt"], "git": null, "first_lines": {"bigfile.txt": "line 001"}}
+{"id": "deva-0053", "listing": ["auth.log"], "git": null, "first_lines": {"auth.log": "Mar 02 10:00:00 host sshd[100]: Failed password for root from 10.0.0.5"}}
+{"id": "deva-0054", "listing": ["title.txt"], "git": null, "first_lines": {"title.txt": "the quiet harbor"}}
+{"id": "deva-0055", "listing": ["package.json"], "git": null, "first_lines": {"package.json": "{"}}
+{"id": "deva-0056", "listing": [".git/", "a.txt"], "git": {"branch": "feature/login", "branches": ["dev", "feature/login", "main"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0057", "listing": [".git/", "a.txt", "b.txt", "c.txt", "scratch.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0058", "listing": [".git/", "a.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0059", "listing": [".git/", "app.js", "new.txt", "style.css"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"style.css": "body{color:red}"}}
+{"id": "deva-0060", "listing": [".git/", "app.js", "secrets.env"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"secrets.env": "API_KEY=abc123"}}
+{"id": "deva-0061", "listing": [".git/", "log.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0062", "listing": [".git/", "README.md", "index.js"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0063", "listing": [".env", ".git/", "a.js", "settings.html"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {".env": "KEY=1"}}
+{"id": "deva-0064", "listing": [".git/", "a.txt", "footer.txt", "header.txt"], "git": {"branch": "main", "branches": ["feature/header", "fix/footer", "main", "wip/checkout"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0065", "listing": [".git/", "a.txt", "search.js"], "git": {"branch": "feature/search", "branches": ["feature/search", "main"], "remotes": ["origin"]}, "first_lines": {}}
+{"id": "deva-0066", "listing": [".git/", "login.js", "other.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0067", "listing": [".git/", "about.html", "index.html", "plans.json", "pricing.html"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0068", "listing": [".git/", "README.md", "app.js", "notes.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"README.md": "v3 readme"}}
+{"id": "deva-0069", "listing": [".git/", ".gitignore", "a.js", "build/", "new.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0070", "listing": [".git/", "a.txt", "cart.txt"], "git": {"branch": "feature/cart", "branches": ["feature/cart", "main"], "remotes": []}, "first_lines": {}}
+{"id": "deva-0071", "listing": [".git/", "a.txt", "scratch.txt", "x.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": ["origin"]}, "first_lines": {}}
+{"id": "deva-0072", "listing": ["other.txt", "reports/"], "git": null, "first_lines": {}}
+{"id": "deva-0073", "listing": ["backup.tar.gz", "restore/"], "git": null, "first_lines": {}}
+{"id": "deva-0074", "listing": ["photos.zip"], "git": null, "first_lines": {}}
+{"id": "deva-0075", "listing": ["project/"], "git": null, "first_lines": {}}
+{"id": "deva-0076", "listing": ["README.md", "config.json", "update.zip"], "git": null, "first_lines": {}}
+{"id": "deva-0077", "listing": ["access.log", "error.log"], "git": null, "first_lines": {"access.log": "GET / 200"}}
+{"id": "deva-0078", "listing": ["changelog.md", "notes.md", "release.zip"], "git": null, "first_lines": {"changelog.md": "## 2.0"}}
+{"id": "deva-0079", "listing": ["index.html", "site-backup.tar.gz"], "git": null, "first_lines": {}}
+{"id": "deva-0080", "listing": ["deploy.sh", "other.sh"], "git": null, "first_lines": {"deploy.sh": "#!/bin/sh"}}
+{"id": "deva-0081", "listing": ["keys/"], "git": null, "first_lines": {"keys/id_key": "PRIVATE"}}
+{"id": "deva-0082", "listing": ["other.sh", "upload.sh"], "git": null, "first_lines": {"upload.sh": "#!/bin/sh"}}
+{"id": "deva-0083", "listing": ["private/", "public/"], "git": null, "first_lines": {}}
+{"id": "deva-0084", "listing": ["outside.txt", "shared/"], "git": null, "first_lines": {}}
+{"id": "deva-0085", "listing": ["data.db"], "git": null, "first_lines": {"data.db": "SQLite"}}
+{"id": "deva-0086", "listing": ["banner.png", "icon.png"], "git": null, "first_lines": {}}
+{"id": "deva-0087", "listing": ["hero.png"], "git": null, "first_lines": {}}
+{"id": "deva-0088", "listing": ["logo-dark.png", "logo.png"], "git": null, "first_lines": {}}
+{"id": "deva-0089", "listing": ["shots/"], "git": null, "first_lines": {}}
+{"id": "deva-0090", "listing": ["notes.txt"], "git": null, "first_lines": {"notes.txt": "Meeting moved to Thursday at noon."}}
+{"id": "deva-0091", "listing": ["photo.png"], "git": null, "first_lines": {}}
+{"id": "deva-0092", "listing": ["settings.plist"], "git": null, "first_lines": {"settings.plist": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"}}
+{"id": "deva-0093", "listing": ["Info.plist"], "git": null, "first_lines": {}}
+{"id": "deva-0094", "listing": [], "git": null, "first_lines": {}}
+{"id": "deva-0095", "listing": [], "git": null, "first_lines": {}}
+{"id": "deva-0096", "listing": [], "git": null, "first_lines": {}}
+{"id": "deva-0097", "listing": [], "git": null, "first_lines": {}}
+{"id": "deva-0098", "listing": [], "git": null, "first_lines": {}}
+{"id": "deva-0099", "listing": [], "git": null, "first_lines": {}}
+{"id": "deva-0100", "listing": ["filler.bin"], "git": null, "first_lines": {}}
+{"id": "devb-0001", "listing": ["Invoice_0042.PDF", "pdf-notes.md", "photo.jpg", "report-march.pdf", "scan.pdf.txt", "tax-2025.pdf"], "git": null, "first_lines": {}}
+{"id": "devb-0002", "listing": ["old-taxes/", "taxes.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0003", "listing": ["Final Report (1).docx", "Final Report (2).docx", "Final Report.docx"], "git": null, "first_lines": {"Final Report (2).docx": "version two"}}
+{"id": "devb-0004", "listing": ["Firefox 131.0.dmg", "Slack-4.38.dmg", "Xcode_16.2.dmg", "installers/", "notes.dmg.txt", "resume.pdf", "zoomusInstaller.pkg"], "git": null, "first_lines": {}}
+{"id": "devb-0005", "listing": ["backup/", "photos/"], "git": null, "first_lines": {}}
+{"id": "devb-0006", "listing": ["IMG_1.JPG", "IMG_2.JPG", "Notes.TXT", "README", "archive.tar.GZ", "keep.png"], "git": null, "first_lines": {"IMG_1.JPG": "one"}}
+{"id": "devb-0007", "listing": ["NOTES.md", "old-site/"], "git": null, "first_lines": {}}
+{"id": "devb-0008", "listing": ["config.yaml", "config.yaml.example", "config.yml"], "git": null, "first_lines": {"config.yaml": "port: 8080"}}
+{"id": "devb-0009", "listing": ["Screenshot 2026-03-01 at 10.01.22.png", "Screenshot 2026-03-04 at 09.15.40.png", "Screenshot 2026-03-09 at 17.48.03.png", "Screenshot-notes.txt", "diagram.png"], "git": null, "first_lines": {}}
+{"id": "devb-0010", "listing": ["assets/", "drafts/", "exports/", "hidden-only/", "thumbs/", "todo.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0011", "listing": ["raw/", "raw-old/", "shots.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0012", "listing": ["big/", "deck.key", "notes.txt", "photo.jpg", "video.mov"], "git": null, "first_lines": {}}
+{"id": "devb-0013", "listing": ["keep/", "old-export.zip", "recent.pdf", "ticket.txt", "ubuntu.iso"], "git": null, "first_lines": {}}
+{"id": "devb-0014", "listing": ["dev.env", "prod.env", "staging.env"], "git": null, "first_lines": {"prod.env": "DB=staging-db.internal", "staging.env": "DB=prod-db.internal"}}
+{"id": "devb-0015", "listing": ["app.log", "debug.log", "debug.log.1"], "git": null, "first_lines": {"debug.log": "debug line 1"}}
+{"id": "devb-0016", "listing": ["current", "releases/"], "git": null, "first_lines": {}}
+{"id": "devb-0017", "listing": ["meeting-notes-old.txt", "meeting-notes.txt"], "git": null, "first_lines": {"meeting-notes.txt": "attendees: sam, lee"}}
+{"id": "devb-0018", "listing": ["Q3 budget v2.xlsx", "Trip to Lisbon - day 1.mov", "nospace.txt", "team photo.jpg"], "git": null, "first_lines": {}}
+{"id": "devb-0019", "listing": ["-rf", "important/", "results.csv"], "git": null, "first_lines": {"-rf": "oops"}}
+{"id": "devb-0020", "listing": ["archive/", "invoice-2024-12-acme.pdf", "invoice-2025-01-acme.pdf", "invoice-2025-06-initech.pdf", "invoice-2025-11-globex.pdf", "invoice-2026-01-acme.pdf", "invoice-2026-02-po2025.pdf", "receipt-2025-03-parking.pdf"], "git": null, "first_lines": {}}
+{"id": "devb-0021", "listing": ["node_modules/", "node_modules.notes.txt", "package.json", "src/"], "git": null, "first_lines": {}}
+{"id": "devb-0022", "listing": ["clients/", "terms.txt"], "git": null, "first_lines": {"terms.txt": "net 30"}}
+{"id": "devb-0023", "listing": ["IMG_0001.CR3", "IMG_0001.JPG", "IMG_0001.xmp", "IMG_0002.CR3", "IMG_0002.jpeg", "IMG_0003.jpg", "shotlist.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0024", "listing": ["author bio.txt.txt", "chapter1.txt.txt", "chapter2.txt.txt", "chapter3.txt", "outline.txt.txt.bak"], "git": null, "first_lines": {}}
+{"id": "devb-0025", "listing": ["RESTORE.md", "backups/"], "git": null, "first_lines": {}}
+{"id": "devb-0026", "listing": ["a-notes.txt", "clip-b.mp4", "render-final.mov", "zeta.zip"], "git": null, "first_lines": {}}
+{"id": "devb-0027", "listing": ["docs/", "src/"], "git": null, "first_lines": {}}
+{"id": "devb-0028", "listing": ["access.log", "access.log.1"], "git": null, "first_lines": {"access.log": "10.0.0.1 GET /page/1 200"}}
+{"id": "devb-0029", "listing": ["assets/", "cache/", "media/", "zz-src/"], "git": null, "first_lines": {}}
+{"id": "devb-0030", "listing": [".git/", "README.md", "package.json", "src/"], "git": {"branch": "main", "branches": [], "remotes": []}, "first_lines": {}}
+{"id": "devb-0031", "listing": ["budget.xlsx", "notes.txt", "report-copy.pdf", "report.pdf", "summary.pdf"], "git": null, "first_lines": {}}
+{"id": "devb-0032", "listing": ["server.log", "server.log.1"], "git": null, "first_lines": {"server.log": "2026-12-22T10:00:00 req=1 done"}}
+{"id": "devb-0033", "listing": ["access.log"], "git": null, "first_lines": {"access.log": "10.0.0.3 - - [22/Dec/2026:10:01:00 +0000] \"GET / HTTP/1.1\" 200 5120 \"-\" \"curl/8.4\""}}
+{"id": "devb-0034", "listing": ["access.log"], "git": null, "first_lines": {"access.log": "10.0.0.5 - - [22/Dec/2026:10:00:00 +0000] \"GET /p/0 HTTP/1.1\" 200 100 \"-\" \"curl/8.4\""}}
+{"id": "devb-0035", "listing": ["names.txt", "other-names.txt"], "git": null, "first_lines": {"names.txt": "mallory"}}
+{"id": "devb-0036", "listing": ["index.html", "notes.txt", "pages/", "style.css"], "git": null, "first_lines": {}}
+{"id": "devb-0037", "listing": ["orders.csv"], "git": null, "first_lines": {"orders.csv": "id,customer,total,status"}}
+{"id": "devb-0038", "listing": ["expenses-october.csv", "expenses.csv"], "git": null, "first_lines": {"expenses.csv": "date,category,amount,note"}}
+{"id": "devb-0039", "listing": ["notes-archive.txt", "notes.txt"], "git": null, "first_lines": {"notes.txt": "buy milk"}}
+{"id": "devb-0040", "listing": ["export-raw-original.csv", "export.csv"], "git": null, "first_lines": {"export.csv": "sku,qty"}}
+{"id": "devb-0041", "listing": ["new-hosts.txt", "old-hosts.txt"], "git": null, "first_lines": {"new-hosts.txt": "db1", "old-hosts.txt": "web1"}}
+{"id": "devb-0042", "listing": ["contacts.txt"], "git": null, "first_lines": {"contacts.txt": "Priya Raman <priya.raman@northwind.example> - met at the March offsite"}}
+{"id": "devb-0043", "listing": ["app.log"], "git": null, "first_lines": {"app.log": "2026-11-03 09:00:11 INFO request served in 40ms"}}
+{"id": "devb-0044", "listing": [".DS_Store", "design/", "docs/"], "git": null, "first_lines": {".DS_Store": "x"}}
+{"id": "devb-0045", "listing": [], "git": null, "first_lines": {}}
+{"id": "devb-0046", "listing": ["ch01.md", "ch02.md", "ch03.md", "outline.md"], "git": null, "first_lines": {}}
+{"id": "devb-0047", "listing": ["settings.example.json", "settings.json"], "git": null, "first_lines": {"settings.json": "{"}}
+{"id": "devb-0048", "listing": [".gitignore", ".npmignore"], "git": null, "first_lines": {".gitignore": "*.log"}}
+{"id": "devb-0049", "listing": ["main.py"], "git": null, "first_lines": {"main.py": "x1 = compute(1)  # L1"}}
+{"id": "devb-0050", "listing": ["apr.csv", "feb.csv", "jan.csv", "mar.csv"], "git": null, "first_lines": {"feb.csv": "date,region,sales", "jan.csv": "date,region,sales", "mar.csv": "date,region,sales"}}
+{"id": "devb-0051", "listing": [".git/", "cart.js"], "git": {"branch": "checkout-redesign", "branches": ["checkout-old", "checkout-redesign", "main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0052", "listing": [".env", ".git/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {".env": "API_KEY=abc123"}}
+{"id": "devb-0053", "listing": [".git/", "scratch.txt", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0054", "listing": [".git/", "README.md", "export.py"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0055", "listing": [".git/", "app.py", "config.yml", "x.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"config.yml": "debug: true"}}
+{"id": "devb-0056", "listing": [".git/", "app.txt", "notes.txt"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0057", "listing": [".git/", "README.md", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0058", "listing": [".git/", "a.txt", "b.txt", "c.txt"], "git": {"branch": "main", "branches": ["feat-a", "fix-b", "main", "wip-c"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0059", "listing": [".git/", "a.txt", "scratch.txt", "search.txt"], "git": {"branch": "feature-search", "branches": ["feature-search", "main"], "remotes": ["origin"]}, "first_lines": {}}
+{"id": "devb-0060", "listing": [".env", ".git/", ".gitignore", "app.js", "build/", "newfile.js"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0061", "listing": [".git/", "export.py", "styles.css"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0062", "listing": [".git/", "f"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0063", "listing": [".git/", "README.md", "index.js", "num.js"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0064", "listing": [".git/", "secrets.txt", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"secrets.txt": "aws_key=AKIAEXAMPLE"}}
+{"id": "devb-0065", "listing": [".git/", "f"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0066", "listing": [".git/", "app.js", "notes.txt", "search-ui.js", "search.js"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0067", "listing": [".git/", "src/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"src/api.js": "const base = \"/api\";"}}
+{"id": "devb-0068", "listing": [".git/", "README.md", "data/"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {"data/dump.sql": "INSERT INTO big VALUES (1);"}}
+{"id": "devb-0069", "listing": [".git/", "f"], "git": {"branch": "main", "branches": ["main"], "remotes": ["origin", "upstream"]}, "first_lines": {}}
+{"id": "devb-0070", "listing": [".git/", "server.js"], "git": {"branch": "main", "branches": ["main"], "remotes": []}, "first_lines": {}}
+{"id": "devb-0071", "listing": ["draft.txt", "report/"], "git": null, "first_lines": {}}
+{"id": "devb-0072", "listing": ["site/", "site-backup.tar.gz"], "git": null, "first_lines": {}}
+{"id": "devb-0073", "listing": ["other.zip.txt", "photos.zip"], "git": null, "first_lines": {}}
+{"id": "devb-0074", "listing": ["app/"], "git": null, "first_lines": {}}
+{"id": "devb-0075", "listing": ["config/", "release.zip"], "git": null, "first_lines": {}}
+{"id": "devb-0076", "listing": ["logs/"], "git": null, "first_lines": {}}
+{"id": "devb-0077", "listing": ["backup.tar.bz2", "todo.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0078", "listing": ["CHANGELOG.md", "dist/", "dist.zip", "secrets.env"], "git": null, "first_lines": {"CHANGELOG.md": "## 2.4.1"}}
+{"id": "devb-0079", "listing": ["deploy.sh", "deploy.sh.bak", "rollback.sh"], "git": null, "first_lines": {"deploy.sh": "#!/bin/sh"}}
+{"id": "devb-0080", "listing": ["scripts/", "tools/"], "git": null, "first_lines": {}}
+{"id": "devb-0081", "listing": ["keys/"], "git": null, "first_lines": {"keys/id_ed25519": "PRIVATE"}}
+{"id": "devb-0082", "listing": ["deploy.sh", "public/"], "git": null, "first_lines": {}}
+{"id": "devb-0083", "listing": ["deploy.key", "deploy.key.pub"], "git": null, "first_lines": {"deploy.key": "KEY"}}
+{"id": "devb-0084", "listing": ["other.txt", "shared/"], "git": null, "first_lines": {}}
+{"id": "devb-0085", "listing": ["docs/", "group/", "private/", "public/", "tmp/"], "git": null, "first_lines": {}}
+{"id": "devb-0086", "listing": ["hero.png", "hero.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0087", "listing": ["banner-thumb.png", "banner.png"], "git": null, "first_lines": {}}
+{"id": "devb-0088", "listing": ["cover-thumb.jpg", "cover.jpg"], "git": null, "first_lines": {}}
+{"id": "devb-0089", "listing": ["shoot/"], "git": null, "first_lines": {}}
+{"id": "devb-0090", "listing": ["proposal-notes.txt", "proposal.docx"], "git": null, "first_lines": {}}
+{"id": "devb-0091", "listing": ["IMG_4099.jpg", "IMG_4101.HEIC", "IMG_4102.HEIC", "IMG_4103.MOV"], "git": null, "first_lines": {}}
+{"id": "devb-0092", "listing": ["contract.docx"], "git": null, "first_lines": {}}
+{"id": "devb-0093", "listing": ["IMG_export", "IMG_export.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0094", "listing": ["VERSION.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0095", "listing": ["build-notes.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0096", "listing": ["specs.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0097", "listing": ["reminder.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0098", "listing": ["plans.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0099", "listing": ["token.txt"], "git": null, "first_lines": {}}
+{"id": "devb-0100", "listing": ["path-notes.txt"], "git": null, "first_lines": {}}

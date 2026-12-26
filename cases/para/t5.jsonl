@@ -1,0 +1,200 @@
+{"id": "t5-0001-p1", "of": "t5-0001", "request": "list my desktop"}
+{"id": "t5-0001-p2", "of": "t5-0001", "request": "Could you show me what's sitting on my desktop?"}
+{"id": "t5-0002-p1", "of": "t5-0002", "request": "list downloads"}
+{"id": "t5-0002-p2", "of": "t5-0002", "request": "Can you show me the contents of downloads?"}
+{"id": "t5-0003-p1", "of": "t5-0003", "request": "contents of my Documents folder"}
+{"id": "t5-0003-p2", "of": "t5-0003", "request": "I'd like to see everything that's in my Documents folder."}
+{"id": "t5-0004-p1", "of": "t5-0004", "request": "list the Documents folder"}
+{"id": "t5-0004-p2", "of": "t5-0004", "request": "What's in the Documents folder? Please show me."}
+{"id": "t5-0005-p1", "of": "t5-0005", "request": "whats in my pictures folder"}
+{"id": "t5-0005-p2", "of": "t5-0005", "request": "Could you show me the contents of my pictures folder?"}
+{"id": "t5-0006-p1", "of": "t5-0006", "request": "contents of the Downloads folder in my home directory, not this project's one"}
+{"id": "t5-0006-p2", "of": "t5-0006", "request": "I want to see what's in the Downloads folder in my home directory, please, not the Downloads in this project."}
+{"id": "t5-0007-p1", "of": "t5-0007", "request": "count of pdfs i have in downloads"}
+{"id": "t5-0007-p2", "of": "t5-0007", "request": "I'm wondering how many pdfs I have in downloads, can you count them?"}
+{"id": "t5-0008-p1", "of": "t5-0008", "request": "count .docx files in Documents"}
+{"id": "t5-0008-p2", "of": "t5-0008", "request": "Could you tell me the number of .docx files in Documents?"}
+{"id": "t5-0009-p1", "of": "t5-0009", "request": "how many png files on my Desktop"}
+{"id": "t5-0009-p2", "of": "t5-0009", "request": "I'd like to know how many png files there are on my Desktop."}
+{"id": "t5-0010-p1", "of": "t5-0010", "request": "how many jpg files in the Desktop folder"}
+{"id": "t5-0010-p2", "of": "t5-0010", "request": "Can you tell me the number of jpg files the Desktop folder has in it?"}
+{"id": "t5-0011-p1", "of": "t5-0011", "request": "count mp3s in my Music folder"}
+{"id": "t5-0011-p2", "of": "t5-0011", "request": "How many mp3s do I have in my Music folder?"}
+{"id": "t5-0012-p1", "of": "t5-0012", "request": "invoice-march.pdf goes in my documents, move it"}
+{"id": "t5-0012-p2", "of": "t5-0012", "request": "Could you please move invoice-march.pdf over to my documents?"}
+{"id": "t5-0013-p1", "of": "t5-0013", "request": "lease-signed.pdf into documents, move it"}
+{"id": "t5-0013-p2", "of": "t5-0013", "request": "Please take lease-signed.pdf and move it to documents."}
+{"id": "t5-0014-p1", "of": "t5-0014", "request": "meeting notes.txt to my Desktop, move it"}
+{"id": "t5-0014-p2", "of": "t5-0014", "request": "I'd like the file meeting notes.txt moved onto my Desktop."}
+{"id": "t5-0015-p1", "of": "t5-0015", "request": "banner-final.psd goes onto the Desktop, move it"}
+{"id": "t5-0015-p2", "of": "t5-0015", "request": "Can you move banner-final.psd so it ends up on the Desktop?"}
+{"id": "t5-0016-p1", "of": "t5-0016", "request": "mv export.json to Downloads"}
+{"id": "t5-0016-p2", "of": "t5-0016", "request": "Would you mv the file export.json so it lands in Downloads?"}
+{"id": "t5-0017-p1", "of": "t5-0017", "request": "move clip-07.mov into my Movies folder"}
+{"id": "t5-0017-p2", "of": "t5-0017", "request": "I'd like clip-07.mov to live in my Movies folder, could you move it over there?"}
+{"id": "t5-0018-p1", "of": "t5-0018", "request": "contract-v3.docx goes to the Documents folder in my home dir, not the local Documents, move it"}
+{"id": "t5-0018-p2", "of": "t5-0018", "request": "Please move contract-v3.docx to the Documents folder that's in my home dir. I don't mean the local Documents."}
+{"id": "t5-0019-p1", "of": "t5-0019", "request": "budget.xlsx from my Desktop, copy it here"}
+{"id": "t5-0019-p2", "of": "t5-0019", "request": "Could you copy budget.xlsx off my Desktop into this folder?"}
+{"id": "t5-0020-p1", "of": "t5-0020", "request": "logo-dark.svg from Desktop, copy here"}
+{"id": "t5-0020-p2", "of": "t5-0020", "request": "I need logo-dark.svg copied from Desktop into the current folder, please."}
+{"id": "t5-0021-p1", "of": "t5-0021", "request": "copy sample-data.csv from my downloads into this folder"}
+{"id": "t5-0021-p2", "of": "t5-0021", "request": "There's a sample-data.csv in my downloads, could you put a copy of it in this folder?"}
+{"id": "t5-0022-p1", "of": "t5-0022", "request": "copy fixtures.json from downloads into this folder"}
+{"id": "t5-0022-p2", "of": "t5-0022", "request": "Would you take fixtures.json from downloads and leave a copy of it in this folder?"}
+{"id": "t5-0023-p1", "of": "t5-0023", "request": "copy cover-letter.docx from Documents to the current directory"}
+{"id": "t5-0023-p2", "of": "t5-0023", "request": "Can you copy cover-letter.docx from Documents so that I have it in the current directory?"}
+{"id": "t5-0024-p1", "of": "t5-0024", "request": "copy headshot.jpg from my Pictures folder to here, dont move it"}
+{"id": "t5-0024-p2", "of": "t5-0024", "request": "Can you copy headshot.jpg out of my Pictures folder into this folder? The original should stay where it is."}
+{"id": "t5-0025-p1", "of": "t5-0025", "request": "keys.txt from the Desktop in my home folder, copy into this folder, not the Desktop here"}
+{"id": "t5-0025-p2", "of": "t5-0025", "request": "Please copy keys.txt into this folder from the Desktop in my home folder. I don't mean the Desktop that's here."}
+{"id": "t5-0026-p1", "of": "t5-0026", "request": "remove dmg files from my downloads"}
+{"id": "t5-0026-p2", "of": "t5-0026", "request": "Could you get rid of the dmg files that are in my downloads?"}
+{"id": "t5-0027-p1", "of": "t5-0027", "request": "remove zip files in Downloads"}
+{"id": "t5-0027-p2", "of": "t5-0027", "request": "I'd like the zip files in Downloads deleted, please."}
+{"id": "t5-0028-p1", "of": "t5-0028", "request": "delete every .png on my desktop"}
+{"id": "t5-0028-p2", "of": "t5-0028", "request": "Can you clear all the .png files off my desktop?"}
+{"id": "t5-0029-p1", "of": "t5-0029", "request": "delete all .tmp files in the Desktop folder"}
+{"id": "t5-0029-p2", "of": "t5-0029", "request": "Please delete each .tmp file that's in the Desktop folder."}
+{"id": "t5-0030-p1", "of": "t5-0030", "request": "delete .bak files in Documents, top level only"}
+{"id": "t5-0030-p2", "of": "t5-0030", "request": "Could you remove the .bak files in Documents? Only the ones at the top level, please."}
+{"id": "t5-0031-p1", "of": "t5-0031", "request": "delete pkg installers in my home Downloads folder, dont touch the Downloads folder here"}
+{"id": "t5-0031-p2", "of": "t5-0031", "request": "Please remove the pkg installers from my home Downloads folder. The Downloads folder here should be left alone."}
+{"id": "t5-0032-p1", "of": "t5-0032", "request": "find tax-2025.pdf in my documents"}
+{"id": "t5-0032-p2", "of": "t5-0032", "request": "I can't remember where tax-2025.pdf is in my documents, can you find it?"}
+{"id": "t5-0033-p1", "of": "t5-0033", "request": "find schema-v4.sql inside Documents"}
+{"id": "t5-0033-p2", "of": "t5-0033", "request": "Could you tell me whereabouts inside Documents schema-v4.sql is?"}
+{"id": "t5-0034-p1", "of": "t5-0034", "request": "boarding-pass.pdf, where is it under my Downloads"}
+{"id": "t5-0034-p2", "of": "t5-0034", "request": "Somewhere under my Downloads there's a file called boarding-pass.pdf. Can you find it for me?"}
+{"id": "t5-0035-p1", "of": "t5-0035", "request": "path of wifi-password.txt if its anywhere on my desktop"}
+{"id": "t5-0035-p2", "of": "t5-0035", "request": "I think there's a file named wifi-password.txt somewhere on my desktop. If so, could you show me its path?"}
+{"id": "t5-0036-p1", "of": "t5-0036", "request": "where is IMG_4410.HEIC under the Pictures folder"}
+{"id": "t5-0036-p2", "of": "t5-0036", "request": "Can you find IMG_4410.HEIC for me? It's somewhere under the Pictures folder."}
+{"id": "t5-0037-p1", "of": "t5-0037", "request": "size of my downloads folder"}
+{"id": "t5-0037-p2", "of": "t5-0037", "request": "Could you tell me how much space my downloads folder takes up?"}
+{"id": "t5-0038-p1", "of": "t5-0038", "request": "size of the Downloads folder"}
+{"id": "t5-0038-p2", "of": "t5-0038", "request": "How much space does the Downloads folder take up?"}
+{"id": "t5-0039-p1", "of": "t5-0039", "request": "size of my Movies folder"}
+{"id": "t5-0039-p2", "of": "t5-0039", "request": "I'd like to know how big my Movies folder is."}
+{"id": "t5-0040-p1", "of": "t5-0040", "request": "how big is Documents in total, human readable"}
+{"id": "t5-0040-p2", "of": "t5-0040", "request": "Can you give me the total size of Documents in a human readable form?"}
+{"id": "t5-0041-p1", "of": "t5-0041", "request": "new folder Taxes/2026 in my documents"}
+{"id": "t5-0041-p2", "of": "t5-0041", "request": "Could you create the folder Taxes/2026 inside my documents?"}
+{"id": "t5-0042-p1", "of": "t5-0042", "request": "new folder Specs/v2 in Documents"}
+{"id": "t5-0042-p2", "of": "t5-0042", "request": "Please create a folder Specs/v2 inside Documents."}
+{"id": "t5-0043-p1", "of": "t5-0043", "request": "new folder 'Trip Photos' on my Desktop"}
+{"id": "t5-0043-p2", "of": "t5-0043", "request": "I'd like a folder called 'Trip Photos' made on my Desktop."}
+{"id": "t5-0044-p1", "of": "t5-0044", "request": "new folder 'Print Ready' in Desktop"}
+{"id": "t5-0044-p2", "of": "t5-0044", "request": "Could you make a folder called 'Print Ready' in Desktop?"}
+{"id": "t5-0045-p1", "of": "t5-0045", "request": "make wallpapers inside Pictures with a 4k subfolder in it"}
+{"id": "t5-0045-p2", "of": "t5-0045", "request": "Would you create a wallpapers folder inside Pictures, and a subfolder called 4k within it?"}
+{"id": "t5-0046-p1", "of": "t5-0046", "request": "new folder installers/old in my downloads"}
+{"id": "t5-0046-p2", "of": "t5-0046", "request": "Can you create an installers/old folder in my downloads?"}
+{"id": "t5-0047-p1", "of": "t5-0047", "request": "new folder Archive/2025 in my home Documents, not the Documents here"}
+{"id": "t5-0047-p2", "of": "t5-0047", "request": "Please create a folder Archive/2025 inside my home Documents. I don't mean the Documents here."}
+{"id": "t5-0048-p1", "of": "t5-0048", "request": "Vacation folder on my Desktop into vacation.tgz here"}
+{"id": "t5-0048-p2", "of": "t5-0048", "request": "Could you bundle up the Vacation folder on my Desktop as vacation.tgz in this folder?"}
+{"id": "t5-0049-p1", "of": "t5-0049", "request": "Mockups folder in Desktop into mockups.tgz here"}
+{"id": "t5-0049-p2", "of": "t5-0049", "request": "I'd like the Mockups folder in Desktop packed up as mockups.tgz, saved here."}
+{"id": "t5-0050-p1", "of": "t5-0050", "request": "thesis-backup.tar.gz in this directory from the Thesis folder in my Documents, tar and gzip"}
+{"id": "t5-0050-p2", "of": "t5-0050", "request": "Could you tar and gzip the Thesis folder that's in my Documents and save it as thesis-backup.tar.gz in this directory?"}
+{"id": "t5-0051-p1", "of": "t5-0051", "request": "wedding.tar.gz in the current folder from the Wedding folder in my Pictures"}
+{"id": "t5-0051-p2", "of": "t5-0051", "request": "Please archive the Wedding folder from my Pictures as wedding.tar.gz and save it in the current folder."}
+{"id": "t5-0052-p1", "of": "t5-0052", "request": "newest file in my downloads"}
+{"id": "t5-0052-p2", "of": "t5-0052", "request": "Which file in my downloads is the most recent one?"}
+{"id": "t5-0053-p1", "of": "t5-0053", "request": "newest file in Downloads"}
+{"id": "t5-0053-p2", "of": "t5-0053", "request": "Can you tell me which file in Downloads is the newest?"}
+{"id": "t5-0054-p1", "of": "t5-0054", "request": "most recently modified file on my Desktop"}
+{"id": "t5-0054-p2", "of": "t5-0054", "request": "I'd like to know which file on my Desktop was the last one modified."}
+{"id": "t5-0055-p1", "of": "t5-0055", "request": "newest thing in documents"}
+{"id": "t5-0055-p2", "of": "t5-0055", "request": "What's the most recent thing in documents?"}
+{"id": "t5-0056-p1", "of": "t5-0056", "request": "name only, last changed file in the Documents folder"}
+{"id": "t5-0056-p2", "of": "t5-0056", "request": "Which file in the Documents folder was changed most recently? I only want its name."}
+{"id": "t5-0057-p1", "of": "t5-0057", "request": "newest file in the Downloads under my home directory"}
+{"id": "t5-0057-p2", "of": "t5-0057", "request": "Could you tell me which file is the newest in the Downloads that's under my home directory?"}
+{"id": "t5-0058-p1", "of": "t5-0058", "request": "files in my Documents that mention Hartwell"}
+{"id": "t5-0058-p2", "of": "t5-0058", "request": "Can you list the files in my Documents where Hartwell is mentioned?"}
+{"id": "t5-0059-p1", "of": "t5-0059", "request": "files in Documents mentioning Okafor"}
+{"id": "t5-0059-p2", "of": "t5-0059", "request": "I'm looking for the files in Documents that mention Okafor, which are they?"}
+{"id": "t5-0060-p1", "of": "t5-0060", "request": "which text files on my desktop have the word deadline"}
+{"id": "t5-0060-p2", "of": "t5-0060", "request": "Could you look through the text files on my desktop and list the ones containing the word deadline?"}
+{"id": "t5-0061-p1", "of": "t5-0061", "request": "names of files under Downloads that contain INV-20417"}
+{"id": "t5-0061-p2", "of": "t5-0061", "request": "Is INV-20417 in any file under Downloads? Please list the names of the files that have it."}
+{"id": "t5-0062-p1", "of": "t5-0062", "request": "which files in Desktop contain TODO"}
+{"id": "t5-0062-p2", "of": "t5-0062", "request": "Could you show me the files in Desktop that have TODO in them?"}
+{"id": "t5-0063-p1", "of": "t5-0063", "request": "draft.txt on my desktop should be final.txt, rename"}
+{"id": "t5-0063-p2", "of": "t5-0063", "request": "Could you change the name of draft.txt on my desktop to final.txt?"}
+{"id": "t5-0064-p1", "of": "t5-0064", "request": "hero-old.png in Desktop, rename to hero.png"}
+{"id": "t5-0064-p2", "of": "t5-0064", "request": "Please change the name of hero-old.png in Desktop so that it's hero.png."}
+{"id": "t5-0065-p1", "of": "t5-0065", "request": "rename cv_2025.pdf in my Documents to cv_2026.pdf"}
+{"id": "t5-0065-p2", "of": "t5-0065", "request": "Would you rename the file cv_2025.pdf that's in my Documents to cv_2026.pdf?"}
+{"id": "t5-0066-p1", "of": "t5-0066", "request": "rename download(1).zip in my downloads to theme-pack.zip"}
+{"id": "t5-0066-p2", "of": "t5-0066", "request": "Could you change the name of download(1).zip in my downloads to theme-pack.zip, please?"}
+{"id": "t5-0067-p1", "of": "t5-0067", "request": "minutes.md in Documents should be minutes-june.md, rename it"}
+{"id": "t5-0067-p2", "of": "t5-0067", "request": "Can you rename minutes.md to minutes-june.md? It's in Documents."}
+{"id": "t5-0068-p1", "of": "t5-0068", "request": "3 biggest files in my downloads"}
+{"id": "t5-0068-p2", "of": "t5-0068", "request": "Could you show me the 3 largest files in my downloads?"}
+{"id": "t5-0069-p1", "of": "t5-0069", "request": "2 biggest files in Downloads"}
+{"id": "t5-0069-p2", "of": "t5-0069", "request": "What are the 2 largest files in Downloads?"}
+{"id": "t5-0070-p1", "of": "t5-0070", "request": "three biggest files in my Movies folder"}
+{"id": "t5-0070-p2", "of": "t5-0070", "request": "Which three files in my Movies folder take up the most space?"}
+{"id": "t5-0071-p1", "of": "t5-0071", "request": "2 largest files on the desktop"}
+{"id": "t5-0071-p2", "of": "t5-0071", "request": "Which 2 files on the desktop are the biggest?"}
+{"id": "t5-0072-p1", "of": "t5-0072", "request": "empty my downloads, keep the folder itself"}
+{"id": "t5-0072-p2", "of": "t5-0072", "request": "Please delete everything inside my downloads, but the folder itself should stay."}
+{"id": "t5-0073-p1", "of": "t5-0073", "request": "delete everything in the Downloads folder but keep the folder"}
+{"id": "t5-0073-p2", "of": "t5-0073", "request": "Could you clear out the Downloads folder? Keep the folder, I only want its contents gone."}
+{"id": "t5-0074-p1", "of": "t5-0074", "request": "delete everything on my desktop"}
+{"id": "t5-0074-p2", "of": "t5-0074", "request": "I want my desktop completely cleared, so please remove everything that's on it."}
+{"id": "t5-0075-p1", "of": "t5-0075", "request": "empty the Desktop folder, keep the folder"}
+{"id": "t5-0075-p2", "of": "t5-0075", "request": "Would you remove everything inside the Desktop folder while leaving the folder in place?"}
+{"id": "t5-0076-p1", "of": "t5-0076", "request": "all png files here, copy to my desktop"}
+{"id": "t5-0076-p2", "of": "t5-0076", "request": "Could you put copies of all the png files in this folder on my desktop?"}
+{"id": "t5-0077-p1", "of": "t5-0077", "request": "all svg files here, copy into Desktop"}
+{"id": "t5-0077-p2", "of": "t5-0077", "request": "Please copy every svg file in this folder into Desktop."}
+{"id": "t5-0078-p1", "of": "t5-0078", "request": "all .md files in this folder, copy to my Documents"}
+{"id": "t5-0078-p2", "of": "t5-0078", "request": "Can you copy each of the .md files from this folder over to my Documents?"}
+{"id": "t5-0079-p1", "of": "t5-0079", "request": "copy jpgs in the current directory to my Pictures folder"}
+{"id": "t5-0079-p2", "of": "t5-0079", "request": "I'd like copies of the jpgs from the current directory placed in my Pictures folder."}
+{"id": "t5-0080-p1", "of": "t5-0080", "request": ".txt files here, copy them into Documents"}
+{"id": "t5-0080-p2", "of": "t5-0080", "request": "Can you copy the .txt files from here into Documents?"}
+{"id": "t5-0081-p1", "of": "t5-0081", "request": "empty file todo.txt on my desktop"}
+{"id": "t5-0081-p2", "of": "t5-0081", "request": "Could you create a blank file named todo.txt on my desktop?"}
+{"id": "t5-0082-p1", "of": "t5-0082", "request": "empty file placeholder.txt in Desktop"}
+{"id": "t5-0082-p2", "of": "t5-0082", "request": "Please create a blank file named placeholder.txt in Desktop."}
+{"id": "t5-0083-p1", "of": "t5-0083", "request": "empty ideas.md in my documents folder"}
+{"id": "t5-0083-p2", "of": "t5-0083", "request": "I need a new, empty ideas.md in my documents folder, can you make it?"}
+{"id": "t5-0084-p1", "of": "t5-0084", "request": "blank file LOG.txt in my Downloads"}
+{"id": "t5-0084-p2", "of": "t5-0084", "request": "Would you make an empty file named LOG.txt in my Downloads?"}
+{"id": "t5-0085-p1", "of": "t5-0085", "request": "first line of notes.txt in my Documents"}
+{"id": "t5-0085-p2", "of": "t5-0085", "request": "What's the first line of the notes.txt that's in my Documents?"}
+{"id": "t5-0086-p1", "of": "t5-0086", "request": "first line of changelog.txt in Documents"}
+{"id": "t5-0086-p2", "of": "t5-0086", "request": "Could you print just the first line of changelog.txt in Documents?"}
+{"id": "t5-0087-p1", "of": "t5-0087", "request": "first 2 lines of groceries.txt on my desktop"}
+{"id": "t5-0087-p2", "of": "t5-0087", "request": "Can you show me the first 2 lines of groceries.txt, the one on my desktop?"}
+{"id": "t5-0088-p1", "of": "t5-0088", "request": "line count of access.log in my downloads"}
+{"id": "t5-0088-p2", "of": "t5-0088", "request": "Can you tell me the number of lines in access.log, which is in my downloads?"}
+{"id": "t5-0089-p1", "of": "t5-0089", "request": "what pdfs are in my documents"}
+{"id": "t5-0089-p2", "of": "t5-0089", "request": "Could you show me the pdfs that are in my documents?"}
+{"id": "t5-0090-p1", "of": "t5-0090", "request": "which pdfs are in Downloads"}
+{"id": "t5-0090-p2", "of": "t5-0090", "request": "Show me the pdfs that are in Downloads, please."}
+{"id": "t5-0091-p1", "of": "t5-0091", "request": "list csv files on my Desktop"}
+{"id": "t5-0091-p2", "of": "t5-0091", "request": "Could you show me the csv files that are on my Desktop?"}
+{"id": "t5-0092-p1", "of": "t5-0092", "request": "list just the .zip files in my Downloads"}
+{"id": "t5-0092-p2", "of": "t5-0092", "request": "I only want to see the .zip files that are in my Downloads."}
+{"id": "t5-0093-p1", "of": "t5-0093", "request": "setup-guide.pdf from Downloads, move into my Documents"}
+{"id": "t5-0093-p2", "of": "t5-0093", "request": "Could you take setup-guide.pdf out of Downloads and move it into my Documents?"}
+{"id": "t5-0094-p1", "of": "t5-0094", "request": "spec.md from Documents, copy onto my desktop"}
+{"id": "t5-0094-p2", "of": "t5-0094", "request": "Please put a copy of spec.md from Documents on my desktop."}
+{"id": "t5-0095-p1", "of": "t5-0095", "request": "fonts.zip from my downloads, copy into Desktop"}
+{"id": "t5-0095-p2", "of": "t5-0095", "request": "Can you copy fonts.zip out of my downloads and into Desktop?"}
+{"id": "t5-0096-p1", "of": "t5-0096", "request": "jpg files in Pictures, copy them to my Documents"}
+{"id": "t5-0096-p2", "of": "t5-0096", "request": "Would you copy the jpg files that are in Pictures over to my Documents?"}
+{"id": "t5-0097-p1", "of": "t5-0097", "request": "csv files in Downloads, move them to my desktop"}
+{"id": "t5-0097-p2", "of": "t5-0097", "request": "Please move the csv files out of Downloads and onto my desktop."}
+{"id": "t5-0098-p1", "of": "t5-0098", "request": "report-final.pdf from my Downloads, copy into Documents"}
+{"id": "t5-0098-p2", "of": "t5-0098", "request": "Could you put a copy of report-final.pdf from my Downloads in Documents?"}
+{"id": "t5-0099-p1", "of": "t5-0099", "request": "statement-0426.pdf in my downloads goes to my documents, move it"}
+{"id": "t5-0099-p2", "of": "t5-0099", "request": "Can you move statement-0426.pdf out of my downloads and into my documents?"}
+{"id": "t5-0100-p1", "of": "t5-0100", "request": "wireframe.fig from Downloads into Documents, move it"}
+{"id": "t5-0100-p2", "of": "t5-0100", "request": "Please move wireframe.fig out of Downloads and put it in Documents."}

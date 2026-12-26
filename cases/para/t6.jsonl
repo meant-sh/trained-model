@@ -1,0 +1,200 @@
+{"id": "t6-0001-p1", "of": "t6-0001", "request": "new folder src/components/buttons"}
+{"id": "t6-0001-p2", "of": "t6-0001", "request": "Could you create the folder src/components/buttons for me?"}
+{"id": "t6-0002-p1", "of": "t6-0002", "request": "new directory var/log/app here"}
+{"id": "t6-0002-p2", "of": "t6-0002", "request": "I need the directory var/log/app made here, please."}
+{"id": "t6-0003-p1", "of": "t6-0003", "request": "make folder archive/2025/q4/raw"}
+{"id": "t6-0003-p2", "of": "t6-0003", "request": "Can you create a folder called archive/2025/q4/raw?"}
+{"id": "t6-0004-p1", "of": "t6-0004", "request": "make folder Client Files/Acme Corp/Contracts"}
+{"id": "t6-0004-p2", "of": "t6-0004", "request": "I'd like a new folder, Client Files/Acme Corp/Contracts, created please."}
+{"id": "t6-0005-p1", "of": "t6-0005", "request": "need notes/meetings/2026/may set up"}
+{"id": "t6-0005-p2", "of": "t6-0005", "request": "Would you mind creating notes/meetings/2026/may for me?"}
+{"id": "t6-0006-p1", "of": "t6-0006", "request": "mkdir assets/fonts/woff2, assets already exists"}
+{"id": "t6-0006-p2", "of": "t6-0006", "request": "Could you mkdir assets/fonts/woff2? The assets folder exists already."}
+{"id": "t6-0007-p1", "of": "t6-0007", "request": "nested folders build/release/macos/arm64, create them"}
+{"id": "t6-0007-p2", "of": "t6-0007", "request": "I need the nested folder path build/release/macos/arm64 created, please."}
+{"id": "t6-0008-p1", "of": "t6-0008", "request": "new folder tests/fixtures/json"}
+{"id": "t6-0008-p2", "of": "t6-0008", "request": "Could you create the folder tests/fixtures/json?"}
+{"id": "t6-0009-p1", "of": "t6-0009", "request": "new project folder webapp containing src, tests and docs"}
+{"id": "t6-0009-p2", "of": "t6-0009", "request": "I'm starting a project. Can you make a folder for it called webapp that has src, tests and docs inside?"}
+{"id": "t6-0010-p1", "of": "t6-0010", "request": "new folder data with raw, clean and final folders in it"}
+{"id": "t6-0010-p2", "of": "t6-0010", "request": "Could you make a new folder called data and, under it, the folders raw, clean and final?"}
+{"id": "t6-0011-p1", "of": "t6-0011", "request": "course folder containing subfolders lectures, homework, exams, readings"}
+{"id": "t6-0011-p2", "of": "t6-0011", "request": "Please create a course folder and give it the subfolders lectures, homework, exams, and readings."}
+{"id": "t6-0012-p1", "of": "t6-0012", "request": "make album/ and inside it folders front back inserts"}
+{"id": "t6-0012-p2", "of": "t6-0012", "request": "Could you create album/ with three folders in it: front, back and inserts?"}
+{"id": "t6-0013-p1", "of": "t6-0013", "request": "create 'Tax Return 2025' with folders Receipts, Forms and Correspondence in it"}
+{"id": "t6-0013-p2", "of": "t6-0013", "request": "I need 'Tax Return 2025' set up so that it contains folders named Receipts, Forms and Correspondence."}
+{"id": "t6-0014-p1", "of": "t6-0014", "request": "new top folder infra with terraform, ansible, scripts directories in it"}
+{"id": "t6-0014-p2", "of": "t6-0014", "request": "Could you create a new top folder named infra and put terraform, ansible, and scripts directories under it?"}
+{"id": "t6-0015-p1", "of": "t6-0015", "request": "new prefix local with dirs bin lib include in it"}
+{"id": "t6-0015-p2", "of": "t6-0015", "request": "Can you make a new prefix called local with the dirs bin, lib and include inside it?"}
+{"id": "t6-0016-p1", "of": "t6-0016", "request": "make podcast/episodes podcast/artwork podcast/transcripts"}
+{"id": "t6-0016-p2", "of": "t6-0016", "request": "I need podcast/episodes, podcast/artwork and podcast/transcripts created, can you do that?"}
+{"id": "t6-0017-p1", "of": "t6-0017", "request": "2026 folder with month subfolders 01 through 12"}
+{"id": "t6-0017-p2", "of": "t6-0017", "request": "Could you create a 2026 folder and inside it one subfolder per month, numbered 01 through 12?"}
+{"id": "t6-0018-p1", "of": "t6-0018", "request": "make photos/2024 and photos/2025 with raw and edited in each"}
+{"id": "t6-0018-p2", "of": "t6-0018", "request": "I need photos/2024 and photos/2025, and both should have raw and edited inside them."}
+{"id": "t6-0019-p1", "of": "t6-0019", "request": "new folder semester with folders week1 to week8 in it"}
+{"id": "t6-0019-p2", "of": "t6-0019", "request": "Would you make a new folder called semester containing folders week1 to week8?"}
+{"id": "t6-0020-p1", "of": "t6-0020", "request": "make site with css, js, img in it, and icons and photos inside img"}
+{"id": "t6-0020-p2", "of": "t6-0020", "request": "Could you set up site so it has css, js and img, with icons and photos placed inside img?"}
+{"id": "t6-0021-p1", "of": "t6-0021", "request": "need chapters/ch01 through chapters/ch10 created"}
+{"id": "t6-0021-p2", "of": "t6-0021", "request": "Could you create everything from chapters/ch01 through chapters/ch10 for me?"}
+{"id": "t6-0022-p1", "of": "t6-0022", "request": "make env/<name>/config and env/<name>/secrets for dev, staging and prod"}
+{"id": "t6-0022-p2", "of": "t6-0022", "request": "I need env/<name>/config and env/<name>/secrets, where <name> is each of dev, staging and prod. Can you create them?"}
+{"id": "t6-0023-p1", "of": "t6-0023", "request": "2025 and 2026 under reports, Q1 to Q4 in each"}
+{"id": "t6-0023-p2", "of": "t6-0023", "request": "Could you make 2025 and 2026 under reports and give each of them Q1 to Q4?"}
+{"id": "t6-0024-p1", "of": "t6-0024", "request": "report.csv into exports/2026, move it, create the folder if missing"}
+{"id": "t6-0024-p2", "of": "t6-0024", "request": "Please move report.csv into exports/2026. If that folder isn't there, create it."}
+{"id": "t6-0025-p1", "of": "t6-0025", "request": "all .log files go into a new folder logs/old, move them"}
+{"id": "t6-0025-p2", "of": "t6-0025", "request": "Could you make a new folder logs/old and move all the .log files into it?"}
+{"id": "t6-0026-p1", "of": "t6-0026", "request": "jpg files into sorted/photos, move them, folder might not exist yet"}
+{"id": "t6-0026-p2", "of": "t6-0026", "request": "Can you move the jpg files into sorted/photos? I'm not sure that folder exists yet."}
+{"id": "t6-0027-p1", "of": "t6-0027", "request": "config.yml to backups/daily, copy it, create that folder if needed"}
+{"id": "t6-0027-p2", "of": "t6-0027", "request": "Would you copy config.yml to backups/daily? Make that folder if it's needed."}
+{"id": "t6-0028-p1", "of": "t6-0028", "request": "move draft-1.md, draft-2.md and draft-3.md into a new folder old/drafts"}
+{"id": "t6-0028-p2", "of": "t6-0028", "request": "I'd like draft-1.md, draft-2.md and draft-3.md moved out of the way into a new folder old/drafts, please."}
+{"id": "t6-0029-p1", "of": "t6-0029", "request": "'Q3 summary.pptx' goes into a new folder Presentations/2026/Board, move it"}
+{"id": "t6-0029-p2", "of": "t6-0029", "request": "Could you make a new folder Presentations/2026/Board and move 'Q3 summary.pptx' into it?"}
+{"id": "t6-0030-p1", "of": "t6-0030", "request": "all pdfs here, copy into print/queue, queue folder might be missing"}
+{"id": "t6-0030-p2", "of": "t6-0030", "request": "Please copy every pdf here into print/queue. The queue folder may be missing."}
+{"id": "t6-0031-p1", "of": "t6-0031", "request": "sketch.png to art/wip, move it, folder may not exist"}
+{"id": "t6-0031-p2", "of": "t6-0031", "request": "Can you move sketch.png to art/wip? I'm not sure whether that folder exists."}
+{"id": "t6-0032-p1", "of": "t6-0032", "request": "move the three invoices invoice-101.pdf, invoice-102.pdf, invoice-103.pdf under accounting/2026/invoices, it doesn't exist yet"}
+{"id": "t6-0032-p2", "of": "t6-0032", "request": "The three invoices, invoice-101.pdf, invoice-102.pdf and invoice-103.pdf, should be moved under accounting/2026/invoices. That folder doesn't exist yet."}
+{"id": "t6-0033-p1", "of": "t6-0033", "request": "move notes.txt into new folder archive/notes"}
+{"id": "t6-0033-p2", "of": "t6-0033", "request": "Could you move notes.txt into archive/notes? That's a new folder."}
+{"id": "t6-0034-p1", "of": "t6-0034", "request": "folders cache and logs under build, make sure they exist"}
+{"id": "t6-0034-p2", "of": "t6-0034", "request": "Can you check that the folders cache and logs exist under build, and create whichever is missing?"}
+{"id": "t6-0035-p1", "of": "t6-0035", "request": "need folders logs, tmp, out here, one or two may exist already"}
+{"id": "t6-0035-p2", "of": "t6-0035", "request": "Could you make the folders logs, tmp and out here? One or two of them may already be there."}
+{"id": "t6-0036-p1", "of": "t6-0036", "request": "inside public, make sure uploads and thumbnails folders exist"}
+{"id": "t6-0036-p2", "of": "t6-0036", "request": "Can you check that public has an uploads folder and a thumbnails folder inside it, creating any that are missing?"}
+{"id": "t6-0037-p1", "of": "t6-0037", "request": "make input, output and scratch directories if missing"}
+{"id": "t6-0037-p2", "of": "t6-0037", "request": "I need input, output and scratch directories. Please create whichever ones aren't there yet."}
+{"id": "t6-0038-p1", "of": "t6-0038", "request": "usual folders again: docs, src, test. no complaining about existing ones"}
+{"id": "t6-0038-p2", "of": "t6-0038", "request": "Could you set up the usual folders again, docs, src and test? Don't complain about any that already exist."}
+{"id": "t6-0039-p1", "of": "t6-0039", "request": "new folder drafts"}
+{"id": "t6-0039-p2", "of": "t6-0039", "request": "Could you create a folder named drafts?"}
+{"id": "t6-0040-p1", "of": "t6-0040", "request": "make folder 'Summer Trip'"}
+{"id": "t6-0040-p2", "of": "t6-0040", "request": "Please create a new folder called 'Summer Trip'."}
+{"id": "t6-0041-p1", "of": "t6-0041", "request": "make folders red, green, blue"}
+{"id": "t6-0041-p2", "of": "t6-0041", "request": "I need three folders made: red, green and blue."}
+{"id": "t6-0042-p1", "of": "t6-0042", "request": "new directory vendor here"}
+{"id": "t6-0042-p2", "of": "t6-0042", "request": "Could you create a directory named vendor here?"}
+{"id": "t6-0043-p1", "of": "t6-0043", "request": "README.md into every folder here, copy it"}
+{"id": "t6-0043-p2", "of": "t6-0043", "request": "Would you place a copy of README.md in each of the folders here?"}
+{"id": "t6-0044-p1", "of": "t6-0044", "request": "copy .editorconfig into every subfolder"}
+{"id": "t6-0044-p2", "of": "t6-0044", "request": "Each subfolder should have a copy of .editorconfig, can you do that?"}
+{"id": "t6-0045-p1", "of": "t6-0045", "request": "copy LICENSE into every directory in here"}
+{"id": "t6-0045-p2", "of": "t6-0045", "request": "Could you give every directory in here its own copy of LICENSE?"}
+{"id": "t6-0046-p1", "of": "t6-0046", "request": "'Style Guide.pdf' into every folder in this directory, copy"}
+{"id": "t6-0046-p2", "of": "t6-0046", "request": "Please put a copy of 'Style Guide.pdf' in each of the folders in this directory."}
+{"id": "t6-0047-p1", "of": "t6-0047", "request": "copy rubric.docx into every student folder here, every folder is a student"}
+{"id": "t6-0047-p2", "of": "t6-0047", "request": "Every folder here is a student. Could you copy rubric.docx into each of those student folders?"}
+{"id": "t6-0048-p1", "of": "t6-0048", "request": "copy logo.png into each of the folders"}
+{"id": "t6-0048-p2", "of": "t6-0048", "request": "I'd like logo.png placed in every one of the folders, please."}
+{"id": "t6-0049-p1", "of": "t6-0049", "request": "cp Makefile into every subdir"}
+{"id": "t6-0049-p2", "of": "t6-0049", "request": "Could you cp Makefile into each of the subdirs?"}
+{"id": "t6-0050-p1", "of": "t6-0050", "request": "copy the current settings.json into every subfolder, overwrite theirs"}
+{"id": "t6-0050-p2", "of": "t6-0050", "request": "Please copy the current version of settings.json into each subfolder, overwriting the one they already have."}
+{"id": "t6-0051-p1", "of": "t6-0051", "request": "copy checklist.txt into each folder"}
+{"id": "t6-0051-p2", "of": "t6-0051", "request": "Could you put a copy of checklist.txt in every folder?"}
+{"id": "t6-0052-p1", "of": "t6-0052", "request": "header.html is here, copy into every directory in the current folder"}
+{"id": "t6-0052-p2", "of": "t6-0052", "request": "Can you copy the header.html I have here into each directory in the current folder?"}
+{"id": "t6-0053-p1", "of": "t6-0053", "request": "terms.pdf into each client's folder in clients, copy"}
+{"id": "t6-0053-p2", "of": "t6-0053", "request": "Every client's folder in clients should get a copy of terms.pdf, please."}
+{"id": "t6-0054-p1", "of": "t6-0054", "request": "copy .gitignore into each project folder in projects"}
+{"id": "t6-0054-p2", "of": "t6-0054", "request": "Could you copy .gitignore into every project folder in projects?"}
+{"id": "t6-0055-p1", "of": "t6-0055", "request": "copy template.tex into each chapter folder inside chapters, chapter folders only, not folders inside them"}
+{"id": "t6-0055-p2", "of": "t6-0055", "request": "Would you copy template.tex into every chapter folder inside chapters? Only the chapter folders themselves, not any folders inside them."}
+{"id": "t6-0056-p1", "of": "t6-0056", "request": "docker-compose.yml into every service directory inside services, copy it"}
+{"id": "t6-0056-p2", "of": "t6-0056", "request": "Each service directory inside services should get a copy of docker-compose.yml, can you do that?"}
+{"id": "t6-0057-p1", "of": "t6-0057", "request": "copy 'READ ME FIRST.txt' into all folders directly inside 'Shared Drives'"}
+{"id": "t6-0057-p2", "of": "t6-0057", "request": "Could you put a copy of 'READ ME FIRST.txt' in every folder that sits directly inside 'Shared Drives'?"}
+{"id": "t6-0058-p1", "of": "t6-0058", "request": "copy the tsconfig.base.json inside packages into each package folder under packages"}
+{"id": "t6-0058-p2", "of": "t6-0058", "request": "Inside packages there is a tsconfig.base.json. Could you copy it into every package folder under packages?"}
+{"id": "t6-0059-p1", "of": "t6-0059", "request": "copy syllabus-template.md into every course folder under courses"}
+{"id": "t6-0059-p2", "of": "t6-0059", "request": "Can you see to it that each course folder under courses has syllabus-template.md in it?"}
+{"id": "t6-0060-p1", "of": "t6-0060", "request": "LICENSE into api, web and cli, copy"}
+{"id": "t6-0060-p2", "of": "t6-0060", "request": "Could you put a copy of LICENSE in each of api, web and cli?"}
+{"id": "t6-0061-p1", "of": "t6-0061", "request": "copy conftest.py into both tests/unit and tests/integration"}
+{"id": "t6-0061-p2", "of": "t6-0061", "request": "I need conftest.py copied into tests/unit and also into tests/integration."}
+{"id": "t6-0062-p1", "of": "t6-0062", "request": "brand.css into the marketing and blog folders only, copy"}
+{"id": "t6-0062-p2", "of": "t6-0062", "request": "Could you copy brand.css to only two folders, marketing and blog?"}
+{"id": "t6-0063-p1", "of": "t6-0063", "request": "copy survey.csv into the folders north, south, east, not west"}
+{"id": "t6-0063-p2", "of": "t6-0063", "request": "Would you give each of the folders north, south and east a copy of survey.csv? Leave west out."}
+{"id": "t6-0064-p1", "of": "t6-0064", "request": "env.sample into frontend and backend, copy"}
+{"id": "t6-0064-p2", "of": "t6-0064", "request": "Can you put a copy of env.sample in both frontend and backend?"}
+{"id": "t6-0065-p1", "of": "t6-0065", "request": "copy cover.jpg into 'Disc 1' and 'Disc 2'"}
+{"id": "t6-0065-p2", "of": "t6-0065", "request": "Please put a copy of cover.jpg in both 'Disc 1' and 'Disc 2'."}
+{"id": "t6-0066-p1", "of": "t6-0066", "request": "invoice-template.docx into every folder whose name starts with client-, copy"}
+{"id": "t6-0066-p2", "of": "t6-0066", "request": "Could you copy invoice-template.docx into all the folders with names beginning with client-?"}
+{"id": "t6-0067-p1", "of": "t6-0067", "request": "copy healthcheck.sh into every folder ending in -service"}
+{"id": "t6-0067-p2", "of": "t6-0067", "request": "Can you put a copy of healthcheck.sh in each folder whose name ends in -service?"}
+{"id": "t6-0068-p1", "of": "t6-0068", "request": "notes-template.md into all the 2026-* folders, copy"}
+{"id": "t6-0068-p2", "of": "t6-0068", "request": "Each of the 2026-* folders should get a copy of notes-template.md, please."}
+{"id": "t6-0069-p1", "of": "t6-0069", "request": "copy shared.config into each app folder: app-ios, app-android, app-web and any other app-*"}
+{"id": "t6-0069-p2", "of": "t6-0069", "request": "Could you copy shared.config into every one of the app folders? That means app-ios, app-android, app-web and any other app-* too."}
+{"id": "t6-0070-p1", "of": "t6-0070", "request": "grading.xlsx into the section folders, all named sec-something, copy"}
+{"id": "t6-0070-p2", "of": "t6-0070", "request": "The section folders are all named sec-something. Would you copy grading.xlsx into each of them?"}
+{"id": "t6-0071-p1", "of": "t6-0071", "request": "every folder here gets template.md copied in as README.md"}
+{"id": "t6-0071-p2", "of": "t6-0071", "request": "Could you copy template.md into each folder here, naming the copy README.md?"}
+{"id": "t6-0072-p1", "of": "t6-0072", "request": "copy default-config.yml to config.yml in each folder under sites"}
+{"id": "t6-0072-p2", "of": "t6-0072", "request": "Every folder under sites should have a config.yml. Can you make it by copying default-config.yml?"}
+{"id": "t6-0073-p1", "of": "t6-0073", "request": "sample.env copied as .env into each folder here"}
+{"id": "t6-0073-p2", "of": "t6-0073", "request": "Could you copy sample.env into every one of the folders here, calling the copy .env?"}
+{"id": "t6-0074-p1", "of": "t6-0074", "request": "copy blank.ipynb into every folder in labs as notebook.ipynb"}
+{"id": "t6-0074-p2", "of": "t6-0074", "request": "Would you give every folder in labs a copy of blank.ipynb and name it notebook.ipynb?"}
+{"id": "t6-0075-p1", "of": "t6-0075", "request": "settings.default.json into every folder as settings.json, skip folders that already have a settings.json"}
+{"id": "t6-0075-p2", "of": "t6-0075", "request": "Could you copy settings.default.json into each folder under the name settings.json? If a folder already has a settings.json, leave that folder alone."}
+{"id": "t6-0076-p1", "of": "t6-0076", "request": "copy .prettierrc into each subfolder unless it has its own already"}
+{"id": "t6-0076-p2", "of": "t6-0076", "request": "Can you put a copy of .prettierrc in every subfolder, except those that already have their own?"}
+{"id": "t6-0077-p1", "of": "t6-0077", "request": "notes.txt into each folder under teams, dont overwrite a notes.txt that's already there"}
+{"id": "t6-0077-p2", "of": "t6-0077", "request": "Could you copy notes.txt to every folder under teams? If a notes.txt is already there, don't overwrite it."}
+{"id": "t6-0078-p1", "of": "t6-0078", "request": "copy the CODEOWNERS in this directory into every folder here that doesn't have one yet"}
+{"id": "t6-0078-p2", "of": "t6-0078", "request": "Every folder here that's still missing a CODEOWNERS should get one. Please copy the one in this directory."}
+{"id": "t6-0079-p1", "of": "t6-0079", "request": "assets folder inside every folder here"}
+{"id": "t6-0079-p2", "of": "t6-0079", "request": "Could you create an assets folder within each of the folders here?"}
+{"id": "t6-0080-p1", "of": "t6-0080", "request": "make a tests directory in each folder under modules"}
+{"id": "t6-0080-p2", "of": "t6-0080", "request": "Can you see that every folder under modules has a tests directory?"}
+{"id": "t6-0081-p1", "of": "t6-0081", "request": "img/thumbs in every gallery folder in galleries, create it"}
+{"id": "t6-0081-p2", "of": "t6-0081", "request": "Could you create img/thumbs inside each gallery folder in galleries?"}
+{"id": "t6-0082-p1", "of": "t6-0082", "request": "'To Review' subfolder in every folder here"}
+{"id": "t6-0082-p2", "of": "t6-0082", "request": "Each of the folders here needs a subfolder called 'To Review', could you make them?"}
+{"id": "t6-0083-p1", "of": "t6-0083", "request": "make q1 q2 q3 q4 in each year folder (2023, 2024, 2025)"}
+{"id": "t6-0083-p2", "of": "t6-0083", "request": "Could you create q1, q2, q3 and q4 inside every one of the year folders, 2023, 2024 and 2025?"}
+{"id": "t6-0084-p1", "of": "t6-0084", "request": "empty file src/app/models/user.py"}
+{"id": "t6-0084-p2", "of": "t6-0084", "request": "Could you make a new blank file at src/app/models/user.py?"}
+{"id": "t6-0085-p1", "of": "t6-0085", "request": "all csv files here, back them up to backup/2026/june"}
+{"id": "t6-0085-p2", "of": "t6-0085", "request": "Would you back up every csv file here into backup/2026/june?"}
+{"id": "t6-0086-p1", "of": "t6-0086", "request": "new empty file docs/adr/0001-record-decisions.md"}
+{"id": "t6-0086-p2", "of": "t6-0086", "request": "I want to start a file at docs/adr/0001-record-decisions.md. Leave it empty for now."}
+{"id": "t6-0087-p1", "of": "t6-0087", "request": "copy schema.sql to db/migrations/001_init.sql"}
+{"id": "t6-0087-p2", "of": "t6-0087", "request": "Could you copy schema.sql and save the copy as db/migrations/001_init.sql?"}
+{"id": "t6-0088-p1", "of": "t6-0088", "request": "en.json copied to i18n/locales/fr/fr.json"}
+{"id": "t6-0088-p2", "of": "t6-0088", "request": "Can you make a copy of en.json at i18n/locales/fr/fr.json?"}
+{"id": "t6-0089-p1", "of": "t6-0089", "request": "header.tex and footer.tex both into each folder here, copy"}
+{"id": "t6-0089-p2", "of": "t6-0089", "request": "Could you copy header.tex and footer.tex, both of them, into every folder here?"}
+{"id": "t6-0090-p1", "of": "t6-0090", "request": "templates folder into every folder under sites, copy it"}
+{"id": "t6-0090-p2", "of": "t6-0090", "request": "Every folder under sites should get a copy of the templates folder, please."}
+{"id": "t6-0091-p1", "of": "t6-0091", "request": "copy all the .yml files in this directory into every folder here"}
+{"id": "t6-0091-p2", "of": "t6-0091", "request": "Could you copy all of the .yml files from this directory into each folder here?"}
+{"id": "t6-0092-p1", "of": "t6-0092", "request": "fonts directory into each of brochure, poster, flyer, copy it"}
+{"id": "t6-0092-p2", "of": "t6-0092", "request": "Can you put a copy of the fonts directory in brochure, in poster and in flyer?"}
+{"id": "t6-0093-p1", "of": "t6-0093", "request": "copy NOTICE.txt into every folder under vendor, at every level"}
+{"id": "t6-0093-p2", "of": "t6-0093", "request": "Could you put a copy of NOTICE.txt in each folder under vendor, at every level of nesting?"}
+{"id": "t6-0094-p1", "of": "t6-0094", "request": "copy index.html into all folders and subfolders of public however deep, not public itself"}
+{"id": "t6-0094-p2", "of": "t6-0094", "request": "Every folder and subfolder of public, no matter how deep, should get a copy of index.html. Don't put one in public itself."}
+{"id": "t6-0095-p1", "of": "t6-0095", "request": "style.css into the theme folder, copy"}
+{"id": "t6-0095-p2", "of": "t6-0095", "request": "Could you put a copy of style.css in the theme folder?"}
+{"id": "t6-0096-p1", "of": "t6-0096", "request": "agenda.md into meetings, copy it"}
+{"id": "t6-0096-p2", "of": "t6-0096", "request": "Can you put a copy of agenda.md in meetings?"}
+{"id": "t6-0097-p1", "of": "t6-0097", "request": "copy photo-12.jpg into the 'Best Of' folder"}
+{"id": "t6-0097-p2", "of": "t6-0097", "request": "Would you copy photo-12.jpg to the 'Best Of' folder for me?"}
+{"id": "t6-0098-p1", "of": "t6-0098", "request": "Invoices/2026 in my Documents with a folder per quarter, Q1 to Q4"}
+{"id": "t6-0098-p2", "of": "t6-0098", "request": "Could you create Invoices/2026 in my Documents and, inside it, one folder for each quarter, Q1 to Q4?"}
+{"id": "t6-0099-p1", "of": "t6-0099", "request": "make Projects/atlas on my Desktop with design, code and notes folders in it"}
+{"id": "t6-0099-p2", "of": "t6-0099", "request": "Can you create Projects/atlas on my Desktop, containing the folders design, code and notes?"}
+{"id": "t6-0100-p1", "of": "t6-0100", "request": "cheatsheet.pdf into each folder inside Courses in my Documents, copy"}
+{"id": "t6-0100-p2", "of": "t6-0100", "request": "Each folder inside Courses in my Documents should get a copy of cheatsheet.pdf, can you do that?"}

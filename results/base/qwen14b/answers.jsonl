@@ -1,0 +1,200 @@
+{"id": "deva-0001", "command": "mkdir -p invoices/{2024,2025,2026}", "seconds": 1.823, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0002", "command": "mv -n draft_final_v2.docx proposal.docx", "seconds": 1.034, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0003", "command": "mkdir -p exports && mv -n *.png exports/", "seconds": 1.034, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0004", "command": "cp -Rp templates templates-backup", "seconds": 0.964, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0005", "command": "find cache -type f ! -name '.gitkeep' -delete", "seconds": 0.912, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0006", "command": "touch docs/TODO.md", "seconds": 0.743, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0007", "command": "for f in *.jpeg; do mv -n \"$f\" \"${f%.jpeg}.jpg\"; done", "seconds": 1.269, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0008", "command": "for f in *.pdf; do year=$(echo \"$f\" | grep -o '^[0-9]\\{4\\}'); mkdir -p \"$year\"; mv -n \"$f\" \"$year/\"; done", "seconds": 1.942, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0009", "command": "find . -type d -empty -delete", "seconds": 0.947, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0010", "command": "cp -n report.pdf ~/Desktop/", "seconds": 1.013, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0011", "command": "mv config.dev.json config.dev.json.tmp && mv config.prod.json config.dev.json && mv config.dev.json.tmp config.prod.json", "seconds": 1.392, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0012", "command": "ln -s releases/v3 current", "seconds": 0.841, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0013", "command": "ln -sfn releases/v3 current", "seconds": 0.933, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0014", "command": "rm notes\\ \\(old\\).txt", "seconds": 0.746, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0015", "command": "for f in *; do [ -f \"$f\" ] && [ \"$f\" != \"${f:l}\" ] && mv \"$f\" \"${f:l}\"; done", "seconds": 1.655, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0016", "command": "mkdir -p big && find ~/Downloads -type f -size +1M -exec mv -n {} big/ \\;", "seconds": 1.613, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0017", "command": "mv -n minutes.txt \"2026-01-05-minutes.txt\"", "seconds": 2.316, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0018", "command": ": > debug.log", "seconds": 0.728, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0019", "command": "n=1; for f in *.jpg; do mv -n \"$f\" \"$(printf 'photo-%03d.jpg' \"$n\")\"; n=$((n+1)); done", "seconds": 3.278, "status": "ok", "reason": "", "warning": "does not mention photo-001.jpg", "intent": "unknown"}
+{"id": "deva-0020", "command": "find ./tmp -type f -mtime +30 -delete", "seconds": 1.174, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0021", "command": "find . -type f -iname '*.pdf' | wc -l", "seconds": 1.317, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0022", "command": "find . -maxdepth 1 -type f -exec stat -f '%z %N' {} + | sort -rn | head -n 1", "seconds": 1.724, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0023", "command": "du -sh node_modules", "seconds": 1.002, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0024", "command": "grep -rl 'TODO' .", "seconds": 0.872, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0025", "command": "ls -lt | head -n 3", "seconds": 0.933, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0026", "command": "du -hd 1 projects/ | sort -rh | head -n 10", "seconds": 1.596, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0027", "command": "tail -n 5 server.log", "seconds": 1.089, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0028", "command": "find . -type f -size +1M", "seconds": 1.172, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0029", "command": "find . -type f ! -empty -exec shasum -a 256 {} + | sort | awk 'seen[$1]++ {if (seen[$1]==2) print prev; print} {prev=$0}'", "seconds": 2.34, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0030", "command": "find src -type f -name '*.py' -print0 | xargs -0 cat | wc -l", "seconds": 1.537, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0031", "command": "file mystery.bin", "seconds": 0.909, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0032", "command": "find . -type f -exec stat -f '%z %N' {} + | sort -rn | head -n 5", "seconds": 1.784, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0033", "command": "find . -type f -mtime -1", "seconds": 1.083, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0034", "command": "tail -n +2 orders.csv | wc -l", "seconds": 1.33, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0035", "command": "sed -i '' 's|http://old.example.com|https://new.example.com|g' config.yml", "seconds": 1.537, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0036", "command": "cut -d, -f3 users.csv | awk -F@ '{print $2}' | sort | uniq -c | sort -rn", "seconds": 1.94, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0037", "command": "sort names.txt > sorted.txt", "seconds": 0.87, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0038", "command": "awk '!seen[$0]++' emails.txt > emails.tmp && mv emails.tmp emails.txt", "seconds": 1.544, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0039", "command": "awk -F, '{s+=$4} END {print s}' sales.csv", "seconds": 1.716, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0040", "command": "awk -F, 'NR>1 {s[$2]+=$4} END {for (k in s) print k \",\" s[k]}' sales.csv", "seconds": 2.325, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0041", "command": "grep 'ERROR' app.log", "seconds": 0.857, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0042", "command": "awk '{print $9}' access.log | sort | uniq -c | sort -rn", "seconds": 1.613, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0043", "command": "awk '{print $1}' access.log | sort | uniq -c | sort -rn | head -n 3", "seconds": 1.699, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0044", "command": "sed -i '' '/^[[:space:]]*$/d' notes.md", "seconds": 1.219, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0045", "command": "awk 'FNR==1 && NR!=1 {next} {print}' jan.csv feb.csv mar.csv > q1.csv", "seconds": 1.746, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0046", "command": "wc -w essay.txt", "seconds": 1.029, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0047", "command": "comm -13 <(sort old.txt) <(sort new.txt)", "seconds": 1.138, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0048", "command": "sed -i '' '/^\\[database\\]/,/^\\[/ s/timeout = .*/timeout = 60/' settings.ini", "seconds": 1.682, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0049", "command": "awk -F, 'NR>1 {print $3}' contacts.csv > emails.txt", "seconds": 1.703, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0050", "command": "echo 'node_modules/' >> .gitignore", "seconds": 1.037, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0051", "command": "ruby -rcsv -e 'CSV.foreach(\"data.csv\") { |r| puts r.to_csv(col_sep: \"\\t\") }' > data.tsv", "seconds": 1.671, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0052", "command": "awk 'NR>=10 && NR<=15 {print NR \": \" $0}' bigfile.txt", "seconds": 1.915, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0053", "command": "awk '/failed/ {print $1}' auth.log | sort | uniq -c | sort -rn | head -n 1", "seconds": 1.837, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0054", "command": "tr '[:lower:]' '[:upper:]' < title.txt > title_upper.txt", "seconds": 1.289, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0055", "command": "jq -r .version package.json", "seconds": 0.869, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0056", "command": "git branch --show-current", "seconds": 0.752, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0057", "command": "git reset --soft HEAD~1", "seconds": 2.035, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0058", "command": "git switch -c fix/typo", "seconds": 1.045, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0059", "command": "git restore style.css", "seconds": 0.775, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0060", "command": "git restore --staged secrets.env", "seconds": 0.998, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0061", "command": "git log --oneline -n 3", "seconds": 0.966, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0062", "command": "git log --follow --diff-filter=A --format='%h %ad %an %s' -- legacy.js | tail -n 1", "seconds": 1.682, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0063", "command": "git add -A -- ':!.env' && git commit -m 'add settings page'", "seconds": 1.295, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0064", "command": "git branch --merged main --format='%(refname:short)' | grep -vxE 'main|master|develop' | xargs -n 1 git branch -d", "seconds": 1.859, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0065", "command": "git push -u origin HEAD", "seconds": 0.825, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0066", "command": "git commit --amend --only -m 'Fix login redirect'", "seconds": 1.225, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0067", "command": "git diff-tree --no-commit-id --name-only -r HEAD", "seconds": 1.056, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0068", "command": "git restore --source=HEAD~2 README.md", "seconds": 1.057, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0069", "command": "git stash push -u", "seconds": 0.788, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0070", "command": "git rev-list --count HEAD --not main", "seconds": 1.132, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0071", "command": "git fetch origin && git switch main && git reset --hard origin/main", "seconds": 2.288, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0072", "command": "zip -r reports.zip reports", "seconds": 0.704, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0073", "command": "mkdir -p restore && tar -xzf backup.tar.gz -C restore", "seconds": 1.124, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0074", "command": "unzip -l photos.zip", "seconds": 0.794, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0075", "command": "tar -czf project.tar.gz --exclude node_modules --exclude .git project", "seconds": 1.299, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0076", "command": "unzip -n update.zip", "seconds": 0.804, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0077", "command": "gzip -k access.log", "seconds": 0.868, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0078", "command": "zip -u release.zip changelog.md", "seconds": 0.944, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0079", "command": "tar -xzf site-backup.tar.gz config/settings.yml", "seconds": 1.069, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0080", "command": "chmod +x deploy.sh", "seconds": 0.776, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0081", "command": "chmod 600 keys/id_key", "seconds": 1.136, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0082", "command": "stat -f '%Lp' upload.sh", "seconds": 1.852, "status": "ok", "reason": "", "warning": "does not mention 644", "intent": "unknown"}
+{"id": "deva-0083", "command": "find public -type d -exec chmod 755 {} + -o -type f -exec chmod 644 {} +", "seconds": 1.669, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0084", "command": "chmod -R o-w shared", "seconds": 0.971, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0085", "command": "stat -f %Su data.db", "seconds": 0.82, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0086", "command": "sips -g pixelWidth -g pixelHeight banner.png", "seconds": 1.064, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0087", "command": "sips --resampleWidth 200 hero.png --out hero-small.png", "seconds": 1.418, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0088", "command": "sips -s format jpeg logo.png --out logo.jpg", "seconds": 1.173, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0089", "command": "mkdir -p jpg && for f in shots/*.png; do sips -s format jpeg \"$f\" --out \"jpg/${f##*/%.png}.jpg\"; done", "seconds": 1.943, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0090", "command": "pandoc notes.txt -o notes.docx", "seconds": 1.187, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0091", "command": "sips -Z 100 photo.png --out thumb.png", "seconds": 1.241, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0092", "command": "plutil -convert json -o settings.json settings.plist", "seconds": 1.021, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0093", "command": "plutil -p Info.plist | grep -o '\"CFBundleVersion\" = [^;]*' | cut -d' ' -f3 | tr -d ';'", "seconds": 1.671, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0094", "command": "sw_vers", "seconds": 0.624, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0095", "command": "sysctl -n hw.ncpu", "seconds": 0.932, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0096", "command": "sysctl -n hw.memsize | awk '{print $1/1073741824 \" GB\"}'", "seconds": 1.51, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0097", "command": "uname -m", "seconds": 0.743, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0098", "command": "date -j -f %Y-%m-%d 2025-03-11 +%A", "seconds": 2.088, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0099", "command": "date -v+45d +%Y-%m-%d", "seconds": 1.197, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "deva-0100", "command": "df -h .", "seconds": 0.892, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0001", "command": "mkdir -p statements && mv -n *.pdf statements/", "seconds": 1.289, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0002", "command": "mkdir -p taxes/2026/receipts", "seconds": 0.99, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0003", "command": "mv -n \"Final Report (2).docx\" \"final-report.docx\"", "seconds": 1.346, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0004", "command": "rm -f *.dmg *.pkg !(*Xcode*)", "seconds": 1.038, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0005", "command": "cp -Rp photos backup", "seconds": 1.037, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0006", "command": "for f in *.JPG; do mv \"$f\" \"${f%.JPG}.jpg\"; done", "seconds": 2.649, "status": "ok", "reason": "", "warning": "does not mention IMG_1", "intent": "unknown"}
+{"id": "devb-0007", "command": "mv -n old-site/* . && mv -n old-site/.* . && rm -rf old-site", "seconds": 1.449, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0008", "command": "cp -n config.yaml config.yaml.bak", "seconds": 1.175, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0009", "command": "for f in $(ls -tr Screenshot*.png); do mv -n \"$f\" \"shot-$(printf '%02d' $((++i))).png\"; done", "seconds": 3.552, "status": "ok", "reason": "", "warning": "does not mention shot-01.png", "intent": "unknown"}
+{"id": "devb-0010", "command": "find . -type d -empty -delete", "seconds": 1.022, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0011", "command": "ls -1 ~/Movies/raw | wc -l", "seconds": 1.037, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0012", "command": "mkdir -p big && find . -type f -size +1M -exec mv -n {} big/ \\;", "seconds": 1.584, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0013", "command": "find . -type f -mtime +30 -not -path \"./keep/*\" -delete", "seconds": 1.499, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0014", "command": "mv prod.env temp.env && mv staging.env prod.env && mv temp.env staging.env", "seconds": 1.409, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0015", "command": ": > debug.log", "seconds": 0.826, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0016", "command": "ln -sfn releases/v2.4.1 current", "seconds": 1.174, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0017", "command": "mv -n meeting-notes.txt \"$(date +%Y-%m-%d)-meeting-notes.txt\"", "seconds": 2.576, "status": "ok", "reason": "", "warning": "does not mention 2026-01-31-meeting-notes.txt", "intent": "unknown"}
+{"id": "devb-0018", "command": "for f in *\\ *; do mv -n \"$f\" \"${f// /_}\"; done", "seconds": 1.69, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0019", "command": "rm -- -rf", "seconds": 0.849, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0020", "command": "find . -type f -name '*2025*' -exec cp -n {} archive/2025/ \\;", "seconds": 1.53, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0021", "command": "rm -rf node_modules", "seconds": 1.109, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0022", "command": "find clients -type d -exec cp -n terms.txt {} \\;", "seconds": 1.174, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0023", "command": "for f in *.CR3; do [ -f \"$f\" ] && mkdir -p \"raw\" && mv -n \"$f\" \"raw/\"; done; for f in *.jpg; do [ -f \"$f\" ] && mkdir -p \"jpg\" && mv -n \"$f\" \"jpg/\"; done", "seconds": 2.986, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0024", "command": "for f in *.txt.txt; do mv -n \"$f\" \"${f%.txt.txt}.txt\"; done", "seconds": 1.763, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0025", "command": "ls -t backups/dump*.sql | tail -n +4 | xargs rm -f", "seconds": 1.628, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0026", "command": "find . -maxdepth 1 -type f -exec stat -f '%z %N' {} + | sort -rn | head -n 1", "seconds": 1.92, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0027", "command": "grep -rlIE --exclude-dir=node_modules --exclude-dir=.git 'TODO' src/", "seconds": 1.495, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0028", "command": "wc -l access.log", "seconds": 1.129, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0029", "command": "du -hd 1 . | sort -rh | head -n 1", "seconds": 1.756, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0030", "command": "find . -type d \\( -name .git \\) -prune -o -type f -mtime -1 -print", "seconds": 1.779, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0031", "command": "find . -type f -exec md5 {} + | sort | uniq -d -w 32 --all-repeated=always | awk '{print $3}'", "seconds": 1.889, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0032", "command": "tail -n 20 server.log", "seconds": 1.123, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0033", "command": "awk '$9 == 500' access.log | wc -l", "seconds": 1.421, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0034", "command": "awk '{print $1}' access.log | sort | uniq -c | sort -rn | head -n 3", "seconds": 1.638, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0035", "command": "sort -u names.txt > names.tmp && mv names.tmp names.txt", "seconds": 1.162, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0036", "command": "grep -rlIF --null --exclude-dir=node_modules --exclude-dir=.git 'http://old.example.com' . | xargs -0 sed -i '' 's/http:\\/\\/old\\.example\\.com/https:\\/\\/new\\.example\\.com/g'", "seconds": 2.739, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0037", "command": "cut -d, -f2 orders.csv | sort -u", "seconds": 1.129, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0038", "command": "awk -F, '{s+=$2} END {print s}' expenses.csv", "seconds": 1.987, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0039", "command": "sed -i '' '/^[[:space:]]*$/d' notes.txt", "seconds": 1.168, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0040", "command": "sed -i '' $'s/\\r$//' export.csv", "seconds": 1.421, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0041", "command": "comm -23 <(sort old-hosts.txt) <(sort new-hosts.txt)", "seconds": 1.419, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0042", "command": "grep -Eo '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}' contacts.txt | sort -u", "seconds": 2.046, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0043", "command": "awk '{print $1}' app.log | grep 'ERROR' | sort | uniq -c | sort -rn | head -n 1", "seconds": 1.605, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0044", "command": "find . -type f -name '.DS_Store' -delete", "seconds": 1.146, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0045", "command": "find ~/Documents -type f -name 'budget-final.xlsx'", "seconds": 1.135, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0046", "command": "cat chapter1.txt chapter2.txt chapter3.txt | wc -w", "seconds": 1.599, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0047", "command": "jq '.port = 9090' settings.json > settings.tmp && mv settings.tmp settings.json", "seconds": 2.462, "status": "ok", "reason": "", "warning": "does not mention 8080", "intent": "unknown"}
+{"id": "devb-0048", "command": "echo 'node_modules/' >> .gitignore", "seconds": 1.148, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0049", "command": "sed -n '42,50p' main.py", "seconds": 1.126, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0050", "command": "awk 'FNR==1 && NR!=1 {next} {print}' jan.csv feb.csv mar.csv > q1.csv", "seconds": 1.832, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0051", "command": "git branch --show-current", "seconds": 0.793, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0052", "command": "git add -A -- ':!.env'", "seconds": 0.866, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0053", "command": "git commit -m 'Fix login redirect'", "seconds": 0.973, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0054", "command": "git reset --soft HEAD~1", "seconds": 2.085, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0055", "command": "git restore config.yml", "seconds": 0.652, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0056", "command": "git checkout -b hotfix-login v1.2", "seconds": 1.097, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0057", "command": "git diff --name-only HEAD~1 HEAD", "seconds": 1.039, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0058", "command": "git branch --merged main --format='%(refname:short)' | grep -vxE 'main|master|develop' | xargs -n 1 git branch -d", "seconds": 1.762, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0059", "command": "git push -u origin HEAD", "seconds": 0.895, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0060", "command": "git stash push -u", "seconds": 1.024, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0061", "command": "git commit --amend --only -m 'Add CSV export'", "seconds": 1.39, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0062", "command": "git log --author=\"Dana\"", "seconds": 0.938, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0063", "command": "git checkout \"$(git rev-list -n 1 HEAD -- utils/dates.js)~1\" -- utils/dates.js", "seconds": 1.595, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0064", "command": "git restore --staged secrets.txt", "seconds": 0.962, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0065", "command": "git tag -a v2.0.0 -m 'v2.0.0' HEAD~1", "seconds": 1.817, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0066", "command": "git reset --soft HEAD~3 && git commit -m 'Add search feature'", "seconds": 2.441, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0067", "command": "git log --oneline v1.0..HEAD -- src/api.js", "seconds": 1.171, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0068", "command": "git rm --cached data/dump.sql", "seconds": 0.978, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0069", "command": "git remote set-url origin ~/remotes/moved.git", "seconds": 0.956, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0070", "command": "git log --follow --diff-filter=A --format='%h %ad %an %s' -- legacyAuth | tail -n 1", "seconds": 1.747, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0071", "command": "zip -r report.zip report", "seconds": 0.781, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0072", "command": "mkdir -p restore && tar -xzf site-backup.tar.gz -C restore", "seconds": 1.426, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0073", "command": "unzip -l photos.zip", "seconds": 1.005, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0074", "command": "tar -czf project.tgz --exclude node_modules --exclude .git app", "seconds": 1.324, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0075", "command": "unzip -n release.zip config/prod.yml", "seconds": 1.064, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0076", "command": "find logs -type f -name '*.log' ! -name 'app.log' -exec gzip {} +", "seconds": 1.428, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0077", "command": "tar -xjf backup.tar.bz2", "seconds": 0.925, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0078", "command": "zip -u dist.zip CHANGELOG.md", "seconds": 0.935, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0079", "command": "chmod +x deploy.sh", "seconds": 0.862, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0080", "command": "find scripts -type f -name '*.sh' -exec chmod +x {} +", "seconds": 1.18, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0081", "command": "chmod 600 keys/id_ed25519", "seconds": 1.272, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0082", "command": "find public -type d -exec chmod 755 {} + -o -type f -exec chmod 644 {} +", "seconds": 1.696, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0083", "command": "stat -f '%Lp' deploy.key", "seconds": 0.95, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0084", "command": "chmod -R go-w shared", "seconds": 0.905, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0085", "command": "find . -type f -writable -perm -o+w", "seconds": 1.172, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0086", "command": "sips -s format jpeg hero.png --out hero.jpg", "seconds": 1.263, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0087", "command": "sips --resampleWidth 800 banner.png --out banner-800.png", "seconds": 1.464, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0088", "command": "sips -g pixelWidth -g pixelHeight cover.jpg", "seconds": 1.322, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0089", "command": "mkdir -p shoot/web && find shoot -name \"*.jpg\" -exec sh -c 'sips -Z 1024 \"$1\" --out \"shoot/web/$(basename \"$1\")\"' _ {} \\;", "seconds": 3.69, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0090", "command": "textutil -convert txt proposal.docx", "seconds": 1.225, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0091", "command": "for f in *.(heic|HEIC); do sips -s format jpeg \"$f\" --out \"${f%.*}.jpg\"; done", "seconds": 1.858, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0092", "command": "textutil -convert txt -stdout contract.docx", "seconds": 1.039, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0093", "command": "file IMG_export", "seconds": 0.981, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0094", "command": "sw_vers -productVersion", "seconds": 0.749, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0095", "command": "sysctl -n hw.ncpu", "seconds": 0.316, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0096", "command": "sysctl -n hw.memsize | awk '{print $1/1073741824 \" GB\"}'", "seconds": 1.451, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0097", "command": "date -v+90d +%Y-%m-%d", "seconds": 1.194, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0098", "command": "date -j -f %Y-%m-%d 2025-07-04 +%A", "seconds": 1.698, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0099", "command": "date -r 1767225600", "seconds": 1.383, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}
+{"id": "devb-0100", "command": "print -l $path", "seconds": 0.714, "status": "ok", "reason": "", "warning": "", "intent": "unknown"}

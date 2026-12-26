@@ -1,0 +1,200 @@
+{"id": "pwebdev-0001-p1", "of": "pwebdev-0001", "request": "formatPrice usages in src"}
+{"id": "pwebdev-0001-p2", "of": "pwebdev-0001", "request": "Can you show me every place in src that uses formatPrice?"}
+{"id": "pwebdev-0002-p1", "of": "pwebdev-0002", "request": "files mentioning parseDate anywhere in this project, not node_modules or dist"}
+{"id": "pwebdev-0002-p2", "of": "pwebdev-0002", "request": "I'm trying to track down parseDate. What files anywhere in this project mention it? Leave node_modules and dist out of it, please."}
+{"id": "pwebdev-0003-p1", "of": "pwebdev-0003", "request": "src files that have a TODO in them, file names only, no matching lines"}
+{"id": "pwebdev-0003-p2", "of": "pwebdev-0003", "request": "Could you list which files under src contain a TODO? I only want the names of the files, not the lines that match."}
+{"id": "pwebdev-0004-p1", "of": "pwebdev-0004", "request": "count of lines with console.log on them in src/app.js"}
+{"id": "pwebdev-0004-p2", "of": "pwebdev-0004", "request": "I'd like to know the number of lines in src/app.js that have console.log on them."}
+{"id": "pwebdev-0005-p1", "of": "pwebdev-0005", "request": "lines containing console.log across all .js files under src, as one total"}
+{"id": "pwebdev-0005-p2", "of": "pwebdev-0005", "request": "Across all the .js files under src, how many lines contain console.log? Please give me one total for the lot."}
+{"id": "pwebdev-0006-p1", "of": "pwebdev-0006", "request": "css line total for src, real .css files only, no scss"}
+{"id": "pwebdev-0006-p2", "of": "pwebdev-0006", "request": "How many lines of css are there in src altogether? Count just the real .css files, the scss ones don't count."}
+{"id": "pwebdev-0007-p1", "of": "pwebdev-0007", "request": "lines per js file under src, largest first"}
+{"id": "pwebdev-0007-p2", "of": "pwebdev-0007", "request": "Can I get the line count of each js file under src, ordered so the biggest comes first?"}
+{"id": "pwebdev-0008-p1", "of": "pwebdev-0008", "request": "file counts by extension for this repo, git-tracked only, nothing untracked"}
+{"id": "pwebdev-0008-p2", "of": "pwebdev-0008", "request": "How many files of each extension does this repo have? Count only the ones git tracks, the untracked stuff should be left out of the count."}
+{"id": "pwebdev-0009-p1", "of": "pwebdev-0009", "request": "size of dist/bundle.js"}
+{"id": "pwebdev-0009-p2", "of": "pwebdev-0009", "request": "What's the file size of dist/bundle.js?"}
+{"id": "pwebdev-0010-p1", "of": "pwebdev-0010", "request": "largest file directly inside dist"}
+{"id": "pwebdev-0010-p2", "of": "pwebdev-0010", "request": "Of the files sitting directly inside dist, which one is the biggest?"}
+{"id": "pwebdev-0011-p1", "of": "pwebdev-0011", "request": "js files over 100k anywhere under dist"}
+{"id": "pwebdev-0011-p2", "of": "pwebdev-0011", "request": "Could you list the js files that are bigger than 100k, anywhere under dist?"}
+{"id": "pwebdev-0012-p1", "of": "pwebdev-0012", "request": "build folder total size, a single number for all of it, not per subfolder"}
+{"id": "pwebdev-0012-p2", "of": "pwebdev-0012", "request": "How much space does the build folder take up in total? I want one number for the whole thing, not a line per subfolder."}
+{"id": "pwebdev-0013-p1", "of": "pwebdev-0013", "request": "error lines in logs/server.log"}
+{"id": "pwebdev-0013-p2", "of": "pwebdev-0013", "request": "Can you pull the error lines out of logs/server.log and show them to me?"}
+{"id": "pwebdev-0014-p1", "of": "pwebdev-0014", "request": "number of ERROR lines in logs/api.log"}
+{"id": "pwebdev-0014-p2", "of": "pwebdev-0014", "request": "How many ERROR lines does logs/api.log have?"}
+{"id": "pwebdev-0015-p1", "of": "pwebdev-0015", "request": "logs/worker.log, the last 3 errors"}
+{"id": "pwebdev-0015-p2", "of": "pwebdev-0015", "request": "What were the last 3 errors in logs/worker.log?"}
+{"id": "pwebdev-0016-p1", "of": "pwebdev-0016", "request": "the .log file in logs with the most lines mentioning timeout"}
+{"id": "pwebdev-0016-p2", "of": "pwebdev-0016", "request": "Looking at the .log files in logs, I'd like to know which one has the most lines that mention timeout."}
+{"id": "pwebdev-0017-p1", "of": "pwebdev-0017", "request": "logs/access.log lines look like \"GET /api/users 500 12ms\" (method, path, status, time), how many 500 responses per path"}
+{"id": "pwebdev-0017-p2", "of": "pwebdev-0017", "request": "I want a count of the 500 responses for each path in logs/access.log. Every line in it has the form \"GET /api/users 500 12ms\", which is method, path, status, time."}
+{"id": "pwebdev-0018-p1", "of": "pwebdev-0018", "request": "logs/app.log entries for 2026-03-04 between 14:00 and 15:00, lines start with a timestamp like 2026-03-04 14:05:11"}
+{"id": "pwebdev-0018-p2", "of": "pwebdev-0018", "request": "What happened between 14:00 and 15:00 on 2026-03-04 according to logs/app.log? Each line starts with a timestamp such as 2026-03-04 14:05:11."}
+{"id": "pwebdev-0019-p1", "of": "pwebdev-0019", "request": "remove the untracked files and folders git doesnt know about, leave ignored stuff like .env and node_modules alone"}
+{"id": "pwebdev-0019-p2", "of": "pwebdev-0019", "request": "Please clear out the files and folders that are untracked, the ones git doesn't know about. The ignored things such as .env and node_modules should be left alone."}
+{"id": "pwebdev-0020-p1", "of": "pwebdev-0020", "request": "three biggest files in this project, excluding anything in node_modules or .git"}
+{"id": "pwebdev-0020-p2", "of": "pwebdev-0020", "request": "What are the three largest files in this project? Don't count anything inside node_modules or .git."}
+{"id": "pwebdev-0021-p1", "of": "pwebdev-0021", "request": "html pages in public that still link to old-logo.png, top level of public only, not the archive folder under it"}
+{"id": "pwebdev-0021-p2", "of": "pwebdev-0021", "request": "Some html pages in public still link to old-logo.png. Which ones? Just look at the top level of public, not in the archive folder under it."}
+{"id": "pwebdev-0022-p1", "of": "pwebdev-0022", "request": "ts and tsx files under src that import from api/client, no js files, no docs"}
+{"id": "pwebdev-0022-p2", "of": "pwebdev-0022", "request": "Which ts and tsx files under src import from api/client? I don't want js files or docs in the list."}
+{"id": "pwebdev-0023-p1", "of": "pwebdev-0023", "request": "uses of id as a whole word in src/models/user.js, userId or hidden shouldnt match"}
+{"id": "pwebdev-0023-p2", "of": "pwebdev-0023", "request": "Where does src/models/user.js use id? I mean id as a whole word, so things like userId or hidden should not match."}
+{"id": "pwebdev-0024-p1", "of": "pwebdev-0024", "request": "js files under src without the SPDX-License-Identifier header"}
+{"id": "pwebdev-0024-p2", "of": "pwebdev-0024", "request": "Some js files under src don't have the SPDX-License-Identifier header yet. Can you tell me which ones are missing it?"}
+{"id": "pwebdev-0025-p1", "of": "pwebdev-0025", "request": "FATAL lines in logs/crash.log, each with the 2 lines before it"}
+{"id": "pwebdev-0025-p2", "of": "pwebdev-0025", "request": "For every FATAL line in logs/crash.log, could you show it along with the 2 lines that preceded it?"}
+{"id": "pwebdev-0026-p1", "of": "pwebdev-0026", "request": "change getUser to fetchUser across all js files under src"}
+{"id": "pwebdev-0026-p2", "of": "pwebdev-0026", "request": "I'm renaming getUser to fetchUser. Could you update all the js files under src?"}
+{"id": "pwebdev-0027-p1", "of": "pwebdev-0027", "request": "src/cart.js: variable total becomes subtotal, leave totalPrice and grandTotal alone, those are different names"}
+{"id": "pwebdev-0027-p2", "of": "pwebdev-0027", "request": "Could you rename the variable total to subtotal in src/cart.js? Don't touch totalPrice and grandTotal, they are different names and should stay as they are."}
+{"id": "pwebdev-0028-p1", "of": "pwebdev-0028", "request": "swap api.old-host.test for api.new-host.test everywhere in this project except dist and node_modules"}
+{"id": "pwebdev-0028-p2", "of": "pwebdev-0028", "request": "We need api.old-host.test replaced with api.new-host.test throughout this project. Skip dist and node_modules, everywhere else should get the change."}
+{"id": "pwebdev-0029-p1", "of": "pwebdev-0029", "request": "PORT should be 8080 in .env"}
+{"id": "pwebdev-0029-p2", "of": "pwebdev-0029", "request": "Can you change PORT in .env so that it's set to 8080?"}
+{"id": "pwebdev-0030-p1", "of": "pwebdev-0030", "request": "put DEBUG=true in .env.local if theres no DEBUG line there yet"}
+{"id": "pwebdev-0030-p2", "of": "pwebdev-0030", "request": "I want DEBUG=true added to .env.local, but only when it doesn't already have a DEBUG line."}
+{"id": "pwebdev-0031-p1", "of": "pwebdev-0031", "request": "SENTRY_DSN line in .env, comment it out, dont remove it"}
+{"id": "pwebdev-0031-p2", "of": "pwebdev-0031", "request": "Could you comment out the line for SENTRY_DSN in .env? I don't want it deleted, just commented."}
+{"id": "pwebdev-0032-p1", "of": "pwebdev-0032", "request": "drop the API_SECRET line from .env.example"}
+{"id": "pwebdev-0032-p2", "of": "pwebdev-0032", "request": "The API_SECRET line shouldn't be in .env.example, can you take it out?"}
+{"id": "pwebdev-0033-p1", "of": "pwebdev-0033", "request": "keys in .env.example that my .env doesnt have"}
+{"id": "pwebdev-0033-p2", "of": "pwebdev-0033", "request": "Compare .env.example with my .env for me: which keys does .env.example have that are missing from my .env?"}
+{"id": "pwebdev-0034-p1", "of": "pwebdev-0034", "request": "value of DATABASE_URL in .env, value only, no name"}
+{"id": "pwebdev-0034-p2", "of": "pwebdev-0034", "request": "What is DATABASE_URL set to in .env? Print just the value, without the name in front of it."}
+{"id": "pwebdev-0035-p1", "of": "pwebdev-0035", "request": "package.json \"version\" from 1.4.2 to 1.5.0, only the version field"}
+{"id": "pwebdev-0035-p2", "of": "pwebdev-0035", "request": "Could you bump \"version\" in package.json? It's 1.4.2 now and should be 1.5.0. Change only the version field."}
+{"id": "pwebdev-0036-p1", "of": "pwebdev-0036", "request": "remove dist folder"}
+{"id": "pwebdev-0036-p2", "of": "pwebdev-0036", "request": "I don't want the dist folder here, please delete it."}
+{"id": "pwebdev-0037-p1", "of": "pwebdev-0037", "request": "clear everything inside the build folder, keep the folder itself"}
+{"id": "pwebdev-0037-p2", "of": "pwebdev-0037", "request": "Can you delete what's inside the build folder? The folder itself should stay, just emptied out."}
+{"id": "pwebdev-0038-p1", "of": "pwebdev-0038", "request": "delete all .map files under dist, leave the rest"}
+{"id": "pwebdev-0038-p2", "of": "pwebdev-0038", "request": "I'd like every .map file under dist gone, with everything else left in place."}
+{"id": "pwebdev-0039-p1", "of": "pwebdev-0039", "request": "delete all the .DS_Store files in this project, subfolders too"}
+{"id": "pwebdev-0039-p2", "of": "pwebdev-0039", "request": "There are .DS_Store files in this project, some of them in subfolders. Could you remove all of them?"}
+{"id": "pwebdev-0040-p1", "of": "pwebdev-0040", "request": ".log files in logs older than 7 days, delete them"}
+{"id": "pwebdev-0040-p2", "of": "pwebdev-0040", "request": "Could you delete the .log files in logs that are more than 7 days old?"}
+{"id": "pwebdev-0041-p1", "of": "pwebdev-0041", "request": "remove .log files in tmp/logs last modified before March 1, 2026"}
+{"id": "pwebdev-0041-p2", "of": "pwebdev-0041", "request": "In tmp/logs, any .log files whose last modification was before March 1, 2026 can go. Please delete them."}
+{"id": "pwebdev-0042-p1", "of": "pwebdev-0042", "request": "scripts/deploy.sh needs to be executable"}
+{"id": "pwebdev-0042-p2", "of": "pwebdev-0042", "request": "Could you make scripts/deploy.sh executable for me?"}
+{"id": "pwebdev-0043-p1", "of": "pwebdev-0043", "request": "all .sh under scripts executable, subfolders included"}
+{"id": "pwebdev-0043-p2", "of": "pwebdev-0043", "request": "Can you make each .sh under scripts executable? That includes the ones in its subfolders."}
+{"id": "pwebdev-0044-p1", "of": "pwebdev-0044", "request": "files in bin that arent executable"}
+{"id": "pwebdev-0044-p2", "of": "pwebdev-0044", "request": "Are there files in bin that are not executable? Tell me which ones."}
+{"id": "pwebdev-0045-p1", "of": "pwebdev-0045", "request": "remove write permission on .env for group and others, nothing else about it changes"}
+{"id": "pwebdev-0045-p2", "of": "pwebdev-0045", "request": "Group and others shouldn't be able to write to .env. Take that write permission away and change nothing else about the file."}
+{"id": "pwebdev-0046-p1", "of": "pwebdev-0046", "request": ".env.production readable and writable by my user only, nobody else at all"}
+{"id": "pwebdev-0046-p2", "of": "pwebdev-0046", "request": "Can you lock down .env.production so that my user is the only one who can read or write it? Nobody else should have any access at all."}
+{"id": "pwebdev-0047-p1", "of": "pwebdev-0047", "request": "dist folder into release.zip"}
+{"id": "pwebdev-0047-p2", "of": "pwebdev-0047", "request": "Could you zip the dist folder up for me and call it release.zip?"}
+{"id": "pwebdev-0048-p1", "of": "pwebdev-0048", "request": "site.tar.gz from the public folder, no .DS_Store files and nothing ending in .map"}
+{"id": "pwebdev-0048-p2", "of": "pwebdev-0048", "request": "I need the public folder packed into site.tar.gz. Leave out the .DS_Store files and anything ending in .map."}
+{"id": "pwebdev-0049-p1", "of": "pwebdev-0049", "request": "myapp-1.2.0.zip of this project, minus node_modules, the .git folder and any .env files"}
+{"id": "pwebdev-0049-p2", "of": "pwebdev-0049", "request": "Can you package this project up as myapp-1.2.0.zip? It shouldn't include node_modules, the .git folder or any of the .env files."}
+{"id": "pwebdev-0050-p1", "of": "pwebdev-0050", "request": "tracked files as of tag v2.0.0, exported into v2.0.0.tar.gz"}
+{"id": "pwebdev-0050-p2", "of": "pwebdev-0050", "request": "I'd like an export of the tracked files the way they were at tag v2.0.0, written to v2.0.0.tar.gz."}
+{"id": "pwebdev-0051-p1", "of": "pwebdev-0051", "request": "what did i change and which files are new and untracked"}
+{"id": "pwebdev-0051-p2", "of": "pwebdev-0051", "request": "Can you show me what I've changed, plus which files are new and not tracked yet?"}
+{"id": "pwebdev-0052-p1", "of": "pwebdev-0052", "request": "uncommitted changes to src/router.js only"}
+{"id": "pwebdev-0052-p2", "of": "pwebdev-0052", "request": "What are my uncommitted changes in src/router.js? Show just that file, nothing else."}
+{"id": "pwebdev-0053-p1", "of": "pwebdev-0053", "request": "diff of whats staged right now"}
+{"id": "pwebdev-0053-p2", "of": "pwebdev-0053", "request": "What do I currently have staged? Show me the diff for it."}
+{"id": "pwebdev-0054-p1", "of": "pwebdev-0054", "request": "names only of the files that differ between main and feature/checkout"}
+{"id": "pwebdev-0054-p2", "of": "pwebdev-0054", "request": "Which files differ between main and feature/checkout? I only need the file names."}
+{"id": "pwebdev-0055-p1", "of": "pwebdev-0055", "request": "commit just src/cart.js, message Fix rounding in cart total, README is staged too but not ready so keep it out"}
+{"id": "pwebdev-0055-p2", "of": "pwebdev-0055", "request": "Please commit src/cart.js on its own with the message Fix rounding in cart total. README is also staged, but it isn't ready, so leave it out of the commit."}
+{"id": "pwebdev-0056-p1", "of": "pwebdev-0056", "request": "stage all of src including new files, commit as Add search page"}
+{"id": "pwebdev-0056-p2", "of": "pwebdev-0056", "request": "Could you stage everything under src, new files included, and then commit it with the message Add search page?"}
+{"id": "pwebdev-0057-p1", "of": "pwebdev-0057", "request": "commit all changes to tracked files, message Update footer links, dont add the new untracked files"}
+{"id": "pwebdev-0057-p2", "of": "pwebdev-0057", "request": "I want all my changes to tracked files committed with the message Update footer links. The new untracked files should not be added."}
+{"id": "pwebdev-0058-p1", "of": "pwebdev-0058", "request": "change the last commit message to Fix login redirect, other things i have staged must stay out of it"}
+{"id": "pwebdev-0058-p2", "of": "pwebdev-0058", "request": "The last commit's message should say Fix login redirect instead. Can you reword it? I've got other things staged and they must not end up in that commit."}
+{"id": "pwebdev-0059-p1", "of": "pwebdev-0059", "request": "add src/auth.js to my last commit, forgot it, keep the message as is"}
+{"id": "pwebdev-0059-p2", "of": "pwebdev-0059", "request": "My last commit is missing src/auth.js, I forgot it. Could you put it into that commit and leave the message as it is?"}
+{"id": "pwebdev-0060-p1", "of": "pwebdev-0060", "request": "undo last commit, keep the changes"}
+{"id": "pwebdev-0060-p2", "of": "pwebdev-0060", "request": "Can you undo my last commit? I still want to keep the changes from it."}
+{"id": "pwebdev-0061-p1", "of": "pwebdev-0061", "request": "drop my last commit completely, its changes too"}
+{"id": "pwebdev-0061-p2", "of": "pwebdev-0061", "request": "I want my last commit thrown away entirely. I don't want to keep its changes either."}
+{"id": "pwebdev-0062-p1", "of": "pwebdev-0062", "request": "top commit broke things, need a new commit that reverses it, no rewriting history"}
+{"id": "pwebdev-0062-p2", "of": "pwebdev-0062", "request": "The top commit broke things. Could you make a new commit that reverses it? History should not be rewritten."}
+{"id": "pwebdev-0063-p1", "of": "pwebdev-0063", "request": "config/settings.json unstaged, edits to it kept"}
+{"id": "pwebdev-0063-p2", "of": "pwebdev-0063", "request": "Can you unstage config/settings.json for me? My edits to it should stay."}
+{"id": "pwebdev-0064-p1", "of": "pwebdev-0064", "request": "public/styles.css, discard my uncommitted edits, everything else stays as is"}
+{"id": "pwebdev-0064-p2", "of": "pwebdev-0064", "request": "I want to discard my uncommitted edits to public/styles.css. Leave everything else as it is."}
+{"id": "pwebdev-0065-p1", "of": "pwebdev-0065", "request": "new branch fix/nav-overflow and switch to it"}
+{"id": "pwebdev-0065-p2", "of": "pwebdev-0065", "request": "Could you create a branch called fix/nav-overflow and switch me over to it?"}
+{"id": "pwebdev-0066-p1", "of": "pwebdev-0066", "request": "branch hotfix/csp starting at tag v1.3.0, stay on the branch im on"}
+{"id": "pwebdev-0066-p2", "of": "pwebdev-0066", "request": "I need a branch hotfix/csp that starts at the tag v1.3.0. Create it but don't switch, I want to stay on the branch I'm on."}
+{"id": "pwebdev-0067-p1", "of": "pwebdev-0067", "request": "rename feature/serch to feature/search, typo in the branch name (im on main, not on that branch)"}
+{"id": "pwebdev-0067-p2", "of": "pwebdev-0067", "request": "There's a typo in a branch name. Could you rename feature/serch to feature/search? I am on main, not on that branch."}
+{"id": "pwebdev-0068-p1", "of": "pwebdev-0068", "request": "delete local branches already merged into main, not main itself, unmerged ones have to survive"}
+{"id": "pwebdev-0068-p2", "of": "pwebdev-0068", "request": "Can you delete my local branches that are already merged into main? Obviously not main itself, and the unmerged ones must survive."}
+{"id": "pwebdev-0069-p1", "of": "pwebdev-0069", "request": "remove branch experiment/old-router, it was never merged but delete it anyway"}
+{"id": "pwebdev-0069-p2", "of": "pwebdev-0069", "request": "Please delete the branch experiment/old-router. It was never merged, and I want it gone regardless."}
+{"id": "pwebdev-0070-p1", "of": "pwebdev-0070", "request": "branches not merged into main yet"}
+{"id": "pwebdev-0070-p2", "of": "pwebdev-0070", "request": "Are there branches that still haven't been merged into main? Which ones?"}
+{"id": "pwebdev-0071-p1", "of": "pwebdev-0071", "request": "switch back to the branch i was on before this one"}
+{"id": "pwebdev-0071-p2", "of": "pwebdev-0071", "request": "Can you take me back to the branch I was on before this one?"}
+{"id": "pwebdev-0072-p1", "of": "pwebdev-0072", "request": "local branches, most recently committed first"}
+{"id": "pwebdev-0072-p2", "of": "pwebdev-0072", "request": "Could you list my local branches ordered so the most recently committed one comes first?"}
+{"id": "pwebdev-0073-p1", "of": "pwebdev-0073", "request": "number of commits feature/payments is ahead of main"}
+{"id": "pwebdev-0073-p2", "of": "pwebdev-0073", "request": "By how many commits is feature/payments ahead of main?"}
+{"id": "pwebdev-0074-p1", "of": "pwebdev-0074", "request": "commits on feature/dark-mode that main doesnt have, one line each"}
+{"id": "pwebdev-0074-p2", "of": "pwebdev-0074", "request": "Which commits does feature/dark-mode have that main doesn't? Show them one line each."}
+{"id": "pwebdev-0075-p1", "of": "pwebdev-0075", "request": "diff of what feature/i18n changed since it branched off main, without whatever landed on main afterwards"}
+{"id": "pwebdev-0075-p2", "of": "pwebdev-0075", "request": "I want the diff of what feature/i18n changed since it branched off main. Whatever landed on main after that should not be part of it."}
+{"id": "pwebdev-0076-p1", "of": "pwebdev-0076", "request": "stash my changes, note wip navbar"}
+{"id": "pwebdev-0076-p2", "of": "pwebdev-0076", "request": "Could you stash my changes and give the stash the note wip navbar?"}
+{"id": "pwebdev-0077-p1", "of": "pwebdev-0077", "request": "stash everything including the new untracked files"}
+{"id": "pwebdev-0077-p2", "of": "pwebdev-0077", "request": "Please stash everything I have, and that means the new untracked files as well."}
+{"id": "pwebdev-0078-p1", "of": "pwebdev-0078", "request": "stash just src/header.js, other edits stay where they are"}
+{"id": "pwebdev-0078-p2", "of": "pwebdev-0078", "request": "Can you stash src/header.js and only that? My other edits should stay where they are."}
+{"id": "pwebdev-0079-p1", "of": "pwebdev-0079", "request": "restore my latest stash and drop it from the stash list"}
+{"id": "pwebdev-0079-p2", "of": "pwebdev-0079", "request": "I want my latest stash brought back, and it should be dropped from the stash list too."}
+{"id": "pwebdev-0080-p1", "of": "pwebdev-0080", "request": "apply the stash named old layout, keep it in the stash list, its not the newest stash"}
+{"id": "pwebdev-0080-p2", "of": "pwebdev-0080", "request": "There's a stash I named old layout, and it is not the newest stash. Could you apply it but keep it in the stash list?"}
+{"id": "pwebdev-0081-p1", "of": "pwebdev-0081", "request": "show what i have stashed"}
+{"id": "pwebdev-0081-p2", "of": "pwebdev-0081", "request": "Can you tell me what I've got stashed at the moment?"}
+{"id": "pwebdev-0082-p1", "of": "pwebdev-0082", "request": "full diff of my most recent stash, not just the file summary"}
+{"id": "pwebdev-0082-p2", "of": "pwebdev-0082", "request": "What's in my most recent stash? Show the full diff, not just the file summary."}
+{"id": "pwebdev-0083-p1", "of": "pwebdev-0083", "request": "tag current commit v0.9.0, message Beta release"}
+{"id": "pwebdev-0083-p2", "of": "pwebdev-0083", "request": "Could you tag the current commit as v0.9.0 and give it the message Beta release?"}
+{"id": "pwebdev-0084-p1", "of": "pwebdev-0084", "request": "tag v1.1.1 on the commit with the message Fix cache header, its a few commits back, not HEAD"}
+{"id": "pwebdev-0084-p2", "of": "pwebdev-0084", "request": "The commit whose message is Fix cache header needs a tag v1.1.1. That commit is a few commits back, it is not HEAD."}
+{"id": "pwebdev-0085-p1", "of": "pwebdev-0085", "request": "tags, highest version number first"}
+{"id": "pwebdev-0085-p2", "of": "pwebdev-0085", "request": "Can you list the tags sorted with the highest version number first?"}
+{"id": "pwebdev-0086-p1", "of": "pwebdev-0086", "request": "remove my local tag v2.0.0-rc1, the copy on origin stays"}
+{"id": "pwebdev-0086-p2", "of": "pwebdev-0086", "request": "I want my local tag v2.0.0-rc1 deleted. The copy on origin should be left alone."}
+{"id": "pwebdev-0087-p1", "of": "pwebdev-0087", "request": "push tag v3.1.0 to origin, only that tag, no other tags, no branches"}
+{"id": "pwebdev-0087-p2", "of": "pwebdev-0087", "request": "Can you push the tag v3.1.0 to origin? Just that one tag, no other tags and no branches."}
+{"id": "pwebdev-0088-p1", "of": "pwebdev-0088", "request": "commit subjects only for what went into v1.5.0 since v1.4.0"}
+{"id": "pwebdev-0088-p2", "of": "pwebdev-0088", "request": "I'd like to see what went into v1.5.0 since v1.4.0. The commit subjects are all I need."}
+{"id": "pwebdev-0089-p1", "of": "pwebdev-0089", "request": "my remotes and where each points"}
+{"id": "pwebdev-0089-p2", "of": "pwebdev-0089", "request": "Which remotes do I have, and where does each one point?"}
+{"id": "pwebdev-0090-p1", "of": "pwebdev-0090", "request": "new remote named staging at ~/remotes/staging.git"}
+{"id": "pwebdev-0090-p2", "of": "pwebdev-0090", "request": "Could you add a remote named staging that points at ~/remotes/staging.git?"}
+{"id": "pwebdev-0091-p1", "of": "pwebdev-0091", "request": "point origin at ~/remotes/newhome.git from now on, it moved"}
+{"id": "pwebdev-0091-p2", "of": "pwebdev-0091", "request": "origin has moved. Can you make it point at ~/remotes/newhome.git from now on?"}
+{"id": "pwebdev-0092-p1", "of": "pwebdev-0092", "request": "remote upstream should be called vendor, rename it"}
+{"id": "pwebdev-0092-p2", "of": "pwebdev-0092", "request": "Could you rename the remote upstream so that it's called vendor?"}
+{"id": "pwebdev-0093-p1", "of": "pwebdev-0093", "request": "feature/signup to origin, push my branch and have it track the remote branch"}
+{"id": "pwebdev-0093-p2", "of": "pwebdev-0093", "request": "Can you push my branch feature/signup to origin and set it to track the remote branch?"}
+{"id": "pwebdev-0094-p1", "of": "pwebdev-0094", "request": "fetch the new commits from main on the upstream remote, rebase my local main on top of them, no merge commit"}
+{"id": "pwebdev-0094-p2", "of": "pwebdev-0094", "request": "I'd like the new commits from main on the upstream remote, with my local main rebased on top of them. Please don't make a merge commit."}
+{"id": "pwebdev-0095-p1", "of": "pwebdev-0095", "request": "remove branch old/landing on origin, keep my local copy of it"}
+{"id": "pwebdev-0095-p2", "of": "pwebdev-0095", "request": "The branch old/landing on origin should be deleted. I want to keep my local copy of it though."}
+{"id": "pwebdev-0096-p1", "of": "pwebdev-0096", "request": "last person to change line 12 of src/router.js"}
+{"id": "pwebdev-0096-p2", "of": "pwebdev-0096", "request": "Can you tell me who last changed line 12 of src/router.js?"}
+{"id": "pwebdev-0097-p1", "of": "pwebdev-0097", "request": "author of the MAX_RETRIES line in src/config.js"}
+{"id": "pwebdev-0097-p2", "of": "pwebdev-0097", "request": "I'm wondering who wrote the line with MAX_RETRIES in src/config.js."}
+{"id": "pwebdev-0098-p1", "of": "pwebdev-0098", "request": "first commit that added the string legacyCheckout to the code"}
+{"id": "pwebdev-0098-p2", "of": "pwebdev-0098", "request": "The string legacyCheckout was added to the code at some point. Which commit added it first?"}
+{"id": "pwebdev-0099-p1", "of": "pwebdev-0099", "request": "commits that touched public/index.html, one line each"}
+{"id": "pwebdev-0099-p2", "of": "pwebdev-0099", "request": "Which commits touched public/index.html? Give me them one line each."}
+{"id": "pwebdev-0100-p1", "of": "pwebdev-0100", "request": "src/components/header.js history, one line per commit, including from before the file was moved there"}
+{"id": "pwebdev-0100-p2", "of": "pwebdev-0100", "request": "Show me the history of src/components/header.js with one line per commit. Include the commits from before the file was moved there."}
