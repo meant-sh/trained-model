@@ -9,6 +9,8 @@ These are the instructions that were given to the agents that wrote cases. They 
 | [PARAPHRASE.md](PARAPHRASE.md) | Each writer of rewordings in `cases/para/` |
 | [THEMES-v5.md](THEMES-v5.md) | The writers of the eight theme files of round v6, `cases/train/t1.jsonl` to `t8.jsonl`. It also lists the earlier cases that taught a bad habit. |
 | [REPAIR-v5.md](REPAIR-v5.md) | The agent that repaired those earlier cases |
+| [HTTP.md](HTTP.md) | Each writer of cases that use `curl`. It defines the `http` key that gives a case a local web server. |
+| [WRITER-CURL.md](WRITER-CURL.md) | The writers of `cases/train/curlget.jsonl` and `cases/train/curlsend.jsonl`. It was written for this repository, so it uses `$REPO` and this repository's paths. |
 | [BLIND-1.md](BLIND-1.md) | The writer of the first blind set |
 | [BLIND-2.md](BLIND-2.md) | The writer of the second blind set |
 
