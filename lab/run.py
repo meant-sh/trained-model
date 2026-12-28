@@ -144,11 +144,13 @@ class Guest:
     def open_session(self):
         """Copy the current guest.py and httpd.py into the VM and start guest.py as root."""
         tart("exec", self.name, "/usr/bin/sudo", "-n", "/bin/mkdir", "-p", GUEST_LAB_DIR, limit=60)
-        for path in (GUEST_SCRIPT, WEB_SERVER_SCRIPT):
+        # GUEST_SCRIPT can be another file: context/snapshot.py points it at
+        # guest.py with an addition. It is always guest.py inside the VM.
+        for path, name in ((GUEST_SCRIPT, "guest.py"), (WEB_SERVER_SCRIPT, "httpd.py")):
             with open(path, "rb") as handle:
                 script = handle.read()
             tart("exec", "-i", self.name, "/usr/bin/sudo", "-n", "/usr/bin/tee",
-                 GUEST_LAB_DIR + "/" + os.path.basename(path), stdin_bytes=script, limit=60)
+                 GUEST_LAB_DIR + "/" + name, stdin_bytes=script, limit=60)
         # -I keeps Python from importing anything from the current folder or the environment.
         self.session = subprocess.Popen(
             [TART, "exec", "-i", self.name, "/usr/bin/sudo", "-n", GUEST_PYTHON, "-I", GUEST_LAB_DIR + "/guest.py"],
