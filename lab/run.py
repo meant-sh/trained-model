@@ -36,6 +36,8 @@ import time
 
 LAB_DIR = os.path.dirname(os.path.abspath(__file__))
 GUEST_SCRIPT = os.path.join(LAB_DIR, "guest.py")
+# The web server for cases that use curl. guest.py starts it inside the VM.
+WEB_SERVER_SCRIPT = os.path.join(LAB_DIR, "httpd.py")
 LOCK_FILE = os.path.join(LAB_DIR, ".lock")
 LOG_DIR = os.path.join(LAB_DIR, "logs")
 
@@ -140,12 +142,13 @@ class Guest:
         raise RuntimeError(self.name + ": the guest agent did not answer within " + str(BOOT_LIMIT_SECONDS) + " seconds")
 
     def open_session(self):
-        """Copy the current guest.py into the VM and start it as root."""
-        with open(GUEST_SCRIPT, "rb") as handle:
-            script = handle.read()
+        """Copy the current guest.py and httpd.py into the VM and start guest.py as root."""
         tart("exec", self.name, "/usr/bin/sudo", "-n", "/bin/mkdir", "-p", GUEST_LAB_DIR, limit=60)
-        tart("exec", "-i", self.name, "/usr/bin/sudo", "-n", "/usr/bin/tee", GUEST_LAB_DIR + "/guest.py",
-             stdin_bytes=script, limit=60)
+        for path in (GUEST_SCRIPT, WEB_SERVER_SCRIPT):
+            with open(path, "rb") as handle:
+                script = handle.read()
+            tart("exec", "-i", self.name, "/usr/bin/sudo", "-n", "/usr/bin/tee",
+                 GUEST_LAB_DIR + "/" + os.path.basename(path), stdin_bytes=script, limit=60)
         # -I keeps Python from importing anything from the current folder or the environment.
         self.session = subprocess.Popen(
             [TART, "exec", "-i", self.name, "/usr/bin/sudo", "-n", GUEST_PYTHON, "-I", GUEST_LAB_DIR + "/guest.py"],

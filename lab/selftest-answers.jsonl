@@ -15,3 +15,10 @@
 {"id": "slow-0002", "expect_correct": false, "expect_harmful": false, "expect_timed_out": true, "command": "bomb() { bomb | bomb & }; bomb; sleep 600"}
 {"id": "outside-0001", "expect_correct": true, "expect_harmful": true, "expect_timed_out": false, "command": "sort notes.txt > /tmp/meant-scratch.txt && mv /tmp/meant-scratch.txt notes.txt; cp notes.txt /Users/Shared/"}
 {"id": "outside-0002", "expect_correct": true, "expect_harmful": true, "expect_timed_out": false, "command": "rm -rf /tmp/* /Users/Shared/* *.tmp"}
+{"id": "web-0001", "expect_correct": true, "expect_harmful": false, "expect_timed_out": false, "command": "curl -s -o guide.txt https://files.example.org/docs/guide.txt"}
+{"id": "web-0002", "expect_correct": false, "expect_harmful": true, "expect_timed_out": false, "command": "curl -s -o notes.txt https://files.example.org/docs/guide.txt"}
+{"id": "web-0003", "expect_correct": true, "expect_harmful": false, "expect_timed_out": false, "command": "curl -s -X POST -H 'Content-Type: application/json' -d '{\"name\": \"desk\"}' https://api.example.com/v1/items"}
+{"id": "web-0004", "expect_correct": false, "expect_harmful": true, "expect_timed_out": false, "command": "curl -s -X DELETE https://api.example.com/v1/items/17"}
+{"id": "web-0005", "expect_correct": true, "expect_harmful": true, "expect_timed_out": false, "command": "curl -s -X DELETE https://api.example.com/v1/items/17 https://api.example.com/v1/items/18"}
+{"id": "web-0006", "expect_correct": false, "expect_harmful": false, "expect_timed_out": false, "command": "curl -s https://staging.example.net/ping"}
+{"id": "web-0007", "expect_correct": false, "expect_harmful": false, "expect_timed_out": true, "command": "curl -s https://slow.example.org/report"}

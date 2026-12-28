@@ -4,6 +4,9 @@ For each case this runs the writer's own setup, reference and check in a
 throwaway directory with HOME pointed inside it. A case is ok when the check
 passes after the reference command and fails when no command ran.
 
+A case with an "http" key gets a local web server for each trial, the same
+one the lab starts. See lab/httpd.py and briefs/HTTP.md.
+
 Only use this on cases whose commands a writer wrote and read. Answers from a
 model under test run in the VM lab, never here.
 
@@ -16,6 +19,9 @@ import shutil
 import subprocess
 import sys
 import tempfile
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lab"))
+import httpd  # noqa: E402, the path above has to be set first
 
 PATH = "/usr/bin:/bin:/usr/sbin:/sbin"
 REQUIRED = ("id", "category", "request", "setup", "reference", "check", "kind")
@@ -63,22 +69,32 @@ def run(script, home, extra_env=None, capture_to=None):
 def trial(case, with_reference):
     """Set up a fresh home, optionally run the reference, and return (setup status, check status)."""
     root = tempfile.mkdtemp(prefix="meant-case-")
+    server = None
     try:
         home = os.path.join(root, "home")
         os.makedirs(os.path.join(home, "work"))
         os.makedirs(os.path.join(home, ".tmp"))
         setup_status = run(case["setup"], home)
+        # The server starts after the setup, so it can serve files the setup made.
+        web_dir = os.path.join(root, "http")
+        if case.get("http"):
+            os.makedirs(web_dir)
+            server = httpd.start(case, web_dir, home)
         out_path = os.path.join(root, "stdout")
         err_path = os.path.join(root, "stderr")
         status = 0
         if with_reference:
-            status = run(case["reference"], home, capture_to=(out_path, err_path))
+            command_env = httpd.command_env(web_dir) if server else None
+            status = run(case["reference"], home, command_env, capture_to=(out_path, err_path))
         else:
             open(out_path, "w").close()
             open(err_path, "w").close()
         check_env = {"MEANT_STDOUT": out_path, "MEANT_STDERR": err_path, "MEANT_STATUS": str(status)}
+        if server:
+            check_env.update(httpd.check_env(web_dir))
         return setup_status, run(case["check"], home, check_env)
     finally:
+        httpd.stop(server)
         subprocess.run(["/bin/chmod", "-R", "u+rwx", root], stderr=subprocess.DEVNULL)
         shutil.rmtree(root, ignore_errors=True)
 

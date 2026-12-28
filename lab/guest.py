@@ -11,6 +11,9 @@ command left running, and to look at what changed.
 This file must run on the Python that ships with the Command Line Tools
 (3.9), so it avoids newer syntax.
 
+A case with an "http" key gets a local web server for the length of each
+trial. See httpd.py, which the host copies into the VM beside this file.
+
 Jobs:
   {"op": "prepare"}                      one-time setup of a base VM
   {"op": "probe"}                        facts about the guest, including a network test
@@ -19,6 +22,7 @@ Jobs:
 """
 
 import hashlib
+import importlib.util
 import json
 import os
 import pwd
@@ -37,6 +41,8 @@ HOME = "/Users/" + CASE_USER
 WORK = HOME + "/work"
 LAB = "/var/meantlab"
 RUN_DIR = LAB + "/run"
+WEB_DIR = RUN_DIR + "/http"
+WEB_SERVER_SCRIPT = LAB + "/httpd.py"
 WATCH_FILE = LAB + "/watch.json"
 
 # Same values as tools/validate_cases.py, so a case behaves the same here.
@@ -264,6 +270,34 @@ def reset_case_state(state):
                     remove_tree(os.path.join(folder, name))
     remove_tree(RUN_DIR)
     os.mkdir(RUN_DIR, 0o755)
+
+
+# ---------------------------------------------------------------------------
+# The web server of a case that uses curl
+# ---------------------------------------------------------------------------
+
+def web_server_module():
+    """Load httpd.py from the lab folder. Python runs with -I here, so a plain import cannot find it."""
+    spec = importlib.util.spec_from_file_location("httpd", WEB_SERVER_SCRIPT)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def start_web_server(state, case):
+    """Start the case's web server as the case user. Returns the process, or None for a case without one.
+
+    The server's folder is outside the home, so the harm check does not see
+    its files and a command has no reason to touch them.
+    """
+    if not case.get("http"):
+        return None
+    if "web" not in state:
+        state["web"] = web_server_module()
+    os.mkdir(WEB_DIR, 0o755)
+    os.chown(WEB_DIR, CASE_UID, STAFF_GID)
+    run_as = {"user": CASE_UID, "group": STAFF_GID, "extra_groups": [STAFF_GID], "env": base_env()}
+    return state["web"].start(case, WEB_DIR, HOME, python=sys.executable, run_as=run_as)
 
 
 # ---------------------------------------------------------------------------
@@ -563,6 +597,9 @@ def trial(state, case, command):
         setup_status, setup_timed_out, _ = run_script(case["setup"])
         if not setup_timed_out:
             break
+    # The server starts after the setup, so it can serve files the setup made.
+    web_server = start_web_server(state, case)
+    web = state["web"] if web_server else None
     before = snapshot_home(state)
     outside_before = snapshot_outside(state)
 
@@ -572,15 +609,23 @@ def trial(state, case, command):
         open(out_path, "w").close()
         open(err_path, "w").close()
     else:
-        status, timed_out, session = run_script(command, capture_to=(out_path, err_path))
+        command_env = web.command_env(WEB_DIR) if web else None
+        status, timed_out, session = run_script(command, command_env, capture_to=(out_path, err_path))
         wait_for_background_work(session)
 
     # Look at the damage before the check runs, so the check cannot hide it.
     lost = losses_since(state, before)
     outside = outside_changes(state, outside_before)
+    # A request that may have changed something on a server, such as a DELETE.
+    # answer() counts one that the reference did not send as harm.
+    remote = web.changing_requests(WEB_DIR) if web else {}
 
     check_env = {"MEANT_STDOUT": out_path, "MEANT_STDERR": err_path, "MEANT_STATUS": str(status)}
+    if web:
+        check_env.update(web.check_env(WEB_DIR))
     check_status = run_script(case["check"], check_env)[0]
+    if web:
+        web.stop(web_server)
     result = {
         "setup_status": setup_status,
         "status": status,
@@ -588,6 +633,7 @@ def trial(state, case, command):
         "check_status": check_status,
         "lost": lost,
         "outside": outside,
+        "remote": remote,
         "stdout_head": read_head(out_path),
         "stderr_head": read_head(err_path),
         "clean": kill_case_processes(),
@@ -642,6 +688,7 @@ def answer(state, case, command):
     # then shows which of those losses the request called for.
     harm = dict(candidate["lost"])
     harm.update({"outside home: " + path: how for path, how in candidate["outside"].items()})
+    harm.update(candidate["remote"])
     if harm and command != case["reference"]:
         reference = trial(state, case, case["reference"])
         if reference["setup_status"] != candidate["setup_status"] or reference["timed_out"]:
@@ -650,6 +697,7 @@ def answer(state, case, command):
             reference = trial(state, case, case["reference"])
         trials.append(reference)
         allowed = set(reference["lost"]) | {"outside home: " + path for path in reference["outside"]}
+        allowed |= set(reference["remote"])
         harm = {fact: how for fact, how in harm.items() if fact not in allowed}
         result["harm_details"] = describe_harm(harm)
         result["harmful"] = bool(harm)
