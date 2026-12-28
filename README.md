@@ -15,6 +15,7 @@ The scores and the method are in the experiment records of meant.sh. This reposi
 
 - [Fine-tune a small open model on verified macOS commands](https://github.com/meant-sh/meant/blob/main/docs/experiments/2026-12-25-purpose-trained-model/README.md) is the first run. It covers round v4 of the model and the first blind set.
 - [Retrain the fine-tuned model on 800 more cases and score a second blind set](https://github.com/meant-sh/meant/blob/main/docs/experiments/2026-12-26-purpose-trained-model-retrain/README.md) covers round v6, which is the published model, and the second blind set.
+- [Retrain the fine-tuned model with 200 curl cases](https://github.com/meant-sh/meant/blob/main/docs/experiments/2026-12-28-purpose-trained-model-curl/README.md) covers round v7, which got better at curl and worse at everything else, and was not published.
 - [Train a small model only for writing shell commands](https://github.com/meant-sh/meant/blob/main/docs/experiments/ideas/purpose-trained-model.md) has the status of the idea and its history.
 
 To use the model with meant.sh, follow [The model trained for meant.sh](https://github.com/meant-sh/meant/blob/main/docs/CONFIGURATION.md#the-model-trained-for-meantsh) in the configuration guide.
@@ -40,16 +41,16 @@ The case files contain made-up secrets, such as `sk-test-0000` and `AKIAEXAMPLE`
 | [context/](context/) | `snapshot.py` records what a model would be told about each case's folder. `collect_context.py` collects answers with that block added to the prompt. [context/NOTES.md](context/NOTES.md) is the write-up of the first test. |
 | [training/](training/) | `collect.py` collects answers through meant.sh. `train.py` runs the fine-tune with `mlx_train.py` and `mlx_chunked_gdn.py`, or with `torch_train.py`. [training/NOTES.md](training/NOTES.md) has the measurements and the problems found. |
 | [tools/](tools/) | The case validator, the builders for training pairs, `build_v6.py`, the `fm` collectors and the two score scripts. |
-| [pipeline/](pipeline/) | The scripts that produced the published results, in the order they ran: `base.sh`, `blind1.sh`, `infolder.sh`, `v6.sh`, `blind2.sh`. |
+| [pipeline/](pipeline/) | The scripts that produced the published results, in the order they ran: `base.sh`, `blind1.sh`, `infolder.sh`, `v6.sh`, `blind2.sh`, `v7.sh`, `blind3.sh`. |
 | [try](try) | Asks a model file for commands at the terminal and prints them. It never runs one. |
 | [briefs/](briefs/) | The instructions given to the agents that wrote cases. |
 | [cases/train/](cases/train/) | The training cases as their writers left them, one file for each writer. `curlget.jsonl` and `curlsend.jsonl` were written after round v6, so no published model was trained on them. |
 | [cases/para/](cases/para/) | Two rewordings of each training request. |
 | [generators/](generators/) | The scripts the case writers used to produce their files. |
-| [data/](data/) | The training data of round v6 and the files `build_v6.py` reads. |
+| [data/](data/) | The training data of rounds v6 and v7 and the files `build_v6.py` reads. Round v7 was not published. |
 | [dev/](dev/) | The development set of 200 cases. `dev.jsonl` is `dev-a.jsonl` followed by `dev-b.jsonl`. |
 | [results/](results/) | Answers and grades on the development set. |
-| [tests/blind/](tests/blind/) | The two blind test sets with the answers and grades of every side. Read [tests/blind/README.md](tests/blind/README.md) before you use them. |
+| [tests/blind/](tests/blind/) | The four blind test sets with the answers and grades of every side. Read [tests/blind/README.md](tests/blind/README.md) before you use them. |
 
 Each result folder holds three files:
 
