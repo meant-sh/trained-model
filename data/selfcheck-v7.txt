@@ -1,0 +1,3 @@
+== cases/train/curlget.jsonl
+== cases/train/curlsend.jsonl
+200 ok of 200

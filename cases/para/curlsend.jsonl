@@ -1,0 +1,200 @@
+{"id": "csend-0001-p1", "of": "csend-0001", "request": "json post {\"name\":\"desk\",\"qty\":2} to https://api.example.com/v1/items"}
+{"id": "csend-0001-p2", "of": "csend-0001", "request": "Could you POST {\"name\":\"desk\",\"qty\":2} as JSON to https://api.example.com/v1/items ?"}
+{"id": "csend-0002-p1", "of": "csend-0002", "request": "post payload.json as json to https://hooks.example.org/deploy"}
+{"id": "csend-0002-p2", "of": "csend-0002", "request": "I'd like the file payload.json sent to https://hooks.example.org/deploy in a POST, as JSON."}
+{"id": "csend-0003-p1", "of": "csend-0003", "request": "do a put of {\"enabled\":false} to https://flags.example.net/api/flags/dark-mode"}
+{"id": "csend-0003-p2", "of": "csend-0003", "request": "Please send {\"enabled\":false} to https://flags.example.net/api/flags/dark-mode with a PUT."}
+{"id": "csend-0004-p1", "of": "csend-0004", "request": "patch user http://localhost:8080/users/42, set email to kim@example.com, json body"}
+{"id": "csend-0004-p2", "of": "csend-0004", "request": "Can you PATCH the user at http://localhost:8080/users/42 so that its email is kim@example.com? Use a JSON body."}
+{"id": "csend-0005-p1", "of": "csend-0005", "request": "PATCH https://inventory.example.com/api/skus/A-1009 with changes.json, its json"}
+{"id": "csend-0005-p2", "of": "csend-0005", "request": "Please apply changes.json to https://inventory.example.com/api/skus/A-1009 as a PATCH. The file is JSON."}
+{"id": "csend-0006-p1", "of": "csend-0006", "request": "PUT mailer.json (json) to https://cfg.example.org/v2/services/mailer to replace the config there"}
+{"id": "csend-0006-p2", "of": "csend-0006", "request": "The config at https://cfg.example.org/v2/services/mailer should be replaced with what is in mailer.json. Make it a PUT, and it's JSON."}
+{"id": "csend-0007-p1", "of": "csend-0007", "request": "title=Standup and room=4B as json to https://rooms.example.com/api/bookings"}
+{"id": "csend-0007-p2", "of": "csend-0007", "request": "I need to send title=Standup and room=4B to https://rooms.example.com/api/bookings, as JSON."}
+{"id": "csend-0008-p1", "of": "csend-0008", "request": "https://api.example.net/v1/sessions/88f2 - delete it"}
+{"id": "csend-0008-p2", "of": "csend-0008", "request": "Would you delete https://api.example.net/v1/sessions/88f2 for me?"}
+{"id": "csend-0009-p1", "of": "csend-0009", "request": "delete webhook https://hooks.example.com/api/webhooks/31, bearer token tok_demo_31"}
+{"id": "csend-0009-p2", "of": "csend-0009", "request": "Can you remove the webhook at https://hooks.example.com/api/webhooks/31 ? Use the bearer token tok_demo_31"}
+{"id": "csend-0010-p1", "of": "csend-0010", "request": "DELETE request to https://cache.example.org/purge?tag=home&deep=1"}
+{"id": "csend-0010-p2", "of": "csend-0010", "request": "Please fire a DELETE at https://cache.example.org/purge?tag=home&deep=1"}
+{"id": "csend-0011-p1", "of": "csend-0011", "request": "show https://api.example.com/v1/sessions/41c7, i want to see whats there before i delete it"}
+{"id": "csend-0011-p2", "of": "csend-0011", "request": "Before I delete it, could you show me what is at https://api.example.com/v1/sessions/41c7 ?"}
+{"id": "csend-0012-p1", "of": "csend-0012", "request": "empty POST to https://ci.example.org/job/site/build to trigger a rebuild"}
+{"id": "csend-0012-p2", "of": "csend-0012", "request": "Please trigger a rebuild by sending an empty POST to https://ci.example.org/job/site/build"}
+{"id": "csend-0013-p1", "of": "csend-0013", "request": "post json {\"text\":\"don't forget the keys\"} to https://notes.example.com/api/notes"}
+{"id": "csend-0013-p2", "of": "csend-0013", "request": "Here is some JSON: {\"text\":\"don't forget the keys\"} - could you POST it to https://notes.example.com/api/notes ?"}
+{"id": "csend-0014-p1", "of": "csend-0014", "request": "post {\"user\":{\"name\":\"Ravi\",\"roles\":[\"admin\",\"dev\"]},\"active\":true} as json to https://id.example.org/scim/v2/Users"}
+{"id": "csend-0014-p2", "of": "csend-0014", "request": "I'd like {\"user\":{\"name\":\"Ravi\",\"roles\":[\"admin\",\"dev\"]},\"active\":true} sent to https://id.example.org/scim/v2/Users as a JSON POST."}
+{"id": "csend-0015-p1", "of": "csend-0015", "request": "new product on https://shop.example.org/api/products, name lamp, price 19.5, json body"}
+{"id": "csend-0015-p2", "of": "csend-0015", "request": "Please create a product named lamp with a price of 19.5 on https://shop.example.org/api/products, using a JSON body."}
+{"id": "csend-0016-p1", "of": "csend-0016", "request": "json post event.json to https://ingest.example.net/v2/events, header X-Source: laptop"}
+{"id": "csend-0016-p2", "of": "csend-0016", "request": "Could you post event.json as JSON to https://ingest.example.net/v2/events and include the header X-Source: laptop"}
+{"id": "csend-0017-p1", "of": "csend-0017", "request": "PUT {\"bio\":\"hello\"} to https://api.example.org/v1/profiles/me to update it, bearer token tok_demo_77"}
+{"id": "csend-0017-p2", "of": "csend-0017", "request": "Please update https://api.example.org/v1/profiles/me with {\"bio\":\"hello\"}. Use PUT and the bearer token tok_demo_77"}
+{"id": "csend-0018-p1", "of": "csend-0018", "request": "new order at https://orders.example.com/v1/orders, json {\"sku\":\"B-22\",\"count\":3}, bearer token tok_demo_41, print only the id from the response"}
+{"id": "csend-0018-p2", "of": "csend-0018", "request": "Can you create an order at https://orders.example.com/v1/orders by sending the JSON {\"sku\":\"B-22\",\"count\":3} with bearer token tok_demo_41? From the response I only want the id printed."}
+{"id": "csend-0019-p1", "of": "csend-0019", "request": "json post {\"q\":\"status\"} to http://localhost:3000/rpc, pretty print the reply"}
+{"id": "csend-0019-p2", "of": "csend-0019", "request": "Would you POST {\"q\":\"status\"} as JSON to http://localhost:3000/rpc and then pretty-print what comes back?"}
+{"id": "csend-0020-p1", "of": "csend-0020", "request": "patch https://api.example.com/v3/tickets/905 with {\"status\":\"closed\"}, headers X-Team: support and If-Match: v7"}
+{"id": "csend-0020-p2", "of": "csend-0020", "request": "Please send a PATCH to https://api.example.com/v3/tickets/905 with {\"status\":\"closed\"}. It needs two headers, X-Team: support and If-Match: v7"}
+{"id": "csend-0021-p1", "of": "csend-0021", "request": "json post fixtures/new-user.json to https://staging.example.org/api/users"}
+{"id": "csend-0021-p2", "of": "csend-0021", "request": "Could you post the file fixtures/new-user.json to https://staging.example.org/api/users ? It is JSON."}
+{"id": "csend-0022-p1", "of": "csend-0022", "request": "delete repo https://git.example.net/api/repos/sandbox, user admin, password pw_demo_9"}
+{"id": "csend-0022-p2", "of": "csend-0022", "request": "I need the repo at https://git.example.net/api/repos/sandbox deleted. Do it as admin, whose password is pw_demo_9"}
+{"id": "csend-0023-p1", "of": "csend-0023", "request": "check if https://flags.example.net/api/flags/beta-search exists, fetch only, change nothing"}
+{"id": "csend-0023-p2", "of": "csend-0023", "request": "I want to know whether https://flags.example.net/api/flags/beta-search exists. Please just fetch it and don't change anything."}
+{"id": "csend-0024-p1", "of": "csend-0024", "request": "post {\"level\":\"debug\"} to http://localhost:9200/_settings/logging with json content type"}
+{"id": "csend-0024-p2", "of": "csend-0024", "request": "Can you POST {\"level\":\"debug\"} to http://localhost:9200/_settings/logging ? The content type should be JSON."}
+{"id": "csend-0025-p1", "of": "csend-0025", "request": "put thresholds.json (json) to https://alerts.example.com/api/rules/cpu/thresholds, header X-Change-Id: chg-2041"}
+{"id": "csend-0025-p2", "of": "csend-0025", "request": "Hello, could you PUT the file thresholds.json, which is JSON, to https://alerts.example.com/api/rules/cpu/thresholds ? It also needs the header X-Change-Id: chg-2041"}
+{"id": "csend-0026-p1", "of": "csend-0026", "request": "form post email=lee@example.com to https://www.example.com/subscribe"}
+{"id": "csend-0026-p2", "of": "csend-0026", "request": "Please submit a form to https://www.example.com/subscribe that has email=lee@example.com in it."}
+{"id": "csend-0027-p1", "of": "csend-0027", "request": "form submit to https://meet.example.net/bookings: title=Retro and room=2A"}
+{"id": "csend-0027-p2", "of": "csend-0027", "request": "Could you submit title=Retro and room=2A to https://meet.example.net/bookings as a form?"}
+{"id": "csend-0028-p1", "of": "csend-0028", "request": "form post to https://feedback.example.org/submit, name=Ana and comment=Loved it & will return"}
+{"id": "csend-0028-p2", "of": "csend-0028", "request": "Please post a form to https://feedback.example.org/submit. The fields are name=Ana and comment=Loved it & will return"}
+{"id": "csend-0029-p1", "of": "csend-0029", "request": "post a form to https://sms.example.net/api/send with fields to=+1 555 0100 and body=running late"}
+{"id": "csend-0029-p2", "of": "csend-0029", "request": "Can you send a form post to https://sms.example.net/api/send ? It has the fields to=+1 555 0100 and body=running late"}
+{"id": "csend-0030-p1", "of": "csend-0030", "request": "form POST to https://sso.example.com/redirect, single field: next=/account?tab=billing&ref=mail"}
+{"id": "csend-0030-p2", "of": "csend-0030", "request": "Could you POST a form to https://sso.example.com/redirect ? It has just one field: next=/account?tab=billing&ref=mail"}
+{"id": "csend-0031-p1", "of": "csend-0031", "request": "form post to https://promo.example.org/api/codes: code=FALL26 and label=50% off + free shipping"}
+{"id": "csend-0031-p2", "of": "csend-0031", "request": "Please send a form post to https://promo.example.org/api/codes with code=FALL26 and label=50% off + free shipping"}
+{"id": "csend-0032-p1", "of": "csend-0032", "request": "form post login to https://portal.example.com/login, username=dana and password=pw_demo_3, keep cookies in cookies.txt"}
+{"id": "csend-0032-p2", "of": "csend-0032", "request": "I want to log in at https://portal.example.com/login by posting a form with username=dana and password=pw_demo_3, and to keep the cookies in cookies.txt"}
+{"id": "csend-0033-p1", "of": "csend-0033", "request": "form with theme=dark, PUT to https://api.example.net/prefs/42"}
+{"id": "csend-0033-p2", "of": "csend-0033", "request": "Could you send a form with theme=dark to https://api.example.net/prefs/42 using PUT?"}
+{"id": "csend-0034-p1", "of": "csend-0034", "request": "form post to https://weather.example.com/api/alerts with city=São Paulo, kind=rain"}
+{"id": "csend-0034-p2", "of": "csend-0034", "request": "Please make a form post to https://weather.example.com/api/alerts with these fields: city=São Paulo, kind=rain"}
+{"id": "csend-0035-p1", "of": "csend-0035", "request": "form post to https://paste.example.org/api/new, field text = contents of message.txt, url-encoded"}
+{"id": "csend-0035-p2", "of": "csend-0035", "request": "Could you post a form to https://paste.example.org/api/new in which the field text holds the contents of message.txt, url-encoded?"}
+{"id": "csend-0036-p1", "of": "csend-0036", "request": "curl form post to http://localhost:5000/api/echo with a=1, b=two words"}
+{"id": "csend-0036-p2", "of": "csend-0036", "request": "Can you curl a form post to http://localhost:5000/api/echo for me? The fields are: a=1, b=two words"}
+{"id": "csend-0037-p1", "of": "csend-0037", "request": "form post amount=25 and currency=EUR to https://pay.example.net/transfer, plus header X-CSRF-Token: csrf_demo_5"}
+{"id": "csend-0037-p2", "of": "csend-0037", "request": "Please POST the form fields amount=25 and currency=EUR to https://pay.example.net/transfer. Also add the header X-CSRF-Token: csrf_demo_5"}
+{"id": "csend-0038-p1", "of": "csend-0038", "request": "upload avatar.png to https://img.example.com/upload, form field file"}
+{"id": "csend-0038-p2", "of": "csend-0038", "request": "Could you upload avatar.png to https://img.example.com/upload ? It should go in the form field file."}
+{"id": "csend-0039-p1", "of": "csend-0039", "request": "upload report.pdf to https://docs.example.org/api/files, multipart field document, plus another field title set to Q3 report"}
+{"id": "csend-0039-p2", "of": "csend-0039", "request": "Can you upload report.pdf to https://docs.example.org/api/files as the multipart field document? There should be one more field, title, set to Q3 report"}
+{"id": "csend-0040-p1", "of": "csend-0040", "request": "multipart upload build.log to https://ci.example.net/api/runs/77/artifacts, field name attach, bearer token tok_demo_12"}
+{"id": "csend-0040-p2", "of": "csend-0040", "request": "Please attach build.log to https://ci.example.net/api/runs/77/artifacts. It's multipart with the field name attach, and the bearer token is tok_demo_12"}
+{"id": "csend-0041-p1", "of": "csend-0041", "request": "one multipart post to https://scan.example.com/api/cards uploading front.jpg and back.jpg, fields front and back"}
+{"id": "csend-0041-p2", "of": "csend-0041", "request": "Could you upload front.jpg and back.jpg to https://scan.example.com/api/cards in a single multipart post? They go in the fields front and back."}
+{"id": "csend-0042-p1", "of": "csend-0042", "request": "upload data.bin to https://store.example.org/blobs as form field file, that part's content type marked application/zip"}
+{"id": "csend-0042-p2", "of": "csend-0042", "request": "I need data.bin uploaded to https://store.example.org/blobs as the form field file, with the content type of that part marked as application/zip"}
+{"id": "csend-0043-p1", "of": "csend-0043", "request": "upload draft-v3.md to https://wiki.example.net/api/import as form field doc, but arriving with filename README.md"}
+{"id": "csend-0043-p2", "of": "csend-0043", "request": "Could you upload draft-v3.md to https://wiki.example.net/api/import as the form field doc? It should arrive there with the filename README.md"}
+{"id": "csend-0044-p1", "of": "csend-0044", "request": "multipart upload to https://sheets.example.com/api/import, exports/2026-11.csv in field sheet, and a text field month=november"}
+{"id": "csend-0044-p2", "of": "csend-0044", "request": "Please do a multipart upload to https://sheets.example.com/api/import. The file exports/2026-11.csv goes in the field sheet, and there is also a text field month=november"}
+{"id": "csend-0045-p1", "of": "csend-0045", "request": "upload logo.svg to https://assets.example.com/upload, form field named image"}
+{"id": "csend-0045-p2", "of": "csend-0045", "request": "Could you upload the file logo.svg to https://assets.example.com/upload in a form field called image?"}
+{"id": "csend-0046-p1", "of": "csend-0046", "request": "raw file banner.svg, put it at https://static.example.org/img/banner.svg"}
+{"id": "csend-0046-p2", "of": "csend-0046", "request": "Could you put the file banner.svg, raw, at https://static.example.org/img/banner.svg ?"}
+{"id": "csend-0047-p1", "of": "csend-0047", "request": "post icon.svg as raw request body to https://render.example.net/convert, content type image/svg+xml"}
+{"id": "csend-0047-p2", "of": "csend-0047", "request": "Would you POST icon.svg to https://render.example.net/convert as the raw request body? The content type should be image/svg+xml"}
+{"id": "csend-0048-p1", "of": "csend-0048", "request": "PUT upload backup.tar.gz to https://dav.example.com/backups/backup.tar.gz"}
+{"id": "csend-0048-p2", "of": "csend-0048", "request": "Please upload backup.tar.gz to https://dav.example.com/backups/backup.tar.gz using PUT."}
+{"id": "csend-0049-p1", "of": "csend-0049", "request": "put notes.md at https://dav.example.org/remote.php/files/notes.md as user sam, password pw_demo_18"}
+{"id": "csend-0049-p2", "of": "csend-0049", "request": "Can you put notes.md at https://dav.example.org/remote.php/files/notes.md ? The user is sam and the password is pw_demo_18"}
+{"id": "csend-0050-p1", "of": "csend-0050", "request": "local file site.css, PUT it to https://cdn-origin.example.net/assets/main.css"}
+{"id": "csend-0050-p2", "of": "csend-0050", "request": "Could you PUT my local file site.css to https://cdn-origin.example.net/assets/main.css ?"}
+{"id": "csend-0051-p1", "of": "csend-0051", "request": "post rows.csv as the body to https://import.example.com/api/contacts with content type text/csv"}
+{"id": "csend-0051-p2", "of": "csend-0051", "request": "Please POST rows.csv as the body to https://import.example.com/api/contacts. The content type is text/csv"}
+{"id": "csend-0052-p1", "of": "csend-0052", "request": "raw POST of order.xml to https://b2b.example.org/soap/orders, Content-Type must be application/xml"}
+{"id": "csend-0052-p2", "of": "csend-0052", "request": "Could you send order.xml raw in a POST to https://b2b.example.org/soap/orders ? The Content-Type has to be application/xml"}
+{"id": "csend-0053-p1", "of": "csend-0053", "request": "post events.ndjson to https://logs.example.net/bulk as-is, newlines kept, Content-Type application/x-ndjson, bearer token tok_demo_53"}
+{"id": "csend-0053-p2", "of": "csend-0053", "request": "Please post events.ndjson exactly as it is, newlines kept, to https://logs.example.net/bulk. Use Content-Type application/x-ndjson and the bearer token tok_demo_53"}
+{"id": "csend-0054-p1", "of": "csend-0054", "request": "raw contents of metrics.txt, post to http://localhost:9091/metrics/job/nightly as text/plain"}
+{"id": "csend-0054-p2", "of": "csend-0054", "request": "Could you post the raw contents of metrics.txt to http://localhost:9091/metrics/job/nightly, sent as text/plain?"}
+{"id": "csend-0055-p1", "of": "csend-0055", "request": "put dist/app.zip to https://releases.example.com/upload/app-2.4.1.zip"}
+{"id": "csend-0055-p2", "of": "csend-0055", "request": "Would you send dist/app.zip to https://releases.example.com/upload/app-2.4.1.zip using PUT?"}
+{"id": "csend-0056-p1", "of": "csend-0056", "request": "fetch https://api.example.com/v2/usage, header X-Api-Key: key_demo_55"}
+{"id": "csend-0056-p2", "of": "csend-0056", "request": "Could you get https://api.example.com/v2/usage and send the header X-Api-Key: key_demo_55"}
+{"id": "csend-0057-p1", "of": "csend-0057", "request": "get https://data.example.org/export with headers Accept: text/csv and X-Tenant: acme"}
+{"id": "csend-0057-p2", "of": "csend-0057", "request": "Could you fetch https://data.example.org/export ? Send two headers with it, Accept: text/csv and X-Tenant: acme"}
+{"id": "csend-0058-p1", "of": "csend-0058", "request": "get https://content.example.net/articles/7 with Accept: application/json so it gives json"}
+{"id": "csend-0058-p2", "of": "csend-0058", "request": "Please ask https://content.example.net/articles/7 for JSON, meaning the request sends Accept: application/json"}
+{"id": "csend-0059-p1", "of": "csend-0059", "request": "get https://trace.example.com/api/ping with headers X-Request-Id: req-7781, X-Debug: 1, Accept-Language: de"}
+{"id": "csend-0059-p2", "of": "csend-0059", "request": "Please do a GET on https://trace.example.com/api/ping and send the following headers: X-Request-Id: req-7781, X-Debug: 1, Accept-Language: de"}
+{"id": "csend-0060-p1", "of": "csend-0060", "request": "get https://api.example.org/v1/search?q=lamp&limit=5 with X-Api-Key: key_demo_8"}
+{"id": "csend-0060-p2", "of": "csend-0060", "request": "Could you GET https://api.example.org/v1/search?q=lamp&limit=5 ? The request should send X-Api-Key: key_demo_8"}
+{"id": "csend-0061-p1", "of": "csend-0061", "request": "request https://legacy.example.com/ping, no Accept header sent at all"}
+{"id": "csend-0061-p2", "of": "csend-0061", "request": "Is there a way to request https://legacy.example.com/ping so that no Accept header whatsoever is sent? Please do that."}
+{"id": "csend-0062-p1", "of": "csend-0062", "request": "get https://api.example.com/v1/me with bearer token tok_demo_41"}
+{"id": "csend-0062-p2", "of": "csend-0062", "request": "Please do a GET on https://api.example.com/v1/me. The bearer token is tok_demo_41"}
+{"id": "csend-0063-p1", "of": "csend-0063", "request": "project names from https://tracker.example.org/api/projects, one per line, json array of objects with a name field, needs bearer token tok_demo_63"}
+{"id": "csend-0063-p2", "of": "csend-0063", "request": "Could you list the project names from https://tracker.example.org/api/projects, one on each line? It returns a JSON array of objects that have a name field, and it needs the bearer token tok_demo_63"}
+{"id": "csend-0064-p1", "of": "csend-0064", "request": "get https://ml.example.net/v1/models, Authorization bearer tok_demo_64 plus Accept: application/x-ndjson"}
+{"id": "csend-0064-p2", "of": "csend-0064", "request": "Please hit https://ml.example.net/v1/models with Authorization bearer tok_demo_64, and additionally send Accept: application/x-ndjson"}
+{"id": "csend-0065-p1", "of": "csend-0065", "request": "print https://reports.example.net/daily.csv, user viewer, password pw_demo_65"}
+{"id": "csend-0065-p2", "of": "csend-0065", "request": "Could you fetch https://reports.example.net/daily.csv as the user viewer, whose password is pw_demo_65, and just print it?"}
+{"id": "csend-0066-p1", "of": "csend-0066", "request": "fetch https://intranet.example.com/wiki/home as user maria, have it prompt me for the password"}
+{"id": "csend-0066-p2", "of": "csend-0066", "request": "Could you get https://intranet.example.com/wiki/home as the user maria? Let it ask me for the password."}
+{"id": "csend-0067-p1", "of": "csend-0067", "request": "basic auth user deploy for https://registry.example.org/v2/_catalog, no password on the command line, ill type it when asked"}
+{"id": "csend-0067-p2", "of": "csend-0067", "request": "Please use basic auth as deploy against https://registry.example.org/v2/_catalog. I don't want a password on the command line. I'll type it when I'm asked."}
+{"id": "csend-0068-p1", "of": "csend-0068", "request": "json post {\"name\":\"nightly\"} to https://jenkins.example.net/api/jobs, basic auth ci / pw_demo_68"}
+{"id": "csend-0068-p2", "of": "csend-0068", "request": "Can you POST {\"name\":\"nightly\"} as JSON to https://jenkins.example.net/api/jobs using basic auth? The user is ci and the password is pw_demo_68"}
+{"id": "csend-0069-p1", "of": "csend-0069", "request": "print https://vault.example.com/status with basic auth, user ops, password p@ss w0rd!demo"}
+{"id": "csend-0069-p2", "of": "csend-0069", "request": "Could you print https://vault.example.com/status with basic auth? The user is ops and the password is p@ss w0rd!demo"}
+{"id": "csend-0070-p1", "of": "csend-0070", "request": "hit https://billing.example.com/api/invoices, bearer token tok_demo_70"}
+{"id": "csend-0070-p2", "of": "csend-0070", "request": "Could you call https://billing.example.com/api/invoices using the bearer token tok_demo_70"}
+{"id": "csend-0071-p1", "of": "csend-0071", "request": "call https://ledger.example.org/api/entries, basic auth user audit, password pw_demo_71"}
+{"id": "csend-0071-p2", "of": "csend-0071", "request": "Please call https://ledger.example.org/api/entries with basic auth. The user is audit and the password is pw_demo_71"}
+{"id": "csend-0072-p1", "of": "csend-0072", "request": "call https://stock.example.net/api/levels, header X-Auth-Token: tok_demo_72"}
+{"id": "csend-0072-p2", "of": "csend-0072", "request": "Would you call https://stock.example.net/api/levels and send the header X-Auth-Token: tok_demo_72"}
+{"id": "csend-0073-p1", "of": "csend-0073", "request": "request https://shop.example.com/cart, cookie session=abc123"}
+{"id": "csend-0073-p2", "of": "csend-0073", "request": "Could you request https://shop.example.com/cart ? It should carry the cookie session=abc123"}
+{"id": "csend-0074-p1", "of": "csend-0074", "request": "request https://www.example.org/home with cookies theme=dark and lang=fr"}
+{"id": "csend-0074-p2", "of": "csend-0074", "request": "I need the two cookies theme=dark and lang=fr sent to https://www.example.org/home"}
+{"id": "csend-0075-p1", "of": "csend-0075", "request": "fetch https://app.example.net/start, save any cookies it sets to jar.txt"}
+{"id": "csend-0075-p2", "of": "csend-0075", "request": "Could you fetch https://app.example.net/start and store whatever cookies it sets in jar.txt?"}
+{"id": "csend-0076-p1", "of": "csend-0076", "request": "fetch https://app.example.com/dashboard with the cookies saved in cookies.txt"}
+{"id": "csend-0076-p2", "of": "csend-0076", "request": "Please get https://app.example.com/dashboard, sending the cookies that are saved in cookies.txt"}
+{"id": "csend-0077-p1", "of": "csend-0077", "request": "request https://members.example.org/refresh with cookies from session.jar, write updated cookies back to that same file"}
+{"id": "csend-0077-p2", "of": "csend-0077", "request": "Could you request https://members.example.org/refresh using the cookies in session.jar and then save the updated cookies back into the same file?"}
+{"id": "csend-0078-p1", "of": "csend-0078", "request": "form post qty=3 to https://shop.example.net/cart/add, with my cookies from shop-cookies.txt"}
+{"id": "csend-0078-p2", "of": "csend-0078", "request": "Can you post qty=3 as a form to https://shop.example.net/cart/add and send my cookies from shop-cookies.txt?"}
+{"id": "csend-0079-p1", "of": "csend-0079", "request": "relogin: form post user=li and pass=pw_demo_79 to https://forum.example.com/login, send cookies from forum.jar, store the new ones there too"}
+{"id": "csend-0079-p2", "of": "csend-0079", "request": "I need to log in again. Please form post user=li and pass=pw_demo_79 to https://forum.example.com/login, sending the cookies in forum.jar and storing the new ones in that file too."}
+{"id": "csend-0080-p1", "of": "csend-0080", "request": "json post {\"user\":\"omar\",\"pin\":\"4821\"} to https://auth.example.org/session, store cookies in auth-cookies.txt"}
+{"id": "csend-0080-p2", "of": "csend-0080", "request": "Could you POST {\"user\":\"omar\",\"pin\":\"4821\"} as JSON to https://auth.example.org/session and keep the cookies in auth-cookies.txt?"}
+{"id": "csend-0081-p1", "of": "csend-0081", "request": "get https://api.example.net/v1/export, cookie token=ck_demo_81, header X-Requested-With: XMLHttpRequest"}
+{"id": "csend-0081-p2", "of": "csend-0081", "request": "Please GET https://api.example.net/v1/export with the cookie token=ck_demo_81 and the header X-Requested-With: XMLHttpRequest"}
+{"id": "csend-0082-p1", "of": "csend-0082", "request": "fetch https://mail.example.com/inbox with cookie jar state/cookies.txt"}
+{"id": "csend-0082-p2", "of": "csend-0082", "request": "Could you fetch https://mail.example.com/inbox using the cookie jar at state/cookies.txt?"}
+{"id": "csend-0083-p1", "of": "csend-0083", "request": "store cookies from https://sso.example.net/start in new-session.txt"}
+{"id": "csend-0083-p2", "of": "csend-0083", "request": "Whatever cookies come from https://sso.example.net/start, I'd like them saved to new-session.txt."}
+{"id": "csend-0084-p1", "of": "csend-0084", "request": "get https://www.example.com/robots-test, user agent Googlebot/2.1"}
+{"id": "csend-0084-p2", "of": "csend-0084", "request": "Could you fetch https://www.example.com/robots-test using the user agent Googlebot/2.1"}
+{"id": "csend-0085-p1", "of": "csend-0085", "request": "request https://detect.example.org/ua looking like Safari, user agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 Safari/605.1.15"}
+{"id": "csend-0085-p2", "of": "csend-0085", "request": "Could you request https://detect.example.org/ua so that it looks like Safari? This is the user agent to use: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 Safari/605.1.15"}
+{"id": "csend-0086-p1", "of": "csend-0086", "request": "print https://img.example.net/hotlink/cat.txt with referer https://blog.example.org/post/12"}
+{"id": "csend-0086-p2", "of": "csend-0086", "request": "Could you print https://img.example.net/hotlink/cat.txt ? Send the referer https://blog.example.org/post/12"}
+{"id": "csend-0087-p1", "of": "csend-0087", "request": "fetch https://paywall.example.com/story/88, user agent NewsReader/4.2, referer https://news.example.net/front"}
+{"id": "csend-0087-p2", "of": "csend-0087", "request": "Please get https://paywall.example.com/story/88 with the user agent NewsReader/4.2 and the referer https://news.example.net/front"}
+{"id": "csend-0088-p1", "of": "csend-0088", "request": "form post email=bo@example.net to https://news.example.com/signup, user agent SignupTest/0.3"}
+{"id": "csend-0088-p2", "of": "csend-0088", "request": "Could you submit email=bo@example.net as a form to https://news.example.com/signup ? The user agent should be SignupTest/0.3"}
+{"id": "csend-0089-p1", "of": "csend-0089", "request": "json post {\"vote\":\"up\"} to https://polls.example.org/api/vote/31, referer https://polls.example.org/poll/31"}
+{"id": "csend-0089-p2", "of": "csend-0089", "request": "Would you POST {\"vote\":\"up\"} as JSON to https://polls.example.org/api/vote/31 and set the referer to https://polls.example.org/poll/31"}
+{"id": "csend-0090-p1", "of": "csend-0090", "request": "search https://api.example.com/v1/search, query parameter q=red shoes"}
+{"id": "csend-0090-p2", "of": "csend-0090", "request": "Could you search https://api.example.com/v1/search ? The query parameter is q=red shoes"}
+{"id": "csend-0091-p1", "of": "csend-0091", "request": "get https://geo.example.org/lookup, query parameters address=10 Main St, Springfield and format=json"}
+{"id": "csend-0091-p2", "of": "csend-0091", "request": "Please do a GET on https://geo.example.org/lookup with these query parameters: address=10 Main St, Springfield and format=json"}
+{"id": "csend-0092-p1", "of": "csend-0092", "request": "show what http://localhost:7700/indexes/recipes/search returns for q=salt & pepper"}
+{"id": "csend-0092-p2", "of": "csend-0092", "request": "I'd like to see what http://localhost:7700/indexes/recipes/search gives back for q=salt & pepper"}
+{"id": "csend-0093-p1", "of": "csend-0093", "request": "fetch https://git.example.com/api/issues, filter with query parameter label=#release notes"}
+{"id": "csend-0093-p2", "of": "csend-0093", "request": "Could you get https://git.example.com/api/issues filtered by the query parameter label=#release notes"}
+{"id": "csend-0094-p1", "of": "csend-0094", "request": "get https://time.example.net/api/now, query parameter offset=+02:00"}
+{"id": "csend-0094-p2", "of": "csend-0094", "request": "Please send a GET to https://time.example.net/api/now with the query parameter offset=+02:00"}
+{"id": "csend-0095-p1", "of": "csend-0095", "request": "find user email=jo+test@example.com at https://crm.example.org/api/users, GET with it as a query parameter, bearer token tok_demo_95"}
+{"id": "csend-0095-p2", "of": "csend-0095", "request": "Could you look up the user with email=jo+test@example.com at https://crm.example.org/api/users ? It's a GET, and the email goes as a query parameter. The bearer token is tok_demo_95"}
+{"id": "csend-0096-p1", "of": "csend-0096", "request": "query https://catalog.example.com/api/search for q=blue mug (and) in_stock=true, only print the total field from the returned json"}
+{"id": "csend-0096-p2", "of": "csend-0096", "request": "Please query https://catalog.example.com/api/search for q=blue mug (and) in_stock=true. From the JSON that comes back, print only the total field."}
+{"id": "csend-0097-p1", "of": "csend-0097", "request": "fetch https://api.example.org/v2/users?role=admin&active=true"}
+{"id": "csend-0097-p2", "of": "csend-0097", "request": "Could you do a GET on https://api.example.org/v2/users?role=admin&active=true for me?"}
+{"id": "csend-0098-p1", "of": "csend-0098", "request": "show whats at https://cfg.example.net/v2/services/billing right now, im about to overwrite it with a PUT"}
+{"id": "csend-0098-p2", "of": "csend-0098", "request": "I'm going to overwrite https://cfg.example.net/v2/services/billing with a PUT, but first show me what it holds right now."}
+{"id": "csend-0099-p1", "of": "csend-0099", "request": "count of items from https://api.example.com/v1/queue (json array), count only, dont clear the queue"}
+{"id": "csend-0099-p2", "of": "csend-0099", "request": "How many items come back from https://api.example.com/v1/queue ? It returns a JSON array. Just give me the count, and don't clear the queue."}
+{"id": "csend-0100-p1", "of": "csend-0100", "request": "show webhook 12 at https://hooks.example.org/api/webhooks/12 (bearer tok_demo_99), just its json, do NOT delete it"}
+{"id": "csend-0100-p2", "of": "csend-0100", "request": "I want to see the JSON of webhook 12 at https://hooks.example.org/api/webhooks/12 (bearer tok_demo_99). Please do NOT delete it."}

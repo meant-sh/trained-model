@@ -1,0 +1,200 @@
+cget-0001	<1> - need this downloaded
+cget-0001	Would you please download the file at <1> for me?
+cget-0002	download <1>
+cget-0002	I'd like to have <1>, can you download it?
+cget-0003	download <1> here
+cget-0003	Please download <1> and put it in the folder I'm in.
+cget-0004	need <1> downloaded
+cget-0004	Would you download <1> for me please?
+cget-0005	save <1> here
+cget-0005	Can you download the file at <1> into this folder?
+cget-0006	handbook.pdf here is outdated, redownload it from <1>
+cget-0006	My local handbook.pdf is out of date. Could you download a fresh copy from <1> ?
+cget-0007	save <1> as a file
+cget-0007	I want <1> downloaded as a file, can you get it for me?
+cget-0008	installer is at <1>, download it
+cget-0008	Please download the installer that lives at <1>
+cget-0009	<1> into the current dir, keep the filename
+cget-0009	Can you save <1> in the directory I'm in, under the same filename it already has?
+cget-0010	download <1> thx
+cget-0010	Hi, would you mind downloading <1> for me? Thanks a lot.
+cget-0011	download <1> (it redirects to some cdn), keep the name report-final.pdf
+cget-0011	I need <1> downloaded. It redirects to some CDN, but the file should still be named report-final.pdf.
+cget-0012	wget this: <1>
+cget-0012	Normally I would wget <1> - can you download it for me?
+cget-0013	get <1> downloaded
+cget-0013	Could you download <1> please?
+cget-0014	download <1> to this dir
+cget-0014	I need a copy of <1> in the directory I'm in, can you download it?
+cget-0015	schema file <1> - download it next to my other yaml files
+cget-0015	Would you fetch the schema file at <1> and put it alongside the other yaml files I have?
+cget-0016	how to download <1>
+cget-0016	What would I run to download <1> ?
+cget-0017	download <1>
+cget-0017	Please download this one for me: <1>
+cget-0018	local copy of <1> plz
+cget-0018	I'd like to keep a copy of <1> on my machine, can you store one here?
+cget-0019	download the json dump at <1> to here
+cget-0019	There is a JSON dump at <1> and I want it downloaded into this folder.
+cget-0020	download <1> as release-notes.html
+cget-0020	Can you download <1> and store it in a file called release-notes.html?
+cget-0021	download <1> to export-2026.csv
+cget-0021	I want what <1> returns saved in the file export-2026.csv, please.
+cget-0022	<1> to config.backup.json, leave config.json alone
+cget-0022	Please fetch <1> and write what comes back to config.backup.json. Don't touch config.json.
+cget-0023	get <1>, name it tool-1.9
+cget-0023	Can you download <1> and save the file as tool-1.9?
+cget-0024	save page <1> as status.html
+cget-0024	I'd like the page at <1> written to a file called status.html.
+cget-0025	overwrite my old words.txt with the list from <1>
+cget-0025	My words.txt is old. Could you replace it with the list at <1> ?
+cget-0026	<1> - download, save as q4-report.pdf
+cget-0026	Please download <1> and give the saved file the name q4-report.pdf.
+cget-0027	download <1> to assets folder
+cget-0027	Would you download <1> and put it in the assets folder?
+cget-0028	download <1> to ~/Downloads
+cget-0028	I want <1> downloaded into ~/Downloads, please.
+cget-0029	download <1> into docs/, same name
+cget-0029	Can you save <1> under docs/ and keep the file's name as it is?
+cget-0030	<1> into public/icons/set-3, folder doesnt exist yet, create it
+cget-0030	Please download <1> to public/icons/set-3. That folder isn't there yet, so it needs to be made.
+cget-0031	<1> saved as vendor/acme/schema.json, make the folders if needed
+cget-0031	Could you fetch <1> and save it as vendor/acme/schema.json? Create whatever folders are missing.
+cget-0032	download <1> one level up, into the parent folder
+cget-0032	I need <1> downloaded into the parent folder, the one a level above where I am.
+cget-0033	need <1> and <2> downloaded
+cget-0033	Could you download these for me: <1> and <2>
+cget-0034	download these: <1> <2> <3>
+cget-0034	I need to grab all three of these files, can you do it? <1> <2> <3>
+cget-0035	download chunk-01.bin to chunk-05.bin from <1>
+cget-0035	I need every file from chunk-01.bin through chunk-05.bin fetched from <1>
+cget-0036	download en.json, de.json and fr.json from <1>
+cget-0036	Can you get me en.json, de.json and fr.json? They are all under <1>
+cget-0037	save <1> and <2> in backups/
+cget-0037	Please download these two into backups/: <1> and <2>
+cget-0038	print <1>
+cget-0038	Can you display the contents of <1> for me?
+cget-0039	show <1>
+cget-0039	What does <1> return? Print it for me.
+cget-0040	show <1>
+cget-0040	Could you print out what <1> returns?
+cget-0041	<1> is a redirect, follow it and show the result
+cget-0041	Please show me <1>. It redirects, so follow the redirect.
+cget-0042	print <1> to the terminal, no saving
+cget-0042	I just want to read <1> in the terminal. Show it there and don't save it to a file.
+cget-0043	download of <1> got cut off, continue from where it stopped
+cget-0043	The download of <1> was cut off partway. Can you carry on from the point where it stopped?
+cget-0044	continue the download of <1>
+cget-0044	Could you resume my download of <1> ?
+cget-0045	continue the transfer of <1> into dataset.parquet, it died halfway, dont restart from zero
+cget-0045	My transfer of <1> into dataset.parquet died halfway through. Please carry on with it and don't start over from zero.
+cget-0046	download <1>, no progress bar, failures still reported
+cget-0046	Can you download <1> without showing a progress bar? I do still want to be told if it fails.
+cget-0047	fetch <1> quietly, keep the name, still show errors
+cget-0047	I'd like <1> fetched quietly, keeping its name. Any errors should still be shown.
+cget-0048	<1> to model.bin, silent download, print only on error
+cget-0048	I want <1> downloaded to model.bin in silence. It should only print something when there is an error.
+cget-0049	download <1>, dont save an error page as the csv if the server errors
+cget-0049	Please download <1>. If the server responds with an error, the error page must not get saved as the csv.
+cget-0050	refresh settings.json from <1>, leave my file alone on an http error
+cget-0050	Can you update settings.json from <1> ? If the server returns an HTTP error, my file should stay as it is.
+cget-0051	print <1>, non-zero exit and none of the body printed if the api responds with an error status
+cget-0051	Show me <1>. When the api responds with an error status it has to exit non-zero and not print any of the body.
+cget-0052	call <1>, fail on http error but still show the error message from the body
+cget-0052	Please call <1> so that it fails on an HTTP error. I still want to see the error message the server sends in the body, though.
+cget-0053	download <1> and <2>, silent unless something breaks
+cget-0053	I need <1> and <2> downloaded with no output at all, unless something goes wrong.
+cget-0054	download <1>, dont overwrite my existing map.png, have curl save the new one under a numbered name
+cget-0054	Would you download <1> without overwriting the map.png I already have? Let curl save the new one under a numbered name instead.
+cget-0055	download <1> and <2>, skip any thats already in this folder
+cget-0055	Please download <1> and <2>, but skip whichever one of them already exists in this folder.
+cget-0056	save <1> as summary.txt, summary.txt already exists here, keep both, no overwrite, new one can get .1 on the end
+cget-0056	Can you save <1> as summary.txt? There's already a summary.txt here and I want both kept, so don't overwrite it. The new one can end in .1 instead.
+cget-0057	just the headers of <1>
+cget-0057	Can you show me only the headers for <1> ?
+cget-0058	response headers from <1>, no body
+cget-0058	Which response headers come back from <1> ? I don't want the body.
+cget-0059	headers only from <1>, its a redirect, dont follow
+cget-0059	Please show only the headers that <1> returns. It's a redirect, and I don't want it followed.
+cget-0060	<1> redirects a couple of times, print headers for every hop through the final page, no body
+cget-0060	There are a couple of redirects behind <1>. Could you print the headers of each hop, up to and including the final page, and leave out any body?
+cget-0061	print <1>, response headers included
+cget-0061	Could you show <1> along with its response headers?
+cget-0062	get <1>, print headers and body together
+cget-0062	Please do a GET on <1> and print the headers together with the body.
+cget-0063	show headers plus content of <1>
+cget-0063	Would you show me the headers as well as the content of <1> ?
+cget-0064	what status code does <1> give
+cget-0064	Can you tell me the status code that <1> returns?
+cget-0065	is <1> still there, http status number only
+cget-0065	I'm wondering whether <1> still exists. Give me only the HTTP status number.
+cget-0066	just the http code of <1>
+cget-0066	What HTTP code does <1> return? Print the code and nothing else.
+cget-0067	final status of <1> after following its redirects, code only
+cget-0067	After following its redirects, which status does <1> end up with? I want just the code.
+cget-0068	raw status code of <1>, dont follow redirects
+cget-0068	Tell me the raw status code that <1> answers with. Don't follow any redirect.
+cget-0069	where does <1> end up, print only the final url
+cget-0069	I'd like to know where <1> finally lands. Print just the final URL.
+cget-0070	follow redirects from <1>, print the url at the end of the chain, url only, no download
+cget-0070	Could you follow the redirects from <1> and tell me which URL the chain ends at? Only the URL please, don't download the thing.
+cget-0071	where does the first redirect of <1> point, only that, dont follow it
+cget-0071	There's a redirect at <1>. I only want to see where that first redirect points, without following it.
+cget-0072	content-type of <1>
+cget-0072	Which content-type does <1> have?
+cget-0073	ETag header of <1>, only that
+cget-0073	Could you print the ETag header for <1> and nothing else?
+cget-0074	just the x-ratelimit-remaining header line from <1>
+cget-0074	Please give me x-ratelimit-remaining from <1>. I only want that one header line.
+cget-0075	size of <1> in bytes, no download
+cget-0075	How many bytes is <1> ? Please don't download it.
+cget-0076	how many bytes is <1>, dont fetch the whole thing
+cget-0076	Could you tell me the size in bytes of <1> without fetching the whole thing?
+cget-0077	Content-Length of <1>
+cget-0077	Can you check what the Content-Length of <1> is?
+cget-0078	response time of <1>, total seconds only
+cget-0078	I want to know how long <1> takes to respond. Give me only the total seconds.
+cget-0079	how long does a request to <1> take, print only the total time
+cget-0079	Could you time a request to <1> and print just the total time?
+cget-0080	<1> returns json, print the version field it reports
+cget-0080	Which version does <1> report? The response is JSON, so print the version field.
+cget-0081	json from <1>, pretty printed
+cget-0081	Could you take the JSON from <1> and pretty print it?
+cget-0082	names of all items in <1> (json array of objects)
+cget-0082	Please list the name of each item in <1>. It returns a JSON array of objects.
+cget-0083	how many lines in <1> contain ERROR
+cget-0083	Could you count the lines in <1> that contain ERROR?
+cget-0084	line count of <1>
+cget-0084	Can you tell me how many lines <1> has?
+cget-0085	unpack <1> right here, dont keep the tarball
+cget-0085	Please download <1> and unpack it right here. I don't want the tarball kept.
+cget-0086	file listing of <1>, dont save or extract anything
+cget-0086	Which files are inside <1> ? List them, without saving or extracting anything.
+cget-0087	unique lines of <1>, alphabetical order
+cget-0087	Could you print the lines of <1> sorted alphabetically, each unique line once?
+cget-0088	get the sha256 for <1>, no saving the file
+cget-0088	What is the sha256 of <1> ? Don't save the file.
+cget-0089	show the first 5 lines of <1>
+cget-0089	Could you print just the first 5 lines of <1> ?
+cget-0090	top 3 most common ip addresses in <1> (one ip per line), each with its count, most frequent first
+cget-0090	The file <1> has one ip per line. Which 3 ip addresses occur most often? Show each one with its count, the most frequent first.
+cget-0091	show <1>, give up if the whole thing takes over 3 seconds
+cget-0091	Please show <1>, but stop trying if the whole thing takes longer than 3 seconds.
+cget-0092	download <1>, abort if not finished in 2 seconds
+cget-0092	Could you download <1> and abort it if it hasn't finished within 2 seconds?
+cget-0093	download <1>, flaky server, retry up to 3 times on failure
+cget-0093	Please download <1>. The server is flaky, so if it fails, retry up to 3 times.
+cget-0094	save <1> as report-30d.csv, 5 retries on failure
+cget-0094	Could you save <1> as report-30d.csv, retrying 5 times if it fails?
+cget-0095	fetch <1> into this folder, up to 4 more tries on failure, 1 second wait between attempts
+cget-0095	I need <1> fetched into this folder. If it fails, try up to 4 more times and wait 1 second between attempts.
+cget-0096	download <1>, retry up to 3 times on any error including 404 (it gives a 404 for a moment right after a publish)
+cget-0096	Please download <1>. Just after a publish it sometimes returns a 404 for a moment, so retry up to 3 times on any error, and that includes a 404.
+cget-0097	show <1>, self-signed cert there, ignore certificate errors
+cget-0097	Could you show <1> ? The cert there is self-signed, so certificate errors should be ignored.
+cget-0098	download <1>, no tls verification, its my own box
+cget-0098	Please download <1> and skip the TLS verification. It's my own box.
+cget-0099	status code of <1>, cert is expired, ignore that
+cget-0099	Could you give me the status code of <1> ? Its certificate is expired, so ignore that.
+cget-0100	just the headers from <1>, untrusted cert, dont verify it
+cget-0100	Please show only the headers from <1>. The cert isn't trusted, so don't verify it.

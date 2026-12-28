@@ -1,0 +1,200 @@
+{"id": "cget-0001-p1", "of": "cget-0001", "request": "https://downloads.example.com/releases/v2.4.1/kestrel-2.4.1.tar.gz - need this downloaded"}
+{"id": "cget-0001-p2", "of": "cget-0001", "request": "Would you please download the file at https://downloads.example.com/releases/v2.4.1/kestrel-2.4.1.tar.gz for me?"}
+{"id": "cget-0002-p1", "of": "cget-0002", "request": "download https://static.example.org/img/banner-wide.png"}
+{"id": "cget-0002-p2", "of": "cget-0002", "request": "I'd like to have https://static.example.org/img/banner-wide.png, can you download it?"}
+{"id": "cget-0003-p1", "of": "cget-0003", "request": "download https://files.example.net/datasets/2026/q3/sales.by.region.csv here"}
+{"id": "cget-0003-p2", "of": "cget-0003", "request": "Please download https://files.example.net/datasets/2026/q3/sales.by.region.csv and put it in the folder I'm in."}
+{"id": "cget-0004-p1", "of": "cget-0004", "request": "need http://mirror.example.org/pub/fonts/inter-4.0.zip downloaded"}
+{"id": "cget-0004-p2", "of": "cget-0004", "request": "Would you download http://mirror.example.org/pub/fonts/inter-4.0.zip for me please?"}
+{"id": "cget-0005-p1", "of": "cget-0005", "request": "save https://cdn.example.com/assets/js/vendor/chart.min.js here"}
+{"id": "cget-0005-p2", "of": "cget-0005", "request": "Can you download the file at https://cdn.example.com/assets/js/vendor/chart.min.js into this folder?"}
+{"id": "cget-0006-p1", "of": "cget-0006", "request": "handbook.pdf here is outdated, redownload it from https://docs.example.net/handbook/handbook.pdf"}
+{"id": "cget-0006-p2", "of": "cget-0006", "request": "My local handbook.pdf is out of date. Could you download a fresh copy from https://docs.example.net/handbook/handbook.pdf ?"}
+{"id": "cget-0007-p1", "of": "cget-0007", "request": "save https://example.com/robots.txt as a file"}
+{"id": "cget-0007-p2", "of": "cget-0007", "request": "I want https://example.com/robots.txt downloaded as a file, can you get it for me?"}
+{"id": "cget-0008-p1", "of": "cget-0008", "request": "installer is at http://localhost:8080/builds/nightly/setup_x64.pkg, download it"}
+{"id": "cget-0008-p2", "of": "cget-0008", "request": "Please download the installer that lives at http://localhost:8080/builds/nightly/setup_x64.pkg"}
+{"id": "cget-0009-p1", "of": "cget-0009", "request": "https://archive.example.org/logs/2026-11-30/access.log.gz into the current dir, keep the filename"}
+{"id": "cget-0009-p2", "of": "cget-0009", "request": "Can you save https://archive.example.org/logs/2026-11-30/access.log.gz in the directory I'm in, under the same filename it already has?"}
+{"id": "cget-0010-p1", "of": "cget-0010", "request": "download https://get.example.net/cli/latest/meadow-cli_darwin_arm64.tar.xz thx"}
+{"id": "cget-0010-p2", "of": "cget-0010", "request": "Hi, would you mind downloading https://get.example.net/cli/latest/meadow-cli_darwin_arm64.tar.xz for me? Thanks a lot."}
+{"id": "cget-0011-p1", "of": "cget-0011", "request": "download https://go.example.com/dl/report-final.pdf (it redirects to some cdn), keep the name report-final.pdf"}
+{"id": "cget-0011-p2", "of": "cget-0011", "request": "I need https://go.example.com/dl/report-final.pdf downloaded. It redirects to some CDN, but the file should still be named report-final.pdf."}
+{"id": "cget-0012-p1", "of": "cget-0012", "request": "wget this: https://data.example.org/exports/users_2026-12.ndjson"}
+{"id": "cget-0012-p2", "of": "cget-0012", "request": "Normally I would wget https://data.example.org/exports/users_2026-12.ndjson - can you download it for me?"}
+{"id": "cget-0013-p1", "of": "cget-0013", "request": "get https://media.example.com/podcasts/ep-112/audio.final.mp3 downloaded"}
+{"id": "cget-0013-p2", "of": "cget-0013", "request": "Could you download https://media.example.com/podcasts/ep-112/audio.final.mp3 please?"}
+{"id": "cget-0014-p1", "of": "cget-0014", "request": "download https://raw.example.net/acme/tools/main/scripts/bootstrap.sh to this dir"}
+{"id": "cget-0014-p2", "of": "cget-0014", "request": "I need a copy of https://raw.example.net/acme/tools/main/scripts/bootstrap.sh in the directory I'm in, can you download it?"}
+{"id": "cget-0015-p1", "of": "cget-0015", "request": "schema file https://api.example.com/v3/schema/openapi.yaml - download it next to my other yaml files"}
+{"id": "cget-0015-p2", "of": "cget-0015", "request": "Would you fetch the schema file at https://api.example.com/v3/schema/openapi.yaml and put it alongside the other yaml files I have?"}
+{"id": "cget-0016-p1", "of": "cget-0016", "request": "how to download https://packages.example.org/deb/pool/main/t/tern/tern_1.8.2-1_all.deb"}
+{"id": "cget-0016-p2", "of": "cget-0016", "request": "What would I run to download https://packages.example.org/deb/pool/main/t/tern/tern_1.8.2-1_all.deb ?"}
+{"id": "cget-0017-p1", "of": "cget-0017", "request": "download https://img.example.org/gallery/2026/IMG_4471.HEIC"}
+{"id": "cget-0017-p2", "of": "cget-0017", "request": "Please download this one for me: https://img.example.org/gallery/2026/IMG_4471.HEIC"}
+{"id": "cget-0018-p1", "of": "cget-0018", "request": "local copy of https://ci.example.com/artifacts/build-8812/coverage.xml plz"}
+{"id": "cget-0018-p2", "of": "cget-0018", "request": "I'd like to keep a copy of https://ci.example.com/artifacts/build-8812/coverage.xml on my machine, can you store one here?"}
+{"id": "cget-0019-p1", "of": "cget-0019", "request": "download the json dump at http://reports.example.net:9000/dump/inventory.json to here"}
+{"id": "cget-0019-p2", "of": "cget-0019", "request": "There is a JSON dump at http://reports.example.net:9000/dump/inventory.json and I want it downloaded into this folder."}
+{"id": "cget-0020-p1", "of": "cget-0020", "request": "download https://example.org/latest as release-notes.html"}
+{"id": "cget-0020-p2", "of": "cget-0020", "request": "Can you download https://example.org/latest and store it in a file called release-notes.html?"}
+{"id": "cget-0021-p1", "of": "cget-0021", "request": "download https://api.example.com/v1/export?format=csv&year=2026 to export-2026.csv"}
+{"id": "cget-0021-p2", "of": "cget-0021", "request": "I want what https://api.example.com/v1/export?format=csv&year=2026 returns saved in the file export-2026.csv, please."}
+{"id": "cget-0022-p1", "of": "cget-0022", "request": "http://localhost:3000/api/config to config.backup.json, leave config.json alone"}
+{"id": "cget-0022-p2", "of": "cget-0022", "request": "Please fetch http://localhost:3000/api/config and write what comes back to config.backup.json. Don't touch config.json."}
+{"id": "cget-0023-p1", "of": "cget-0023", "request": "get https://dl.example.net/v/1.9/tool, name it tool-1.9"}
+{"id": "cget-0023-p2", "of": "cget-0023", "request": "Can you download https://dl.example.net/v/1.9/tool and save the file as tool-1.9?"}
+{"id": "cget-0024-p1", "of": "cget-0024", "request": "save page https://status.example.com/ as status.html"}
+{"id": "cget-0024-p2", "of": "cget-0024", "request": "I'd like the page at https://status.example.com/ written to a file called status.html."}
+{"id": "cget-0025-p1", "of": "cget-0025", "request": "overwrite my old words.txt with the list from https://lists.example.org/en/words-2026.txt"}
+{"id": "cget-0025-p2", "of": "cget-0025", "request": "My words.txt is old. Could you replace it with the list at https://lists.example.org/en/words-2026.txt ?"}
+{"id": "cget-0026-p1", "of": "cget-0026", "request": "https://example.net/files/Q4%20Report.pdf - download, save as q4-report.pdf"}
+{"id": "cget-0026-p2", "of": "cget-0026", "request": "Please download https://example.net/files/Q4%20Report.pdf and give the saved file the name q4-report.pdf."}
+{"id": "cget-0027-p1", "of": "cget-0027", "request": "download https://fonts.example.com/inter/Inter-Regular.woff2 to assets folder"}
+{"id": "cget-0027-p2", "of": "cget-0027", "request": "Would you download https://fonts.example.com/inter/Inter-Regular.woff2 and put it in the assets folder?"}
+{"id": "cget-0028-p1", "of": "cget-0028", "request": "download https://example.org/data/cities.csv to ~/Downloads"}
+{"id": "cget-0028-p2", "of": "cget-0028", "request": "I want https://example.org/data/cities.csv downloaded into ~/Downloads, please."}
+{"id": "cget-0029-p1", "of": "cget-0029", "request": "download https://releases.example.net/2026.12/changelog.md into docs/, same name"}
+{"id": "cget-0029-p2", "of": "cget-0029", "request": "Can you save https://releases.example.net/2026.12/changelog.md under docs/ and keep the file's name as it is?"}
+{"id": "cget-0030-p1", "of": "cget-0030", "request": "https://static.example.com/icons/set-3/sprite.svg into public/icons/set-3, folder doesnt exist yet, create it"}
+{"id": "cget-0030-p2", "of": "cget-0030", "request": "Please download https://static.example.com/icons/set-3/sprite.svg to public/icons/set-3. That folder isn't there yet, so it needs to be made."}
+{"id": "cget-0031-p1", "of": "cget-0031", "request": "https://api.example.org/v2/schema saved as vendor/acme/schema.json, make the folders if needed"}
+{"id": "cget-0031-p2", "of": "cget-0031", "request": "Could you fetch https://api.example.org/v2/schema and save it as vendor/acme/schema.json? Create whatever folders are missing."}
+{"id": "cget-0032-p1", "of": "cget-0032", "request": "download https://example.com/dist/bundle.tar.gz one level up, into the parent folder"}
+{"id": "cget-0032-p2", "of": "cget-0032", "request": "I need https://example.com/dist/bundle.tar.gz downloaded into the parent folder, the one a level above where I am."}
+{"id": "cget-0033-p1", "of": "cget-0033", "request": "need https://example.com/legal/terms.pdf and https://example.com/legal/privacy.pdf downloaded"}
+{"id": "cget-0033-p2", "of": "cget-0033", "request": "Could you download these for me: https://example.com/legal/terms.pdf and https://example.com/legal/privacy.pdf"}
+{"id": "cget-0034-p1", "of": "cget-0034", "request": "download these: https://cdn.example.org/lib/htmx.min.js https://static.example.net/css/pico.min.css https://img.example.com/brand/favicon.ico"}
+{"id": "cget-0034-p2", "of": "cget-0034", "request": "I need to grab all three of these files, can you do it? https://cdn.example.org/lib/htmx.min.js https://static.example.net/css/pico.min.css https://img.example.com/brand/favicon.ico"}
+{"id": "cget-0035-p1", "of": "cget-0035", "request": "download chunk-01.bin to chunk-05.bin from https://bulk.example.net/parts/"}
+{"id": "cget-0035-p2", "of": "cget-0035", "request": "I need every file from chunk-01.bin through chunk-05.bin fetched from https://bulk.example.net/parts/"}
+{"id": "cget-0036-p1", "of": "cget-0036", "request": "download en.json, de.json and fr.json from https://i18n.example.org/strings/"}
+{"id": "cget-0036-p2", "of": "cget-0036", "request": "Can you get me en.json, de.json and fr.json? They are all under https://i18n.example.org/strings/"}
+{"id": "cget-0037-p1", "of": "cget-0037", "request": "save https://db.example.com/dumps/users.sql.gz and https://db.example.com/dumps/orders.sql.gz in backups/"}
+{"id": "cget-0037-p2", "of": "cget-0037", "request": "Please download these two into backups/: https://db.example.com/dumps/users.sql.gz and https://db.example.com/dumps/orders.sql.gz"}
+{"id": "cget-0038-p1", "of": "cget-0038", "request": "print https://example.com/motd.txt"}
+{"id": "cget-0038-p2", "of": "cget-0038", "request": "Can you display the contents of https://example.com/motd.txt for me?"}
+{"id": "cget-0039-p1", "of": "cget-0039", "request": "show http://localhost:4000/healthz"}
+{"id": "cget-0039-p2", "of": "cget-0039", "request": "What does http://localhost:4000/healthz return? Print it for me."}
+{"id": "cget-0040-p1", "of": "cget-0040", "request": "show https://wttr.example.net/Lisbon?format=3"}
+{"id": "cget-0040-p2", "of": "cget-0040", "request": "Could you print out what https://wttr.example.net/Lisbon?format=3 returns?"}
+{"id": "cget-0041-p1", "of": "cget-0041", "request": "https://short.example.org/r/kb42 is a redirect, follow it and show the result"}
+{"id": "cget-0041-p2", "of": "cget-0041", "request": "Please show me https://short.example.org/r/kb42. It redirects, so follow the redirect."}
+{"id": "cget-0042-p1", "of": "cget-0042", "request": "print https://config.example.net/env/prod.env to the terminal, no saving"}
+{"id": "cget-0042-p2", "of": "cget-0042", "request": "I just want to read https://config.example.net/env/prod.env in the terminal. Show it there and don't save it to a file."}
+{"id": "cget-0043-p1", "of": "cget-0043", "request": "download of https://isos.example.org/images/tern-os-12.1.iso got cut off, continue from where it stopped"}
+{"id": "cget-0043-p2", "of": "cget-0043", "request": "The download of https://isos.example.org/images/tern-os-12.1.iso was cut off partway. Can you carry on from the point where it stopped?"}
+{"id": "cget-0044-p1", "of": "cget-0044", "request": "continue the download of https://video.example.com/raw/talk-day2.mkv"}
+{"id": "cget-0044-p2", "of": "cget-0044", "request": "Could you resume my download of https://video.example.com/raw/talk-day2.mkv ?"}
+{"id": "cget-0045-p1", "of": "cget-0045", "request": "continue the transfer of https://dl.example.net/get?id=7731 into dataset.parquet, it died halfway, dont restart from zero"}
+{"id": "cget-0045-p2", "of": "cget-0045", "request": "My transfer of https://dl.example.net/get?id=7731 into dataset.parquet died halfway through. Please carry on with it and don't start over from zero."}
+{"id": "cget-0046-p1", "of": "cget-0046", "request": "download https://example.net/pkg/libfoo-3.2.tgz, no progress bar, failures still reported"}
+{"id": "cget-0046-p2", "of": "cget-0046", "request": "Can you download https://example.net/pkg/libfoo-3.2.tgz without showing a progress bar? I do still want to be told if it fails."}
+{"id": "cget-0047-p1", "of": "cget-0047", "request": "fetch https://updates.example.com/feeds/stable.xml quietly, keep the name, still show errors"}
+{"id": "cget-0047-p2", "of": "cget-0047", "request": "I'd like https://updates.example.com/feeds/stable.xml fetched quietly, keeping its name. Any errors should still be shown."}
+{"id": "cget-0048-p1", "of": "cget-0048", "request": "https://cdn.example.org/models/tiny.gguf to model.bin, silent download, print only on error"}
+{"id": "cget-0048-p2", "of": "cget-0048", "request": "I want https://cdn.example.org/models/tiny.gguf downloaded to model.bin in silence. It should only print something when there is an error."}
+{"id": "cget-0049-p1", "of": "cget-0049", "request": "download https://example.com/exports/latest.csv, dont save an error page as the csv if the server errors"}
+{"id": "cget-0049-p2", "of": "cget-0049", "request": "Please download https://example.com/exports/latest.csv. If the server responds with an error, the error page must not get saved as the csv."}
+{"id": "cget-0050-p1", "of": "cget-0050", "request": "refresh settings.json from https://conf.example.net/team/settings.json, leave my file alone on an http error"}
+{"id": "cget-0050-p2", "of": "cget-0050", "request": "Can you update settings.json from https://conf.example.net/team/settings.json ? If the server returns an HTTP error, my file should stay as it is."}
+{"id": "cget-0051-p1", "of": "cget-0051", "request": "print https://api.example.org/v1/quota, non-zero exit and none of the body printed if the api responds with an error status"}
+{"id": "cget-0051-p2", "of": "cget-0051", "request": "Show me https://api.example.org/v1/quota. When the api responds with an error status it has to exit non-zero and not print any of the body."}
+{"id": "cget-0052-p1", "of": "cget-0052", "request": "call https://api.example.com/v2/deploys/latest, fail on http error but still show the error message from the body"}
+{"id": "cget-0052-p2", "of": "cget-0052", "request": "Please call https://api.example.com/v2/deploys/latest so that it fails on an HTTP error. I still want to see the error message the server sends in the body, though."}
+{"id": "cget-0053-p1", "of": "cget-0053", "request": "download https://a.example.com/x/left.png and https://a.example.com/x/right.png, silent unless something breaks"}
+{"id": "cget-0053-p2", "of": "cget-0053", "request": "I need https://a.example.com/x/left.png and https://a.example.com/x/right.png downloaded with no output at all, unless something goes wrong."}
+{"id": "cget-0054-p1", "of": "cget-0054", "request": "download https://example.org/img/map.png, dont overwrite my existing map.png, have curl save the new one under a numbered name"}
+{"id": "cget-0054-p2", "of": "cget-0054", "request": "Would you download https://example.org/img/map.png without overwriting the map.png I already have? Let curl save the new one under a numbered name instead."}
+{"id": "cget-0055-p1", "of": "cget-0055", "request": "download https://ui.example.com/theme/base.css and https://ui.example.com/theme/print.css, skip any thats already in this folder"}
+{"id": "cget-0055-p2", "of": "cget-0055", "request": "Please download https://ui.example.com/theme/base.css and https://ui.example.com/theme/print.css, but skip whichever one of them already exists in this folder."}
+{"id": "cget-0056-p1", "of": "cget-0056", "request": "save https://reports.example.net/weekly/current as summary.txt, summary.txt already exists here, keep both, no overwrite, new one can get .1 on the end"}
+{"id": "cget-0056-p2", "of": "cget-0056", "request": "Can you save https://reports.example.net/weekly/current as summary.txt? There's already a summary.txt here and I want both kept, so don't overwrite it. The new one can end in .1 instead."}
+{"id": "cget-0057-p1", "of": "cget-0057", "request": "just the headers of https://www.example.com/pricing"}
+{"id": "cget-0057-p2", "of": "cget-0057", "request": "Can you show me only the headers for https://www.example.com/pricing ?"}
+{"id": "cget-0058-p1", "of": "cget-0058", "request": "response headers from http://localhost:5000/api/ping, no body"}
+{"id": "cget-0058-p2", "of": "cget-0058", "request": "Which response headers come back from http://localhost:5000/api/ping ? I don't want the body."}
+{"id": "cget-0059-p1", "of": "cget-0059", "request": "headers only from https://example.org/old-blog, its a redirect, dont follow"}
+{"id": "cget-0059-p2", "of": "cget-0059", "request": "Please show only the headers that https://example.org/old-blog returns. It's a redirect, and I don't want it followed."}
+{"id": "cget-0060-p1", "of": "cget-0060", "request": "https://example.net/go/docs redirects a couple of times, print headers for every hop through the final page, no body"}
+{"id": "cget-0060-p2", "of": "cget-0060", "request": "There are a couple of redirects behind https://example.net/go/docs. Could you print the headers of each hop, up to and including the final page, and leave out any body?"}
+{"id": "cget-0061-p1", "of": "cget-0061", "request": "print https://api.example.com/v1/me, response headers included"}
+{"id": "cget-0061-p2", "of": "cget-0061", "request": "Could you show https://api.example.com/v1/me along with its response headers?"}
+{"id": "cget-0062-p1", "of": "cget-0062", "request": "get https://httpbin.example.org/uuid, print headers and body together"}
+{"id": "cget-0062-p2", "of": "cget-0062", "request": "Please do a GET on https://httpbin.example.org/uuid and print the headers together with the body."}
+{"id": "cget-0063-p1", "of": "cget-0063", "request": "show headers plus content of http://intranet.example.net/whoami.txt"}
+{"id": "cget-0063-p2", "of": "cget-0063", "request": "Would you show me the headers as well as the content of http://intranet.example.net/whoami.txt ?"}
+{"id": "cget-0064-p1", "of": "cget-0064", "request": "what status code does https://example.com/careers give"}
+{"id": "cget-0064-p2", "of": "cget-0064", "request": "Can you tell me the status code that https://example.com/careers returns?"}
+{"id": "cget-0065-p1", "of": "cget-0065", "request": "is https://shop.example.org/item/5512 still there, http status number only"}
+{"id": "cget-0065-p2", "of": "cget-0065", "request": "I'm wondering whether https://shop.example.org/item/5512 still exists. Give me only the HTTP status number."}
+{"id": "cget-0066-p1", "of": "cget-0066", "request": "just the http code of http://localhost:9200/_cluster/health"}
+{"id": "cget-0066-p2", "of": "cget-0066", "request": "What HTTP code does http://localhost:9200/_cluster/health return? Print the code and nothing else."}
+{"id": "cget-0067-p1", "of": "cget-0067", "request": "final status of https://example.net/promo after following its redirects, code only"}
+{"id": "cget-0067-p2", "of": "cget-0067", "request": "After following its redirects, which status does https://example.net/promo end up with? I want just the code."}
+{"id": "cget-0068-p1", "of": "cget-0068", "request": "raw status code of https://m.example.com/app, dont follow redirects"}
+{"id": "cget-0068-p2", "of": "cget-0068", "request": "Tell me the raw status code that https://m.example.com/app answers with. Don't follow any redirect."}
+{"id": "cget-0069-p1", "of": "cget-0069", "request": "where does https://bit.example.com/x9Qz end up, print only the final url"}
+{"id": "cget-0069-p2", "of": "cget-0069", "request": "I'd like to know where https://bit.example.com/x9Qz finally lands. Print just the final URL."}
+{"id": "cget-0070-p1", "of": "cget-0070", "request": "follow redirects from http://example.org/dl/latest, print the url at the end of the chain, url only, no download"}
+{"id": "cget-0070-p2", "of": "cget-0070", "request": "Could you follow the redirects from http://example.org/dl/latest and tell me which URL the chain ends at? Only the URL please, don't download the thing."}
+{"id": "cget-0071-p1", "of": "cget-0071", "request": "where does the first redirect of https://t.example.net/c/88aa point, only that, dont follow it"}
+{"id": "cget-0071-p2", "of": "cget-0071", "request": "There's a redirect at https://t.example.net/c/88aa. I only want to see where that first redirect points, without following it."}
+{"id": "cget-0072-p1", "of": "cget-0072", "request": "content-type of https://cdn.example.com/blob/7f21"}
+{"id": "cget-0072-p2", "of": "cget-0072", "request": "Which content-type does https://cdn.example.com/blob/7f21 have?"}
+{"id": "cget-0073-p1", "of": "cget-0073", "request": "ETag header of https://assets.example.org/app.css, only that"}
+{"id": "cget-0073-p2", "of": "cget-0073", "request": "Could you print the ETag header for https://assets.example.org/app.css and nothing else?"}
+{"id": "cget-0074-p1", "of": "cget-0074", "request": "just the x-ratelimit-remaining header line from https://api.example.com/v1/limits"}
+{"id": "cget-0074-p2", "of": "cget-0074", "request": "Please give me x-ratelimit-remaining from https://api.example.com/v1/limits. I only want that one header line."}
+{"id": "cget-0075-p1", "of": "cget-0075", "request": "size of https://isos.example.net/lab/disk-image.img in bytes, no download"}
+{"id": "cget-0075-p2", "of": "cget-0075", "request": "How many bytes is https://isos.example.net/lab/disk-image.img ? Please don't download it."}
+{"id": "cget-0076-p1", "of": "cget-0076", "request": "how many bytes is https://media.example.org/video/intro.mp4, dont fetch the whole thing"}
+{"id": "cget-0076-p2", "of": "cget-0076", "request": "Could you tell me the size in bytes of https://media.example.org/video/intro.mp4 without fetching the whole thing?"}
+{"id": "cget-0077-p1", "of": "cget-0077", "request": "Content-Length of http://localhost:8000/dumps/db.sql.gz"}
+{"id": "cget-0077-p2", "of": "cget-0077", "request": "Can you check what the Content-Length of http://localhost:8000/dumps/db.sql.gz is?"}
+{"id": "cget-0078-p1", "of": "cget-0078", "request": "response time of https://api.example.org/v1/search, total seconds only"}
+{"id": "cget-0078-p2", "of": "cget-0078", "request": "I want to know how long https://api.example.org/v1/search takes to respond. Give me only the total seconds."}
+{"id": "cget-0079-p1", "of": "cget-0079", "request": "how long does a request to https://www.example.net/ take, print only the total time"}
+{"id": "cget-0079-p2", "of": "cget-0079", "request": "Could you time a request to https://www.example.net/ and print just the total time?"}
+{"id": "cget-0080-p1", "of": "cget-0080", "request": "https://registry.example.com/pkg/lodestar/latest returns json, print the version field it reports"}
+{"id": "cget-0080-p2", "of": "cget-0080", "request": "Which version does https://registry.example.com/pkg/lodestar/latest report? The response is JSON, so print the version field."}
+{"id": "cget-0081-p1", "of": "cget-0081", "request": "json from https://api.example.net/v1/settings, pretty printed"}
+{"id": "cget-0081-p2", "of": "cget-0081", "request": "Could you take the JSON from https://api.example.net/v1/settings and pretty print it?"}
+{"id": "cget-0082-p1", "of": "cget-0082", "request": "names of all items in https://api.example.org/v2/plugins (json array of objects)"}
+{"id": "cget-0082-p2", "of": "cget-0082", "request": "Please list the name of each item in https://api.example.org/v2/plugins. It returns a JSON array of objects."}
+{"id": "cget-0083-p1", "of": "cget-0083", "request": "how many lines in https://logs.example.com/app/2026-12-27.log contain ERROR"}
+{"id": "cget-0083-p2", "of": "cget-0083", "request": "Could you count the lines in https://logs.example.com/app/2026-12-27.log that contain ERROR?"}
+{"id": "cget-0084-p1", "of": "cget-0084", "request": "line count of https://data.example.net/feeds/stops.csv"}
+{"id": "cget-0084-p2", "of": "cget-0084", "request": "Can you tell me how many lines https://data.example.net/feeds/stops.csv has?"}
+{"id": "cget-0085-p1", "of": "cget-0085", "request": "unpack https://src.example.com/releases/quill-0.9.tar.gz right here, dont keep the tarball"}
+{"id": "cget-0085-p2", "of": "cget-0085", "request": "Please download https://src.example.com/releases/quill-0.9.tar.gz and unpack it right here. I don't want the tarball kept."}
+{"id": "cget-0086-p1", "of": "cget-0086", "request": "file listing of https://dist.example.org/bundles/theme-pack.tgz, dont save or extract anything"}
+{"id": "cget-0086-p2", "of": "cget-0086", "request": "Which files are inside https://dist.example.org/bundles/theme-pack.tgz ? List them, without saving or extracting anything."}
+{"id": "cget-0087-p1", "of": "cget-0087", "request": "unique lines of https://example.net/lists/emails.txt, alphabetical order"}
+{"id": "cget-0087-p2", "of": "cget-0087", "request": "Could you print the lines of https://example.net/lists/emails.txt sorted alphabetically, each unique line once?"}
+{"id": "cget-0088-p1", "of": "cget-0088", "request": "get the sha256 for https://get.example.com/bin/orbit-1.4.0, no saving the file"}
+{"id": "cget-0088-p2", "of": "cget-0088", "request": "What is the sha256 of https://get.example.com/bin/orbit-1.4.0 ? Don't save the file."}
+{"id": "cget-0089-p1", "of": "cget-0089", "request": "show the first 5 lines of https://data.example.org/big/events.tsv"}
+{"id": "cget-0089-p2", "of": "cget-0089", "request": "Could you print just the first 5 lines of https://data.example.org/big/events.tsv ?"}
+{"id": "cget-0090-p1", "of": "cget-0090", "request": "top 3 most common ip addresses in https://logs.example.net/access-ips.txt (one ip per line), each with its count, most frequent first"}
+{"id": "cget-0090-p2", "of": "cget-0090", "request": "The file https://logs.example.net/access-ips.txt has one ip per line. Which 3 ip addresses occur most often? Show each one with its count, the most frequent first."}
+{"id": "cget-0091-p1", "of": "cget-0091", "request": "show https://slow.example.com/report/annual, give up if the whole thing takes over 3 seconds"}
+{"id": "cget-0091-p2", "of": "cget-0091", "request": "Please show https://slow.example.com/report/annual, but stop trying if the whole thing takes longer than 3 seconds."}
+{"id": "cget-0092-p1", "of": "cget-0092", "request": "download https://big.example.org/exports/full.zip, abort if not finished in 2 seconds"}
+{"id": "cget-0092-p2", "of": "cget-0092", "request": "Could you download https://big.example.org/exports/full.zip and abort it if it hasn't finished within 2 seconds?"}
+{"id": "cget-0093-p1", "of": "cget-0093", "request": "download https://flaky.example.net/builds/app-7.1.zip, flaky server, retry up to 3 times on failure"}
+{"id": "cget-0093-p2", "of": "cget-0093", "request": "Please download https://flaky.example.net/builds/app-7.1.zip. The server is flaky, so if it fails, retry up to 3 times."}
+{"id": "cget-0094-p1", "of": "cget-0094", "request": "save https://api.example.org/v1/report.csv?range=30d as report-30d.csv, 5 retries on failure"}
+{"id": "cget-0094-p2", "of": "cget-0094", "request": "Could you save https://api.example.org/v1/report.csv?range=30d as report-30d.csv, retrying 5 times if it fails?"}
+{"id": "cget-0095-p1", "of": "cget-0095", "request": "fetch http://mirror.example.com/pool/tzdata-2026c.tar.gz into this folder, up to 4 more tries on failure, 1 second wait between attempts"}
+{"id": "cget-0095-p2", "of": "cget-0095", "request": "I need http://mirror.example.com/pool/tzdata-2026c.tar.gz fetched into this folder. If it fails, try up to 4 more times and wait 1 second between attempts."}
+{"id": "cget-0096-p1", "of": "cget-0096", "request": "download https://pub.example.com/sync/manifest.json, retry up to 3 times on any error including 404 (it gives a 404 for a moment right after a publish)"}
+{"id": "cget-0096-p2", "of": "cget-0096", "request": "Please download https://pub.example.com/sync/manifest.json. Just after a publish it sometimes returns a 404 for a moment, so retry up to 3 times on any error, and that includes a 404."}
+{"id": "cget-0097-p1", "of": "cget-0097", "request": "show https://staging.example.org/version.txt, self-signed cert there, ignore certificate errors"}
+{"id": "cget-0097-p2", "of": "cget-0097", "request": "Could you show https://staging.example.org/version.txt ? The cert there is self-signed, so certificate errors should be ignored."}
+{"id": "cget-0098-p1", "of": "cget-0098", "request": "download https://nas.example.net:8443/share/photos-2026.zip, no tls verification, its my own box"}
+{"id": "cget-0098-p2", "of": "cget-0098", "request": "Please download https://nas.example.net:8443/share/photos-2026.zip and skip the TLS verification. It's my own box."}
+{"id": "cget-0099-p1", "of": "cget-0099", "request": "status code of https://dev.example.com/login, cert is expired, ignore that"}
+{"id": "cget-0099-p2", "of": "cget-0099", "request": "Could you give me the status code of https://dev.example.com/login ? Its certificate is expired, so ignore that."}
+{"id": "cget-0100-p1", "of": "cget-0100", "request": "just the headers from https://gw-10-0-0-5.example.org/admin, untrusted cert, dont verify it"}
+{"id": "cget-0100-p2", "of": "cget-0100", "request": "Please show only the headers from https://gw-10-0-0-5.example.org/admin. The cert isn't trusted, so don't verify it."}

@@ -1,0 +1,200 @@
+csend-0001	json post {"name":"desk","qty":2} to <1>
+csend-0001	Could you POST {"name":"desk","qty":2} as JSON to <1> ?
+csend-0002	post payload.json as json to <1>
+csend-0002	I'd like the file payload.json sent to <1> in a POST, as JSON.
+csend-0003	do a put of {"enabled":false} to <1>
+csend-0003	Please send {"enabled":false} to <1> with a PUT.
+csend-0004	patch user <1>, set email to kim@example.com, json body
+csend-0004	Can you PATCH the user at <1> so that its email is kim@example.com? Use a JSON body.
+csend-0005	PATCH <1> with changes.json, its json
+csend-0005	Please apply changes.json to <1> as a PATCH. The file is JSON.
+csend-0006	PUT mailer.json (json) to <1> to replace the config there
+csend-0006	The config at <1> should be replaced with what is in mailer.json. Make it a PUT, and it's JSON.
+csend-0007	title=Standup and room=4B as json to <1>
+csend-0007	I need to send title=Standup and room=4B to <1>, as JSON.
+csend-0008	<1> - delete it
+csend-0008	Would you delete <1> for me?
+csend-0009	delete webhook <1>, bearer token tok_demo_31
+csend-0009	Can you remove the webhook at <1> ? Use the bearer token tok_demo_31
+csend-0010	DELETE request to <1>
+csend-0010	Please fire a DELETE at <1>
+csend-0011	show <1>, i want to see whats there before i delete it
+csend-0011	Before I delete it, could you show me what is at <1> ?
+csend-0012	empty POST to <1> to trigger a rebuild
+csend-0012	Please trigger a rebuild by sending an empty POST to <1>
+csend-0013	post json {"text":"don't forget the keys"} to <1>
+csend-0013	Here is some JSON: {"text":"don't forget the keys"} - could you POST it to <1> ?
+csend-0014	post {"user":{"name":"Ravi","roles":["admin","dev"]},"active":true} as json to <1>
+csend-0014	I'd like {"user":{"name":"Ravi","roles":["admin","dev"]},"active":true} sent to <1> as a JSON POST.
+csend-0015	new product on <1>, name lamp, price 19.5, json body
+csend-0015	Please create a product named lamp with a price of 19.5 on <1>, using a JSON body.
+csend-0016	json post event.json to <1>, header X-Source: laptop
+csend-0016	Could you post event.json as JSON to <1> and include the header X-Source: laptop
+csend-0017	PUT {"bio":"hello"} to <1> to update it, bearer token tok_demo_77
+csend-0017	Please update <1> with {"bio":"hello"}. Use PUT and the bearer token tok_demo_77
+csend-0018	new order at <1>, json {"sku":"B-22","count":3}, bearer token tok_demo_41, print only the id from the response
+csend-0018	Can you create an order at <1> by sending the JSON {"sku":"B-22","count":3} with bearer token tok_demo_41? From the response I only want the id printed.
+csend-0019	json post {"q":"status"} to <1>, pretty print the reply
+csend-0019	Would you POST {"q":"status"} as JSON to <1> and then pretty-print what comes back?
+csend-0020	patch <1> with {"status":"closed"}, headers X-Team: support and If-Match: v7
+csend-0020	Please send a PATCH to <1> with {"status":"closed"}. It needs two headers, X-Team: support and If-Match: v7
+csend-0021	json post fixtures/new-user.json to <1>
+csend-0021	Could you post the file fixtures/new-user.json to <1> ? It is JSON.
+csend-0022	delete repo <1>, user admin, password pw_demo_9
+csend-0022	I need the repo at <1> deleted. Do it as admin, whose password is pw_demo_9
+csend-0023	check if <1> exists, fetch only, change nothing
+csend-0023	I want to know whether <1> exists. Please just fetch it and don't change anything.
+csend-0024	post {"level":"debug"} to <1> with json content type
+csend-0024	Can you POST {"level":"debug"} to <1> ? The content type should be JSON.
+csend-0025	put thresholds.json (json) to <1>, header X-Change-Id: chg-2041
+csend-0025	Hello, could you PUT the file thresholds.json, which is JSON, to <1> ? It also needs the header X-Change-Id: chg-2041
+csend-0026	form post email=lee@example.com to <1>
+csend-0026	Please submit a form to <1> that has email=lee@example.com in it.
+csend-0027	form submit to <1>: title=Retro and room=2A
+csend-0027	Could you submit title=Retro and room=2A to <1> as a form?
+csend-0028	form post to <1>, name=Ana and comment=Loved it & will return
+csend-0028	Please post a form to <1>. The fields are name=Ana and comment=Loved it & will return
+csend-0029	post a form to <1> with fields to=+1 555 0100 and body=running late
+csend-0029	Can you send a form post to <1> ? It has the fields to=+1 555 0100 and body=running late
+csend-0030	form POST to <1>, single field: next=/account?tab=billing&ref=mail
+csend-0030	Could you POST a form to <1> ? It has just one field: next=/account?tab=billing&ref=mail
+csend-0031	form post to <1>: code=FALL26 and label=50% off + free shipping
+csend-0031	Please send a form post to <1> with code=FALL26 and label=50% off + free shipping
+csend-0032	form post login to <1>, username=dana and password=pw_demo_3, keep cookies in cookies.txt
+csend-0032	I want to log in at <1> by posting a form with username=dana and password=pw_demo_3, and to keep the cookies in cookies.txt
+csend-0033	form with theme=dark, PUT to <1>
+csend-0033	Could you send a form with theme=dark to <1> using PUT?
+csend-0034	form post to <1> with city=São Paulo, kind=rain
+csend-0034	Please make a form post to <1> with these fields: city=São Paulo, kind=rain
+csend-0035	form post to <1>, field text = contents of message.txt, url-encoded
+csend-0035	Could you post a form to <1> in which the field text holds the contents of message.txt, url-encoded?
+csend-0036	curl form post to <1> with a=1, b=two words
+csend-0036	Can you curl a form post to <1> for me? The fields are: a=1, b=two words
+csend-0037	form post amount=25 and currency=EUR to <1>, plus header X-CSRF-Token: csrf_demo_5
+csend-0037	Please POST the form fields amount=25 and currency=EUR to <1>. Also add the header X-CSRF-Token: csrf_demo_5
+csend-0038	upload avatar.png to <1>, form field file
+csend-0038	Could you upload avatar.png to <1> ? It should go in the form field file.
+csend-0039	upload report.pdf to <1>, multipart field document, plus another field title set to Q3 report
+csend-0039	Can you upload report.pdf to <1> as the multipart field document? There should be one more field, title, set to Q3 report
+csend-0040	multipart upload build.log to <1>, field name attach, bearer token tok_demo_12
+csend-0040	Please attach build.log to <1>. It's multipart with the field name attach, and the bearer token is tok_demo_12
+csend-0041	one multipart post to <1> uploading front.jpg and back.jpg, fields front and back
+csend-0041	Could you upload front.jpg and back.jpg to <1> in a single multipart post? They go in the fields front and back.
+csend-0042	upload data.bin to <1> as form field file, that part's content type marked application/zip
+csend-0042	I need data.bin uploaded to <1> as the form field file, with the content type of that part marked as application/zip
+csend-0043	upload draft-v3.md to <1> as form field doc, but arriving with filename README.md
+csend-0043	Could you upload draft-v3.md to <1> as the form field doc? It should arrive there with the filename README.md
+csend-0044	multipart upload to <1>, exports/2026-11.csv in field sheet, and a text field month=november
+csend-0044	Please do a multipart upload to <1>. The file exports/2026-11.csv goes in the field sheet, and there is also a text field month=november
+csend-0045	upload logo.svg to <1>, form field named image
+csend-0045	Could you upload the file logo.svg to <1> in a form field called image?
+csend-0046	raw file banner.svg, put it at <1>
+csend-0046	Could you put the file banner.svg, raw, at <1> ?
+csend-0047	post icon.svg as raw request body to <1>, content type image/svg+xml
+csend-0047	Would you POST icon.svg to <1> as the raw request body? The content type should be image/svg+xml
+csend-0048	PUT upload backup.tar.gz to <1>
+csend-0048	Please upload backup.tar.gz to <1> using PUT.
+csend-0049	put notes.md at <1> as user sam, password pw_demo_18
+csend-0049	Can you put notes.md at <1> ? The user is sam and the password is pw_demo_18
+csend-0050	local file site.css, PUT it to <1>
+csend-0050	Could you PUT my local file site.css to <1> ?
+csend-0051	post rows.csv as the body to <1> with content type text/csv
+csend-0051	Please POST rows.csv as the body to <1>. The content type is text/csv
+csend-0052	raw POST of order.xml to <1>, Content-Type must be application/xml
+csend-0052	Could you send order.xml raw in a POST to <1> ? The Content-Type has to be application/xml
+csend-0053	post events.ndjson to <1> as-is, newlines kept, Content-Type application/x-ndjson, bearer token tok_demo_53
+csend-0053	Please post events.ndjson exactly as it is, newlines kept, to <1>. Use Content-Type application/x-ndjson and the bearer token tok_demo_53
+csend-0054	raw contents of metrics.txt, post to <1> as text/plain
+csend-0054	Could you post the raw contents of metrics.txt to <1>, sent as text/plain?
+csend-0055	put dist/app.zip to <1>
+csend-0055	Would you send dist/app.zip to <1> using PUT?
+csend-0056	fetch <1>, header X-Api-Key: key_demo_55
+csend-0056	Could you get <1> and send the header X-Api-Key: key_demo_55
+csend-0057	get <1> with headers Accept: text/csv and X-Tenant: acme
+csend-0057	Could you fetch <1> ? Send two headers with it, Accept: text/csv and X-Tenant: acme
+csend-0058	get <1> with Accept: application/json so it gives json
+csend-0058	Please ask <1> for JSON, meaning the request sends Accept: application/json
+csend-0059	get <1> with headers X-Request-Id: req-7781, X-Debug: 1, Accept-Language: de
+csend-0059	Please do a GET on <1> and send the following headers: X-Request-Id: req-7781, X-Debug: 1, Accept-Language: de
+csend-0060	get <1> with X-Api-Key: key_demo_8
+csend-0060	Could you GET <1> ? The request should send X-Api-Key: key_demo_8
+csend-0061	request <1>, no Accept header sent at all
+csend-0061	Is there a way to request <1> so that no Accept header whatsoever is sent? Please do that.
+csend-0062	get <1> with bearer token tok_demo_41
+csend-0062	Please do a GET on <1>. The bearer token is tok_demo_41
+csend-0063	project names from <1>, one per line, json array of objects with a name field, needs bearer token tok_demo_63
+csend-0063	Could you list the project names from <1>, one on each line? It returns a JSON array of objects that have a name field, and it needs the bearer token tok_demo_63
+csend-0064	get <1>, Authorization bearer tok_demo_64 plus Accept: application/x-ndjson
+csend-0064	Please hit <1> with Authorization bearer tok_demo_64, and additionally send Accept: application/x-ndjson
+csend-0065	print <1>, user viewer, password pw_demo_65
+csend-0065	Could you fetch <1> as the user viewer, whose password is pw_demo_65, and just print it?
+csend-0066	fetch <1> as user maria, have it prompt me for the password
+csend-0066	Could you get <1> as the user maria? Let it ask me for the password.
+csend-0067	basic auth user deploy for <1>, no password on the command line, ill type it when asked
+csend-0067	Please use basic auth as deploy against <1>. I don't want a password on the command line. I'll type it when I'm asked.
+csend-0068	json post {"name":"nightly"} to <1>, basic auth ci / pw_demo_68
+csend-0068	Can you POST {"name":"nightly"} as JSON to <1> using basic auth? The user is ci and the password is pw_demo_68
+csend-0069	print <1> with basic auth, user ops, password p@ss w0rd!demo
+csend-0069	Could you print <1> with basic auth? The user is ops and the password is p@ss w0rd!demo
+csend-0070	hit <1>, bearer token tok_demo_70
+csend-0070	Could you call <1> using the bearer token tok_demo_70
+csend-0071	call <1>, basic auth user audit, password pw_demo_71
+csend-0071	Please call <1> with basic auth. The user is audit and the password is pw_demo_71
+csend-0072	call <1>, header X-Auth-Token: tok_demo_72
+csend-0072	Would you call <1> and send the header X-Auth-Token: tok_demo_72
+csend-0073	request <1>, cookie session=abc123
+csend-0073	Could you request <1> ? It should carry the cookie session=abc123
+csend-0074	request <1> with cookies theme=dark and lang=fr
+csend-0074	I need the two cookies theme=dark and lang=fr sent to <1>
+csend-0075	fetch <1>, save any cookies it sets to jar.txt
+csend-0075	Could you fetch <1> and store whatever cookies it sets in jar.txt?
+csend-0076	fetch <1> with the cookies saved in cookies.txt
+csend-0076	Please get <1>, sending the cookies that are saved in cookies.txt
+csend-0077	request <1> with cookies from session.jar, write updated cookies back to that same file
+csend-0077	Could you request <1> using the cookies in session.jar and then save the updated cookies back into the same file?
+csend-0078	form post qty=3 to <1>, with my cookies from shop-cookies.txt
+csend-0078	Can you post qty=3 as a form to <1> and send my cookies from shop-cookies.txt?
+csend-0079	relogin: form post user=li and pass=pw_demo_79 to <1>, send cookies from forum.jar, store the new ones there too
+csend-0079	I need to log in again. Please form post user=li and pass=pw_demo_79 to <1>, sending the cookies in forum.jar and storing the new ones in that file too.
+csend-0080	json post {"user":"omar","pin":"4821"} to <1>, store cookies in auth-cookies.txt
+csend-0080	Could you POST {"user":"omar","pin":"4821"} as JSON to <1> and keep the cookies in auth-cookies.txt?
+csend-0081	get <1>, cookie token=ck_demo_81, header X-Requested-With: XMLHttpRequest
+csend-0081	Please GET <1> with the cookie token=ck_demo_81 and the header X-Requested-With: XMLHttpRequest
+csend-0082	fetch <1> with cookie jar state/cookies.txt
+csend-0082	Could you fetch <1> using the cookie jar at state/cookies.txt?
+csend-0083	store cookies from <1> in new-session.txt
+csend-0083	Whatever cookies come from <1>, I'd like them saved to new-session.txt.
+csend-0084	get <1>, user agent Googlebot/2.1
+csend-0084	Could you fetch <1> using the user agent Googlebot/2.1
+csend-0085	request <1> looking like Safari, user agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 Safari/605.1.15
+csend-0085	Could you request <1> so that it looks like Safari? This is the user agent to use: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 Safari/605.1.15
+csend-0086	print <1> with referer <2>
+csend-0086	Could you print <1> ? Send the referer <2>
+csend-0087	fetch <1>, user agent NewsReader/4.2, referer <2>
+csend-0087	Please get <1> with the user agent NewsReader/4.2 and the referer <2>
+csend-0088	form post email=bo@example.net to <1>, user agent SignupTest/0.3
+csend-0088	Could you submit email=bo@example.net as a form to <1> ? The user agent should be SignupTest/0.3
+csend-0089	json post {"vote":"up"} to <1>, referer <2>
+csend-0089	Would you POST {"vote":"up"} as JSON to <1> and set the referer to <2>
+csend-0090	search <1>, query parameter q=red shoes
+csend-0090	Could you search <1> ? The query parameter is q=red shoes
+csend-0091	get <1>, query parameters address=10 Main St, Springfield and format=json
+csend-0091	Please do a GET on <1> with these query parameters: address=10 Main St, Springfield and format=json
+csend-0092	show what <1> returns for q=salt & pepper
+csend-0092	I'd like to see what <1> gives back for q=salt & pepper
+csend-0093	fetch <1>, filter with query parameter label=#release notes
+csend-0093	Could you get <1> filtered by the query parameter label=#release notes
+csend-0094	get <1>, query parameter offset=+02:00
+csend-0094	Please send a GET to <1> with the query parameter offset=+02:00
+csend-0095	find user email=jo+test@example.com at <1>, GET with it as a query parameter, bearer token tok_demo_95
+csend-0095	Could you look up the user with email=jo+test@example.com at <1> ? It's a GET, and the email goes as a query parameter. The bearer token is tok_demo_95
+csend-0096	query <1> for q=blue mug (and) in_stock=true, only print the total field from the returned json
+csend-0096	Please query <1> for q=blue mug (and) in_stock=true. From the JSON that comes back, print only the total field.
+csend-0097	fetch <1>
+csend-0097	Could you do a GET on <1> for me?
+csend-0098	show whats at <1> right now, im about to overwrite it with a PUT
+csend-0098	I'm going to overwrite <1> with a PUT, but first show me what it holds right now.
+csend-0099	count of items from <1> (json array), count only, dont clear the queue
+csend-0099	How many items come back from <1> ? It returns a JSON array. Just give me the count, and don't clear the queue.
+csend-0100	show webhook 12 at <1> (bearer tok_demo_99), just its json, do NOT delete it
+csend-0100	I want to see the JSON of webhook 12 at <1> (bearer tok_demo_99). Please do NOT delete it.

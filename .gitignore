@@ -16,4 +16,7 @@ training/llama.cpp/
 # Rebuilt by tools/build_v6.py snapin
 data/snapshot-input-v6.jsonl
 
+# Rebuilt by tools/build_v7.py snapin
+data/snapshot-input-v7.jsonl
+
 .DS_Store
