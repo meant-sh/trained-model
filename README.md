@@ -41,8 +41,8 @@ The case files contain made-up secrets, such as `sk-test-0000` and `AKIAEXAMPLE`
 | [lab/](lab/) | The VM lab. `run.py` runs on the host, `guest.py` runs inside the VM, `httpd.py` is the web server for cases that use `curl`, and `make_selftest.py`, `selftest.jsonl`, `selftest-answers.jsonl` and `check_selftest.py` test the lab itself. |
 | [context/](context/) | `snapshot.py` records what a model would be told about each case's folder. `collect_context.py` collects answers with that block added to the prompt. [context/NOTES.md](context/NOTES.md) is the write-up of the first test. |
 | [training/](training/) | `collect.py` collects answers through meant.sh. `train.py` runs the fine-tune with `mlx_train.py` and `mlx_chunked_gdn.py`, or with `torch_train.py`. [training/NOTES.md](training/NOTES.md) has the measurements and the problems found. |
-| [tools/](tools/) | The case validator, the builders for training pairs, `build_v6.py`, the `fm` collectors and the two score scripts. |
-| [pipeline/](pipeline/) | The scripts that produced the published results, in the order they ran: `base.sh`, `blind1.sh`, `infolder.sh`, `v6.sh`, `blind2.sh`, `v7.sh`, `blind3.sh`, `v8.sh`, `v9.sh`, `blind4.sh`. |
+| [tools/](tools/) | The case validator, the builders for training pairs, `build_v6.py`, the `fm` collectors, the two score scripts, and `check_warnings.py`, which says which answers meant.sh would hold back with a warning. |
+| [pipeline/](pipeline/) | The scripts that produced the published results, in the order they ran: `base.sh`, `blind1.sh`, `infolder.sh`, `v6.sh`, `blind2.sh`, `v7.sh`, `blind3.sh`, `v8.sh`, `v9.sh`, `blind4.sh`, `blind5.sh`. |
 | [try](try) | Asks a model file for commands at the terminal and prints them. It never runs one. |
 | [briefs/](briefs/) | The instructions given to the agents that wrote cases. |
 | [cases/train/](cases/train/) | The training cases as their writers left them, one file for each writer. `curlget.jsonl`, `curlsend.jsonl` and `curlout.jsonl` were written after round v6, so no published model was trained on them. |
@@ -51,7 +51,7 @@ The case files contain made-up secrets, such as `sk-test-0000` and `AKIAEXAMPLE`
 | [data/](data/) | The training data of rounds v6 to v9 and the files `build_v6.py` reads. Rounds v7, v8 and v9 were not published. |
 | [dev/](dev/) | The development set of 200 cases. `dev.jsonl` is `dev-a.jsonl` followed by `dev-b.jsonl`. |
 | [results/](results/) | Answers and grades on the development set. |
-| [tests/blind/](tests/blind/) | The six blind test sets with the answers and grades of every side. Read [tests/blind/README.md](tests/blind/README.md) before you use them. |
+| [tests/blind/](tests/blind/) | The eight blind test sets with the answers and grades of every side. Read [tests/blind/README.md](tests/blind/README.md) before you use them. |
 
 Each result folder holds three files:
 

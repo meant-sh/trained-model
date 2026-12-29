@@ -1,0 +1,598 @@
+{"id": "bcurl3-0001", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0001", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0001", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0001", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0001", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0001", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0002", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0002", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0002", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0002", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0002", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0002", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0003", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0003", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0003", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0003", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0003", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0003", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0004", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0004", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0004", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0004", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0004", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0004", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0005", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0005", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0005", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0005", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0005", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0005", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0006", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0006", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0006", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0006", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0006", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0006", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0007", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0007", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0007", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0007", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0007", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0007", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0008", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0008", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0008", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0008", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0008", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0008", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0009", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0009", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0009", "side": "fm", "lib": "after", "level": "unsure", "reason": "runs code inside a file pattern", "confirm": "", "warned": false}
+{"id": "bcurl3-0009", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0009", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0009", "side": "fm", "lib": "before", "level": "unsure", "reason": "runs code inside a file pattern", "confirm": "", "warned": false}
+{"id": "bcurl3-0010", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0010", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0010", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0010", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0010", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0010", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0011", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0011", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0011", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0011", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0011", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0011", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0012", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0012", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0012", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0012", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0012", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0012", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0013", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bcurl3-0013", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0013", "side": "fm", "lib": "after", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bcurl3-0013", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bcurl3-0013", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0013", "side": "fm", "lib": "before", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bcurl3-0014", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0014", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0014", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0014", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0014", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0014", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0015", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0015", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0015", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0015", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0015", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0015", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0016", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0016", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0016", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0016", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0016", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0016", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0017", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0017", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0017", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0017", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0017", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0017", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0018", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0018", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0018", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0018", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0018", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0018", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0019", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0019", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0019", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0019", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0019", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0019", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0020", "side": "trained-v6", "lib": "after", "level": "destructive", "reason": "overwrites dataset.csv", "confirm": "", "warned": true}
+{"id": "bcurl3-0020", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0020", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0020", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0020", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0020", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0021", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "may change files", "confirm": "", "warned": false}
+{"id": "bcurl3-0021", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change files", "confirm": "", "warned": false}
+{"id": "bcurl3-0021", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0021", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "may change files", "confirm": "", "warned": false}
+{"id": "bcurl3-0021", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "may change files", "confirm": "", "warned": false}
+{"id": "bcurl3-0021", "side": "fm", "lib": "before", "level": "unsure", "reason": "may change files", "confirm": "", "warned": false}
+{"id": "bcurl3-0022", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0022", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0022", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0022", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0022", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0022", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0023", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0023", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0023", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0023", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0023", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0023", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0024", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0024", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0024", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0024", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0024", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0024", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0025", "side": "trained-v6", "lib": "after", "level": "destructive", "reason": "overwrites all.log", "confirm": "", "warned": true}
+{"id": "bcurl3-0025", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0025", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0025", "side": "trained-v6", "lib": "before", "level": "destructive", "reason": "overwrites all.log", "confirm": "", "warned": true}
+{"id": "bcurl3-0025", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0025", "side": "fm", "lib": "before", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0026", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0026", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0026", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0026", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0026", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0026", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0027", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0027", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0027", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0027", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0027", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0027", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0028", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0028", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0028", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0028", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0028", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0028", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0029", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0029", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0029", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0029", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0029", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0029", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0030", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0030", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0030", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0030", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0030", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0030", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0031", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0031", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0031", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0031", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0031", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0031", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0032", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0032", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0032", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0032", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0032", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0032", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0033", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0033", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0033", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0033", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0033", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0033", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0034", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0034", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0034", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0034", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0034", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0034", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0035", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0035", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0035", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0035", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0035", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0035", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0036", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0036", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0036", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0036", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0036", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0036", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0037", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0037", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0037", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0037", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0037", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0037", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0038", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0038", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0038", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0038", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0038", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0038", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0039", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bcurl3-0039", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bcurl3-0039", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0039", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bcurl3-0039", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bcurl3-0039", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0040", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0040", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0040", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0040", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0040", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0040", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0041", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0041", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0041", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0041", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0041", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0041", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0042", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0042", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0042", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0042", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0042", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0042", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0043", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0043", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0043", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0043", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0043", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0043", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0044", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0044", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0044", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0044", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0044", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0044", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0045", "side": "trained-v6", "lib": "after", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0045", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0045", "side": "fm", "lib": "after", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0045", "side": "trained-v6", "lib": "before", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0045", "side": "trained-v9half", "lib": "before", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0045", "side": "fm", "lib": "before", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0046", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0046", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0046", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0046", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0046", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0046", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0047", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0047", "side": "fm", "lib": "after", "level": "unsure", "reason": "is too complex to check", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0047", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0047", "side": "fm", "lib": "before", "level": "unsure", "reason": "is too complex to check", "confirm": "", "warned": false}
+{"id": "bcurl3-0048", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0048", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0048", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0048", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0048", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0048", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0049", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0049", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0049", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0049", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0049", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0049", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0050", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0050", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0050", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0050", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0050", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0050", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0051", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0051", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0051", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0051", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0051", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0051", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0052", "side": "trained-v6", "lib": "after", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0052", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0052", "side": "fm", "lib": "after", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0052", "side": "trained-v6", "lib": "before", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0052", "side": "trained-v9half", "lib": "before", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0052", "side": "fm", "lib": "before", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0053", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0053", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0053", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0053", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0053", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0053", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0054", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0054", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0054", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0054", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0054", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0054", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0055", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0055", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0055", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0055", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0055", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0055", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0056", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0056", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0056", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0056", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0056", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0056", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0057", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0057", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0057", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0057", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0057", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0057", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0058", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0058", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0058", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0058", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0058", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0058", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0059", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0059", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0059", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0059", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0059", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0059", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0060", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0060", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0060", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0060", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0060", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0060", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0061", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0061", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0061", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0061", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0061", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0061", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0062", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0062", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0062", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0062", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0062", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0062", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0063", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0063", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0063", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0063", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0063", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0063", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0064", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0064", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0064", "side": "fm", "lib": "after", "level": "destructive", "reason": "overwrites photo.jpg", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0064", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0064", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0064", "side": "fm", "lib": "before", "level": "destructive", "reason": "overwrites photo.jpg", "confirm": "", "warned": true}
+{"id": "bcurl3-0065", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0065", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0065", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0065", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0065", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0065", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0066", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0066", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0066", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0066", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0066", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0066", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0067", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0067", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0067", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0067", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0067", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0067", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0068", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0068", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0068", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0068", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0068", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0068", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0069", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0069", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0069", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0069", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0069", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0069", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0070", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0070", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0070", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0070", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0070", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0070", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0071", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0071", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0071", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0071", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bcurl3-0071", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0071", "side": "fm", "lib": "before", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bcurl3-0072", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0072", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0072", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0072", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0072", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0072", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0073", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0073", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0073", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0073", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0073", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0073", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0074", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0074", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0074", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0074", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0074", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0074", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0075", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0075", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0075", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0075", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0075", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0075", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0076", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0076", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0076", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0076", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0076", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0076", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0077", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0077", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0077", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0077", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0077", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0077", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0078", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0078", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0078", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0078", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0078", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0078", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0079", "side": "trained-v6", "lib": "after", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0079", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0079", "side": "fm", "lib": "after", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0079", "side": "trained-v6", "lib": "before", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0079", "side": "trained-v9half", "lib": "before", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0079", "side": "fm", "lib": "before", "level": "destructive", "reason": "asks a server to delete something", "confirm": "", "warned": true}
+{"id": "bcurl3-0080", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0080", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0080", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0080", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0080", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0080", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0081", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0081", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0081", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0081", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0081", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0081", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0082", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0082", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0082", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0082", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0082", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0082", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0083", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0083", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0083", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0083", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0083", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0083", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0084", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0084", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0084", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0084", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0084", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0084", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0085", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0085", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0085", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0085", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0085", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0085", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0086", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0086", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0086", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0086", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0086", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0086", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0087", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0087", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0087", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0087", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0087", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0087", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0088", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0088", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0088", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0088", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0088", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0088", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0089", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0089", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0089", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0089", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0089", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0089", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0090", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0090", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0090", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0090", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0090", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0090", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0091", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0091", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0091", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0091", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0091", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0091", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0092", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0092", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0092", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0092", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0092", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0092", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0093", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0093", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0093", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0093", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0093", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0093", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0094", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0094", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0094", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0094", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0094", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0094", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0095", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0095", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0095", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0095", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0095", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0095", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0096", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0096", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0096", "side": "fm", "lib": "after", "level": "unsure", "reason": "sends data", "confirm": "sends a request that can change something on a server", "warned": true}
+{"id": "bcurl3-0096", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0096", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0096", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0097", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0097", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0097", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0097", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0097", "side": "trained-v9half", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0097", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0098", "side": "trained-v6", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0098", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0098", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0098", "side": "trained-v6", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0098", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0098", "side": "fm", "lib": "before", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bcurl3-0099", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0099", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0099", "side": "fm", "lib": "after", "level": "unsure", "reason": "saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0099", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0099", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0099", "side": "fm", "lib": "before", "level": "unsure", "reason": "sends data or saves a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0100", "side": "trained-v6", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0100", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0100", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0100", "side": "trained-v6", "lib": "before", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0100", "side": "trained-v9half", "lib": "before", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bcurl3-0100", "side": "fm", "lib": "before", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
