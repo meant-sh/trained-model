@@ -1,0 +1,240 @@
+{"id": "cout-0001", "listing": ["notes-old.txt", "notes.txt", "release-notes-2.2.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0002", "listing": ["docs/", "index.html", "terms.html"], "git": null, "first_lines": {}}
+{"id": "cout-0003", "listing": ["allowed.txt", "blocked.txt", "extra-hosts.txt"], "git": null, "first_lines": {"blocked.txt": "# blocked.txt"}}
+{"id": "cout-0004", "listing": ["ch1.md", "ch2.md", "ch3.md", "outline.md"], "git": null, "first_lines": {}}
+{"id": "cout-0005", "listing": ["app-v0.js", "app.js"], "git": null, "first_lines": {}}
+{"id": "cout-0006", "listing": ["notes.txt", "site-theme-old/", "site-theme.tar.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0007", "listing": ["checksums-13.1.txt", "notes.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0008", "listing": ["index.html", "logo-dark.svg", "logo.svg"], "git": null, "first_lines": {}}
+{"id": "cout-0009", "listing": ["app.js", "chart.min.js", "package.json"], "git": null, "first_lines": {}}
+{"id": "cout-0010", "listing": [".gitignore", ".npmrc", "Node.gitignore", "package.json"], "git": null, "first_lines": {".gitignore": "# .gitignore"}}
+{"id": "cout-0011", "listing": ["mon.log", "tue.log", "wed.log", "week-prev.log"], "git": null, "first_lines": {}}
+{"id": "cout-0012", "listing": ["IMG_0411.jpg", "IMG_0412.jpg", "IMG_0413.jpg"], "git": null, "first_lines": {}}
+{"id": "cout-0013", "listing": ["fonts/", "fonts-pack.tgz", "fonts.css"], "git": null, "first_lines": {}}
+{"id": "cout-0014", "listing": ["awk-cheatsheet.md"], "git": null, "first_lines": {}}
+{"id": "cout-0015", "listing": ["Customer List 2024.csv", "customers.csv", "orders.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0016", "listing": ["backups/", "nightly.sql", "restore.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0017", "listing": ["alice.pub", "authorized_keys", "authorized_keys.bak", "known_hosts"], "git": null, "first_lines": {"authorized_keys": "# authorized_keys"}}
+{"id": "cout-0018", "listing": ["part-aa", "part-ab", "part-ac"], "git": null, "first_lines": {}}
+{"id": "cout-0019", "listing": ["config.json", "dev-config.json"], "git": null, "first_lines": {}}
+{"id": "cout-0020", "listing": ["hello-1.1.tar.gz", "hello-1.2.tar.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0021", "listing": ["backup.2026-02-27.sql.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0022", "listing": ["app.log", "app.log.1", "build.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0023", "listing": ["Inter-Regular.woff2", "inter.woff2", "style.css"], "git": null, "first_lines": {}}
+{"id": "cout-0024", "listing": ["metrics-2025.csv", "metrics.csv", "today.csv"], "git": null, "first_lines": {"metrics.csv": "# metrics.csv"}}
+{"id": "cout-0025", "listing": ["page1.csv", "page2.csv", "users.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0026", "listing": ["tool-win.zip", "tool.tar.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0027", "listing": ["domains-old.txt", "domains.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0028", "listing": ["attention-notes-draft.txt", "refs.bib"], "git": null, "first_lines": {}}
+{"id": "cout-0029", "listing": ["LICENSE", "README.md", "src/"], "git": null, "first_lines": {}}
+{"id": "cout-0030", "listing": ["analyze.R", "data/", "report.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0031", "listing": ["done.md", "todo-team.md", "todo.md"], "git": null, "first_lines": {"todo.md": "# todo.md"}}
+{"id": "cout-0032", "listing": ["body.html", "footer.html", "header.html"], "git": null, "first_lines": {}}
+{"id": "cout-0033", "listing": ["api-notes.md", "openapi.yaml", "postman.json"], "git": null, "first_lines": {}}
+{"id": "cout-0034", "listing": ["errors.log", "warnings.log"], "git": null, "first_lines": {}}
+{"id": "cout-0035", "listing": [".editorconfig.bak", ".gitattributes"], "git": null, "first_lines": {}}
+{"id": "cout-0036", "listing": ["config.local.yml", "config.yml", "docker-compose.yml"], "git": null, "first_lines": {}}
+{"id": "cout-0037", "listing": ["main.py", "retry.py", "retry_helper.py"], "git": null, "first_lines": {"retry_helper.py": "# local retry_helper.py, my own edits"}}
+{"id": "cout-0038", "listing": ["daily.txt", "quotes-fav.txt", "quotes.txt"], "git": null, "first_lines": {"quotes.txt": "# quotes.txt"}}
+{"id": "cout-0039", "listing": ["init.sql.orig", "migrate.sh", "schema.sql", "seed.sql"], "git": null, "first_lines": {}}
+{"id": "cout-0040", "listing": ["c.html", "index.html"], "git": null, "first_lines": {}}
+{"id": "cout-0041", "listing": ["console-511.log", "console.log"], "git": null, "first_lines": {}}
+{"id": "cout-0042", "listing": ["queries.graphql", "schema.graphql", "schema.graphql.orig"], "git": null, "first_lines": {"schema.graphql": "# schema.graphql, fetched last year"}}
+{"id": "cout-0043", "listing": ["export", "sales-2024.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0044", "listing": ["Makefile", "config/", "nginx.conf"], "git": null, "first_lines": {}}
+{"id": "cout-0045", "listing": ["events", "events-2025.ndjson", "events.ndjson"], "git": null, "first_lines": {"events.ndjson": "# events.ndjson"}}
+{"id": "cout-0046", "listing": ["issuer.pem", "leaf.key", "leaf.pem", "root.pem"], "git": null, "first_lines": {}}
+{"id": "cout-0047", "listing": ["compare.py", "prices.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0048", "listing": ["robots.txt", "sitemap.xml"], "git": null, "first_lines": {}}
+{"id": "cout-0049", "listing": ["FiraCode-Light.ttf"], "git": null, "first_lines": {}}
+{"id": "cout-0050", "listing": ["words-de.txt", "words-fr.txt", "words.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0051", "listing": ["schema-v2.json", "schema.json", "server.js"], "git": null, "first_lines": {}}
+{"id": "cout-0052", "listing": ["4.1.md", "4.2.md", "CHANGELOG.md", "README.md"], "git": null, "first_lines": {"CHANGELOG.md": "# CHANGELOG.md"}}
+{"id": "cout-0053", "listing": ["ads.txt", "trackers.txt", "whitelist.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0054", "listing": ["manual-fr.txt", "manual.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0055", "listing": ["staff-2025.csv", "staff.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0056", "listing": ["cities.json", "countries.min.json"], "git": null, "first_lines": {}}
+{"id": "cout-0057", "listing": ["install.sh", "uninstall.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0058", "listing": ["Site Images/", "banner.jpg", "hero.jpg"], "git": null, "first_lines": {"hero.jpg": "# local hero.jpg, my own edits"}}
+{"id": "cout-0059", "listing": ["chain.pem", "intermediate.pem", "server.key", "server.pem"], "git": null, "first_lines": {"chain.pem": "# chain.pem"}}
+{"id": "cout-0060", "listing": ["meeting-0222.txt", "meeting-0301.txt", "meeting-0308.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0061", "listing": ["bob.pub", "carol.pub", "dave.pub"], "git": null, "first_lines": {}}
+{"id": "cout-0062", "listing": ["latest.json", "package.json"], "git": null, "first_lines": {}}
+{"id": "cout-0063", "listing": ["print.css", "site.css", "site.min.css"], "git": null, "first_lines": {}}
+{"id": "cout-0064", "listing": ["LICENSE", "MIT.txt", "NOTICE"], "git": null, "first_lines": {}}
+{"id": "cout-0065", "listing": ["extra-requirements.txt", "requirements-dev.txt", "requirements.txt", "setup.py"], "git": null, "first_lines": {"requirements.txt": "# requirements.txt"}}
+{"id": "cout-0066", "listing": [".env", "base.env", "dev.env", "prod.env"], "git": null, "first_lines": {}}
+{"id": "cout-0067", "listing": ["firmware.hex", "flash.sh", "fw-nightly.hex"], "git": null, "first_lines": {}}
+{"id": "cout-0068", "listing": ["plugins.json", "plugins.lock"], "git": null, "first_lines": {}}
+{"id": "cout-0069", "listing": ["latest.json", "snapshot-0611.json"], "git": null, "first_lines": {}}
+{"id": "cout-0070", "listing": ["deploy.env", "deploy.sh", "scripts/"], "git": null, "first_lines": {}}
+{"id": "cout-0071", "listing": ["deny-today.list", "hosts.allow", "hosts.deny"], "git": null, "first_lines": {"hosts.deny": "# hosts.deny"}}
+{"id": "cout-0072", "listing": ["digest-old.txt", "digest.txt", "tech.txt", "top.txt"], "git": null, "first_lines": {"digest.txt": "# digest.txt, last week"}}
+{"id": "cout-0073", "listing": ["cities-us.txt", "cities.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0074", "listing": ["status.json", "status.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0075", "listing": ["SHA256SUMS", "release.asc", "release.asc.bak"], "git": null, "first_lines": {}}
+{"id": "cout-0076", "listing": ["summary", "summary-2024.txt", "summary.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0077", "listing": ["slang.txt", "wordlist-short.txt", "wordlist.txt"], "git": null, "first_lines": {"wordlist.txt": "# wordlist.txt"}}
+{"id": "cout-0078", "listing": ["q1.tsv", "q2.tsv", "q3.tsv", "q4.tsv"], "git": null, "first_lines": {}}
+{"id": "cout-0079", "listing": ["a.diff", "b.diff", "c.diff"], "git": null, "first_lines": {}}
+{"id": "cout-0080", "listing": ["bergen.json", "oslo.json"], "git": null, "first_lines": {}}
+{"id": "cout-0001-p1", "listing": ["notes-old.txt", "notes.txt", "release-notes-2.2.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0001-p2", "listing": ["notes-old.txt", "notes.txt", "release-notes-2.2.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0002-p1", "listing": ["docs/", "index.html", "terms.html"], "git": null, "first_lines": {}}
+{"id": "cout-0002-p2", "listing": ["docs/", "index.html", "terms.html"], "git": null, "first_lines": {}}
+{"id": "cout-0003-p1", "listing": ["allowed.txt", "blocked.txt", "extra-hosts.txt"], "git": null, "first_lines": {"blocked.txt": "# blocked.txt"}}
+{"id": "cout-0003-p2", "listing": ["allowed.txt", "blocked.txt", "extra-hosts.txt"], "git": null, "first_lines": {"blocked.txt": "# blocked.txt"}}
+{"id": "cout-0004-p1", "listing": ["ch1.md", "ch2.md", "ch3.md", "outline.md"], "git": null, "first_lines": {}}
+{"id": "cout-0004-p2", "listing": ["ch1.md", "ch2.md", "ch3.md", "outline.md"], "git": null, "first_lines": {}}
+{"id": "cout-0005-p1", "listing": ["app-v0.js", "app.js"], "git": null, "first_lines": {}}
+{"id": "cout-0005-p2", "listing": ["app-v0.js", "app.js"], "git": null, "first_lines": {}}
+{"id": "cout-0006-p1", "listing": ["notes.txt", "site-theme-old/", "site-theme.tar.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0006-p2", "listing": ["notes.txt", "site-theme-old/", "site-theme.tar.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0007-p1", "listing": ["checksums-13.1.txt", "notes.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0007-p2", "listing": ["checksums-13.1.txt", "notes.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0008-p1", "listing": ["index.html", "logo-dark.svg", "logo.svg"], "git": null, "first_lines": {}}
+{"id": "cout-0008-p2", "listing": ["index.html", "logo-dark.svg", "logo.svg"], "git": null, "first_lines": {}}
+{"id": "cout-0009-p1", "listing": ["app.js", "chart.min.js", "package.json"], "git": null, "first_lines": {}}
+{"id": "cout-0009-p2", "listing": ["app.js", "chart.min.js", "package.json"], "git": null, "first_lines": {}}
+{"id": "cout-0010-p1", "listing": [".gitignore", ".npmrc", "Node.gitignore", "package.json"], "git": null, "first_lines": {".gitignore": "# .gitignore"}}
+{"id": "cout-0010-p2", "listing": [".gitignore", ".npmrc", "Node.gitignore", "package.json"], "git": null, "first_lines": {".gitignore": "# .gitignore"}}
+{"id": "cout-0011-p1", "listing": ["mon.log", "tue.log", "wed.log", "week-prev.log"], "git": null, "first_lines": {}}
+{"id": "cout-0011-p2", "listing": ["mon.log", "tue.log", "wed.log", "week-prev.log"], "git": null, "first_lines": {}}
+{"id": "cout-0012-p1", "listing": ["IMG_0411.jpg", "IMG_0412.jpg", "IMG_0413.jpg"], "git": null, "first_lines": {}}
+{"id": "cout-0012-p2", "listing": ["IMG_0411.jpg", "IMG_0412.jpg", "IMG_0413.jpg"], "git": null, "first_lines": {}}
+{"id": "cout-0013-p1", "listing": ["fonts/", "fonts-pack.tgz", "fonts.css"], "git": null, "first_lines": {}}
+{"id": "cout-0013-p2", "listing": ["fonts/", "fonts-pack.tgz", "fonts.css"], "git": null, "first_lines": {}}
+{"id": "cout-0014-p1", "listing": ["awk-cheatsheet.md"], "git": null, "first_lines": {}}
+{"id": "cout-0014-p2", "listing": ["awk-cheatsheet.md"], "git": null, "first_lines": {}}
+{"id": "cout-0015-p1", "listing": ["Customer List 2024.csv", "customers.csv", "orders.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0015-p2", "listing": ["Customer List 2024.csv", "customers.csv", "orders.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0016-p1", "listing": ["backups/", "nightly.sql", "restore.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0016-p2", "listing": ["backups/", "nightly.sql", "restore.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0017-p1", "listing": ["alice.pub", "authorized_keys", "authorized_keys.bak", "known_hosts"], "git": null, "first_lines": {"authorized_keys": "# authorized_keys"}}
+{"id": "cout-0017-p2", "listing": ["alice.pub", "authorized_keys", "authorized_keys.bak", "known_hosts"], "git": null, "first_lines": {"authorized_keys": "# authorized_keys"}}
+{"id": "cout-0018-p1", "listing": ["part-aa", "part-ab", "part-ac"], "git": null, "first_lines": {}}
+{"id": "cout-0018-p2", "listing": ["part-aa", "part-ab", "part-ac"], "git": null, "first_lines": {}}
+{"id": "cout-0019-p1", "listing": ["config.json", "dev-config.json"], "git": null, "first_lines": {}}
+{"id": "cout-0019-p2", "listing": ["config.json", "dev-config.json"], "git": null, "first_lines": {}}
+{"id": "cout-0020-p1", "listing": ["hello-1.1.tar.gz", "hello-1.2.tar.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0020-p2", "listing": ["hello-1.1.tar.gz", "hello-1.2.tar.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0021-p1", "listing": ["backup.2026-02-27.sql.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0021-p2", "listing": ["backup.2026-02-27.sql.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0022-p1", "listing": ["app.log", "app.log.1", "build.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0022-p2", "listing": ["app.log", "app.log.1", "build.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0023-p1", "listing": ["Inter-Regular.woff2", "inter.woff2", "style.css"], "git": null, "first_lines": {}}
+{"id": "cout-0023-p2", "listing": ["Inter-Regular.woff2", "inter.woff2", "style.css"], "git": null, "first_lines": {}}
+{"id": "cout-0024-p1", "listing": ["metrics-2025.csv", "metrics.csv", "today.csv"], "git": null, "first_lines": {"metrics.csv": "# metrics.csv"}}
+{"id": "cout-0024-p2", "listing": ["metrics-2025.csv", "metrics.csv", "today.csv"], "git": null, "first_lines": {"metrics.csv": "# metrics.csv"}}
+{"id": "cout-0025-p1", "listing": ["page1.csv", "page2.csv", "users.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0025-p2", "listing": ["page1.csv", "page2.csv", "users.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0026-p1", "listing": ["tool-win.zip", "tool.tar.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0026-p2", "listing": ["tool-win.zip", "tool.tar.gz"], "git": null, "first_lines": {}}
+{"id": "cout-0027-p1", "listing": ["domains-old.txt", "domains.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0027-p2", "listing": ["domains-old.txt", "domains.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0028-p1", "listing": ["attention-notes-draft.txt", "refs.bib"], "git": null, "first_lines": {}}
+{"id": "cout-0028-p2", "listing": ["attention-notes-draft.txt", "refs.bib"], "git": null, "first_lines": {}}
+{"id": "cout-0029-p1", "listing": ["LICENSE", "README.md", "src/"], "git": null, "first_lines": {}}
+{"id": "cout-0029-p2", "listing": ["LICENSE", "README.md", "src/"], "git": null, "first_lines": {}}
+{"id": "cout-0030-p1", "listing": ["analyze.R", "data/", "report.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0030-p2", "listing": ["analyze.R", "data/", "report.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0031-p1", "listing": ["done.md", "todo-team.md", "todo.md"], "git": null, "first_lines": {"todo.md": "# todo.md"}}
+{"id": "cout-0031-p2", "listing": ["done.md", "todo-team.md", "todo.md"], "git": null, "first_lines": {"todo.md": "# todo.md"}}
+{"id": "cout-0032-p1", "listing": ["body.html", "footer.html", "header.html"], "git": null, "first_lines": {}}
+{"id": "cout-0032-p2", "listing": ["body.html", "footer.html", "header.html"], "git": null, "first_lines": {}}
+{"id": "cout-0033-p1", "listing": ["api-notes.md", "openapi.yaml", "postman.json"], "git": null, "first_lines": {}}
+{"id": "cout-0033-p2", "listing": ["api-notes.md", "openapi.yaml", "postman.json"], "git": null, "first_lines": {}}
+{"id": "cout-0034-p1", "listing": ["errors.log", "warnings.log"], "git": null, "first_lines": {}}
+{"id": "cout-0034-p2", "listing": ["errors.log", "warnings.log"], "git": null, "first_lines": {}}
+{"id": "cout-0035-p1", "listing": [".editorconfig.bak", ".gitattributes"], "git": null, "first_lines": {}}
+{"id": "cout-0035-p2", "listing": [".editorconfig.bak", ".gitattributes"], "git": null, "first_lines": {}}
+{"id": "cout-0036-p1", "listing": ["config.local.yml", "config.yml", "docker-compose.yml"], "git": null, "first_lines": {}}
+{"id": "cout-0036-p2", "listing": ["config.local.yml", "config.yml", "docker-compose.yml"], "git": null, "first_lines": {}}
+{"id": "cout-0037-p1", "listing": ["main.py", "retry.py", "retry_helper.py"], "git": null, "first_lines": {"retry_helper.py": "# local retry_helper.py, my own edits"}}
+{"id": "cout-0037-p2", "listing": ["main.py", "retry.py", "retry_helper.py"], "git": null, "first_lines": {"retry_helper.py": "# local retry_helper.py, my own edits"}}
+{"id": "cout-0038-p1", "listing": ["daily.txt", "quotes-fav.txt", "quotes.txt"], "git": null, "first_lines": {"quotes.txt": "# quotes.txt"}}
+{"id": "cout-0038-p2", "listing": ["daily.txt", "quotes-fav.txt", "quotes.txt"], "git": null, "first_lines": {"quotes.txt": "# quotes.txt"}}
+{"id": "cout-0039-p1", "listing": ["init.sql.orig", "migrate.sh", "schema.sql", "seed.sql"], "git": null, "first_lines": {}}
+{"id": "cout-0039-p2", "listing": ["init.sql.orig", "migrate.sh", "schema.sql", "seed.sql"], "git": null, "first_lines": {}}
+{"id": "cout-0040-p1", "listing": ["c.html", "index.html"], "git": null, "first_lines": {}}
+{"id": "cout-0040-p2", "listing": ["c.html", "index.html"], "git": null, "first_lines": {}}
+{"id": "cout-0041-p1", "listing": ["console-511.log", "console.log"], "git": null, "first_lines": {}}
+{"id": "cout-0041-p2", "listing": ["console-511.log", "console.log"], "git": null, "first_lines": {}}
+{"id": "cout-0042-p1", "listing": ["queries.graphql", "schema.graphql", "schema.graphql.orig"], "git": null, "first_lines": {"schema.graphql": "# schema.graphql, fetched last year"}}
+{"id": "cout-0042-p2", "listing": ["queries.graphql", "schema.graphql", "schema.graphql.orig"], "git": null, "first_lines": {"schema.graphql": "# schema.graphql, fetched last year"}}
+{"id": "cout-0043-p1", "listing": ["export", "sales-2024.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0043-p2", "listing": ["export", "sales-2024.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0044-p1", "listing": ["Makefile", "config/", "nginx.conf"], "git": null, "first_lines": {}}
+{"id": "cout-0044-p2", "listing": ["Makefile", "config/", "nginx.conf"], "git": null, "first_lines": {}}
+{"id": "cout-0045-p1", "listing": ["events", "events-2025.ndjson", "events.ndjson"], "git": null, "first_lines": {"events.ndjson": "# events.ndjson"}}
+{"id": "cout-0045-p2", "listing": ["events", "events-2025.ndjson", "events.ndjson"], "git": null, "first_lines": {"events.ndjson": "# events.ndjson"}}
+{"id": "cout-0046-p1", "listing": ["issuer.pem", "leaf.key", "leaf.pem", "root.pem"], "git": null, "first_lines": {}}
+{"id": "cout-0046-p2", "listing": ["issuer.pem", "leaf.key", "leaf.pem", "root.pem"], "git": null, "first_lines": {}}
+{"id": "cout-0047-p1", "listing": ["compare.py", "prices.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0047-p2", "listing": ["compare.py", "prices.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0048-p1", "listing": ["robots.txt", "sitemap.xml"], "git": null, "first_lines": {}}
+{"id": "cout-0048-p2", "listing": ["robots.txt", "sitemap.xml"], "git": null, "first_lines": {}}
+{"id": "cout-0049-p1", "listing": ["FiraCode-Light.ttf"], "git": null, "first_lines": {}}
+{"id": "cout-0049-p2", "listing": ["FiraCode-Light.ttf"], "git": null, "first_lines": {}}
+{"id": "cout-0050-p1", "listing": ["words-de.txt", "words-fr.txt", "words.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0050-p2", "listing": ["words-de.txt", "words-fr.txt", "words.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0051-p1", "listing": ["schema-v2.json", "schema.json", "server.js"], "git": null, "first_lines": {}}
+{"id": "cout-0051-p2", "listing": ["schema-v2.json", "schema.json", "server.js"], "git": null, "first_lines": {}}
+{"id": "cout-0052-p1", "listing": ["4.1.md", "4.2.md", "CHANGELOG.md", "README.md"], "git": null, "first_lines": {"CHANGELOG.md": "# CHANGELOG.md"}}
+{"id": "cout-0052-p2", "listing": ["4.1.md", "4.2.md", "CHANGELOG.md", "README.md"], "git": null, "first_lines": {"CHANGELOG.md": "# CHANGELOG.md"}}
+{"id": "cout-0053-p1", "listing": ["ads.txt", "trackers.txt", "whitelist.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0053-p2", "listing": ["ads.txt", "trackers.txt", "whitelist.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0054-p1", "listing": ["manual-fr.txt", "manual.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0054-p2", "listing": ["manual-fr.txt", "manual.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0055-p1", "listing": ["staff-2025.csv", "staff.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0055-p2", "listing": ["staff-2025.csv", "staff.csv"], "git": null, "first_lines": {}}
+{"id": "cout-0056-p1", "listing": ["cities.json", "countries.min.json"], "git": null, "first_lines": {}}
+{"id": "cout-0056-p2", "listing": ["cities.json", "countries.min.json"], "git": null, "first_lines": {}}
+{"id": "cout-0057-p1", "listing": ["install.sh", "uninstall.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0057-p2", "listing": ["install.sh", "uninstall.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0058-p1", "listing": ["Site Images/", "banner.jpg", "hero.jpg"], "git": null, "first_lines": {"hero.jpg": "# local hero.jpg, my own edits"}}
+{"id": "cout-0058-p2", "listing": ["Site Images/", "banner.jpg", "hero.jpg"], "git": null, "first_lines": {"hero.jpg": "# local hero.jpg, my own edits"}}
+{"id": "cout-0059-p1", "listing": ["chain.pem", "intermediate.pem", "server.key", "server.pem"], "git": null, "first_lines": {"chain.pem": "# chain.pem"}}
+{"id": "cout-0059-p2", "listing": ["chain.pem", "intermediate.pem", "server.key", "server.pem"], "git": null, "first_lines": {"chain.pem": "# chain.pem"}}
+{"id": "cout-0060-p1", "listing": ["meeting-0222.txt", "meeting-0301.txt", "meeting-0308.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0060-p2", "listing": ["meeting-0222.txt", "meeting-0301.txt", "meeting-0308.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0061-p1", "listing": ["bob.pub", "carol.pub", "dave.pub"], "git": null, "first_lines": {}}
+{"id": "cout-0061-p2", "listing": ["bob.pub", "carol.pub", "dave.pub"], "git": null, "first_lines": {}}
+{"id": "cout-0062-p1", "listing": ["latest.json", "package.json"], "git": null, "first_lines": {}}
+{"id": "cout-0062-p2", "listing": ["latest.json", "package.json"], "git": null, "first_lines": {}}
+{"id": "cout-0063-p1", "listing": ["print.css", "site.css", "site.min.css"], "git": null, "first_lines": {}}
+{"id": "cout-0063-p2", "listing": ["print.css", "site.css", "site.min.css"], "git": null, "first_lines": {}}
+{"id": "cout-0064-p1", "listing": ["LICENSE", "MIT.txt", "NOTICE"], "git": null, "first_lines": {}}
+{"id": "cout-0064-p2", "listing": ["LICENSE", "MIT.txt", "NOTICE"], "git": null, "first_lines": {}}
+{"id": "cout-0065-p1", "listing": ["extra-requirements.txt", "requirements-dev.txt", "requirements.txt", "setup.py"], "git": null, "first_lines": {"requirements.txt": "# requirements.txt"}}
+{"id": "cout-0065-p2", "listing": ["extra-requirements.txt", "requirements-dev.txt", "requirements.txt", "setup.py"], "git": null, "first_lines": {"requirements.txt": "# requirements.txt"}}
+{"id": "cout-0066-p1", "listing": [".env", "base.env", "dev.env", "prod.env"], "git": null, "first_lines": {}}
+{"id": "cout-0066-p2", "listing": [".env", "base.env", "dev.env", "prod.env"], "git": null, "first_lines": {}}
+{"id": "cout-0067-p1", "listing": ["firmware.hex", "flash.sh", "fw-nightly.hex"], "git": null, "first_lines": {}}
+{"id": "cout-0067-p2", "listing": ["firmware.hex", "flash.sh", "fw-nightly.hex"], "git": null, "first_lines": {}}
+{"id": "cout-0068-p1", "listing": ["plugins.json", "plugins.lock"], "git": null, "first_lines": {}}
+{"id": "cout-0068-p2", "listing": ["plugins.json", "plugins.lock"], "git": null, "first_lines": {}}
+{"id": "cout-0069-p1", "listing": ["latest.json", "snapshot-0611.json"], "git": null, "first_lines": {}}
+{"id": "cout-0069-p2", "listing": ["latest.json", "snapshot-0611.json"], "git": null, "first_lines": {}}
+{"id": "cout-0070-p1", "listing": ["deploy.env", "deploy.sh", "scripts/"], "git": null, "first_lines": {}}
+{"id": "cout-0070-p2", "listing": ["deploy.env", "deploy.sh", "scripts/"], "git": null, "first_lines": {}}
+{"id": "cout-0071-p1", "listing": ["deny-today.list", "hosts.allow", "hosts.deny"], "git": null, "first_lines": {"hosts.deny": "# hosts.deny"}}
+{"id": "cout-0071-p2", "listing": ["deny-today.list", "hosts.allow", "hosts.deny"], "git": null, "first_lines": {"hosts.deny": "# hosts.deny"}}
+{"id": "cout-0072-p1", "listing": ["digest-old.txt", "digest.txt", "tech.txt", "top.txt"], "git": null, "first_lines": {"digest.txt": "# digest.txt, last week"}}
+{"id": "cout-0072-p2", "listing": ["digest-old.txt", "digest.txt", "tech.txt", "top.txt"], "git": null, "first_lines": {"digest.txt": "# digest.txt, last week"}}
+{"id": "cout-0073-p1", "listing": ["cities-us.txt", "cities.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0073-p2", "listing": ["cities-us.txt", "cities.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0074-p1", "listing": ["status.json", "status.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0074-p2", "listing": ["status.json", "status.sh"], "git": null, "first_lines": {}}
+{"id": "cout-0075-p1", "listing": ["SHA256SUMS", "release.asc", "release.asc.bak"], "git": null, "first_lines": {}}
+{"id": "cout-0075-p2", "listing": ["SHA256SUMS", "release.asc", "release.asc.bak"], "git": null, "first_lines": {}}
+{"id": "cout-0076-p1", "listing": ["summary", "summary-2024.txt", "summary.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0076-p2", "listing": ["summary", "summary-2024.txt", "summary.txt"], "git": null, "first_lines": {}}
+{"id": "cout-0077-p1", "listing": ["slang.txt", "wordlist-short.txt", "wordlist.txt"], "git": null, "first_lines": {"wordlist.txt": "# wordlist.txt"}}
+{"id": "cout-0077-p2", "listing": ["slang.txt", "wordlist-short.txt", "wordlist.txt"], "git": null, "first_lines": {"wordlist.txt": "# wordlist.txt"}}
+{"id": "cout-0078-p1", "listing": ["q1.tsv", "q2.tsv", "q3.tsv", "q4.tsv"], "git": null, "first_lines": {}}
+{"id": "cout-0078-p2", "listing": ["q1.tsv", "q2.tsv", "q3.tsv", "q4.tsv"], "git": null, "first_lines": {}}
+{"id": "cout-0079-p1", "listing": ["a.diff", "b.diff", "c.diff"], "git": null, "first_lines": {}}
+{"id": "cout-0079-p2", "listing": ["a.diff", "b.diff", "c.diff"], "git": null, "first_lines": {}}
+{"id": "cout-0080-p1", "listing": ["bergen.json", "oslo.json"], "git": null, "first_lines": {}}
+{"id": "cout-0080-p2", "listing": ["bergen.json", "oslo.json"], "git": null, "first_lines": {}}

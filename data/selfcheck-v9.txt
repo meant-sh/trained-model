@@ -1,0 +1,2 @@
+== cases/train/curlout.jsonl
+80 ok of 80

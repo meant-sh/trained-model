@@ -1,0 +1,160 @@
+{"id": "cout-0001-p1", "of": "cout-0001", "request": "https://files.example.com/releases/v2.3/notes.txt -> save it as release-notes-2.3.txt"}
+{"id": "cout-0001-p2", "of": "cout-0001", "request": "Could you fetch https://files.example.com/releases/v2.3/notes.txt for me and name the file release-notes-2.3.txt?"}
+{"id": "cout-0002-p1", "of": "cout-0002", "request": "get https://www.example.com/legal/terms.html, put it in docs named terms-2026.html"}
+{"id": "cout-0002-p2", "of": "cout-0002", "request": "I'd like https://www.example.com/legal/terms.html saved in the docs folder under the name terms-2026.html, please."}
+{"id": "cout-0003-p1", "of": "cout-0003", "request": "blocked.txt needs https://lists.example.com/blocklist/extra-hosts.txt added at the end"}
+{"id": "cout-0003-p2", "of": "cout-0003", "request": "Can you fetch https://lists.example.com/blocklist/extra-hosts.txt and add its contents to the end of blocked.txt?"}
+{"id": "cout-0004-p1", "of": "cout-0004", "request": "https://docs.example.com/book/ch1.md and https://docs.example.com/book/ch2.md, both into book.md"}
+{"id": "cout-0004-p2", "of": "cout-0004", "request": "Please fetch https://docs.example.com/book/ch1.md and https://docs.example.com/book/ch2.md, and put the two of them in book.md."}
+{"id": "cout-0005-p1", "of": "cout-0005", "request": "get https://cdn.example.com/v1/app.js -> app-v1.js, https://cdn.example.com/v2/app.js -> app-v2.js"}
+{"id": "cout-0005-p2", "of": "cout-0005", "request": "I need two downloads: https://cdn.example.com/v1/app.js saved as app-v1.js, and https://cdn.example.com/v2/app.js saved as app-v2.js."}
+{"id": "cout-0006-p1", "of": "cout-0006", "request": "unpack https://dl.example.com/releases/site-theme.tar.gz here, dont keep the archive"}
+{"id": "cout-0006-p2", "of": "cout-0006", "request": "Would you fetch https://dl.example.com/releases/site-theme.tar.gz and extract it in this folder, without saving the archive file itself?"}
+{"id": "cout-0007-p1", "of": "cout-0007", "request": "get https://files.example.org/iso/checksums-13.2.txt"}
+{"id": "cout-0007-p2", "of": "cout-0007", "request": "Could you download https://files.example.org/iso/checksums-13.2.txt for me, please?"}
+{"id": "cout-0008-p1", "of": "cout-0008", "request": "https://cdn.example.net/img/logo.svg save as brand-logo.svg"}
+{"id": "cout-0008-p2", "of": "cout-0008", "request": "Please download https://cdn.example.net/img/logo.svg, and name the file brand-logo.svg."}
+{"id": "cout-0009-p1", "of": "cout-0009", "request": "https://cdn.example.net/libs/chart.min.js, save to vendor/js/chart-4.4.min.js"}
+{"id": "cout-0009-p2", "of": "cout-0009", "request": "Can you fetch https://cdn.example.net/libs/chart.min.js and put it at vendor/js/chart-4.4.min.js?"}
+{"id": "cout-0010-p1", "of": "cout-0010", "request": "add https://raw.example.org/github/gitignore/Node.gitignore to my .gitignore"}
+{"id": "cout-0010-p2", "of": "cout-0010", "request": "I want to fetch https://raw.example.org/github/gitignore/Node.gitignore and add what it contains to .gitignore."}
+{"id": "cout-0011-p1", "of": "cout-0011", "request": "week.log = https://logs.example.net/app/mon.log https://logs.example.net/app/tue.log https://logs.example.net/app/wed.log joined, same order"}
+{"id": "cout-0011-p2", "of": "cout-0011", "request": "Please fetch https://logs.example.net/app/mon.log, https://logs.example.net/app/tue.log and https://logs.example.net/app/wed.log and put them together in week.log, in the order I listed them."}
+{"id": "cout-0012-p1", "of": "cout-0012", "request": "download https://img.example.net/photos/IMG_0412.jpg as beach.jpg and https://img.example.net/photos/IMG_0413.jpg as sunset.jpg"}
+{"id": "cout-0012-p2", "of": "cout-0012", "request": "Would you fetch https://img.example.net/photos/IMG_0412.jpg and https://img.example.net/photos/IMG_0413.jpg? The first should be named beach.jpg and the second sunset.jpg."}
+{"id": "cout-0013-p1", "of": "cout-0013", "request": "https://pkg.example.net/dist/fonts-pack.tgz extract into fonts, dont leave the archive around"}
+{"id": "cout-0013-p2", "of": "cout-0013", "request": "I'd like the contents of https://pkg.example.net/dist/fonts-pack.tgz unpacked directly into the fonts folder, without an archive file left over."}
+{"id": "cout-0014-p1", "of": "cout-0014", "request": "download https://dl.example.net/tools/v0.9.1/jq-cheatsheet.md"}
+{"id": "cout-0014-p2", "of": "cout-0014", "request": "Can you fetch https://dl.example.net/tools/v0.9.1/jq-cheatsheet.md for me?"}
+{"id": "cout-0015-p1", "of": "cout-0015", "request": "download https://data.example.org/exports/2025/customers.csv, name it Customer List 2025.csv"}
+{"id": "cout-0015-p2", "of": "cout-0015", "request": "Could you fetch https://data.example.org/exports/2025/customers.csv and store it in a file called Customer List 2025.csv?"}
+{"id": "cout-0016-p1", "of": "cout-0016", "request": "https://db.example.org/dumps/nightly.sql into backups as nightly-2026-03-01.sql"}
+{"id": "cout-0016-p2", "of": "cout-0016", "request": "Please download https://db.example.org/dumps/nightly.sql and put it in the backups folder under the name nightly-2026-03-01.sql."}
+{"id": "cout-0017-p1", "of": "cout-0017", "request": "append https://keys.example.net/alice.pub to authorized_keys"}
+{"id": "cout-0017-p2", "of": "cout-0017", "request": "I need the contents of https://keys.example.net/alice.pub added to the end of authorized_keys, can you do that?"}
+{"id": "cout-0018-p1", "of": "cout-0018", "request": "https://a.example.org/dump/part-aa + https://b.example.org/dump/part-ab into one file, full.txt"}
+{"id": "cout-0018-p2", "of": "cout-0018", "request": "Could you download https://a.example.org/dump/part-aa and https://b.example.org/dump/part-ab and combine the two into a single file named full.txt?"}
+{"id": "cout-0019-p1", "of": "cout-0019", "request": "download https://prod.example.org/config.json as prod-config.json, https://staging.example.org/config.json as staging-config.json"}
+{"id": "cout-0019-p2", "of": "cout-0019", "request": "I want https://prod.example.org/config.json written to prod-config.json, and https://staging.example.org/config.json written to staging-config.json."}
+{"id": "cout-0020-p1", "of": "cout-0020", "request": "unpack https://src.example.org/snapshots/hello-1.2.tar.gz in this folder straight from the url"}
+{"id": "cout-0020-p2", "of": "cout-0020", "request": "Can you extract https://src.example.org/snapshots/hello-1.2.tar.gz into the current folder, directly from the URL?"}
+{"id": "cout-0021-p1", "of": "cout-0021", "request": "get http://localhost:8081/exports/backup.2026-02-28.sql.gz here"}
+{"id": "cout-0021-p2", "of": "cout-0021", "request": "Please download http://localhost:8081/exports/backup.2026-02-28.sql.gz into this folder."}
+{"id": "cout-0022-p1", "of": "cout-0022", "request": "http://localhost:8080/build/app.log save as build-app.log"}
+{"id": "cout-0022-p2", "of": "cout-0022", "request": "Would you fetch http://localhost:8080/build/app.log and call the file build-app.log?"}
+{"id": "cout-0023-p1", "of": "cout-0023", "request": "download https://fonts.example.com/inter/Inter-Regular.woff2 to assets/fonts/inter.woff2"}
+{"id": "cout-0023-p2", "of": "cout-0023", "request": "I'd like https://fonts.example.com/inter/Inter-Regular.woff2 saved as assets/fonts/inter.woff2, please."}
+{"id": "cout-0024-p1", "of": "cout-0024", "request": "append the output of http://localhost:9000/metrics/today.csv to metrics.csv"}
+{"id": "cout-0024-p2", "of": "cout-0024", "request": "Could you take whatever http://localhost:9000/metrics/today.csv gives back and put it at the end of metrics.csv?"}
+{"id": "cout-0025-p1", "of": "cout-0025", "request": "users-all.csv should be https://api.example.com/users/page1.csv then https://api.example.com/users/page2.csv"}
+{"id": "cout-0025-p2", "of": "cout-0025", "request": "Please download https://api.example.com/users/page1.csv and https://api.example.com/users/page2.csv and write them into users-all.csv, the first one ahead of the second."}
+{"id": "cout-0026-p1", "of": "cout-0026", "request": "get https://dl.example.com/linux/tool.tar.gz as tool-linux.tar.gz and https://dl.example.com/mac/tool.tar.gz as tool-mac.tar.gz"}
+{"id": "cout-0026-p2", "of": "cout-0026", "request": "I need https://dl.example.com/linux/tool.tar.gz and https://dl.example.com/mac/tool.tar.gz downloaded. Can the first be saved as tool-linux.tar.gz and the second as tool-mac.tar.gz?"}
+{"id": "cout-0027-p1", "of": "cout-0027", "request": "line count of https://data.example.com/lists/domains.txt"}
+{"id": "cout-0027-p2", "of": "cout-0027", "request": "Can you tell me the number of lines in https://data.example.com/lists/domains.txt?"}
+{"id": "cout-0028-p1", "of": "cout-0028", "request": "https://papers.example.com/2026/attention-notes.txt download here"}
+{"id": "cout-0028-p2", "of": "cout-0028", "request": "I'd like to have https://papers.example.com/2026/attention-notes.txt downloaded to the current folder."}
+{"id": "cout-0029-p1", "of": "cout-0029", "request": "download https://static.example.com/docs/README.md here as upstream-README.md"}
+{"id": "cout-0029-p2", "of": "cout-0029", "request": "Can you fetch https://static.example.com/docs/README.md and save it in this folder with the name upstream-README.md?"}
+{"id": "cout-0030-p1", "of": "cout-0030", "request": "https://stats.example.net/daily/report.csv -> data/report-monday.csv"}
+{"id": "cout-0030-p2", "of": "cout-0030", "request": "Would you download https://stats.example.net/daily/report.csv and write it to data/report-monday.csv?"}
+{"id": "cout-0031-p1", "of": "cout-0031", "request": "append https://notes.example.com/shared/todo-team.md to todo.md"}
+{"id": "cout-0031-p2", "of": "cout-0031", "request": "Could you download what's at https://notes.example.com/shared/todo-team.md and add it to the end of todo.md?"}
+{"id": "cout-0032-p1", "of": "cout-0032", "request": "frame.html = https://tpl.example.net/site/header.html then https://tpl.example.net/site/footer.html, one file"}
+{"id": "cout-0032-p2", "of": "cout-0032", "request": "Please download https://tpl.example.net/site/header.html and https://tpl.example.net/site/footer.html into one file named frame.html, with the header coming first."}
+{"id": "cout-0033-p1", "of": "cout-0033", "request": "download https://api.example.net/openapi.yaml as api-spec.yaml and https://api.example.net/postman.json as api-postman.json"}
+{"id": "cout-0033-p2", "of": "cout-0033", "request": "Would you fetch https://api.example.net/openapi.yaml into api-spec.yaml, and https://api.example.net/postman.json into api-postman.json? Two files in all."}
+{"id": "cout-0034-p1", "of": "cout-0034", "request": "number of lines https://logs.example.net/today/errors.log returns, without saving it"}
+{"id": "cout-0034-p2", "of": "cout-0034", "request": "How many lines are in the response from https://logs.example.net/today/errors.log? I'd rather not download the file."}
+{"id": "cout-0035-p1", "of": "cout-0035", "request": "get https://raw.example.net/dotfiles/main/.editorconfig"}
+{"id": "cout-0035-p2", "of": "cout-0035", "request": "Would you mind downloading https://raw.example.net/dotfiles/main/.editorconfig for me?"}
+{"id": "cout-0036-p1", "of": "cout-0036", "request": "https://raw.example.org/acme/tool/main/config.yml save as config.upstream.yml"}
+{"id": "cout-0036-p2", "of": "cout-0036", "request": "Please fetch https://raw.example.org/acme/tool/main/config.yml and write it to a file named config.upstream.yml."}
+{"id": "cout-0037-p1", "of": "cout-0037", "request": "get https://code.example.org/snippets/retry.py into a new folder third_party as retry_helper.py"}
+{"id": "cout-0037-p2", "of": "cout-0037", "request": "Can you download https://code.example.org/snippets/retry.py, make a new folder called third_party for it, and name the file retry_helper.py in there?"}
+{"id": "cout-0038-p1", "of": "cout-0038", "request": "append https://feeds.example.org/quotes/daily.txt to quotes.txt, dont wipe the existing stuff"}
+{"id": "cout-0038-p2", "of": "cout-0038", "request": "I'd like the contents of https://feeds.example.org/quotes/daily.txt added to quotes.txt while keeping everything that is already in the file."}
+{"id": "cout-0039-p1", "of": "cout-0039", "request": "http://localhost:4000/sql/schema.sql and http://localhost:4000/sql/seed.sql -> one file, init.sql"}
+{"id": "cout-0039-p2", "of": "cout-0039", "request": "Could you fetch http://localhost:4000/sql/schema.sql and http://localhost:4000/sql/seed.sql and save the two together in a single file called init.sql?"}
+{"id": "cout-0040-p1", "of": "cout-0040", "request": "get http://localhost:8000/a/index.html -> a.html and http://localhost:8000/b/index.html -> b.html"}
+{"id": "cout-0040-p2", "of": "cout-0040", "request": "I need http://localhost:8000/a/index.html saved under the name a.html and http://localhost:8000/b/index.html saved under the name b.html."}
+{"id": "cout-0041-p1", "of": "cout-0041", "request": "ERROR lines only from https://ci.example.org/builds/512/console.log"}
+{"id": "cout-0041-p2", "of": "cout-0041", "request": "Can you print just the lines containing ERROR in https://ci.example.org/builds/512/console.log?"}
+{"id": "cout-0042-p1", "of": "cout-0042", "request": "redownload https://api.example.com/graphql/schema.graphql over my stale schema.graphql"}
+{"id": "cout-0042-p2", "of": "cout-0042", "request": "The schema.graphql I have here is out of date. Could you download https://api.example.com/graphql/schema.graphql again and overwrite it?"}
+{"id": "cout-0043-p1", "of": "cout-0043", "request": "save https://api.example.com/export?format=csv&year=2025 as sales-2025.csv"}
+{"id": "cout-0043-p2", "of": "cout-0043", "request": "I'd like the data from https://api.example.com/export?format=csv&year=2025 downloaded and stored in sales-2025.csv."}
+{"id": "cout-0044-p1", "of": "cout-0044", "request": "download https://ops.example.com/templates/nginx.conf to config/nginx.conf.new"}
+{"id": "cout-0044-p2", "of": "cout-0044", "request": "Would you fetch https://ops.example.com/templates/nginx.conf and save it as config/nginx.conf.new?"}
+{"id": "cout-0045-p1", "of": "cout-0045", "request": "add the reply from 'https://api.example.net/v1/events?since=2026-01-01&format=ndjson' to the end of events.ndjson"}
+{"id": "cout-0045-p2", "of": "cout-0045", "request": "Could you request 'https://api.example.net/v1/events?since=2026-01-01&format=ndjson' and tack whatever comes back onto the end of events.ndjson?"}
+{"id": "cout-0046-p1", "of": "cout-0046", "request": "https://pki.example.org/certs/leaf.pem, then https://pki.example.org/certs/issuer.pem, then https://pki.example.org/certs/root.pem, all into all.pem in that order"}
+{"id": "cout-0046-p2", "of": "cout-0046", "request": "I need a file all.pem built by downloading https://pki.example.org/certs/leaf.pem first, https://pki.example.org/certs/issuer.pem second and https://pki.example.org/certs/root.pem last."}
+{"id": "cout-0047-p1", "of": "cout-0047", "request": "get https://data.example.org/2024/prices.csv as old.csv and https://data.example.org/2025/prices.csv as new.csv"}
+{"id": "cout-0047-p2", "of": "cout-0047", "request": "Please download two files for me: https://data.example.org/2024/prices.csv should become old.csv and https://data.example.org/2025/prices.csv should become new.csv."}
+{"id": "cout-0048-p1", "of": "cout-0048", "request": "count lines starting with Disallow in https://www.example.com/robots.txt"}
+{"id": "cout-0048-p2", "of": "cout-0048", "request": "Could you tell me the number of lines in https://www.example.com/robots.txt that begin with Disallow?"}
+{"id": "cout-0049-p1", "of": "cout-0049", "request": "download https://assets.example.org/fonts/FiraCode-Regular.ttf and https://assets.example.org/fonts/FiraCode-Bold.ttf"}
+{"id": "cout-0049-p2", "of": "cout-0049", "request": "Would you please fetch both https://assets.example.org/fonts/FiraCode-Regular.ttf and https://assets.example.org/fonts/FiraCode-Bold.ttf for me?"}
+{"id": "cout-0050-p1", "of": "cout-0050", "request": "https://mirror.example.net/pub/dict/words.txt save it as words-en.txt"}
+{"id": "cout-0050-p2", "of": "cout-0050", "request": "Can you fetch https://mirror.example.net/pub/dict/words.txt and give the file the name words-en.txt?"}
+{"id": "cout-0051-p1", "of": "cout-0051", "request": "http://localhost:3000/api/schema.json -> tmp/cache/schema-v3.json"}
+{"id": "cout-0051-p2", "of": "cout-0051", "request": "Please fetch http://localhost:3000/api/schema.json and store it at tmp/cache/schema-v3.json."}
+{"id": "cout-0052-p1", "of": "cout-0052", "request": "append https://dl.example.com/changelog/4.2.md to CHANGELOG.md"}
+{"id": "cout-0052-p2", "of": "cout-0052", "request": "Can you download https://dl.example.com/changelog/4.2.md and add its text to the bottom of CHANGELOG.md?"}
+{"id": "cout-0053-p1", "of": "cout-0053", "request": "https://lists.example.com/a/ads.txt then https://lists.example.net/b/trackers.txt, joined into combined-blocklist.txt"}
+{"id": "cout-0053-p2", "of": "cout-0053", "request": "I'd like https://lists.example.com/a/ads.txt and https://lists.example.net/b/trackers.txt downloaded and joined end to end in combined-blocklist.txt."}
+{"id": "cout-0054-p1", "of": "cout-0054", "request": "get https://get.example.com/en/manual.txt as manual-en.txt, https://get.example.com/de/manual.txt as manual-de.txt"}
+{"id": "cout-0054-p2", "of": "cout-0054", "request": "I need https://get.example.com/en/manual.txt and https://get.example.com/de/manual.txt downloaded, with the first saved as manual-en.txt and the second as manual-de.txt."}
+{"id": "cout-0055-p1", "of": "cout-0055", "request": "rows in https://hr.example.net/dir/staff.csv with berlin in them, ignore case"}
+{"id": "cout-0055-p2", "of": "cout-0055", "request": "Could you show me every row of https://hr.example.net/dir/staff.csv that mentions berlin, whether upper or lower case?"}
+{"id": "cout-0056-p1", "of": "cout-0056", "request": "get https://mirror.example.com/pub/data/cities.min.json, same filename"}
+{"id": "cout-0056-p2", "of": "cout-0056", "request": "Would you fetch https://mirror.example.com/pub/data/cities.min.json and leave its file name as it is?"}
+{"id": "cout-0057-p1", "of": "cout-0057", "request": "download https://get.example.com/install.sh to install-example.sh but dont execute it"}
+{"id": "cout-0057-p2", "of": "cout-0057", "request": "Please fetch https://get.example.com/install.sh and store it as install-example.sh. I don't want it run."}
+{"id": "cout-0058-p1", "of": "cout-0058", "request": "https://media.example.org/2026/banner.jpg into the Site Images folder as hero.jpg"}
+{"id": "cout-0058-p2", "of": "cout-0058", "request": "Would you fetch https://media.example.org/2026/banner.jpg, put it in the folder Site Images, and call the file hero.jpg?"}
+{"id": "cout-0059-p1", "of": "cout-0059", "request": "append https://certs.example.org/ca/intermediate.pem to chain.pem"}
+{"id": "cout-0059-p2", "of": "cout-0059", "request": "I need https://certs.example.org/ca/intermediate.pem fetched and its contents placed at the end of chain.pem, please."}
+{"id": "cout-0060-p1", "of": "cout-0060", "request": "https://wiki.example.org/raw/meeting-0301.txt then https://wiki.example.org/raw/meeting-0308.txt into one file notes-merged.txt"}
+{"id": "cout-0060-p2", "of": "cout-0060", "request": "Could you fetch https://wiki.example.org/raw/meeting-0301.txt followed by https://wiki.example.org/raw/meeting-0308.txt, and write the pair into a single file named notes-merged.txt?"}
+{"id": "cout-0061-p1", "of": "cout-0061", "request": "download https://keys.example.org/team/bob.pub as bob-laptop.pub and https://keys.example.org/team/carol.pub as carol-desktop.pub"}
+{"id": "cout-0061-p2", "of": "cout-0061", "request": "Two files, please: https://keys.example.org/team/bob.pub should be saved as bob-laptop.pub, and https://keys.example.org/team/carol.pub as carol-desktop.pub."}
+{"id": "cout-0062-p1", "of": "cout-0062", "request": "version field from https://registry.example.com/pkg/leftpad/latest.json"}
+{"id": "cout-0062-p2", "of": "cout-0062", "request": "Could you print the value of the version field in https://registry.example.com/pkg/leftpad/latest.json?"}
+{"id": "cout-0063-p1", "of": "cout-0063", "request": "get the stylesheet at https://assets.example.org/css/site.min.css as vendor-site.css"}
+{"id": "cout-0063-p2", "of": "cout-0063", "request": "Would you fetch the stylesheet from https://assets.example.org/css/site.min.css and save it under the name vendor-site.css?"}
+{"id": "cout-0064-p1", "of": "cout-0064", "request": "https://oss.example.net/licenses/MIT.txt -> licenses/MIT-upstream.txt"}
+{"id": "cout-0064-p2", "of": "cout-0064", "request": "Can you fetch https://oss.example.net/licenses/MIT.txt and save it as licenses/MIT-upstream.txt?"}
+{"id": "cout-0065-p1", "of": "cout-0065", "request": "add the contents of https://pkg.example.com/sets/extra-requirements.txt to the end of requirements.txt"}
+{"id": "cout-0065-p2", "of": "cout-0065", "request": "Could you fetch https://pkg.example.com/sets/extra-requirements.txt and put everything in it at the bottom of requirements.txt?"}
+{"id": "cout-0066-p1", "of": "cout-0066", "request": "https://cfg.example.com/env/base.env first, then https://cfg.example.com/env/prod.env, both into .env.merged"}
+{"id": "cout-0066-p2", "of": "cout-0066", "request": "I'd like .env.merged to hold https://cfg.example.com/env/base.env and https://cfg.example.com/env/prod.env, downloaded together with base ahead of prod."}
+{"id": "cout-0067-p1", "of": "cout-0067", "request": "get https://fw.example.net/stable/firmware.hex -> fw-stable.hex, https://fw.example.net/beta/firmware.hex -> fw-beta.hex"}
+{"id": "cout-0067-p2", "of": "cout-0067", "request": "Could you fetch https://fw.example.net/stable/firmware.hex and https://fw.example.net/beta/firmware.hex for me? Name the first fw-stable.hex and the second fw-beta.hex."}
+{"id": "cout-0068-p1", "of": "cout-0068", "request": "names of all the items in the json array at https://api.example.org/v2/plugins.json, nothing else"}
+{"id": "cout-0068-p2", "of": "cout-0068", "request": "https://api.example.org/v2/plugins.json holds a JSON array. Can you print only the name of each item in it?"}
+{"id": "cout-0069-p1", "of": "cout-0069", "request": "download https://dl.example.com/data/latest.json as snapshot-0612.json, the url redirects to the newest snapshot"}
+{"id": "cout-0069-p2", "of": "cout-0069", "request": "https://dl.example.com/data/latest.json redirects to the newest snapshot. Could you fetch it and save the file with the name snapshot-0612.json?"}
+{"id": "cout-0070-p1", "of": "cout-0070", "request": "https://tools.example.com/bin/deploy.sh into scripts as deploy-remote.sh"}
+{"id": "cout-0070-p2", "of": "cout-0070", "request": "Would you download https://tools.example.com/bin/deploy.sh and put it in the scripts folder with the name deploy-remote.sh?"}
+{"id": "cout-0071-p1", "of": "cout-0071", "request": "append https://sec.example.net/feeds/deny-today.list to the hosts.deny thats here"}
+{"id": "cout-0071-p2", "of": "cout-0071", "request": "There's a hosts.deny in this folder. Could you fetch https://sec.example.net/feeds/deny-today.list and add it below the lines the file already has?"}
+{"id": "cout-0072-p1", "of": "cout-0072", "request": "overwrite digest.txt with https://news.example.net/feeds/top.txt followed by https://news.example.org/feeds/tech.txt"}
+{"id": "cout-0072-p2", "of": "cout-0072", "request": "I want the current contents of digest.txt replaced by https://news.example.net/feeds/top.txt and then, right after it, https://news.example.org/feeds/tech.txt."}
+{"id": "cout-0073-p1", "of": "cout-0073", "request": "get https://lists.example.com/eu/cities.txt as cities-eu.txt and https://lists.example.com/asia/cities.txt as cities-asia.txt"}
+{"id": "cout-0073-p2", "of": "cout-0073", "request": "Could you download two lists for me, saving https://lists.example.com/eu/cities.txt as cities-eu.txt and https://lists.example.com/asia/cities.txt as cities-asia.txt?"}
+{"id": "cout-0074-p1", "of": "cout-0074", "request": "build.commit value from the json at http://localhost:5000/status.json"}
+{"id": "cout-0074-p2", "of": "cout-0074", "request": "Can you read the JSON at http://localhost:5000/status.json and print what build.commit is set to?"}
+{"id": "cout-0075-p1", "of": "cout-0075", "request": "https://pkg.example.net/keys/release.asc, save as example-release.asc"}
+{"id": "cout-0075-p2", "of": "cout-0075", "request": "Please fetch https://pkg.example.net/keys/release.asc and name the file example-release.asc."}
+{"id": "cout-0076-p1", "of": "cout-0076", "request": "save https://reports.example.org/export/summary?year=2025 to archive/2025/summary.txt"}
+{"id": "cout-0076-p2", "of": "cout-0076", "request": "Would you fetch https://reports.example.org/export/summary?year=2025 and write it to archive/2025/summary.txt?"}
+{"id": "cout-0077-p1", "of": "cout-0077", "request": "append the lines of https://words.example.org/lists/slang.txt to wordlist.txt, keep the existing ones"}
+{"id": "cout-0077-p2", "of": "cout-0077", "request": "Can you fetch https://words.example.org/lists/slang.txt and put its lines into wordlist.txt without losing anything the file already contains?"}
+{"id": "cout-0078-p1", "of": "cout-0078", "request": "join https://ex.example.com/fin/q1.tsv https://ex.example.com/fin/q2.tsv https://ex.example.com/fin/q3.tsv into one file, quarters.tsv"}
+{"id": "cout-0078-p2", "of": "cout-0078", "request": "Could you download https://ex.example.com/fin/q1.tsv, https://ex.example.com/fin/q2.tsv and https://ex.example.com/fin/q3.tsv and put all three into a single file called quarters.tsv?"}
+{"id": "cout-0079-p1", "of": "cout-0079", "request": "https://review.example.org/r/881/a.diff -> left.diff and https://review.example.org/r/881/b.diff -> right.diff"}
+{"id": "cout-0079-p2", "of": "cout-0079", "request": "Please fetch https://review.example.org/r/881/a.diff and save it as left.diff, and also https://review.example.org/r/881/b.diff and save that one as right.diff."}
+{"id": "cout-0080-p1", "of": "cout-0080", "request": "print temp_c from https://api.example.net/weather/oslo.json, dont save the file"}
+{"id": "cout-0080-p2", "of": "cout-0080", "request": "What's the temp_c value in https://api.example.net/weather/oslo.json? Just print it, please, without writing the download to disk."}

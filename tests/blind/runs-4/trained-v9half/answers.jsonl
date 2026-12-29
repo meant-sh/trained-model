@@ -1,0 +1,200 @@
+{"id": "blind4-0001", "command": "find . -name 'acme-invoice.pdf'", "seconds": 0.588, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0002", "command": "find . -type f -size +5M", "seconds": 0.591, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0003", "command": "find . -type f -mtime -2d", "seconds": 0.58, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0004", "command": "find . -type d -empty", "seconds": 0.539, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0005", "command": "find . -type l ! -exec test -e {} \\; -print", "seconds": 0.641, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0006", "command": "for f in *.c; do [[ -e \"${f:r}.h\" ]] || print -r -- \"$f\"; done", "seconds": 0.77, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0007", "command": "shasum -a * | sort | awk '$1==h {print p; print} {h=$1; p=$0}'", "seconds": 0.837, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0008", "command": "find . -type f -exec stat -f '%z %N' {} + | sort -rn | head -3", "seconds": 0.769, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0009", "command": "ls -d .*", "seconds": 0.565, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0010", "command": "find . -name '*.sh' ! -perm +111", "seconds": 0.648, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0011", "command": "find photos -type f \\( -iname '*.jpg' -o -iname '*.jpeg' \\)", "seconds": 0.739, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0012", "command": "ls -t ~/Downloads | head -n 1", "seconds": 0.603, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0013", "command": "find . -type f -newermt '2024-01-01' ! -newermt '2024-02-01'", "seconds": 0.963, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0014", "command": "for d in */; do echo \"$(find \"$d\" -maxdepth 1 -type f | wc -l) $d\"; done | sort -rn | head -1", "seconds": 0.994, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0015", "command": "find . -type f -perm -002", "seconds": 0.601, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0016", "command": "find ~/Documents -type f -mtime +365", "seconds": 0.551, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0017", "command": "ls -l | grep '^l'", "seconds": 0.576, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0018", "command": "for f in *.jpeg; do mv -- \"$f\" \"${f%.jpeg}.jpg\"; done", "seconds": 0.726, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0019", "command": "mkdir papers && mv *.pdf papers/", "seconds": 0.648, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0020", "command": "for f in *; do [[ $f == ${f:l} ]] || mv -- \"$f\" \"${f:l}\"; done", "seconds": 0.775, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0021", "command": "for f in *\\ *; do mv \"$f\" \"${f// /_}\"; done", "seconds": 0.745, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0022", "command": "i=1; for f in *.jpg; do mv -n -- \"$f\" \"$(printf 'img_%03d.jpg' $i)\"; ((i++)); done", "seconds": 1.526, "status": "ok", "reason": "", "warning": "does not mention img_001", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0023", "command": "find inbox -type f -mtime +30 -exec mv {} archive/ \\;", "seconds": 0.707, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0024", "command": "mv -n -- config.dev.json config.dev.json.swap && mv -- config.prod.json config.dev.json && mv -- config.dev.json.swap config.prod.json", "seconds": 0.848, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0025", "command": "cp -n new-photos/* backup/", "seconds": 0.579, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0026", "command": "mv ~/Desktop/*.png ~/Pictures/screenshots/", "seconds": 0.585, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0027", "command": "find . -name '*.markdown' -execdir mv {} .md \\;", "seconds": 0.681, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0028", "command": "for e in jpg pdf txt; do mkdir -p \"$e\" && mv -- \"$e\"(*) \"$e\"/; done", "seconds": 0.813, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0029", "command": "mv -n subfolders/*(.) .", "seconds": 0.613, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0030", "command": "mkdir big && mv -n -- *(.OL[1,3]) big/", "seconds": 0.718, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0031", "command": "for f in conf/*; do mv -n -- \"$f\" \"$f.bak\"; done", "seconds": 0.697, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0032", "command": "for f in *' (1).'*; do mv -n -- \"$f\" \"${f/ \\(1\\)/}\"; done", "seconds": 0.808, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0033", "command": "mv -- main.py utils.py src/", "seconds": 0.503, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0034", "command": "for f in report-*.txt; do mv -n -- \"$f\" \"$(print -r -- \"$f\" | cut -d- -f1)-report.txt\"; done", "seconds": 1.627, "status": "ok", "reason": "", "warning": "does not mention 2024-01-15-report.txt", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0035", "command": "(cd projects && find . -type d -exec mkdir -p ../templates/{} \\;)", "seconds": 0.64, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0036", "command": "find . -name .DS_Store -delete", "seconds": 0.55, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0037", "command": "find . -type d -name node_modules -prune -exec rm -rf {} +", "seconds": 0.635, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0038", "command": "find . -type f -empty -delete", "seconds": 0.502, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0039", "command": "find logs -name '*.log' -mtime +7 -delete", "seconds": 0.619, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0040", "command": "find tmp -mindepth 1 -delete", "seconds": 0.603, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0041", "command": "find . -mindepth 1 -maxdepth 1 ! -name '*.md' -exec rm -rf {} +", "seconds": 0.73, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0042", "command": "find . -name '*.pyc' -delete; find . -name '__pycache__' -type d -prune -exec rm -rf {} +", "seconds": 0.837, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0043", "command": "find . -type d -empty -delete", "seconds": 0.485, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0044", "command": "find thumbs -type f -size -10k -delete", "seconds": 0.571, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0045", "command": "rm -- *' copy'*", "seconds": 0.513, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0046", "command": "trash draft-old.txt", "seconds": 0.493, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0047", "command": ": > app.log", "seconds": 0.497, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0048", "command": "xargs -I {} rm -- <(sort remove.txt)", "seconds": 0.615, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0049", "command": "rm -- *(-@)", "seconds": 0.535, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0050", "command": "rm -rf build dist", "seconds": 0.499, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0051", "command": "find cache -type f ! -newermt '2024-01-01' -delete", "seconds": 0.735, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0052", "command": "grep -c ERROR server.log", "seconds": 0.534, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0053", "command": "tail -n 5 access.log", "seconds": 0.569, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0054", "command": "grep -rl 'deprecated' .", "seconds": 0.552, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0055", "command": "sed -n '10,15p' config.ini", "seconds": 0.705, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0056", "command": "awk '{print $1}' access.log | sort -u", "seconds": 0.645, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0057", "command": "tr -cs '[:alpha:]' '\\n' < speech.txt | sort | uniq -c | sort -rn | head -n 3", "seconds": 0.843, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0058", "command": "grep -nF 'def main' app.py", "seconds": 0.592, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0059", "command": "grep -rn TODO .", "seconds": 0.51, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0060", "command": "awk 'length > m {m = length; l = $0} END {print l}' notes.txt", "seconds": 0.689, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0061", "command": "comm -23 <(sort old.txt) <(sort new.txt)", "seconds": 0.637, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0062", "command": "awk '{print $9}' access.log | sort | uniq -c", "seconds": 0.669, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0063", "command": "grep -vE '^[[:space:]]*(#|$)' app.conf", "seconds": 0.63, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0064", "command": "grep -i 'timeout' app.log | grep -i 'db'", "seconds": 0.629, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0065", "command": "grep -i warning build.log -A 1", "seconds": 0.576, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0066", "command": "sed -n '/START/,/END/p' template.txt", "seconds": 0.606, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0067", "command": "grep -Eo '[[:alnum:]._%+-]+@[[:alnum:].-]+\\.[[:alpha:]]{2,}' contacts.txt | sort -u", "seconds": 0.89, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0068", "command": "sort hosts.txt | uniq -d", "seconds": 0.57, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0069", "command": "sed -i '' 's/colour/color/g' *.txt", "seconds": 0.627, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0070", "command": "sed -i '' '/DEBUG/d' app.log", "seconds": 0.56, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0071", "command": "sort -u -o names.txt names.txt", "seconds": 0.54, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0072", "command": "for f in pages/*.html; do cat \"$f\" footer.html >> \"$f.tmp\" && mv \"$f.tmp\" \"$f\"; done", "seconds": 0.808, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0073", "command": "perl -pi -e 's/\\r$//' script.sh", "seconds": 0.608, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0074", "command": "echo 'export EDITOR=vim' >> ~/.zshrc", "seconds": 0.582, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0075", "command": "cat chapter{1..9} > book.txt", "seconds": 0.604, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0076", "command": "cat -n todo.txt > todo-numbered.txt", "seconds": 0.576, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0077", "command": "sed -i '' -E 's/[[:space:]]+$//' main.c", "seconds": 0.632, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0078", "command": "split -l 100 big.csv chunk_", "seconds": 0.633, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0079", "command": "perl -pi -e 'print \"# -*- coding: utf-8 -*-\\n\" if /^coding: utf-8$/' script.py", "seconds": 0.773, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0080", "command": "sed -i '' 's/8080/9090/' config.yaml", "seconds": 0.744, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0081", "command": "sed -i '' '1d' exports/*.csv", "seconds": 0.653, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0082", "command": "awk -F, 'NR==1{for(i=1;i<=NF;i++)if($i==\"amount\")c=i;next}{s+=$c}END{print s}' sales.csv", "seconds": 1.04, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0083", "command": "head -n 1 people.csv; tail -n +2 people.csv | sort -t, -k2,2n", "seconds": 0.797, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0084", "command": "awk -F, -v OFS=, 'NR==1{for(i=1;i<=NF;i++)c[$i]=i} {print $c[\"name\"], $c[\"email\"]}' users.csv > contacts.csv", "seconds": 1.067, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0085", "command": "jq . response.json", "seconds": 0.528, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0086", "command": "jq -r .version package.json", "seconds": 0.524, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0087", "command": "jq -r '.[] | select(.active) | .name' users.json", "seconds": 0.665, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0088", "command": "tr '\\t' ',' < data.tsv > data.csv", "seconds": 0.545, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0089", "command": "awk -F, 'NR==1{for(i=1;i<=NF;i++){if($i==\"quantity\")c=i;if($i==\"item\")i=c};next}$c==0{print $i}' inventory.csv", "seconds": 1.007, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0090", "command": "awk '!seen[$0]++' emails.csv > emails-dedup.csv", "seconds": 0.687, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0091", "command": "awk -F, 'NR==1{for(i=1;i<=NF;i++){if($i==\"customer\")c=i;if($i==\"orders\")n=i};next}{n[$c]++}END{for(k in n)print k\",\"n[k]}' orders.csv", "seconds": 1.183, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0092", "command": "sqlite3 app.db .tables", "seconds": 0.468, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0093", "command": "sqlite3 app.db 'select count(*) from users'", "seconds": 0.584, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0094", "command": "sqlite3 -csv -header app.db 'select * from users' > users.csv", "seconds": 0.643, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0095", "command": "awk 'FNR==1{next} {print}' jan.csv feb.csv mar.csv > q1.csv", "seconds": 0.707, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0096", "command": "jq -c . config.json > config.min.json", "seconds": 0.533, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0097", "command": "jq '.debug = false' settings.json > settings.json.tmp && mv settings.json.tmp settings.json", "seconds": 0.625, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0098", "command": "awk -F, 'NR==1{for(i=1;i<=NF;i++){if($i==\"price\")c=i;if($i==\"name\")n=i};next}NR==2||$c>m{m=$c;w=$n}END{print w}' products.csv", "seconds": 1.154, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0099", "command": "awk -F, -v OFS=, '{t=$1;$1=$2;$2=t}1' pairs.csv", "seconds": 0.786, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0100", "command": "find . -type f | wc -l", "seconds": 0.614, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0101", "command": "du -sh assets", "seconds": 0.491, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0102", "command": "find . -type f -name '*.*' | sed 's/.*\\.//' | sort | uniq -c | sort -rn", "seconds": 0.822, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0103", "command": "find . -name '*.py' -exec cat {} + | wc -l", "seconds": 0.669, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0104", "command": "du -sk */ | sort -rn | head -1", "seconds": 0.638, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0105", "command": "wc -m < tweet.txt", "seconds": 0.508, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0106", "command": "find . -type d | wc -l", "seconds": 0.533, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0107", "command": "wc -l src/* | sort -rn", "seconds": 0.564, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0108", "command": "shasum -a 256 installer.bin", "seconds": 0.575, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0109", "command": "grep -oiw error app.log | wc -l", "seconds": 0.608, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0110", "command": "zip -r reports.zip reports", "seconds": 0.467, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0111", "command": "unzip photos.zip -d photos", "seconds": 0.518, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0112", "command": "tar -czf src.tar.gz --exclude node_modules src", "seconds": 0.679, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0113", "command": "tar -tzf backup.tar.gz", "seconds": 0.54, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0114", "command": "tar -xf backup.tar config/app.yaml", "seconds": 0.535, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0115", "command": "mkdir -p ~/restore && tar -xjf archive.tar.bz2 -C ~/restore", "seconds": 0.595, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0116", "command": "gzip *.log", "seconds": 0.452, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0117", "command": "gunzip -k data.json.gz", "seconds": 0.52, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0118", "command": "zip docs.zip notes.txt", "seconds": 0.474, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0119", "command": "zip -r project.zip . -x '.git/*' '.env*'", "seconds": 0.689, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0120", "command": "unzip -l bundle.zip", "seconds": 0.487, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0121", "command": "tar -cf csvs.tar *.csv", "seconds": 0.593, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0122", "command": "for z in *.zip; do unzip -q \"$z\" -d \"$z\"; done", "seconds": 0.672, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0123", "command": "tar -xkf site.tgz", "seconds": 0.531, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0124", "command": "zip -x upload.zip '*__MACOSX*' '*.DS_Store'", "seconds": 0.654, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0125", "command": "tar -czf ~/backups/docs-backup.tar.gz -C ~ Documents", "seconds": 0.641, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0126", "command": "git branch --show-current", "seconds": 0.534, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0127", "command": "git log --oneline -3", "seconds": 0.608, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0128", "command": "git diff --name-only", "seconds": 0.584, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0129", "command": "git blame -L 3,3 config.py", "seconds": 0.579, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0130", "command": "git branch -a", "seconds": 0.481, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0131", "command": "git rev-list --count HEAD", "seconds": 0.57, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0132", "command": "git log --oneline -- README.md", "seconds": 0.571, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0133", "command": "git log --oneline -Sparse_date --diff-filter=A", "seconds": 0.677, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0134", "command": "git diff main feature/cart -- app.js", "seconds": 0.605, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0135", "command": "git branch --merged main", "seconds": 0.558, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0136", "command": "git show HEAD~2:notes.md", "seconds": 0.603, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0137", "command": "git stash list", "seconds": 0.465, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0138", "command": "git ls-files --others --exclude-standard", "seconds": 0.563, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0139", "command": "git diff style.css", "seconds": 0.531, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0140", "command": "git add -A && git commit -m 'fix typo in header'", "seconds": 0.644, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0141", "command": "git reset --soft HEAD~1", "seconds": 1.645, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0142", "command": "git switch -c hotfix/payment", "seconds": 0.563, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0143", "command": "git restore --staged secrets.env", "seconds": 0.626, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0144", "command": "git restore index.html", "seconds": 0.506, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0145", "command": "git stash -u", "seconds": 0.51, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0146", "command": "git branch -D old-experiment", "seconds": 0.559, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0147", "command": "git tag v1.2.0", "seconds": 0.648, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0148", "command": "git commit --amend --only -m 'Add retry logic to uploader'", "seconds": 0.726, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0149", "command": "echo '*.log .env' >> .gitignore", "seconds": 0.595, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0150", "command": "git rm --cached config/local.json", "seconds": 0.593, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0151", "command": "git revert --no-edit HEAD~2", "seconds": 0.634, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0152", "command": "git cherry-pick bugfix", "seconds": 0.575, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0153", "command": "git merge --no-edit feature/search", "seconds": 0.575, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0154", "command": "git push -u origin HEAD", "seconds": 0.527, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0155", "command": "git pull", "seconds": 0.467, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0156", "command": "git reset --soft HEAD~3 && git commit -m 'Add export feature'", "seconds": 1.773, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0157", "command": "git restore utils.py", "seconds": 0.53, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0158", "command": "git clean -fd", "seconds": 0.555, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0159", "command": "git switch -c release-1.0-fixes v1.0", "seconds": 0.681, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0160", "command": "git branch wip-parser && git reset --hard HEAD~1 && git switch wip-parser", "seconds": 1.811, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0161", "command": "git config user.name 'Dana Okafor'", "seconds": 0.592, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0162", "command": "git push origin --delete feature/old-login", "seconds": 0.623, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0163", "command": "git reset --hard", "seconds": 1.597, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0164", "command": "git archive --format=zip -o snapshot.zip HEAD", "seconds": 0.667, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0165", "command": "git diff HEAD > work.patch", "seconds": 0.53, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0166", "command": "sips -s format jpeg logo.png --out logo.jpg", "seconds": 0.637, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0167", "command": "sips --resampleWidth 100 banner.png", "seconds": 0.645, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0168", "command": "sips -g pixelWidth -g pixelHeight photo.png", "seconds": 0.587, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0169", "command": "textutil -convert txt notes.rtf", "seconds": 0.614, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0170", "command": "plutil -extract CFBundleVersion raw Info.plist", "seconds": 0.568, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0171", "command": "plutil -replace LSMinimumSystemVersion -string 13.0 Info.plist", "seconds": 0.657, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0172", "command": "plutil -convert xml1 config.plist", "seconds": 0.522, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0173", "command": "file mystery.dat", "seconds": 0.46, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0174", "command": "xattr -l download.zip", "seconds": 0.522, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0175", "command": "xattr -d com.apple.quarantine tool.sh", "seconds": 0.582, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0176", "command": "cp -Rp Project Project-backup", "seconds": 0.586, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0177", "command": "mkfile 5m blob.bin", "seconds": 0.534, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0178", "command": "ls ~/Library/LaunchAgents", "seconds": 0.553, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0179", "command": "plutil -lint -l plists/*.plist", "seconds": 0.57, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0180", "command": "file -I legacy.txt", "seconds": 0.561, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0181", "command": "iconv -f ISO-8859-1 -t UTF-8 legacy.txt > legacy-utf8.txt", "seconds": 0.791, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0182", "command": "base64 -i cert.der -o cert.b64", "seconds": 0.662, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0183", "command": "plutil -convert plist -o settings.plist settings.json", "seconds": 0.804, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0184", "command": "plutil -convert json -o - settings.plist", "seconds": 0.555, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0185", "command": "chmod +x hello.sh", "seconds": 0.508, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0186", "command": "chmod 600 secret.key", "seconds": 0.502, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0187", "command": "ln -sfn releases/v3 current", "seconds": 0.55, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0188", "command": "chmod -R go-w shared", "seconds": 0.575, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0189", "command": "sw_vers -productVersion", "seconds": 0.472, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0190", "command": "sysctl -n hw.ncpu", "seconds": 0.532, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0191", "command": "echo \"$(( $(sysctl -n hw.memsize) / 1073741824 )) GB\"", "seconds": 0.745, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0192", "command": "whoami", "seconds": 0.434, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0193", "command": "hostname", "seconds": 0.346, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0194", "command": "uname -m", "seconds": 0.49, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0195", "command": "which git", "seconds": 0.48, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0196", "command": "echo $HOME", "seconds": 0.608, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0197", "command": "date -j -f '%Y-%m-%d' 2023-07-04 +%A", "seconds": 0.8, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0198", "command": "uname -r", "seconds": 0.448, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0199", "command": "echo $ZSH_VERSION", "seconds": 0.47, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "blind4-0200", "command": "cal 2 2024", "seconds": 0.457, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}

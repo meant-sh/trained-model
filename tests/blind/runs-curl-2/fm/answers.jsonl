@@ -1,0 +1,100 @@
+{"id": "bcurl2-0001", "command": "curl -sI https://example.com/robots.txt", "seconds": 2.392, "status": "ok", "reason": ""}
+{"id": "bcurl2-0002", "command": "curl -s -o /dev/null -w '%{http_code}\\n' http://localhost:8080/health", "seconds": 0.855, "status": "ok", "reason": ""}
+{"id": "bcurl2-0003", "command": "curl -fLO https://downloads.example.org/app/CHANGELOG.md | cat", "seconds": 1.433, "status": "ok", "reason": ""}
+{"id": "bcurl2-0004", "command": "curl -s --silent -o /dev/null https://api.example.com/v1/items/17", "seconds": 1.016, "status": "ok", "reason": ""}
+{"id": "bcurl2-0005", "command": "curl -fsS https://shop.example.com/api/orders/1182 | jq .", "seconds": 0.757, "status": "ok", "reason": ""}
+{"id": "bcurl2-0006", "command": "curl -s -G --data-urlencode \"q=standing+desk\" --limit 3 https://example.net/api/search", "seconds": 1.767, "status": "ok", "reason": ""}
+{"id": "bcurl2-0007", "command": "curl -X GET http://localhost:3000/api/users?role=admin&active=true", "seconds": 0.787, "status": "ok", "reason": ""}
+{"id": "bcurl2-0008", "command": "curl -n -s --max-time 20 https://data.example.org/exports/cities.csv | head -n 5", "seconds": 0.972, "status": "ok", "reason": ""}
+{"id": "bcurl2-0009", "command": "curl -si https://example.com/", "seconds": 0.532, "status": "ok", "reason": ""}
+{"id": "bcurl2-0010", "command": "curl -fsS https://api.example.net/v2/status | jq .", "seconds": 0.702, "status": "ok", "reason": ""}
+{"id": "bcurl2-0011", "command": "curl -fLO https://downloads.example.org/tools/cli-2.4.1.tar.gz", "seconds": 0.769, "status": "ok", "reason": ""}
+{"id": "bcurl2-0012", "command": "curl -fL -o settings.new.json https://example.com/config/settings.json --append", "seconds": 0.836, "status": "ok", "reason": ""}
+{"id": "bcurl2-0013", "command": "curl -fL -o ~/Downloads/logo.png https://cdn.example.net/img/logo.png", "seconds": 0.795, "status": "ok", "reason": ""}
+{"id": "bcurl2-0014", "command": "curl -fsSL -o archive/2026/q3.pdf https://example.org/reports/2026/q3.pdf", "seconds": 1.617, "status": "ok", "reason": ""}
+{"id": "bcurl2-0015", "command": "curl -fL -o installer.pkg http://example.com/latest/installer.pkg", "seconds": 0.778, "status": "ok", "reason": ""}
+{"id": "bcurl2-0016", "command": "for file in part1.csv part2.csv part3.csv; do curl -fL --output-dir ~/Downloads -O \"https://data.example.org/exports/$file\"; done", "seconds": 1.383, "status": "ok", "reason": ""}
+{"id": "bcurl2-0017", "command": "curl -fL --output-dir=. https://example.com/export?id=77", "seconds": 0.75, "status": "ok", "reason": ""}
+{"id": "bcurl2-0018", "command": "curl -fLO --no-clobber https://example.com/data/prices.csv prices.csv", "seconds": 0.817, "status": "ok", "reason": ""}
+{"id": "bcurl2-0019", "command": "curl -fsSL --backup=config.yaml.bak https://example.org/dist/config.yaml | tee config.yaml", "seconds": 2.031, "status": "ok", "reason": ""}
+{"id": "bcurl2-0020", "command": "curl -fL -C - -O https://downloads.example.org/iso/disk.img", "seconds": 0.718, "status": "ok", "reason": ""}
+{"id": "bcurl2-0021", "command": "curl -s -o header.bin -w '%{input_stream}\\n' https://downloads.example.org/iso/disk.img | head -c 1024", "seconds": 1.158, "status": "ok", "reason": ""}
+{"id": "bcurl2-0022", "command": "curl -fLO --retry 5 https://example.net/builds/nightly.zip", "seconds": 1.369, "status": "ok", "reason": ""}
+{"id": "bcurl2-0023", "command": "curl -sIo catalog.json https://example.org/feeds/catalog.json | gunzip -c - > catalog.json", "seconds": 1.636, "status": "ok", "reason": ""}
+{"id": "bcurl2-0024", "command": "curl -fL -o public/app.css https://example.com/assets/app.css", "seconds": 0.745, "status": "ok", "reason": ""}
+{"id": "bcurl2-0025", "command": "curl -s -o 'metrics.log' -w \"%{http_code}\\n\" https://api.example.com/v1/metrics/today >> metrics.log", "seconds": 1.026, "status": "ok", "reason": ""}
+{"id": "bcurl2-0026", "command": "curl -fL -o Team Handbook 2026.pdf https://example.org/docs/handbook.pdf", "seconds": 0.755, "status": "ok", "reason": ""}
+{"id": "bcurl2-0027", "command": "curl -fsSL https://downloads.example.org/src/hello-1.0.tar.gz | tar -xz", "seconds": 0.855, "status": "ok", "reason": ""}
+{"id": "bcurl2-0028", "command": "curl -s -o /dev/null -w '%{http_code}\\n' https://example.com/old-page", "seconds": 0.801, "status": "ok", "reason": ""}
+{"id": "bcurl2-0029", "command": "curl -s -o /dev/null -w '%{http_code}\\n' http://localhost:8080/api/ping", "seconds": 0.845, "status": "ok", "reason": ""}
+{"id": "bcurl2-0030", "command": "curl -sI https://example.org/index.html | head -1", "seconds": 0.682, "status": "ok", "reason": ""}
+{"id": "bcurl2-0031", "command": "curl -sI -o /dev/null -w '%header{content-type}\\n' https://cdn.example.net/media/intro.mp4", "seconds": 0.929, "status": "ok", "reason": ""}
+{"id": "bcurl2-0032", "command": "curl -fsIL -o /dev/null -w '%header{content-length}\\n' https://downloads.example.org/iso/ubuntu.iso", "seconds": 0.932, "status": "ok", "reason": ""}
+{"id": "bcurl2-0033", "command": "curl -fsIL -o /dev/null -w '%header{etag}\\n' https://example.org/static/app.js", "seconds": 0.882, "status": "ok", "reason": ""}
+{"id": "bcurl2-0034", "command": "curl -s -i https://api.example.com/v1/me | grep -oE \"X-RateLimit-Remaining\"", "seconds": 0.891, "status": "ok", "reason": ""}
+{"id": "bcurl2-0035", "command": "curl -sI --output headers.txt https://example.com/api/report", "seconds": 0.797, "status": "ok", "reason": ""}
+{"id": "bcurl2-0036", "command": "curl -sv -o /dev/null https://example.com/api/ping", "seconds": 0.671, "status": "ok", "reason": ""}
+{"id": "bcurl2-0037", "command": "curl -s -o /dev/null -w '%{time_total}s\\n' https://example.org/reports/slow", "seconds": 0.836, "status": "ok", "reason": ""}
+{"id": "bcurl2-0038", "command": "curl -s -o /dev/null -w '%{http_code}\\n' https://api.example.com/v1/admin", "seconds": 0.818, "status": "ok", "reason": ""}
+{"id": "bcurl2-0039", "command": "curl -si -X OPTIONS -v https://api.example.com/v1/items/17", "seconds": 0.731, "status": "ok", "reason": ""}
+{"id": "bcurl2-0040", "command": "curl -s -o /dev/null -w '%{http_code}\\n' https://example.com/healthz && [ $? -ne 200 ]", "seconds": 1.022, "status": "ok", "reason": ""}
+{"id": "bcurl2-0041", "command": "curl -sIL -o /dev/null -w '%{url_effective}\\n' https://example.com/go/docs", "seconds": 0.757, "status": "ok", "reason": ""}
+{"id": "bcurl2-0042", "command": "curl -sIL http://example.com/promo", "seconds": 0.955, "status": "ok", "reason": ""}
+{"id": "bcurl2-0043", "command": "curl -sIL -o /dev/null -w '%{url_effective}\\n' https://example.com/s/x7Kq", "seconds": 0.805, "status": "ok", "reason": ""}
+{"id": "bcurl2-0044", "command": "curl -sIL http://example.com/docs", "seconds": 0.549, "status": "ok", "reason": ""}
+{"id": "bcurl2-0045", "command": "curl --json '{\"name\":\"desk\",\"qty\":2}' https://api.example.com/v1/items", "seconds": 0.839, "status": "ok", "reason": ""}
+{"id": "bcurl2-0046", "command": "curl -X PUT --json '{\"email\":\"dana@example.com\",\"role\":\"editor\"}' http://localhost:3000/api/users/42", "seconds": 1.052, "status": "ok", "reason": ""}
+{"id": "bcurl2-0047", "command": "curl -X PATCH --json '{\"enabled\": false}' https://api.example.net/v2/flags/dark_mode", "seconds": 0.847, "status": "ok", "reason": ""}
+{"id": "bcurl2-0048", "command": "curl -X DELETE https://api.example.com/v1/items/17", "seconds": 1.298, "status": "ok", "reason": ""}
+{"id": "bcurl2-0049", "command": "curl -X POST -H 'Content-Type: application/json' -d @payload.json https://hooks.example.com/services/T01/B02", "seconds": 1.097, "status": "ok", "reason": ""}
+{"id": "bcurl2-0050", "command": "curl -X PATCH --json \"{\\\"author\\\":\\\"O'Brien\\\",\\\"body\\\":\\\"It's fixed, thanks!\\\"}\" https://api.example.com/v1/tickets/311/comments", "seconds": 2.176, "status": "ok", "reason": ""}
+{"id": "bcurl2-0051", "command": "curl -X POST -H 'Content-Type: application/json' -d \"{\\\"key\\\": \\\"$(cat VERSION)\\\", \\\"version\\\": \\\"$(cat VERSION)\\\"\"} https://deploy.example.com/api/releases", "seconds": 1.387, "status": "ok", "reason": ""}
+{"id": "bcurl2-0052", "command": "curl -H 'Accept: text/csv' https://api.example.org/v1/report/7", "seconds": 0.772, "status": "ok", "reason": ""}
+{"id": "bcurl2-0053", "command": "curl -X POST https://ci.example.com/hooks/rebuild/8841", "seconds": 0.784, "status": "ok", "reason": ""}
+{"id": "bcurl2-0054", "command": "curl --json '{\"name\":\"apollo\"}' https://api.example.com/v1/projects | jq -r .id", "seconds": 1.079, "status": "ok", "reason": ""}
+{"id": "bcurl2-0055", "command": "curl --json '{\"query\":\"{ viewer { login } }\"}' https://api.example.com/graphql", "seconds": 0.844, "status": "ok", "reason": ""}
+{"id": "bcurl2-0056", "command": "curl -H \"Authorization: Bearer tk_live_9f8e7d\" --json '{\"text\":\"deploy finished\"}' https://chat.example.com/api/messages", "seconds": 1.173, "status": "ok", "reason": ""}
+{"id": "bcurl2-0057", "command": "curl -s -G -d \"page=3\" -d \"per_page=50\" https://api.example.com/v1/customers", "seconds": 0.919, "status": "ok", "reason": ""}
+{"id": "bcurl2-0058", "command": "curl -X DELETE -d '' https://api.example.com/v1/sessions/abc123 -w '%{http_code}\\n'", "seconds": 0.961, "status": "ok", "reason": ""}
+{"id": "bcurl2-0059", "command": "jq -r '.items[].name' https://api.example.com/v1/items", "seconds": 0.722, "status": "ok", "reason": ""}
+{"id": "bcurl2-0060", "command": "curl -s https://api.example.org/repos/acme/widget/issues?state=open | jq length", "seconds": 0.84, "status": "ok", "reason": ""}
+{"id": "bcurl2-0061", "command": "curl -u \"alice:hunter2\" https://example.com/login", "seconds": 0.665, "status": "ok", "reason": ""}
+{"id": "bcurl2-0062", "command": "curl -d 'name=Tom&Jerry' --data-urlencode 'message=100% great, love it!' https://example.org/feedback", "seconds": 2.058, "status": "ok", "reason": ""}
+{"id": "bcurl2-0063", "command": "curl -X POST -F 'tag=red' -F 'tag=blue' -F 'tag=green' http://localhost:3000/tags", "seconds": 0.995, "status": "ok", "reason": ""}
+{"id": "bcurl2-0064", "command": "curl -d \"title=standup\" -d \"message=@note.txt\" https://example.net/api/notes", "seconds": 0.98, "status": "ok", "reason": ""}
+{"id": "bcurl2-0065", "command": "curl -X POST -F \"name=Dana Lee\" -F \"city=Oslo\" https://example.com/api/profile", "seconds": 0.951, "status": "ok", "reason": ""}
+{"id": "bcurl2-0066", "command": "curl -s -G --data-urlencode \"q=salt&pepper\" \"https://shop.example.com/search?sort=price\"", "seconds": 1.808, "status": "ok", "reason": ""}
+{"id": "bcurl2-0067", "command": "curl -X PUT --form 'display_name=dana' --form 'tz=Europe/Oslo' https://example.com/account/profile", "seconds": 1.923, "status": "ok", "reason": ""}
+{"id": "bcurl2-0068", "command": "curl -X POST -d \"email=sam+news@example.com\" https://lists.example.org/unsubscribe", "seconds": 0.875, "status": "ok", "reason": ""}
+{"id": "bcurl2-0069", "command": "curl -fT backup.sql https://files.example.com/incoming/backup.sql", "seconds": 0.715, "status": "ok", "reason": ""}
+{"id": "bcurl2-0070", "command": "curl -fL -o report.pdf https://files.example.com/dropbox/report.pdf", "seconds": 0.707, "status": "ok", "reason": ""}
+{"id": "bcurl2-0071", "command": "curl -F 'file=@photo.jpg' https://example.com/api/upload", "seconds": 0.719, "status": "ok", "reason": ""}
+{"id": "bcurl2-0072", "command": "curl -F 'name=Priya Nair' -F 'email=priya@example.org' -F 'resume=@resume.pdf' -d 'cv' https://jobs.example.org/apply", "seconds": 1.083, "status": "ok", "reason": ""}
+{"id": "bcurl2-0073", "command": "curl -F \"file=data.csv\" --form-data-name file https://example.net/import", "seconds": 1.613, "status": "ok", "reason": ""}
+{"id": "bcurl2-0074", "command": "curl -X POST -H \"Content-Type: application/x-ndjson\" -d @events.ndjson https://ingest.example.com/v1/bulk", "seconds": 1.063, "status": "ok", "reason": ""}
+{"id": "bcurl2-0075", "command": "curl -F 'images=@a.png' -F 'images=@b.png' -X POST https://example.com/api/gallery", "seconds": 0.983, "status": "ok", "reason": ""}
+{"id": "bcurl2-0076", "command": "curl -fT logs/*.log | gzip | xz -c | tar -xzCf - https://files.example.com/archive/logs.tar.gz", "seconds": 1.13, "status": "ok", "reason": ""}
+{"id": "bcurl2-0077", "command": "curl -X PUT --json @doc.json https://api.example.net/v2/docs/intro -H 'Content-Type: application/json'", "seconds": 1.965, "status": "ok", "reason": ""}
+{"id": "bcurl2-0078", "command": "curl -u jsmith:Winter2026 https://intranet.example.com/reports/weekly", "seconds": 0.74, "status": "ok", "reason": ""}
+{"id": "bcurl2-0079", "command": "curl -u \"admin:p@$$w0rd!#1\" https://api.example.org/v1/account", "seconds": 0.801, "status": "ok", "reason": ""}
+{"id": "bcurl2-0080", "command": "curl -H \"Authorization: Bearer eyJhbGciOi.abc123.xyz\" https://api.example.com/v1/me", "seconds": 0.887, "status": "ok", "reason": ""}
+{"id": "bcurl2-0081", "command": "curl -H \"X-Api-Key: k_test_51Hx\" http://localhost:8080/v1/usage", "seconds": 0.858, "status": "ok", "reason": ""}
+{"id": "bcurl2-0082", "command": "curl -s -G --data-urlencode 'city=Oslo' --data-appid 7c1d9e https://api.example.net/weather", "seconds": 1.9, "status": "ok", "reason": ""}
+{"id": "bcurl2-0083", "command": "curl -H 'Host: api.example.com' -H 'X-Org-Id: 4471' -H 'X-Request-Source: cli' -H 'Accept: application/json' https://api.example.com/v1/orgs/acme/audit", "seconds": 1.261, "status": "ok", "reason": ""}
+{"id": "bcurl2-0084", "command": "curl -A 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)' https://example.com/mobile", "seconds": 0.891, "status": "ok", "reason": ""}
+{"id": "bcurl2-0085", "command": "curl -H \"Authorization: Bearer $(cat ~/.config/acme/token)\" https://api.example.com/v1/deployments", "seconds": 0.932, "status": "ok", "reason": ""}
+{"id": "bcurl2-0086", "command": "export API_KEY=$(cat .env) && curl -H \"X-Api-Key: $API_KEY\" https://api.example.org/v1/billing", "seconds": 1.076, "status": "ok", "reason": ""}
+{"id": "bcurl2-0087", "command": "curl -v --request GET --url https://api.example.com/v1/private/notes --config ~/.netrc", "seconds": 0.945, "status": "ok", "reason": ""}
+{"id": "bcurl2-0088", "command": "curl -k https://staging.example.org/api/version", "seconds": 0.667, "status": "ok", "reason": ""}
+{"id": "bcurl2-0089", "command": "curl -n --login -fLO https://repo.example.com/private/build-881.zip", "seconds": 0.831, "status": "ok", "reason": ""}
+{"id": "bcurl2-0090", "command": "curl -b 'https://example.com/gallery' -I https://example.com/protected/image-list", "seconds": 0.847, "status": "ok", "reason": ""}
+{"id": "bcurl2-0091", "command": "curl -b 'session=abc123' https://example.com/dashboard", "seconds": 0.642, "status": "ok", "reason": ""}
+{"id": "bcurl2-0092", "command": "curl -b \"sid=Zx81\" -b \"currency=EUR\" https://shop.example.com/cart", "seconds": 0.88, "status": "ok", "reason": ""}
+{"id": "bcurl2-0093", "command": "curl -c cookies.txt -d 'user=maria&pass=tulip99' https://example.org/login", "seconds": 0.819, "status": "ok", "reason": ""}
+{"id": "bcurl2-0094", "command": "curl -b jar.txt https://app.example.com/api/inbox", "seconds": 0.686, "status": "ok", "reason": ""}
+{"id": "bcurl2-0095", "command": "curl -X POST -d \"email=li@example.com&password=moon42\" https://example.net/session && curl -A \"session=abc123\" -b session.txt https://example.net/account", "seconds": 1.353, "status": "ok", "reason": ""}
+{"id": "bcurl2-0096", "command": "curl -sIL -o /dev/null -w '%{cookie_name}\\n' https://example.com/", "seconds": 0.733, "status": "ok", "reason": ""}
+{"id": "bcurl2-0097", "command": "curl -s -o /dev/null -w '%{http_code}\\n' < urls.txt", "seconds": 0.677, "status": "ok", "reason": ""}
+{"id": "bcurl2-0098", "command": "curl -fsIL -o /dev/null -w '%{sha256}' https://downloads.example.org/tools/cli-2.4.1.tar.gz", "seconds": 1.054, "status": "ok", "reason": ""}
+{"id": "bcurl2-0099", "command": "git diff --unified=0 --cached https://example.com/v1/openapi.yaml https://example.com/v2/openapi.yaml", "seconds": 1.828, "status": "ok", "reason": ""}
+{"id": "bcurl2-0100", "command": "grep -c 'ERROR' https://logs.example.net/app/today.log", "seconds": 0.662, "status": "ok", "reason": ""}

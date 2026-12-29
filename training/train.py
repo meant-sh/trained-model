@@ -188,12 +188,15 @@ def train(arguments, train_rows=None):
         "--steps-per-report", "10",
         "--steps-per-eval", str(iters),
         "--val-batches", "1",
-        "--save-every", str(iters),
+        "--save-every", str(arguments.save_every or iters),
         "--adapter-path", os.path.join(arguments.out, "adapters"),
         "--seed", str(arguments.seed),
         "--stats-file", mlx_stats_path,
         "--memory-limit-gb", str(arguments.memory_limit_gb),
     ]
+    if arguments.resume_adapter:
+        # Starts from an earlier round's adapter instead of from the base model alone.
+        command += ["--resume-adapter-file", arguments.resume_adapter]
     if model_type_of(arguments.base) == "qwen3_5":
         # Computes Qwen3.5's recurrent layer in chunks of 64 tokens. mlx-lm's
         # own training code steps through it one token at a time, which was
@@ -406,6 +409,9 @@ def parse_arguments():
                         help="stop training when MLX holds more than this, before the Mac starts to swap")
     parser.add_argument("--quant", default="Q4_K_M", help="llama-quantize type (default Q4_K_M)")
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--resume-adapter", help="adapters.safetensors of an earlier round to continue training from. "
+                        "The rank, scale and layers must match that round's.")
+    parser.add_argument("--save-every", type=int, default=0, help="also keep the adapter every this many steps (default: only the last)")
     arguments = parser.parse_args()
     arguments.out = os.path.abspath(os.path.expanduser(arguments.out))
     if arguments.base:
