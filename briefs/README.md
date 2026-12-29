@@ -13,6 +13,9 @@ These are the instructions that were given to the agents that wrote cases. They 
 | [WRITER-CURL.md](WRITER-CURL.md) | The writers of `cases/train/curlget.jsonl` and `cases/train/curlsend.jsonl`. It was written for this repository, so it uses `$REPO` and this repository's paths. |
 | [BLIND-1.md](BLIND-1.md) | The writer of the first blind set |
 | [BLIND-2.md](BLIND-2.md) | The writer of the second blind set |
+| [NEEDS.md](NEEDS.md) | Each writer of cases that need a Homebrew tool or `sudo`. It defines the `needs` and `root_setup` keys. |
+| [BLIND-BREW-1.md](BLIND-BREW-1.md) | The writer of the blind set of requests that need a Homebrew tool |
+| [BLIND-SUDO-1.md](BLIND-SUDO-1.md) | The writer of the blind set of requests that need `sudo` |
 
 The briefs use the paths of the folder the job ran in, which they call `$JOB`. Only the machine's own path was replaced, with `/path/to/job` and `/path/to/meant-sh`. Some folders have other names in this repository:
 

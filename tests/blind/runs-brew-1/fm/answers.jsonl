@@ -1,0 +1,100 @@
+{"id": "bbrew1-0001", "command": "ffmpeg -i demo.mp4 -vf \"fps=12,scale=480:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse\" demo.gif", "seconds": 1.866, "status": "ok", "reason": ""}
+{"id": "bbrew1-0002", "command": "ffmpeg -i interview.mp4 -ss 3 -t 8 -c copy clip.mp4", "seconds": 0.98, "status": "ok", "reason": ""}
+{"id": "bbrew1-0003", "command": "ffmpeg -i lecture.mp4 -vn -q:a 2 lecture.mp3", "seconds": 0.747, "status": "ok", "reason": ""}
+{"id": "bbrew1-0004", "command": "afinfo talk.mp4 | grep 'duration' | awk '{print $2}'", "seconds": 0.773, "status": "ok", "reason": ""}
+{"id": "bbrew1-0005", "command": "xdotool search \"screen-recording.mov\" window \"get_geometry\" | grep Height | awk '{print $2}'", "seconds": 1.441, "status": "ok", "reason": ""}
+{"id": "bbrew1-0006", "command": "ffmpeg -i promo.mp4 -vf \"scale=80:-1\" -c:v libx264 -pix_fmt yuv420p promo-small.mp4", "seconds": 2.341, "status": "ok", "reason": ""}
+{"id": "bbrew1-0007", "command": "ffmpeg -i podcast-intro.wav -q:a 64 podcast-intro.mp3", "seconds": 0.816, "status": "ok", "reason": ""}
+{"id": "bbrew1-0008", "command": "identify -snapshot -s 2 drone.mp4 -o thumb.png", "seconds": 0.789, "status": "ok", "reason": ""}
+{"id": "bbrew1-0009", "command": "ffmpeg -i b-roll.mp4 -vn -q:a 2 b-roll-silent.mp4", "seconds": 0.822, "status": "ok", "reason": ""}
+{"id": "bbrew1-0010", "command": "ffmpeg -i speed timelapse.mp4 -vf speed=2 -acodec copy fast.mp4", "seconds": 1.019, "status": "ok", "reason": ""}
+{"id": "bbrew1-0011", "command": "ffmpeg -i part1.mp4 -i part2.mp4 -c copy -f mp4 full.mp4", "seconds": 1.105, "status": "ok", "reason": ""}
+{"id": "bbrew1-0012", "command": "avmediainfo webinar.mkv | grep Audio", "seconds": 0.724, "status": "ok", "reason": ""}
+{"id": "bbrew1-0013", "command": "avconvert -s song.mp3 -o ringtone.mp3 -p PresetHighestQuality --start 2 --duration 3", "seconds": 1.076, "status": "ok", "reason": ""}
+{"id": "bbrew1-0014", "command": "ffmpeg -i intro.mp4 -pix_fmt yuv420p -vf 'scale=trunc(iw/2)*2:trunc(ih/2)*2' intro.webm", "seconds": 2.286, "status": "ok", "reason": ""}
+{"id": "bbrew1-0015", "command": "ffmpeg -i holiday.mov -c:v h265 -crf 30 -c:a copy holiday-hevc.mp4", "seconds": 1.121, "status": "ok", "reason": ""}
+{"id": "bbrew1-0016", "command": "imagemagick -resize 400 banner.png -set filename:out \"banner-400.png\"", "seconds": 0.977, "status": "ok", "reason": ""}
+{"id": "bbrew1-0017", "command": "for f in *.png; do sips -s format jpeg \"$f\" --out \"${f%.png}.jpg\"; done", "seconds": 0.997, "status": "ok", "reason": ""}
+{"id": "bbrew1-0018", "command": "magick -normalize scan.tiff -set gray \"0\" -set fill \"none\" -set stroke \"none\" -set opacity \"0\" scan.tiff --out scan-gray.png", "seconds": 1.408, "status": "ok", "reason": ""}
+{"id": "bbrew1-0019", "command": "sips -c 200 150 -p 50 20 screenshot.png --out crop.png", "seconds": 1.011, "status": "ok", "reason": ""}
+{"id": "bbrew1-0020", "command": "sips -s format ico -z 64 64 logo.png --out favicon.ico", "seconds": 0.855, "status": "ok", "reason": ""}
+{"id": "bbrew1-0021", "command": "cp page1.png page2.png page3.png -o scan.pdf", "seconds": 3.219, "status": "ok", "reason": ""}
+{"id": "bbrew1-0022", "command": "magick hero.jpg -define compose:none -set compose:delete-metadata hero-q60.jpg", "seconds": 1.07, "status": "ok", "reason": ""}
+{"id": "bbrew1-0023", "command": "sips -Z 100 photos/*.jpg -o thumbs/", "seconds": 0.771, "status": "ok", "reason": ""}
+{"id": "bbrew1-0024", "command": "pngcrop -d 10 -b black card.png card-bordered.png", "seconds": 0.769, "status": "ok", "reason": ""}
+{"id": "bbrew1-0025", "command": "printf \"left.png\\nmiddle.png\\nright.png\" | base64 -d > strip.png", "seconds": 0.919, "status": "ok", "reason": ""}
+{"id": "bbrew1-0026", "command": "rg --line-numbers --type f --path '*/.venv/*' --search TODO src/python/*", "seconds": 1.003, "status": "ok", "reason": ""}
+{"id": "bbrew1-0027", "command": "grep -rIlw 'deprecated_call' . | xargs basename", "seconds": 0.678, "status": "ok", "reason": ""}
+{"id": "bbrew1-0028", "command": "ripgrep --count -l 'ERROR' logs/*", "seconds": 0.78, "status": "ok", "reason": ""}
+{"id": "bbrew1-0029", "command": "ripgrep -i \"^[0-9]{1,3}\\.{{3}}\\{[0-9]{1,3}\\]\\{,1,\\}\" access.log | grep -o '^[0-9]{1,3}\\.{{3}}\\{[0-9]{1,3}\\]\\{,1,\\}'", "seconds": 1.596, "status": "ok", "reason": ""}
+{"id": "bbrew1-0030", "command": "grep -rinw --include='*.yaml' 'timeout' .", "seconds": 0.727, "status": "ok", "reason": ""}
+{"id": "bbrew1-0031", "command": "rg -n --show-context 'parse_config' src | head -2", "seconds": 0.95, "status": "ok", "reason": ""}
+{"id": "bbrew1-0032", "command": "rg --type f --path src/** --header SPDX-License-Identifier", "seconds": 0.804, "status": "ok", "reason": ""}
+{"id": "bbrew1-0033", "command": "fd -t -1 . -type f -name \"*.log\" -size +1M", "seconds": 0.811, "status": "ok", "reason": ""}
+{"id": "bbrew1-0034", "command": "fd --time-interval 2d -0 --type f --print0 .", "seconds": 1.34, "status": "ok", "reason": ""}
+{"id": "bbrew1-0035", "command": "fd -0 -type f -name '.DS_Store' -delete", "seconds": 0.76, "status": "ok", "reason": ""}
+{"id": "bbrew1-0036", "command": "find . -type f -name '*.test.js' -o -name '*.spec.js'", "seconds": 0.9, "status": "ok", "reason": ""}
+{"id": "bbrew1-0037", "command": "fd -t .tmp cache/ | xargs -i mv {} ~/trash-tmp/", "seconds": 0.977, "status": "ok", "reason": ""}
+{"id": "bbrew1-0038", "command": "yq -i '.image.tag = \"2.4.1\"' values.yaml", "seconds": 0.889, "status": "ok", "reason": ""}
+{"id": "bbrew1-0039", "command": "ruby -ryaml -rjson -e 'puts JSON.pretty_generate(YAML.load_file(\"config.yaml\"))' > config.json", "seconds": 1.033, "status": "ok", "reason": ""}
+{"id": "bbrew1-0040", "command": "yq 'for service in $(grep -A 1 -B 1 \"services:\" docker-compose.yml\"); do print($service); done' docker-compose.yml", "seconds": 1.464, "status": "ok", "reason": ""}
+{"id": "bbrew1-0041", "command": "grep -r 'spec.replicas' deployment.yaml", "seconds": 0.73, "status": "ok", "reason": ""}
+{"id": "bbrew1-0042", "command": "yq -s '. * = .' overrides.yaml base.yaml > merged.yaml", "seconds": 0.951, "status": "ok", "reason": ""}
+{"id": "bbrew1-0043", "command": "ruby -ryaml -rjson -e 'puts JSON.parse(File.read(\"settings.json\")).to_yaml' > settings.yaml", "seconds": 0.944, "status": "ok", "reason": ""}
+{"id": "bbrew1-0044", "command": "mlr --field 4 --sort -k4,4 -t, sales.csv | head -n 3", "seconds": 1.099, "status": "ok", "reason": ""}
+{"id": "bbrew1-0045", "command": "ruby -rcsv -rjson -e 'puts JSON.pretty_generate(CSV.read(\"people.csv\", headers: true).map(&:to_h))' > people.json", "seconds": 1.174, "status": "ok", "reason": ""}
+{"id": "bbrew1-0046", "command": "awk -F, 'NR>1 {s[$2]+=$3} END {for (k in s) print k \",\" s[k]}' orders.csv", "seconds": 1.231, "status": "ok", "reason": ""}
+{"id": "bbrew1-0047", "command": "cut -d',' -f1,2,3,4- employees.csv > employees-clean.csv", "seconds": 0.825, "status": "ok", "reason": ""}
+{"id": "bbrew1-0048", "command": "mlr --column-list inventory.csv | head -n 10 | column -t -s, inventory.csv", "seconds": 1.077, "status": "ok", "reason": ""}
+{"id": "bbrew1-0049", "command": "ruby -rcsv -e 'CSV.foreach(\"books.tsv\", col_sep: \"\\t\") { |r| puts r.to_csv }' > books.csv", "seconds": 1.166, "status": "ok", "reason": ""}
+{"id": "bbrew1-0050", "command": "miller -t items.csv {OFS=,} {$2*$3} > items-total.csv", "seconds": 1.164, "status": "ok", "reason": ""}
+{"id": "bbrew1-0051", "command": "pandoc README.md -o README.docx", "seconds": 1.004, "status": "ok", "reason": ""}
+{"id": "bbrew1-0052", "command": "pandoc notes.md --toc -o notes.html", "seconds": 0.803, "status": "ok", "reason": ""}
+{"id": "bbrew1-0053", "command": "pandoc report.docx -t gfm -o report.md", "seconds": 0.66, "status": "ok", "reason": ""}
+{"id": "bbrew1-0054", "command": "pandoc chapter1.md chapter2.md chapter3.md -o book.epub --title \"Field Notes\"", "seconds": 0.927, "status": "ok", "reason": ""}
+{"id": "bbrew1-0055", "command": "cat scores.csv | grep -v \"#\" | awk '{print $1}' > scores.md", "seconds": 0.964, "status": "ok", "reason": ""}
+{"id": "bbrew1-0056", "command": "head -n 4 report.pdf > excerpt.pdf", "seconds": 0.656, "status": "ok", "reason": ""}
+{"id": "bbrew1-0057", "command": "pspdf merge -i cover.pdf -o final.pdf body.pdf", "seconds": 0.808, "status": "ok", "reason": ""}
+{"id": "bbrew1-0058", "command": "zip -er contract-locked.pdf contract.pdf hunter22 256-bit-aes", "seconds": 0.749, "status": "ok", "reason": ""}
+{"id": "bbrew1-0059", "command": "osascript -l JavaScript -e 'ObjC.import(\"PDFKit\"); function run(a) { return $.PDFDocument.alloc.initWithURL($.NSURL.fileURLWithPath(a[0])).page[2].delete(); $.PDFDocument.alloc.initWithURL($.NSURL.fileURLWithPath(a[0])).write(); }' handout.pdf > handout-fixed.pdf", "seconds": 1.847, "status": "ok", "reason": ""}
+{"id": "bbrew1-0060", "command": "osascript -l JavaScript -e 'ObjC.import(\"PDFKit\"); function run(a) { return $.PDFDocument.alloc.initWithURL($.NSURL.fileURLWithPath(a[0])).text()}' invoice.pdf > invoice.txt", "seconds": 1.219, "status": "ok", "reason": ""}
+{"id": "bbrew1-0061", "command": "mdls -raw -name kMDItemNumberOfPages thesis.pdf", "seconds": 0.62, "status": "ok", "reason": ""}
+{"id": "bbrew1-0062", "command": "sips -s format png poster.pdf --out flyer.png", "seconds": 0.643, "status": "ok", "reason": ""}
+{"id": "bbrew1-0063", "command": "pdfinfo -author whitepaper.pdf", "seconds": 0.575, "status": "ok", "reason": ""}
+{"id": "bbrew1-0064", "command": "7z a project.7z -tzip -ptr33house project --encrypt", "seconds": 0.846, "status": "ok", "reason": ""}
+{"id": "bbrew1-0065", "command": "mkdir -p restored && tar -xf backup.7z -C restored", "seconds": 0.675, "status": "ok", "reason": ""}
+{"id": "bbrew1-0066", "command": "unzip -p assets.7z", "seconds": 0.496, "status": "ok", "reason": ""}
+{"id": "bbrew1-0067", "command": "zstd -19 -k dump.sql", "seconds": 0.967, "status": "ok", "reason": ""}
+{"id": "bbrew1-0068", "command": "gunzip events.jsonl.zst", "seconds": 0.579, "status": "ok", "reason": ""}
+{"id": "bbrew1-0069", "command": "tar -cJf logs.tar.zst logs", "seconds": 0.692, "status": "ok", "reason": ""}
+{"id": "bbrew1-0070", "command": "npm run build", "seconds": 0.723, "status": "ok", "reason": ""}
+{"id": "bbrew1-0071", "command": "DEBUG=1 node server.js --port 8080", "seconds": 0.732, "status": "ok", "reason": ""}
+{"id": "bbrew1-0072", "command": "jq -r '.version' package.json", "seconds": 0.613, "status": "ok", "reason": ""}
+{"id": "bbrew1-0073", "command": "npm version patch --no-git-tag-version", "seconds": 0.688, "status": "ok", "reason": ""}
+{"id": "bbrew1-0074", "command": "node --test tests", "seconds": 0.614, "status": "ok", "reason": ""}
+{"id": "bbrew1-0075", "command": "exiftool -r -delete GPS data beach.jpg -o beach.jpg", "seconds": 0.806, "status": "ok", "reason": ""}
+{"id": "bbrew1-0076", "command": "mdls IMG_2041.jpg | awk -F': ' '/Model Name/ {print $2}'", "seconds": 0.909, "status": "ok", "reason": ""}
+{"id": "bbrew1-0077", "command": "exiftool -d \"$(date +%Y-%m-%d)\" *.jpg", "seconds": 1.694, "status": "ok", "reason": ""}
+{"id": "bbrew1-0078", "command": "cwebp hero.png -o hero.webp --quality 80", "seconds": 0.835, "status": "ok", "reason": ""}
+{"id": "bbrew1-0079", "command": "dwebp sticker.webp -o sticker.png", "seconds": 0.675, "status": "ok", "reason": ""}
+{"id": "bbrew1-0080", "command": "gifsicle -O3 spinner.gif > spinner-opt.gif", "seconds": 0.82, "status": "ok", "reason": ""}
+{"id": "bbrew1-0081", "command": "count=`ffprobe -v error -select_streams v:0 -show_entries frame=count -of csv=p=1 loading.gif`", "seconds": 1.499, "status": "ok", "reason": ""}
+{"id": "bbrew1-0082", "command": "pngquant chart.png --output chart-16.png --color-depth 16", "seconds": 0.963, "status": "ok", "reason": ""}
+{"id": "bbrew1-0083", "command": "rename .jpeg .jpg *", "seconds": 0.626, "status": "ok", "reason": ""}
+{"id": "bbrew1-0084", "command": "for f in * *; do mv -n \"$f\" \"${f// /_}\"; done", "seconds": 0.932, "status": "ok", "reason": ""}
+{"id": "bbrew1-0085", "command": "rename -i 's/-[0-9]+\\.[0-9]+\\.txt$/draft-007.txt/' draft-*.txt", "seconds": 2.069, "status": "ok", "reason": ""}
+{"id": "bbrew1-0086", "command": "gsed -i --no-clobber 's/colour/color/g' docs/**/*.txt", "seconds": 1.117, "status": "ok", "reason": ""}
+{"id": "bbrew1-0087", "command": "gnu sed -i '' 1c\\# Generated file - do not edit\\nconfig.ini", "seconds": 0.921, "status": "ok", "reason": ""}
+{"id": "bbrew1-0088", "command": "gawk -CM, -F '\"' '{print $3}' contacts.csv", "seconds": 0.9, "status": "ok", "reason": ""}
+{"id": "bbrew1-0089", "command": "date -j -f %Y-%m-%d 2019-07-04 +%A", "seconds": 0.79, "status": "ok", "reason": ""}
+{"id": "bbrew1-0090", "command": "gsort -nr versions.txt", "seconds": 0.575, "status": "ok", "reason": ""}
+{"id": "bbrew1-0091", "command": "gsplit -d \"\" -b {1..100} chunk- big.csv", "seconds": 0.928, "status": "ok", "reason": ""}
+{"id": "bbrew1-0092", "command": "dos2unix scripts/*.sh", "seconds": 0.517, "status": "ok", "reason": ""}
+{"id": "bbrew1-0093", "command": "sed -i '' $'s/\\n$/\\r/' notes.txt", "seconds": 0.64, "status": "ok", "reason": ""}
+{"id": "bbrew1-0094", "command": "find . -maxdepth 2 -type d | sort", "seconds": 0.567, "status": "ok", "reason": ""}
+{"id": "bbrew1-0095", "command": "eza -l --sort=-k5 downloads", "seconds": 0.68, "status": "ok", "reason": ""}
+{"id": "bbrew1-0096", "command": "grep -v \"^$\" server.py -n 5-8", "seconds": 0.659, "status": "ok", "reason": ""}
+{"id": "bbrew1-0097", "command": "pgrep -d log -f 'gzip -k' | parallel -j 4 gzip logs/*.log", "seconds": 0.93, "status": "ok", "reason": ""}
+{"id": "bbrew1-0098", "command": "pv -L -d -o \"%T\" -o \"%P\" -e disk.img > backup/disk.img", "seconds": 0.941, "status": "ok", "reason": ""}
+{"id": "bbrew1-0099", "command": "find . -type f -name '*.sh' -exec shellcheck {} + | jq -r '.findings[]'", "seconds": 1.638, "status": "ok", "reason": ""}
+{"id": "bbrew1-0100", "command": "find bin/*.sh -type f -exec shellcheck {} +", "seconds": 0.583, "status": "ok", "reason": ""}

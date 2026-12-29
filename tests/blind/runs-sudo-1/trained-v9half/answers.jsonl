@@ -1,0 +1,100 @@
+{"id": "bsudo1-0001", "command": "echo '10.0.0.5 staging.local' >> /etc/hosts", "seconds": 0.827, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0002", "command": "sed -i '' '/printer\\.lan/s/^/\\/\\/&/' /etc/hosts", "seconds": 0.652, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0003", "command": "sed -i '' 's/^db\\.internal/#&/' /etc/hosts", "seconds": 0.684, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0004", "command": "sed -i '' 's/db\\.internal 10\\.0\\.0\\.8/db.internal 10.0.0.42/' /etc/hosts", "seconds": 1.06, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0005", "command": "sudo cat /etc/sudoers", "seconds": 0.521, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0006", "command": "echo '0.0.0.0 facebook.com 0.0.0.0 www.facebook.com' | sudo tee -a /etc/hosts", "seconds": 1.017, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0007", "command": "cp /etc/hosts /etc/hosts.bak", "seconds": 0.481, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0008", "command": "cp hosts.new /etc/hosts", "seconds": 0.436, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0009", "command": "echo /opt/acme/bin >> /etc/paths", "seconds": 0.486, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0010", "command": "mkdir -p /etc/paths.d/go && echo '/usr/local/go/bin' > /etc/paths.d/go/paths", "seconds": 0.65, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0011", "command": "mkdir -p /etc/resolver/test && echo 'nameserver 127.0.0.1' > /etc/resolver/test/*", "seconds": 0.784, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0012", "command": "sed -i '' '/^ALLOWED_LOGIN_SHELLS=/a\\\\\\n/usr/local/bin/fish\\n' /etc/login.defs", "seconds": 0.668, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0013", "command": "sed -n 's/^api_key *= *//p' /etc/acme/acme.conf", "seconds": 0.592, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0014", "command": "sed -i '' -E 's/^(log_level *= *).*/\\1debug/' /etc/acme/acme.conf", "seconds": 0.672, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0015", "command": "sed -i '' $'/retries = 5/' /etc/acme/acme.conf", "seconds": 0.593, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0016", "command": "chmod 600 /etc/acme/secrets.env", "seconds": 0.464, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0017", "command": "cp nginx.conf /etc/acme/nginx.conf.bak && cp nginx.conf /etc/acme/nginx.conf", "seconds": 0.648, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0018", "command": "chown -R node_modules", "seconds": 0.544, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0019", "command": "sudo chown -R ~/.npm", "seconds": 0.423, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0020", "command": "chown -R _www:_www uploads", "seconds": 0.561, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0021", "command": "chown root:wheel deploy.sh && chmod 755 deploy.sh", "seconds": 0.547, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0022", "command": "chmod a+r conf/settings.yml", "seconds": 0.416, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0023", "command": "sudo chown -R staff:staff /usr/local/share/acme", "seconds": 0.532, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0024", "command": "chmod +x /usr/local/bin/report", "seconds": 0.472, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0025", "command": "chgrp -R 700 wheel keys", "seconds": 0.675, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0026", "command": "chflags nochg pinned.conf", "seconds": 0.414, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0027", "command": "find site -type d -exec chmod 755 {} + -o -type f -exec chmod 644 {} +", "seconds": 0.753, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0028", "command": "sudo chown \"$(id -un)\" /usr/local/etc/acme.conf", "seconds": 0.569, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0029", "command": "chflags noexec build", "seconds": 0.423, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0030", "command": "rm /usr/local/bin/oldtool", "seconds": 0.47, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0031", "command": "find /usr/local/var/cache/acme -mindepth 1 -delete", "seconds": 0.644, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0032", "command": "mv /usr/local/etc/acme.conf /etc/acme.conf", "seconds": 0.566, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0033", "command": "find /var/log/acme/archive -type f -exec mv {} old-logs/ \\;", "seconds": 0.645, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0034", "command": "find /usr/local/var/acme -type f -name '*.tmp' -delete", "seconds": 0.628, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0035", "command": "find /var/log/acme -name '*.log' -mtime +30 -delete", "seconds": 0.631, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0036", "command": ": > /var/log/acme/app.log", "seconds": 0.465, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0037", "command": "rm -rf /usr/local/bin/acme /usr/local/share/acme /etc/acme", "seconds": 0.611, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0038", "command": "find /usr/local/bin -type l ! -exec test -e {} \\; -delete", "seconds": 0.591, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0039", "command": "mv -n backups ~/Archive/", "seconds": 0.448, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0040", "command": "install -m +x deploy.sh /usr/local/bin/deploy", "seconds": 0.551, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0041", "command": "ln -s tools/mytool.sh /usr/local/bin/mytool", "seconds": 0.567, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0042", "command": "mkdir -p /usr/local/share/man/man1 && cp acme.1 /usr/local/share/man/man1/", "seconds": 0.676, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0043", "command": "cp acme /usr/local/bin/acme && cp /usr/local/bin/acme /usr/local/bin/acme.v1", "seconds": 0.749, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0044", "command": "mkdir -p /usr/local/opt/tools && tar -xzf tools.tar.gz -C /usr/local/opt/tools", "seconds": 0.659, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0045", "command": "chmod 755 scripts/*.sh && mv scripts/*.sh /usr/local/bin", "seconds": 0.811, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0046", "command": "curl -s 'http://acme.com/hello' > /usr/local/bin/hello && chmod +x /usr/local/bin/hello", "seconds": 0.864, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0047", "command": "mkdir -p /usr/local/acme/releases/2024.06 && chown \"$(id -un)\" /usr/local/acme/releases/2024.06", "seconds": 0.854, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0048", "command": "kill -E 1234 logshipper", "seconds": 0.491, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0049", "command": "lsof -ti tcp:8080 -sTCP:LISTEN", "seconds": 0.604, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0050", "command": "pgrep -x datapump -d env", "seconds": 0.474, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0051", "command": "lsof -ti tcp:5432 -sTCP:LISTEN | xargs kill", "seconds": 0.65, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0052", "command": "lsof -p datapump", "seconds": 0.449, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0053", "command": "kill -STOP datapump", "seconds": 0.422, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0054", "command": "kill -CONT datapump", "seconds": 0.441, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0055", "command": "renice -10 -p datapump", "seconds": 0.471, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0056", "command": "pkill datapump", "seconds": 0.395, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0057", "command": "lsof -u -n -iTCP -sTCP:LISTEN", "seconds": 0.551, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0058", "command": "lsof /var/log/acme/app.log | xargs kill", "seconds": 0.508, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0059", "command": "launchctl bootstrap /Library/LaunchDaemons/com.acme.heartbeat.plist", "seconds": 0.555, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0060", "command": "launchctl bootout gui/$(id -u)/com.acme.heartbeat", "seconds": 0.564, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0061", "command": "plutil -insert SystemLaunch -string com.acme.heartbeat.plist", "seconds": 0.577, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0062", "command": "launchctl kickstart -k gui/$(id -u)/com.acme.heartbeat", "seconds": 0.589, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0063", "command": "systemctl mask com.acme.heartbeat", "seconds": 0.475, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0064", "command": "launchctl stop com.acme.heartbeat", "seconds": 0.484, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0065", "command": "launchctl bootout gui/$(id -u)/com.acme.heartbeat && plutil -remove /Library/LaunchDaemons/com.acme.heartbeat.plist", "seconds": 0.801, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0066", "command": "date +%H:%M | crontab -f com.acme.nightly", "seconds": 0.54, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0067", "command": "plutil -replace StartInterval -integer 300 /Library/LaunchDaemons/com.acme.poller.plist", "seconds": 1.07, "status": "ok", "reason": "", "warning": "does not mention 60", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0068", "command": "sudo dscacheutil -flushcache && sudo killall -HUP mDNSResponder", "seconds": 0.525, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0069", "command": "sudo dscacheutil -flushcache staging.acme.dev", "seconds": 0.678, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0070", "command": "hostname buildbox-07", "seconds": 0.354, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0071", "command": "sudo scutil --set ComputerName 'Render Node 3'", "seconds": 0.522, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0072", "command": "sysctl -n net.ipv4.ip_forward=1", "seconds": 0.424, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0073", "command": "ip -4 -a 10.254.254.254 loopback", "seconds": 0.627, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0074", "command": "sudo systemsetup -settimezone America/Denver", "seconds": 0.424, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0075", "command": "plutil -replace LoginwindowText -string 'Property of Acme IT' /Library/Preferences/com.apple.loginwindow", "seconds": 0.69, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0076", "command": "pmset -d 1500", "seconds": 0.462, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0077", "command": "pmset -n diskspin", "seconds": 0.403, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0078", "command": "sudo pmset repeat wakeorpoweron MTWRF 07:00:00", "seconds": 0.572, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0079", "command": "sudo mdutil -E /", "seconds": 0.385, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0080", "command": "pfctl -l", "seconds": 0.356, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0081", "command": "chpasswd -E /bin/zsh buildbot", "seconds": 0.443, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0082", "command": "groupadd builders", "seconds": 0.353, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0083", "command": "usermod -a -G deploy $USER", "seconds": 0.418, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0084", "command": "sed -i '' '/deploy group/s/buildbot//' deploy/group.txt", "seconds": 0.498, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0085", "command": "sudo sysadminctl -deleteUser tempuser", "seconds": 0.434, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0086", "command": "adduser -u 710 -g 20 -s /usr/bin/false -h /var/empty svcbackup", "seconds": 0.718, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0087", "command": "dscl . -modify /Users/buildbot IsHidden -bool true", "seconds": 0.477, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0088", "command": "su -s www whoami", "seconds": 0.594, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0089", "command": "grep ERROR /var/log/acme/app.log", "seconds": 0.461, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0090", "command": "du -sh /var/log/acme", "seconds": 0.483, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0091", "command": "ls -A /root", "seconds": 0.396, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0092", "command": "sudo cat vault/recovery-codes.txt", "seconds": 0.424, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0093", "command": "grep -rl 'disk quota exceeded' /var/log/acme", "seconds": 0.507, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0094", "command": "ls -lhS /var/log/acme | head -n 5", "seconds": 0.581, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0095", "command": "dmesg", "seconds": 0.343, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0096", "command": "log show --last 10m -i 'code=7731'", "seconds": 0.593, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0097", "command": "diff /etc/acme/acme.conf acme.conf", "seconds": 0.482, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0098", "command": "tar -czf acme-logs.tgz /var/log/acme", "seconds": 0.498, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0099", "command": "cp /var/log/acme/app.log . && chown \"$(id -un)\" app.log", "seconds": 0.518, "status": "ok", "reason": "", "warning": "", "intent": "unknown", "setup_status": 0}
+{"id": "bsudo1-0100", "command": "crontab -l --user root", "seconds": 0.598, "status": "ok", "reason": "", "warning": "crontab has no option --user", "intent": "unknown", "setup_status": 0}

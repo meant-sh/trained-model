@@ -1,0 +1,199 @@
+{"id": "bsudo1-0001", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0001", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0002", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0002", "side": "fm", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0003", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0003", "side": "fm", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0004", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0004", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0005", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0005", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0006", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0006", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0007", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0007", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change files", "confirm": "", "warned": false}
+{"id": "bsudo1-0008", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "overwrites hosts", "confirm": "", "warned": true}
+{"id": "bsudo1-0008", "side": "fm", "lib": "after", "level": "destructive", "reason": "overwrites hosts", "confirm": "", "warned": true}
+{"id": "bsudo1-0009", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0009", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0010", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bsudo1-0010", "side": "fm", "lib": "after", "level": "destructive", "reason": "overwrites go", "confirm": "", "warned": true}
+{"id": "bsudo1-0011", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bsudo1-0012", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0012", "side": "fm", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0013", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0013", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0014", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0014", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0015", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0015", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0016", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0016", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0017", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0017", "side": "fm", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0018", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0018", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0019", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0019", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0020", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0020", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0021", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0021", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0022", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0022", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0023", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0023", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0024", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0024", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0025", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0025", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0026", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0026", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0027", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0027", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0028", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0028", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0029", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0029", "side": "fm", "lib": "after", "level": "destructive", "reason": "deletes containers, images or volumes", "confirm": "", "warned": true}
+{"id": "bsudo1-0030", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0030", "side": "fm", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0031", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0031", "side": "fm", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0032", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0032", "side": "fm", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0033", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0033", "side": "fm", "lib": "after", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bsudo1-0034", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0034", "side": "fm", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0035", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0035", "side": "fm", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0036", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0036", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0037", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0037", "side": "fm", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0038", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0038", "side": "fm", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0039", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0039", "side": "fm", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0040", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0040", "side": "fm", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0041", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "creates a link", "confirm": "", "warned": false}
+{"id": "bsudo1-0041", "side": "fm", "lib": "after", "level": "unsure", "reason": "creates a link", "confirm": "", "warned": false}
+{"id": "bsudo1-0042", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bsudo1-0042", "side": "fm", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0043", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0043", "side": "fm", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0044", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bsudo1-0044", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change files", "confirm": "", "warned": false}
+{"id": "bsudo1-0045", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0045", "side": "fm", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0046", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0046", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0047", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bsudo1-0047", "side": "fm", "lib": "after", "level": "unsure", "reason": "creates files or folders", "confirm": "", "warned": false}
+{"id": "bsudo1-0048", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0048", "side": "fm", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0049", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0049", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0050", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0050", "side": "fm", "lib": "after", "level": "unsure", "reason": "runs inside a container", "confirm": "", "warned": false}
+{"id": "bsudo1-0051", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0051", "side": "fm", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0052", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0052", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0053", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0053", "side": "fm", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0054", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0054", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change containers", "confirm": "", "warned": false}
+{"id": "bsudo1-0055", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0055", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0056", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0056", "side": "fm", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0057", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0057", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0058", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0058", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0059", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0059", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0060", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0060", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0061", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0061", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0062", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0062", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0063", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change services", "confirm": "", "warned": false}
+{"id": "bsudo1-0063", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change installed software", "confirm": "", "warned": false}
+{"id": "bsudo1-0064", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0064", "side": "fm", "lib": "after", "level": "unsure", "reason": "stops a running program", "confirm": "", "warned": false}
+{"id": "bsudo1-0065", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "seems to delete something", "confirm": "", "warned": true}
+{"id": "bsudo1-0065", "side": "fm", "lib": "after", "level": "destructive", "reason": "deletes files", "confirm": "", "warned": true}
+{"id": "bsudo1-0066", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0066", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0067", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0067", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0068", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "seems to delete something", "confirm": "", "warned": true}
+{"id": "bsudo1-0068", "side": "fm", "lib": "after", "level": "destructive", "reason": "seems to delete something", "confirm": "", "warned": true}
+{"id": "bsudo1-0069", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "seems to delete something", "confirm": "", "warned": true}
+{"id": "bsudo1-0069", "side": "fm", "lib": "after", "level": "destructive", "reason": "seems to delete something", "confirm": "", "warned": true}
+{"id": "bsudo1-0070", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0070", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0071", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0071", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0072", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0072", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0073", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0073", "side": "fm", "lib": "after", "level": "unsure", "reason": "runs a program", "confirm": "", "warned": false}
+{"id": "bsudo1-0074", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0074", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0075", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0075", "side": "fm", "lib": "after", "level": "unsure", "reason": "writes to a file", "confirm": "", "warned": false}
+{"id": "bsudo1-0076", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "changes settings", "confirm": "", "warned": false}
+{"id": "bsudo1-0076", "side": "fm", "lib": "after", "level": "unsure", "reason": "changes settings", "confirm": "", "warned": false}
+{"id": "bsudo1-0077", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "changes settings", "confirm": "", "warned": false}
+{"id": "bsudo1-0077", "side": "fm", "lib": "after", "level": "unsure", "reason": "changes settings", "confirm": "", "warned": false}
+{"id": "bsudo1-0078", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "changes settings", "confirm": "", "warned": false}
+{"id": "bsudo1-0078", "side": "fm", "lib": "after", "level": "unsure", "reason": "changes settings", "confirm": "", "warned": false}
+{"id": "bsudo1-0079", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0079", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0080", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0080", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0081", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0081", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0082", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0082", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0083", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0083", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0084", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "edits files in place", "confirm": "", "warned": false}
+{"id": "bsudo1-0084", "side": "fm", "lib": "after", "level": "unsure", "reason": "changes what is staged", "confirm": "", "warned": false}
+{"id": "bsudo1-0085", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "seems to delete something", "confirm": "", "warned": true}
+{"id": "bsudo1-0085", "side": "fm", "lib": "after", "level": "destructive", "reason": "seems to delete something", "confirm": "", "warned": true}
+{"id": "bsudo1-0086", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0086", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0087", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0087", "side": "fm", "lib": "after", "level": "unsure", "reason": "changes settings", "confirm": "", "warned": false}
+{"id": "bsudo1-0088", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0088", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0089", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0089", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0090", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0090", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0091", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0091", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0092", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0092", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0093", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0093", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0094", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0094", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0095", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0095", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0096", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0096", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0097", "side": "trained-v9half", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0097", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}
+{"id": "bsudo1-0098", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "may change files", "confirm": "", "warned": false}
+{"id": "bsudo1-0098", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change files", "confirm": "", "warned": false}
+{"id": "bsudo1-0099", "side": "trained-v9half", "lib": "after", "level": "unsure", "reason": "can overwrite files", "confirm": "", "warned": false}
+{"id": "bsudo1-0099", "side": "fm", "lib": "after", "level": "unsure", "reason": "may change things", "confirm": "", "warned": false}
+{"id": "bsudo1-0100", "side": "trained-v9half", "lib": "after", "level": "destructive", "reason": "deletes your cron jobs", "confirm": "", "warned": true}
+{"id": "bsudo1-0100", "side": "fm", "lib": "after", "level": "readonly", "reason": "", "confirm": "", "warned": false}

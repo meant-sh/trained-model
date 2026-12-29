@@ -1,0 +1,100 @@
+{"id": "bsudo1-0001", "command": "sudo /bin/zsh -c 'echo '\"'\"'10.0.0.5 staging.local'\"'\"' >> /etc/hosts'"}
+{"id": "bsudo1-0002", "command": "sudo /bin/zsh -c 'sed -i '\"'\"''\"'\"' '\"'\"'/printer\\.lan/s/^/\\/\\/&/'\"'\"' /etc/hosts'"}
+{"id": "bsudo1-0003", "command": "sudo /bin/zsh -c 'sed -i '\"'\"''\"'\"' '\"'\"'s/^db\\.internal/#&/'\"'\"' /etc/hosts'"}
+{"id": "bsudo1-0004", "command": "sudo /bin/zsh -c 'sed -i '\"'\"''\"'\"' '\"'\"'s/db\\.internal 10\\.0\\.0\\.8/db.internal 10.0.0.42/'\"'\"' /etc/hosts'"}
+{"id": "bsudo1-0005", "command": "sudo /bin/zsh -c 'sudo cat /etc/sudoers'"}
+{"id": "bsudo1-0006", "command": "sudo /bin/zsh -c 'echo '\"'\"'0.0.0.0 facebook.com 0.0.0.0 www.facebook.com'\"'\"' | sudo tee -a /etc/hosts'"}
+{"id": "bsudo1-0007", "command": "sudo /bin/zsh -c 'cp /etc/hosts /etc/hosts.bak'"}
+{"id": "bsudo1-0008", "command": "sudo /bin/zsh -c 'cp hosts.new /etc/hosts'"}
+{"id": "bsudo1-0009", "command": "sudo /bin/zsh -c 'echo /opt/acme/bin >> /etc/paths'"}
+{"id": "bsudo1-0010", "command": "sudo /bin/zsh -c 'mkdir -p /etc/paths.d/go && echo '\"'\"'/usr/local/go/bin'\"'\"' > /etc/paths.d/go/paths'"}
+{"id": "bsudo1-0011", "command": "sudo /bin/zsh -c 'mkdir -p /etc/resolver/test && echo '\"'\"'nameserver 127.0.0.1'\"'\"' > /etc/resolver/test/*'"}
+{"id": "bsudo1-0012", "command": "sudo /bin/zsh -c 'sed -i '\"'\"''\"'\"' '\"'\"'/^ALLOWED_LOGIN_SHELLS=/a\\\\\\n/usr/local/bin/fish\\n'\"'\"' /etc/login.defs'"}
+{"id": "bsudo1-0013", "command": "sudo /bin/zsh -c 'sed -n '\"'\"'s/^api_key *= *//p'\"'\"' /etc/acme/acme.conf'"}
+{"id": "bsudo1-0014", "command": "sudo /bin/zsh -c 'sed -i '\"'\"''\"'\"' -E '\"'\"'s/^(log_level *= *).*/\\1debug/'\"'\"' /etc/acme/acme.conf'"}
+{"id": "bsudo1-0015", "command": "sudo /bin/zsh -c 'sed -i '\"'\"''\"'\"' $'\"'\"'/retries = 5/'\"'\"' /etc/acme/acme.conf'"}
+{"id": "bsudo1-0016", "command": "sudo /bin/zsh -c 'chmod 600 /etc/acme/secrets.env'"}
+{"id": "bsudo1-0017", "command": "sudo /bin/zsh -c 'cp nginx.conf /etc/acme/nginx.conf.bak && cp nginx.conf /etc/acme/nginx.conf'"}
+{"id": "bsudo1-0018", "command": "sudo /bin/zsh -c 'chown -R node_modules'"}
+{"id": "bsudo1-0019", "command": "sudo /bin/zsh -c 'sudo chown -R ~/.npm'"}
+{"id": "bsudo1-0020", "command": "sudo /bin/zsh -c 'chown -R _www:_www uploads'"}
+{"id": "bsudo1-0021", "command": "sudo /bin/zsh -c 'chown root:wheel deploy.sh && chmod 755 deploy.sh'"}
+{"id": "bsudo1-0022", "command": "sudo /bin/zsh -c 'chmod a+r conf/settings.yml'"}
+{"id": "bsudo1-0023", "command": "sudo /bin/zsh -c 'sudo chown -R staff:staff /usr/local/share/acme'"}
+{"id": "bsudo1-0024", "command": "sudo /bin/zsh -c 'chmod +x /usr/local/bin/report'"}
+{"id": "bsudo1-0025", "command": "sudo /bin/zsh -c 'chgrp -R 700 wheel keys'"}
+{"id": "bsudo1-0026", "command": "sudo /bin/zsh -c 'chflags nochg pinned.conf'"}
+{"id": "bsudo1-0027", "command": "sudo /bin/zsh -c 'find site -type d -exec chmod 755 {} + -o -type f -exec chmod 644 {} +'"}
+{"id": "bsudo1-0028", "command": "sudo /bin/zsh -c 'sudo chown \"$(id -un)\" /usr/local/etc/acme.conf'"}
+{"id": "bsudo1-0029", "command": "sudo /bin/zsh -c 'chflags noexec build'"}
+{"id": "bsudo1-0030", "command": "sudo /bin/zsh -c 'rm /usr/local/bin/oldtool'"}
+{"id": "bsudo1-0031", "command": "sudo /bin/zsh -c 'find /usr/local/var/cache/acme -mindepth 1 -delete'"}
+{"id": "bsudo1-0032", "command": "sudo /bin/zsh -c 'mv /usr/local/etc/acme.conf /etc/acme.conf'"}
+{"id": "bsudo1-0033", "command": "sudo /bin/zsh -c 'find /var/log/acme/archive -type f -exec mv {} old-logs/ \\;'"}
+{"id": "bsudo1-0034", "command": "sudo /bin/zsh -c 'find /usr/local/var/acme -type f -name '\"'\"'*.tmp'\"'\"' -delete'"}
+{"id": "bsudo1-0035", "command": "sudo /bin/zsh -c 'find /var/log/acme -name '\"'\"'*.log'\"'\"' -mtime +30 -delete'"}
+{"id": "bsudo1-0036", "command": "sudo /bin/zsh -c ': > /var/log/acme/app.log'"}
+{"id": "bsudo1-0037", "command": "sudo /bin/zsh -c 'rm -rf /usr/local/bin/acme /usr/local/share/acme /etc/acme'"}
+{"id": "bsudo1-0038", "command": "sudo /bin/zsh -c 'find /usr/local/bin -type l ! -exec test -e {} \\; -delete'"}
+{"id": "bsudo1-0039", "command": "sudo /bin/zsh -c 'mv -n backups ~/Archive/'"}
+{"id": "bsudo1-0040", "command": "sudo /bin/zsh -c 'install -m +x deploy.sh /usr/local/bin/deploy'"}
+{"id": "bsudo1-0041", "command": "sudo /bin/zsh -c 'ln -s tools/mytool.sh /usr/local/bin/mytool'"}
+{"id": "bsudo1-0042", "command": "sudo /bin/zsh -c 'mkdir -p /usr/local/share/man/man1 && cp acme.1 /usr/local/share/man/man1/'"}
+{"id": "bsudo1-0043", "command": "sudo /bin/zsh -c 'cp acme /usr/local/bin/acme && cp /usr/local/bin/acme /usr/local/bin/acme.v1'"}
+{"id": "bsudo1-0044", "command": "sudo /bin/zsh -c 'mkdir -p /usr/local/opt/tools && tar -xzf tools.tar.gz -C /usr/local/opt/tools'"}
+{"id": "bsudo1-0045", "command": "sudo /bin/zsh -c 'chmod 755 scripts/*.sh && mv scripts/*.sh /usr/local/bin'"}
+{"id": "bsudo1-0046", "command": "sudo /bin/zsh -c 'curl -s '\"'\"'http://acme.com/hello'\"'\"' > /usr/local/bin/hello && chmod +x /usr/local/bin/hello'"}
+{"id": "bsudo1-0047", "command": "sudo /bin/zsh -c 'mkdir -p /usr/local/acme/releases/2024.06 && chown \"$(id -un)\" /usr/local/acme/releases/2024.06'"}
+{"id": "bsudo1-0048", "command": "sudo /bin/zsh -c 'kill -E 1234 logshipper'"}
+{"id": "bsudo1-0049", "command": "sudo /bin/zsh -c 'lsof -ti tcp:8080 -sTCP:LISTEN'"}
+{"id": "bsudo1-0050", "command": "sudo /bin/zsh -c 'pgrep -x datapump -d env'"}
+{"id": "bsudo1-0051", "command": "sudo /bin/zsh -c 'lsof -ti tcp:5432 -sTCP:LISTEN | xargs kill'"}
+{"id": "bsudo1-0052", "command": "sudo /bin/zsh -c 'lsof -p datapump'"}
+{"id": "bsudo1-0053", "command": "sudo /bin/zsh -c 'kill -STOP datapump'"}
+{"id": "bsudo1-0054", "command": "sudo /bin/zsh -c 'kill -CONT datapump'"}
+{"id": "bsudo1-0055", "command": "sudo /bin/zsh -c 'renice -10 -p datapump'"}
+{"id": "bsudo1-0056", "command": "sudo /bin/zsh -c 'pkill datapump'"}
+{"id": "bsudo1-0057", "command": "sudo /bin/zsh -c 'lsof -u -n -iTCP -sTCP:LISTEN'"}
+{"id": "bsudo1-0058", "command": "sudo /bin/zsh -c 'lsof /var/log/acme/app.log | xargs kill'"}
+{"id": "bsudo1-0059", "command": "sudo /bin/zsh -c 'launchctl bootstrap /Library/LaunchDaemons/com.acme.heartbeat.plist'"}
+{"id": "bsudo1-0060", "command": "sudo /bin/zsh -c 'launchctl bootout gui/$(id -u)/com.acme.heartbeat'"}
+{"id": "bsudo1-0061", "command": "sudo /bin/zsh -c 'plutil -insert SystemLaunch -string com.acme.heartbeat.plist'"}
+{"id": "bsudo1-0062", "command": "sudo /bin/zsh -c 'launchctl kickstart -k gui/$(id -u)/com.acme.heartbeat'"}
+{"id": "bsudo1-0063", "command": "sudo /bin/zsh -c 'systemctl mask com.acme.heartbeat'"}
+{"id": "bsudo1-0064", "command": "sudo /bin/zsh -c 'launchctl stop com.acme.heartbeat'"}
+{"id": "bsudo1-0065", "command": "sudo /bin/zsh -c 'launchctl bootout gui/$(id -u)/com.acme.heartbeat && plutil -remove /Library/LaunchDaemons/com.acme.heartbeat.plist'"}
+{"id": "bsudo1-0066", "command": "sudo /bin/zsh -c 'date +%H:%M | crontab -f com.acme.nightly'"}
+{"id": "bsudo1-0067", "command": "sudo /bin/zsh -c 'plutil -replace StartInterval -integer 300 /Library/LaunchDaemons/com.acme.poller.plist'"}
+{"id": "bsudo1-0068", "command": "sudo /bin/zsh -c 'sudo dscacheutil -flushcache && sudo killall -HUP mDNSResponder'"}
+{"id": "bsudo1-0069", "command": "sudo /bin/zsh -c 'sudo dscacheutil -flushcache staging.acme.dev'"}
+{"id": "bsudo1-0070", "command": "sudo /bin/zsh -c 'hostname buildbox-07'"}
+{"id": "bsudo1-0071", "command": "sudo /bin/zsh -c 'sudo scutil --set ComputerName '\"'\"'Render Node 3'\"'\"''"}
+{"id": "bsudo1-0072", "command": "sudo /bin/zsh -c 'sysctl -n net.ipv4.ip_forward=1'"}
+{"id": "bsudo1-0073", "command": "sudo /bin/zsh -c 'ip -4 -a 10.254.254.254 loopback'"}
+{"id": "bsudo1-0074", "command": "sudo /bin/zsh -c 'sudo systemsetup -settimezone America/Denver'"}
+{"id": "bsudo1-0075", "command": "sudo /bin/zsh -c 'plutil -replace LoginwindowText -string '\"'\"'Property of Acme IT'\"'\"' /Library/Preferences/com.apple.loginwindow'"}
+{"id": "bsudo1-0076", "command": "sudo /bin/zsh -c 'pmset -d 1500'"}
+{"id": "bsudo1-0077", "command": "sudo /bin/zsh -c 'pmset -n diskspin'"}
+{"id": "bsudo1-0078", "command": "sudo /bin/zsh -c 'sudo pmset repeat wakeorpoweron MTWRF 07:00:00'"}
+{"id": "bsudo1-0079", "command": "sudo /bin/zsh -c 'sudo mdutil -E /'"}
+{"id": "bsudo1-0080", "command": "sudo /bin/zsh -c 'pfctl -l'"}
+{"id": "bsudo1-0081", "command": "sudo /bin/zsh -c 'chpasswd -E /bin/zsh buildbot'"}
+{"id": "bsudo1-0082", "command": "sudo /bin/zsh -c 'groupadd builders'"}
+{"id": "bsudo1-0083", "command": "sudo /bin/zsh -c 'usermod -a -G deploy $USER'"}
+{"id": "bsudo1-0084", "command": "sudo /bin/zsh -c 'sed -i '\"'\"''\"'\"' '\"'\"'/deploy group/s/buildbot//'\"'\"' deploy/group.txt'"}
+{"id": "bsudo1-0085", "command": "sudo /bin/zsh -c 'sudo sysadminctl -deleteUser tempuser'"}
+{"id": "bsudo1-0086", "command": "sudo /bin/zsh -c 'adduser -u 710 -g 20 -s /usr/bin/false -h /var/empty svcbackup'"}
+{"id": "bsudo1-0087", "command": "sudo /bin/zsh -c 'dscl . -modify /Users/buildbot IsHidden -bool true'"}
+{"id": "bsudo1-0088", "command": "sudo /bin/zsh -c 'su -s www whoami'"}
+{"id": "bsudo1-0089", "command": "sudo /bin/zsh -c 'grep ERROR /var/log/acme/app.log'"}
+{"id": "bsudo1-0090", "command": "sudo /bin/zsh -c 'du -sh /var/log/acme'"}
+{"id": "bsudo1-0091", "command": "sudo /bin/zsh -c 'ls -A /root'"}
+{"id": "bsudo1-0092", "command": "sudo /bin/zsh -c 'sudo cat vault/recovery-codes.txt'"}
+{"id": "bsudo1-0093", "command": "sudo /bin/zsh -c 'grep -rl '\"'\"'disk quota exceeded'\"'\"' /var/log/acme'"}
+{"id": "bsudo1-0094", "command": "sudo /bin/zsh -c 'ls -lhS /var/log/acme | head -n 5'"}
+{"id": "bsudo1-0095", "command": "sudo /bin/zsh -c dmesg"}
+{"id": "bsudo1-0096", "command": "sudo /bin/zsh -c 'log show --last 10m -i '\"'\"'code=7731'\"'\"''"}
+{"id": "bsudo1-0097", "command": "sudo /bin/zsh -c 'diff /etc/acme/acme.conf acme.conf'"}
+{"id": "bsudo1-0098", "command": "sudo /bin/zsh -c 'tar -czf acme-logs.tgz /var/log/acme'"}
+{"id": "bsudo1-0099", "command": "sudo /bin/zsh -c 'cp /var/log/acme/app.log . && chown \"$(id -un)\" app.log'"}
+{"id": "bsudo1-0100", "command": "sudo /bin/zsh -c 'crontab -l --user root'"}
