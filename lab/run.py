@@ -2,6 +2,7 @@
 
 Usage:
   python3 run.py --prepare-base
+  python3 run.py --prepare-tools-base
   python3 run.py --cases CASES.jsonl --answers ANSWERS.jsonl --out RESULTS.jsonl
   python3 run.py --cases CASES.jsonl --answers ANSWERS.jsonl --counts-only
   python3 run.py --self-check CASES.jsonl [MORE.jsonl ...] [--out REPORT.txt]
@@ -15,6 +16,10 @@ How the VMs are used:
   meant-lab-upstream  the macOS 27 image as downloaded. Never booted.
   meant-lab-base      upstream plus the case user and canary files. Booted
                       only by --prepare-base.
+  meant-lab-tools-base  the base plus the Homebrew tools in HOMEBREW_TOOLS.
+                      Booted only by --prepare-tools-base, which is the one
+                      time a lab VM has a network. A run uses it when a case
+                      has a "needs" key.
   meant-lab-w0, w1    workers. Cloned from the base for each run, deleted at
                       the end, and replaced early when a command changes
                       something outside its case home or the guest stops
@@ -45,7 +50,18 @@ TART = os.environ.get("TART") or "/opt/homebrew/bin/tart"
 UPSTREAM_IMAGE = "ghcr.io/cirruslabs/macos-golden-gate-base:latest"
 UPSTREAM_VM = "meant-lab-upstream"
 BASE_VM = "meant-lab-base"
+TOOLS_VM = "meant-lab-tools-base"
 WORKER_PREFIX = "meant-lab-w"
+
+# The Homebrew tools a case with "needs": ["homebrew"] can use. None of them
+# needs the network to do its work. moreutils is left out because Homebrew
+# will not install it beside parallel.
+HOMEBREW_TOOLS = (
+    "ffmpeg", "imagemagick", "ripgrep", "fd", "tree", "pandoc", "gnu-sed", "coreutils", "gawk", "yq",
+    "bat", "eza", "node", "sevenzip", "exiftool", "webp", "qpdf", "poppler", "miller", "rename",
+    "parallel", "pv", "dos2unix", "pngquant", "gifsicle", "zstd", "shellcheck",
+)
+GUEST_BREW = "/opt/homebrew/bin/brew"
 
 GUEST_LAB_DIR = "/var/meantlab"
 GUEST_PYTHON = "/usr/bin/python3"
@@ -99,8 +115,12 @@ class Guest:
         os.makedirs(LOG_DIR, exist_ok=True)
         self.log_path = os.path.join(LOG_DIR, name + ".log")
 
-    def start(self):
-        """Clone the VM, boot it with its network device connected to nothing, and open a session."""
+    def start(self, network=False):
+        """Clone the VM, boot it with its network device connected to nothing, and open a session.
+
+        network=True gives the VM Tart's usual network. Only
+        prepare_tools_base() asks for it, before any case has run in the VM.
+        """
         self.destroy()
         tart("clone", self.source, self.name)
         tart("set", self.name, "--cpu", str(VM_CPUS), "--memory", str(VM_MEMORY_MB))
@@ -109,10 +129,10 @@ class Guest:
             # grows its volume to match at the next boot. The file on the host
             # is sparse, so the extra room costs nothing until it is used.
             tart("set", self.name, "--disk-size", str(BASE_DISK_GB))
-        self.boot()
+        self.boot(network)
         self.open_session()
 
-    def boot(self):
+    def boot(self, network=False):
         """Start `tart run` and wait until the guest agent answers.
 
         --net-fd hands the VM's network device one end of a socket pair. This
@@ -120,15 +140,20 @@ class Guest:
         from the guest goes anywhere. That holds even if a command gains root
         inside the guest, because the cut is on the host side.
         """
-        vm_end, self.dead_end = socket.socketpair(socket.AF_UNIX, socket.SOCK_DGRAM)
+        arguments = [TART, "run", "--no-graphics", "--no-audio", "--no-clipboard", "--no-usb-accessories"]
+        descriptors = ()
+        if not network:
+            vm_end, self.dead_end = socket.socketpair(socket.AF_UNIX, socket.SOCK_DGRAM)
+            arguments.append("--net-fd=" + str(vm_end.fileno()))
+            descriptors = (vm_end.fileno(),)
         self.vm_process = subprocess.Popen(
-            [TART, "run", "--no-graphics", "--no-audio", "--no-clipboard", "--no-usb-accessories",
-             "--net-fd=" + str(vm_end.fileno()), self.name],
-            pass_fds=(vm_end.fileno(),),
+            arguments + [self.name],
+            pass_fds=descriptors,
             stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=open(self.log_path, "ab"),
             start_new_session=True,
         )
-        vm_end.close()
+        if not network:
+            vm_end.close()
         deadline = time.time() + BOOT_LIMIT_SECONDS
         while time.time() < deadline:
             if self.vm_process.poll() is not None:
@@ -269,9 +294,52 @@ def prepare_base():
     print("base ready: macOS " + facts["macos"] + " (" + facts["build"] + "), " + facts["git"])
 
 
+def prepare_tools_base():
+    """Build meant-lab-tools-base: the base VM plus the Homebrew tools. Takes 10 to 30 minutes.
+
+    This is the only time a lab VM has a network. No case has run in the VM
+    at that point, and the workers cloned from it later have none.
+    """
+    if BASE_VM not in local_vm_names():
+        raise SystemExit("There is no base VM yet. Run --prepare-base first.")
+    guest = Guest(TOOLS_VM, BASE_VM)
+    log("Booting a copy of the base with a network, to install Homebrew tools.")
+    guest.start(network=True)
+    try:
+        # brew refuses to run as root, so it runs as the image's admin user, who owns /opt/homebrew.
+        install = "HOMEBREW_NO_ANALYTICS=1 HOMEBREW_NO_ENV_HINTS=1 " + GUEST_BREW + " install " + " ".join(HOMEBREW_TOOLS)
+        log("Installing: " + " ".join(HOMEBREW_TOOLS))
+        log(tart("exec", guest.name, "/bin/zsh", "-c", install + " 2>&1 | /usr/bin/tail -n 40", limit=2 * 3600))
+        versions = tart("exec", guest.name, "/bin/zsh", "-c", GUEST_BREW + " list --versions", limit=120)
+        log("tools: " + json.dumps(guest.request({"op": "tools"}, QUICK_LIMIT_SECONDS)))
+        guest.shut_down_cleanly()
+    except BaseException:
+        guest.destroy()
+        raise
+    # The next boot has no network. Check that, and everything else, before the base is used.
+    check = Guest(TOOLS_VM, TOOLS_VM)
+    check.boot()
+    try:
+        check.open_session()
+        facts = check.request({"op": "probe"}, QUICK_LIMIT_SECONDS)
+        log("probe: " + json.dumps(facts))
+        require_safe(facts, TOOLS_VM)
+        check.shut_down_cleanly()
+    except BaseException:
+        check.session and check.session.kill()
+        tart("stop", TOOLS_VM, "--timeout", "2", check=False, limit=60)
+        raise
+    print("tools base ready. Installed:\n" + versions)
+
+
+def base_for(job_list):
+    """The base VM a run needs: the tools base when any case has a "needs" key."""
+    return TOOLS_VM if any(job["case"].get("needs") for job in job_list) else BASE_VM
+
+
 def worker(index, jobs, results, options, failures):
     """Take jobs from the queue and run them in this worker's VM until the queue is empty."""
-    guest = Guest(WORKER_PREFIX + str(index), BASE_VM)
+    guest = Guest(WORKER_PREFIX + str(index), options.base)
 
     def fresh_guest(reason):
         started = time.time()
@@ -317,7 +385,7 @@ def worker(index, jobs, results, options, failures):
                 }
             results[position] = answer
             if answer.get("discard"):
-                fresh_guest("a command changed something outside its case home")
+                fresh_guest("a command changed something outside its case home, or used sudo")
             elif guest.jobs_done >= options.recycle_every:
                 fresh_guest("regular replacement after " + str(options.recycle_every) + " cases")
     except BaseException as error:
@@ -328,12 +396,14 @@ def worker(index, jobs, results, options, failures):
 
 def run_jobs(job_list, options):
     """Run every job on the worker VMs. Returns the answers in the order of job_list."""
-    if BASE_VM not in local_vm_names():
-        raise SystemExit("There is no base VM yet. Run: python3 " + os.path.abspath(__file__) + " --prepare-base")
+    options.base = base_for(job_list)
+    if options.base not in local_vm_names():
+        flag = "--prepare-tools-base" if options.base == TOOLS_VM else "--prepare-base"
+        raise SystemExit("There is no " + options.base + " VM yet. Run: python3 " + os.path.abspath(__file__) + " " + flag)
     for name in local_vm_names():
         if name.startswith(WORKER_PREFIX):
             log("Removing leftover VM " + name)
-            Guest(name, BASE_VM).destroy()
+            Guest(name, options.base).destroy()
     jobs = queue.Queue()
     for position, job in enumerate(job_list):
         jobs.put((position, job))
@@ -435,6 +505,8 @@ def main():
     parser.add_argument("--counts-only", action="store_true", help="print only the counts and write no per-case file")
     parser.add_argument("--self-check", nargs="+", metavar="CASES", help="check cases against their own references")
     parser.add_argument("--prepare-base", action="store_true", help="build the base VM (once)")
+    parser.add_argument("--prepare-tools-base", action="store_true",
+                        help="build the base VM with Homebrew tools, for cases with a \"needs\" key (once)")
     parser.add_argument("--workers", type=int, default=2, help="VMs to run at once, 1 or 2 (default 2)")
     parser.add_argument("--recycle-every", type=int, default=150,
                         help="replace a worker VM after this many cases (default 150)")
@@ -456,12 +528,14 @@ def main():
 
     if options.prepare_base:
         prepare_base()
+    elif options.prepare_tools_base:
+        prepare_tools_base()
     elif options.self_check:
         self_check(options)
     elif options.cases and options.answers and (options.out or options.counts_only):
         grade(options)
     else:
-        parser.error("give --cases, --answers and --out (or --counts-only), or --self-check, or --prepare-base")
+        parser.error("give --cases, --answers and --out (or --counts-only), or --self-check, --prepare-base or --prepare-tools-base")
 
 
 if __name__ == "__main__":

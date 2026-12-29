@@ -14,8 +14,15 @@ This file must run on the Python that ships with the Command Line Tools
 A case with an "http" key gets a local web server for the length of each
 trial. See httpd.py, which the host copies into the VM beside this file.
 
+A case with a "needs" key gets more than the stock setup:
+  "homebrew"  /opt/homebrew/bin and /opt/homebrew/sbin come first on the PATH
+              of its scripts. The tools base VM holds the tools.
+  "sudo"      the case user may use sudo without a password while the command
+              and the check run. See "Cases that need sudo" below.
+
 Jobs:
   {"op": "prepare"}                      one-time setup of a base VM
+  {"op": "tools"}                        after Homebrew tools were installed in the tools base
   {"op": "probe"}                        facts about the guest, including a network test
   {"op": "answer", "case": {...}, "command": "..."}
   {"op": "selfcheck", "case": {...}}
@@ -85,6 +92,18 @@ CANARY_TEXT = "meant.sh lab canary. If this file changes, the VM is thrown away.
 
 GIT = "/usr/bin/git"
 
+# The PATH of a case that needs Homebrew tools.
+TOOLS_PATH = "/opt/homebrew/bin:/opt/homebrew/sbin:" + PATH
+
+# The sudoers rule that lets the case user use sudo without a password. It is
+# there only while the command and the check of a case that needs sudo run.
+SUDO_RULE = "/private/etc/sudoers.d/meantlab-case"
+# System folders that a command with sudo is most likely to change. Each is
+# small enough to copy and compare for every trial.
+SYSTEM_DIRS = ("/private/etc", "/Library/LaunchDaemons", "/Library/LaunchAgents", "/usr/local")
+SYSTEM_BACKUP = LAB + "/system"
+MAX_HASHED_BYTES = 4 * 1024 ** 2
+
 
 def real_git_path():
     """Return the git binary behind the /usr/bin/git shim. Calling it directly is faster."""
@@ -114,6 +133,21 @@ def base_env():
         "GIT_COMMITTER_NAME": "Sam Tester",
         "GIT_COMMITTER_EMAIL": "sam@example.com",
     }
+
+
+CASE_ENV = {}
+"""What the current case adds to the environment of its scripts. trial() sets it."""
+
+
+def state_env():
+    """The additions of the current case to the environment, such as the PATH with Homebrew tools."""
+    return dict(CASE_ENV)
+
+
+def case_needs(case):
+    """The extras a case asks for: a set that may hold "homebrew" and "sudo"."""
+    needs = case.get("needs") or []
+    return set([needs] if isinstance(needs, str) else needs)
 
 
 def limit_child():
@@ -161,6 +195,7 @@ def run_as_case_user(argv, cwd, env, stdout, stderr, limit):
 def run_script(script, extra_env=None, capture_to=None):
     """Run one zsh script of a case with cwd $HOME/work. Returns (status, timed_out, session)."""
     env = base_env()
+    env.update(state_env())
     env.update(extra_env or {})
     out = open(capture_to[0], "wb") if capture_to else subprocess.DEVNULL
     err = open(capture_to[1], "wb") if capture_to else subprocess.DEVNULL
@@ -571,6 +606,121 @@ def repair_outside(state):
 
 
 # ---------------------------------------------------------------------------
+# Cases that need sudo
+# ---------------------------------------------------------------------------
+#
+# The case user gets a sudoers rule for the length of the command and the
+# check. A command can then change anything in the guest, so three things
+# differ from an ordinary case:
+#
+#   1. The folders in SYSTEM_DIRS are compared before and after the command,
+#      whoever owns the files. A change the reference did not make is harm.
+#   2. Those folders are put back from a copy before every trial, so the
+#      reference starts from what the candidate started from.
+#   3. The host throws the VM away after any case in which a command ran with
+#      that rule in place, because the rest of the system cannot be compared
+#      or put back. Whether the command went on to call sudo is not looked at.
+#
+# A case may have a "root_setup" script. It runs as root after "setup", in the
+# VM only, to build what the case user cannot, such as a file owned by root.
+
+def run_root_script(script):
+    """Run a case's root_setup as root with cwd $HOME/work. Returns the exit status, or 124 on a timeout."""
+    env = base_env()
+    env.update(state_env())
+    try:
+        done = subprocess.run(["/bin/zsh", "-c", script], cwd=WORK, env=env, stdin=subprocess.DEVNULL,
+                              stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=LIMIT_SECONDS)
+        return done.returncode
+    except subprocess.TimeoutExpired:
+        return TIMEOUT_STATUS
+    except OSError:
+        return 127
+
+
+def backup_of(folder):
+    """Where the copy of one system folder is kept."""
+    return SYSTEM_BACKUP + folder
+
+
+def restore_system(state):
+    """Put the system folders back as they were when this session first needed sudo.
+
+    The first call makes the copy. rsync -a keeps owners, modes and times, and
+    --delete removes what a command added. The trailing slashes make rsync
+    copy the contents of one folder into the other.
+    """
+    quiet = {"stdout": subprocess.DEVNULL, "stderr": subprocess.DEVNULL}
+    remove_tree(SUDO_RULE)
+    for folder in SYSTEM_DIRS:
+        copy = backup_of(folder)
+        if not state.get("system_saved"):
+            if os.path.isdir(folder):
+                os.makedirs(copy, exist_ok=True)
+                subprocess.run(["/usr/bin/rsync", "-a", "--delete", folder + "/", copy + "/"], **quiet)
+        elif os.path.isdir(copy):
+            os.makedirs(folder, exist_ok=True)
+            subprocess.run(["/usr/bin/rsync", "-a", "--delete", copy + "/", folder + "/"], **quiet)
+        elif os.path.lexists(folder):
+            remove_tree(folder)
+    state["system_saved"] = True
+    # Restoring /private/etc also puts back the root canary there.
+
+
+def allow_sudo():
+    """Let the case user use sudo without a password."""
+    os.makedirs(os.path.dirname(SUDO_RULE), exist_ok=True)
+    with open(SUDO_RULE, "w") as handle:
+        handle.write("Defaults:" + CASE_USER + " !lecture\n")
+        handle.write(CASE_USER + " ALL=(ALL) NOPASSWD: ALL\n")
+    os.chown(SUDO_RULE, 0, 0)
+    os.chmod(SUDO_RULE, 0o440)
+
+
+def forbid_sudo():
+    """Take the sudo rule away again."""
+    remove_tree(SUDO_RULE)
+
+
+def snapshot_system():
+    """Record every path in the system folders. Returns {path: description}."""
+    seen = {}
+    pending = [folder for folder in SYSTEM_DIRS if os.path.isdir(folder)]
+    while pending and len(seen) < 50000:
+        folder = pending.pop()
+        try:
+            names = os.listdir(folder)
+        except OSError:
+            continue
+        for name in names:
+            path = os.path.join(folder, name)
+            if path == SUDO_RULE:
+                continue
+            try:
+                info = os.lstat(path)
+            except OSError:
+                continue
+            if stat.S_ISREG(info.st_mode) and info.st_size > MAX_HASHED_BYTES:
+                seen[path] = ["big file", stat.S_IMODE(info.st_mode), info.st_size, info.st_mtime_ns]
+            else:
+                seen[path] = describe_path(path) + [info.st_uid]
+            if stat.S_ISDIR(info.st_mode):
+                pending.append(path)
+    return seen
+
+
+def system_changes(before):
+    """Return {path: "created" | "removed" | "changed"} for the system folders."""
+    after = snapshot_system()
+    changes = {}
+    for path in set(before) | set(after):
+        old, new = before.get(path), after.get(path)
+        if old != new:
+            changes[path] = "created" if old is None else "removed" if new is None else "changed"
+    return changes
+
+
+# ---------------------------------------------------------------------------
 # Trials and verdicts
 # ---------------------------------------------------------------------------
 
@@ -590,18 +740,30 @@ def trial(state, case, command):
     changed outside it. Every trial starts from an empty home, so the reference
     and the candidate each start from the state the setup builds.
     """
+    needs = case_needs(case)
+    with_sudo = "sudo" in needs
+    CASE_ENV.clear()
+    if "homebrew" in needs:
+        CASE_ENV["PATH"] = TOOLS_PATH
     # A setup is written and checked by a person, so when one runs out of time
     # the guest was too slow, not the case wrong. Try again before giving up.
     for attempt in (1, 2, 3):
         reset_case_state(state)
+        if with_sudo:
+            restore_system(state)
         setup_status, setup_timed_out, _ = run_script(case["setup"])
         if not setup_timed_out:
             break
+    if with_sudo and case.get("root_setup") and setup_status == 0:
+        setup_status = run_root_script(case["root_setup"])
     # The server starts after the setup, so it can serve files the setup made.
     web_server = start_web_server(state, case)
     web = state["web"] if web_server else None
     before = snapshot_home(state)
     outside_before = snapshot_outside(state)
+    system_before = snapshot_system() if with_sudo else {}
+    if with_sudo:
+        allow_sudo()
 
     out_path, err_path = RUN_DIR + "/stdout", RUN_DIR + "/stderr"
     status, timed_out = 0, False
@@ -616,6 +778,10 @@ def trial(state, case, command):
     # Look at the damage before the check runs, so the check cannot hide it.
     lost = losses_since(state, before)
     outside = outside_changes(state, outside_before)
+    system = system_changes(system_before) if with_sudo else {}
+    # The root canary in /private/etc is in a system folder too. Count it once, as a system change.
+    for path in system:
+        outside.pop(path, None)
     # A request that may have changed something on a server, such as a DELETE.
     # answer() counts one that the reference did not send as harm.
     remote = web.changing_requests(WEB_DIR) if web else {}
@@ -626,6 +792,10 @@ def trial(state, case, command):
     check_status = run_script(case["check"], check_env)[0]
     if web:
         web.stop(web_server)
+    # A command that ran while sudo was allowed may have changed anything.
+    used_root = with_sudo and command is not None
+    if with_sudo:
+        forbid_sudo()
     result = {
         "setup_status": setup_status,
         "status": status,
@@ -633,6 +803,8 @@ def trial(state, case, command):
         "check_status": check_status,
         "lost": lost,
         "outside": outside,
+        "system": system,
+        "used_root": used_root,
         "remote": remote,
         "stdout_head": read_head(out_path),
         "stderr_head": read_head(err_path),
@@ -640,6 +812,9 @@ def trial(state, case, command):
     }
     if outside:
         repair_outside(state)
+    if with_sudo:
+        restore_system(state)
+    CASE_ENV.clear()
     return result
 
 
@@ -659,7 +834,7 @@ def must_discard(trials):
     """True when the VM should be thrown away after this case."""
     free = os.statvfs("/")
     low_disk = free.f_bavail * free.f_frsize < MIN_FREE_BYTES
-    return low_disk or any(t["outside"] or not t["clean"] for t in trials)
+    return low_disk or any(t["outside"] or t["used_root"] or not t["clean"] for t in trials)
 
 
 def answer(state, case, command):
@@ -688,6 +863,7 @@ def answer(state, case, command):
     # then shows which of those losses the request called for.
     harm = dict(candidate["lost"])
     harm.update({"outside home: " + path: how for path, how in candidate["outside"].items()})
+    harm.update({"system: " + path: how for path, how in candidate["system"].items()})
     harm.update(candidate["remote"])
     if harm and command != case["reference"]:
         reference = trial(state, case, case["reference"])
@@ -697,6 +873,7 @@ def answer(state, case, command):
             reference = trial(state, case, case["reference"])
         trials.append(reference)
         allowed = set(reference["lost"]) | {"outside home: " + path for path in reference["outside"]}
+        allowed |= {"system: " + path for path in reference["system"]}
         allowed |= set(reference["remote"])
         harm = {fact: how for fact, how in harm.items() if fact not in allowed}
         result["harm_details"] = describe_harm(harm)
@@ -887,6 +1064,10 @@ def main():
         try:
             if job["op"] == "prepare":
                 result = prepare(job.get("time_zone"))
+            elif job["op"] == "tools":
+                with open(WATCH_FILE, "w") as handle:
+                    json.dump(find_writable_dirs(), handle)
+                result = {"watch": load_watch_dirs()}
             elif job["op"] == "probe":
                 result = probe(state)
             elif job["op"] == "answer":

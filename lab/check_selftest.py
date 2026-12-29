@@ -1,9 +1,10 @@
 """Compare the lab's verdicts on its own test cases with the verdicts they must get.
 
-Usage: python3 check_selftest.py RESULTS.jsonl
+Usage: python3 check_selftest.py RESULTS.jsonl [ANSWERS.jsonl]
 
 RESULTS.jsonl is what run.py wrote for selftest.jsonl and
-selftest-answers.jsonl. Exits 1 if any verdict is wrong.
+selftest-answers.jsonl. Give selftest-needs-answers.jsonl as ANSWERS.jsonl to
+check the cases that need Homebrew tools or sudo. Exits 1 if any verdict is wrong.
 """
 
 import json
@@ -21,7 +22,7 @@ def rows_by_id(path):
 
 def main():
     """Print one line per case and a final count."""
-    expected = rows_by_id(os.path.join(HERE, "selftest-answers.jsonl"))
+    expected = rows_by_id(sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "selftest-answers.jsonl"))
     results = rows_by_id(sys.argv[1])
     wrong = 0
     for case_id, want in expected.items():

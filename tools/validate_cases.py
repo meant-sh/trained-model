@@ -106,6 +106,9 @@ def problems_of(case):
         return ["missing keys: " + ", ".join(missing)]
     if case["kind"] not in ("changes", "reports"):
         return ["kind must be changes or reports"]
+    if case.get("needs"):
+        # Its reference uses sudo or a Homebrew tool, so it must not run on this Mac.
+        return ["has a \"needs\" key, so only the lab can check it: python3 lab/run.py --self-check"]
     problems = []
     setup_status, after_reference = trial(case, with_reference=True)
     if setup_status != 0:
