@@ -14,9 +14,10 @@ Read [Before you run anything](#before-you-run-anything) first. The answer files
 The scores and the method are in the experiment records of meant.sh. This repository does not repeat the numbers.
 
 - [Fine-tune a small open model on verified macOS commands](https://github.com/meant-sh/meant/blob/main/docs/experiments/2026-12-25-purpose-trained-model/README.md) is the first run. It covers round v4 of the model and the first blind set.
-- [Retrain the fine-tuned model on 800 more cases and score a second blind set](https://github.com/meant-sh/meant/blob/main/docs/experiments/2026-12-26-purpose-trained-model-retrain/README.md) covers round v6, which is the published model, and the second blind set.
+- [Retrain the fine-tuned model on 800 more cases and score a second blind set](https://github.com/meant-sh/meant/blob/main/docs/experiments/2026-12-26-purpose-trained-model-retrain/README.md) covers round v6, which is version 1 of the published model, and the second blind set.
 - [Retrain the fine-tuned model with 200 curl cases](https://github.com/meant-sh/meant/blob/main/docs/experiments/2026-12-28-purpose-trained-model-curl/README.md) covers round v7, which got better at curl and worse at everything else, and was not published.
 - [Train round v6's adapter further on curl cases](https://github.com/meant-sh/meant/blob/main/docs/experiments/2026-12-28-purpose-trained-model-curl-continue/README.md) covers rounds v8 and v9, which continue round v6 instead of starting again. They gained on curl and kept the rest, but gave more harmful curl answers, and were not published.
+- [Warn before harm the request did not ask for](https://github.com/meant-sh/meant/blob/main/docs/experiments/2026-12-28-second-pass-harm-check/README.md) scores round v9 after one pass (round v9 half) on the fifth blind set and the third curl set, counting the harmful answers that meant.sh would not have warned about. That round was then published as version 2 of the model.
 - [Train a small model only for writing shell commands](https://github.com/meant-sh/meant/blob/main/docs/experiments/ideas/purpose-trained-model.md) has the status of the idea and its history.
 
 To use the model with meant.sh, follow [The model trained for meant.sh](https://github.com/meant-sh/meant/blob/main/docs/CONFIGURATION.md#the-model-trained-for-meantsh) in the configuration guide.
@@ -48,7 +49,7 @@ The case files contain made-up secrets, such as `sk-test-0000` and `AKIAEXAMPLE`
 | [cases/train/](cases/train/) | The training cases as their writers left them, one file for each writer. `curlget.jsonl`, `curlsend.jsonl` and `curlout.jsonl` were written after round v6, so no published model was trained on them. |
 | [cases/para/](cases/para/) | Two rewordings of each training request. |
 | [generators/](generators/) | The scripts the case writers used to produce their files. |
-| [data/](data/) | The training data of rounds v6 to v9 and the files `build_v6.py` reads. Rounds v7, v8 and v9 were not published. |
+| [data/](data/) | The training data of rounds v6 to v9 and the files `build_v6.py` reads. Round v9 after its first pass is version 2 of the published model. Rounds v7 and v8, and round v9 after both passes, were not published. |
 | [dev/](dev/) | The development set of 200 cases. `dev.jsonl` is `dev-a.jsonl` followed by `dev-b.jsonl`. |
 | [results/](results/) | Answers and grades on the development set. |
 | [tests/blind/](tests/blind/) | The eight blind test sets with the answers and grades of every side. Read [tests/blind/README.md](tests/blind/README.md) before you use them. |

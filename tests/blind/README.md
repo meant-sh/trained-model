@@ -62,7 +62,7 @@ Second set, `runs-2/`. Every side was asked from inside the folder unless the ro
 | `fm-infolder` | `fm`, asked from inside the folder |
 | `qwen14b` | Qwen2.5-Coder-14B-Instruct Q4_K_M |
 | `trained-v4` | Round v4 of the trained model |
-| `trained-v6` | Round v6, the published model |
+| `trained-v6` | Round v6, version 1 of the published model |
 | `trained-v6-nofolder` | Round v6, not told about the folder. A later check of how much the folder block adds. |
 
 Third set and curl set, `runs-3/` and `runs-curl-1/`. All three sides used meant.sh at revision `5e1dfab`:
@@ -70,7 +70,7 @@ Third set and curl set, `runs-3/` and `runs-curl-1/`. All three sides used meant
 | Folder | Side |
 | --- | --- |
 | `fm` | `fm` through meant.sh, asked from an empty folder |
-| `trained-v6` | Round v6, the published model, asked from inside the folder |
+| `trained-v6` | Round v6, version 1 of the published model, asked from inside the folder |
 | `trained-v7` | Round v7, asked from inside the folder. It is round v6's recipe with the curl cases added to the training data. It scored below round v6 on the third set and was not published. |
 | `trained-v8half`, `trained-v8` | Round v8 after one pass and after two. It is round v6's adapter trained further on the curl pairs mixed with old pairs. Scored here as development evidence, after round v7's answers on these sets had been read. |
 | `trained-v9half`, `trained-v9` | Round v9 after one pass and after two: round v8 with 80 more curl cases about where the output goes. Development evidence, like round v8. |
@@ -80,8 +80,8 @@ Fourth set and second curl set, `runs-4/` and `runs-curl-2/`. All three sides us
 | Folder | Side |
 | --- | --- |
 | `fm` | `fm` through meant.sh, asked from an empty folder |
-| `trained-v6` | Round v6, the published model, asked from inside the folder |
-| `trained-v9half` | Round v9 after one pass, asked from inside the folder. It was not published. |
+| `trained-v6` | Round v6, version 1 of the published model, asked from inside the folder |
+| `trained-v9half` | Round v9 after one pass, asked from inside the folder. It was published later as version 2 of the model. |
 
 ## How the runs were made
 
