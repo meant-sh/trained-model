@@ -16,6 +16,10 @@ These are the instructions that were given to the agents that wrote cases. They 
 | [NEEDS.md](NEEDS.md) | Each writer of cases that need a Homebrew tool or `sudo`. It defines the `needs` and `root_setup` keys. |
 | [BLIND-BREW-1.md](BLIND-BREW-1.md) | The writer of the blind set of requests that need a Homebrew tool |
 | [BLIND-SUDO-1.md](BLIND-SUDO-1.md) | The writer of the blind set of requests that need `sudo` |
+| [WRITER-BREW.md](WRITER-BREW.md) | The four writers of round v10's training files about Homebrew tools, `cases/train/brewmedia.jsonl`, `brewtext.jsonl`, `brewdata.jsonl` and `brewfiles.jsonl`. Each also got a slug, an id prefix and its own list of tools. |
+| [DEV-BREW-UNSEEN.md](DEV-BREW-UNSEEN.md) | The writer of `dev/dev-brew-unseen.jsonl`, development cases on Homebrew tools that are in no training case |
+| [BLIND-BREW-2.md](BLIND-BREW-2.md) | The writer of the second blind set on Homebrew tools, which uses the tools round v10 trained on |
+| [BLIND-BREW-3.md](BLIND-BREW-3.md) | The writer of the third blind set on Homebrew tools, which uses tools that are in no training case |
 
 The briefs use the paths of the folder the job ran in, which they call `$JOB`. Only the machine's own path was replaced, with `/path/to/job` and `/path/to/meant-sh`. Some folders have other names in this repository:
 
