@@ -19,10 +19,103 @@ The lab's machine has these Homebrew formulae installed, and nothing else from H
 
 ```text
 ffmpeg imagemagick ripgrep fd tree pandoc gnu-sed coreutils gawk yq bat eza node sevenzip exiftool
-webp qpdf poppler miller rename parallel pv dos2unix pngquant gifsicle zstd shellcheck
+webp qpdf poppler miller rename parallel pv dos2unix pngquant gifsicle zstd shellcheck jo gron
+xmlstarlet tidy-html5 datamash sd hexyl the_silver_searcher ugrep fdupes jdupes detox pigz xz lz4
+brotli unar optipng jpegoptim oxipng librsvg ghostscript sox lame flac opus-tools media-info
+graphviz gnuplot cloc shfmt figlet lowdown html2text pdfgrep jhead exiv2 dateutils git-delta pwgen
+qrencode gnu-tar findutils grep diffutils tesseract enscript uchardet dasel mupdf-tools tokei ack
+wdiff colordiff csvkit hyperfine
 ```
 
-Their commands include `ffmpeg`, `ffprobe`, `magick`, `rg`, `fd`, `tree`, `pandoc`, `gsed`, the `g`-prefixed coreutils such as `gdate` and `gsort`, `gawk`, `yq`, `bat`, `eza`, `node`, `npm`, `npx`, `7zz`, `exiftool`, `cwebp`, `dwebp`, `qpdf`, `pdftotext`, `pdfinfo`, `mlr`, `rename`, `parallel`, `pv`, `dos2unix`, `unix2dos`, `pngquant`, `gifsicle`, `zstd` and `shellcheck`. The versions are the current ones from Homebrew on the day the machine was built. They are listed at the end of this file.
+Each formula brings these commands. The versions are the current ones from Homebrew on the day the machine was built. They are listed at the end of this file.
+
+```text
+ffmpeg: ffmpeg ffprobe
+imagemagick: magick
+ripgrep: rg
+fd: fd
+tree: tree
+pandoc: pandoc
+gnu-sed: gsed
+coreutils: the g-prefixed commands such as gdate, gsort, gnumfmt, gshuf, gsplit
+gawk: gawk
+yq: yq
+bat: bat
+eza: eza
+node: node npm npx
+sevenzip: 7z 7za 7zr 7zz
+exiftool: exiftool
+webp: cwebp dwebp gif2webp img2webp webpinfo webpmux
+qpdf: qpdf
+poppler: pdftotext pdfinfo pdfimages pdfseparate pdfunite pdftoppm pdffonts
+miller: mlr
+rename: rename
+parallel: parallel
+pv: pv
+dos2unix: dos2unix mac2unix unix2dos unix2mac
+pngquant: pngquant
+gifsicle: gifdiff gifsicle
+zstd: zstd unzstd zstdcat
+shellcheck: shellcheck
+jo: jo
+gron: gron
+xmlstarlet: xml xmlstarlet
+tidy-html5: tidy
+datamash: datamash decorate
+sd: sd
+hexyl: hexyl
+the_silver_searcher: ag
+ugrep: ugrep ug
+fdupes: fdupes
+jdupes: jdupes
+detox: detox inline-detox
+pigz: pigz unpigz
+xz: xz unxz xzcat
+lz4: lz4 lz4c lz4cat unlz4
+brotli: brotli
+unar: lsar unar
+optipng: optipng
+jpegoptim: jpegoptim
+oxipng: oxipng
+librsvg: rsvg-convert
+ghostscript: gs ps2pdf
+sox: play rec sox soxi
+lame: lame
+flac: flac metaflac
+opus-tools: opusdec opusenc opusinfo
+media-info: mediainfo
+graphviz: dot neato and the others
+gnuplot: gnuplot
+cloc: cloc
+shfmt: shfmt
+figlet: chkfont figlet figlist showfigfonts
+lowdown: lowdown lowdown-diff
+html2text: html2text
+pdfgrep: pdfgrep
+jhead: jhead
+exiv2: exiv2
+dateutils: dateadd datediff dateconv dateseq dategrep dateround
+git-delta: delta
+pwgen: pwgen
+qrencode: qrencode
+gnu-tar: gtar
+findutils: gfind glocate gupdatedb gxargs
+grep: gegrep gfgrep ggrep
+diffutils: diff cmp diff3 sdiff
+tesseract: tesseract
+enscript: enscript
+uchardet: uchardet
+dasel: dasel
+mupdf-tools: mutool mudraw
+tokei: tokei
+ack: ack
+wdiff: wdiff
+colordiff: cdiff colordiff
+csvkit: csvcut csvgrep csvsort csvstat csvjson csvlook csvjoin csvstack csvformat in2csv
+hyperfine: hyperfine
+```
+
+A brief can limit you to some of these formulae. Then use only those.
 
 The machine has no network. So `npm install`, `npx` of a package that is not there, `brew install` and anything else that downloads cannot work. `node` and `npm` work on what the setup put in the folder.
 
@@ -76,28 +169,28 @@ The report names each case whose reference does not pass, or whose check passes 
 
 ## The versions on the test machine
 
-Installed on 2026-12-29:
+Installed on 2027-01-02:
 
 ```text
 ffmpeg 9.1_1
-imagemagick 7.1.2-39
+imagemagick 7.1.2-38
 ripgrep 16.0.0
 fd 10.5.2
 tree 2.3.2
-pandoc 3.15
+pandoc 3.14
 gnu-sed 4.10
-coreutils 9.13
+coreutils 9.12_1
 gawk 5.4.2
 yq 4.55.1
 bat 0.27.0
 eza 0.23.5
-node 26.15.1_3
+node 26.15.0
 sevenzip 26.06_1
 exiftool 13.68
 webp 1.6.0
-qpdf 12.4.4
+qpdf 12.4.3
 poppler 26.12.0
-miller 6.25.0
+miller 6.24.0
 rename 1.601
 parallel 20261122
 pv 1.12.7
@@ -106,4 +199,60 @@ pngquant 3.0.3
 gifsicle 1.100
 zstd 1.6.0
 shellcheck 0.12.0
+jo 1.9
+gron 0.7.1
+xmlstarlet 1.7.0
+tidy-html5 5.8.0
+datamash 1.9
+sd 1.1.0
+hexyl 0.17.0
+the_silver_searcher 2.2.0
+ugrep 7.8.5
+fdupes 2.5.2
+jdupes 1.31.3
+detox 3.0.1
+pigz 2.8_1
+xz 5.8.5
+lz4 1.11.1
+brotli 1.2.1
+unar 1.10.8_9
+optipng 7.9.1
+jpegoptim 1.5.7
+oxipng 10.2.1
+librsvg 2.63.4_1
+ghostscript 10.08.1
+sox 14.4.2_6
+lame 4.1
+flac 1.5.0
+opus-tools 0.2_2
+media-info 26.10
+graphviz 16.1.2
+gnuplot 6.0.6
+cloc 2.12
+shfmt 3.15.0
+figlet 2.2.5
+lowdown 3.2.1
+html2text 2.4.0
+pdfgrep 2.2.0_3
+jhead 3.08
+exiv2 0.28.9
+dateutils 0.4.12
+git-delta 0.23.0
+pwgen 2.08
+qrencode 4.1.1_1
+gnu-tar 1.35_1
+findutils 4.11.0
+grep 3.12
+diffutils 3.12
+tesseract 5.5.5
+enscript 1.6.6_1
+uchardet 0.0.8
+dasel 3.12.1
+mupdf-tools 1.28.7
+tokei 15.0.0
+ack 3.10.0
+wdiff 1.2.3
+colordiff 1.0.22
+csvkit 2.2.0
+hyperfine 2.0.0
 ```

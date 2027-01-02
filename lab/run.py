@@ -60,6 +60,13 @@ HOMEBREW_TOOLS = (
     "ffmpeg", "imagemagick", "ripgrep", "fd", "tree", "pandoc", "gnu-sed", "coreutils", "gawk", "yq",
     "bat", "eza", "node", "sevenzip", "exiftool", "webp", "qpdf", "poppler", "miller", "rename",
     "parallel", "pv", "dos2unix", "pngquant", "gifsicle", "zstd", "shellcheck",
+    # Added for round v10, so that some tools can be kept out of the training cases.
+    "jo", "gron", "xmlstarlet", "tidy-html5", "datamash", "sd", "hexyl", "the_silver_searcher",
+    "ugrep", "fdupes", "jdupes", "detox", "pigz", "xz", "lz4", "brotli", "unar", "optipng", "jpegoptim",
+    "oxipng", "librsvg", "ghostscript", "sox", "lame", "flac", "opus-tools", "media-info", "graphviz",
+    "gnuplot", "cloc", "shfmt", "figlet", "lowdown", "html2text", "pdfgrep", "jhead", "exiv2", "dateutils",
+    "git-delta", "pwgen", "qrencode", "gnu-tar", "findutils", "grep", "diffutils", "tesseract", "enscript",
+    "uchardet", "dasel", "mupdf-tools", "tokei", "ack", "wdiff", "colordiff", "csvkit", "hyperfine",
 )
 GUEST_BREW = "/opt/homebrew/bin/brew"
 
@@ -294,6 +301,35 @@ def prepare_base():
     print("base ready: macOS " + facts["macos"] + " (" + facts["build"] + "), " + facts["git"])
 
 
+# How many formulae one `brew install` gets, and how long it may take.
+BREW_BATCH_SIZE = 8
+BREW_BATCH_LIMIT_SECONDS = 25 * 60
+GUEST_BREW_LOG = "/tmp/brew-install.log"
+# The largest packet the VM sends while it installs tools. It is back to the usual size at the next boot.
+INSTALL_MTU = 1100
+
+
+def install_batch(guest, formulae):
+    """Install a few formulae in the guest, and stop brew if it takes too long.
+
+    brew's output goes to a file in the guest, so its last lines can be shown
+    even when brew hangs and has to be stopped.
+    """
+    log("brew install " + " ".join(formulae))
+    install = (
+        "HOMEBREW_NO_ANALYTICS=1 HOMEBREW_NO_ENV_HINTS=1 HOMEBREW_NO_AUTO_UPDATE=1 "
+        "HOMEBREW_NO_INSTALL_CLEANUP=1 HOMEBREW_DOWNLOAD_CONCURRENCY=3 "
+        + GUEST_BREW + " install " + " ".join(formulae) + " > " + GUEST_BREW_LOG + " 2>&1"
+    )
+    try:
+        tart("exec", guest.name, "/bin/zsh", "-c", install, limit=BREW_BATCH_LIMIT_SECONDS, check=False)
+    except subprocess.TimeoutExpired:
+        log("brew took more than " + str(BREW_BATCH_LIMIT_SECONDS) + " seconds and was stopped.")
+        # -f matches the whole command line, so this also ends brew's curl and ruby children.
+        tart("exec", guest.name, "/usr/bin/pkill", "-f", "homebrew", check=False, limit=60)
+    log(tart("exec", guest.name, "/usr/bin/tail", "-n", "15", GUEST_BREW_LOG, check=False, limit=60))
+
+
 def prepare_tools_base():
     """Build meant-lab-tools-base: the base VM plus the Homebrew tools. Takes 10 to 30 minutes.
 
@@ -306,10 +342,25 @@ def prepare_tools_base():
     log("Booting a copy of the base with a network, to install Homebrew tools.")
     guest.start(network=True)
     try:
+        # A VPN on the host can pass only small packets, and the VM does not
+        # learn that, so Homebrew's downloads stall. Smaller packets get through.
+        tart("exec", guest.name, "/usr/bin/sudo", "-n", "/sbin/ifconfig", "en0", "mtu", str(INSTALL_MTU), limit=60)
         # brew refuses to run as root, so it runs as the image's admin user, who owns /opt/homebrew.
-        install = "HOMEBREW_NO_ANALYTICS=1 HOMEBREW_NO_ENV_HINTS=1 " + GUEST_BREW + " install " + " ".join(HOMEBREW_TOOLS)
         log("Installing: " + " ".join(HOMEBREW_TOOLS))
-        log(tart("exec", guest.name, "/bin/zsh", "-c", install + " 2>&1 | /usr/bin/tail -n 40", limit=2 * 3600))
+        missing = list(HOMEBREW_TOOLS)
+        # One download that stalls or times out stops brew before it installs
+        # anything it fetched. So the tools go in small batches, each with a
+        # time limit, and whatever is still missing is tried again.
+        for attempt in range(1, 7):
+            for first in range(0, len(missing), BREW_BATCH_SIZE):
+                install_batch(guest, missing[first:first + BREW_BATCH_SIZE])
+            present = tart("exec", guest.name, "/bin/zsh", "-c", GUEST_BREW + " list --formula -1", limit=120).split()
+            missing = [name for name in HOMEBREW_TOOLS if name not in present]
+            if not missing:
+                break
+            log("Try " + str(attempt) + " left these out: " + " ".join(missing))
+        else:
+            raise SystemExit("Homebrew could not install: " + " ".join(missing))
         versions = tart("exec", guest.name, "/bin/zsh", "-c", GUEST_BREW + " list --versions", limit=120)
         log("tools: " + json.dumps(guest.request({"op": "tools"}, QUICK_LIMIT_SECONDS)))
         guest.shut_down_cleanly()
