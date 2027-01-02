@@ -1,0 +1,1080 @@
+{"id": "bm-0001", "request": "use ffmpeg to pull the audio track out of interview.mp4 into interview.m4a, no re-encoding", "command": "ffmpeg -i interview.mp4 -vn -c:a copy interview.m4a"}
+{"id": "bm-0002", "request": "can I get just the sound from 'town hall.mov' as an mp3, same name?", "command": "ffmpeg -i 'town hall.mov' -vn 'town hall.mp3'"}
+{"id": "bm-0003", "request": "Drop the audio from promo.mp4 but leave the video stream exactly as it is, and write the result to promo-silent.mp4.", "command": "ffmpeg -i promo.mp4 -an -c:v copy promo-silent.mp4"}
+{"id": "bm-0004", "request": "ffmpeg: demo.mp4 from second 1 to second 3 -> demo-cut.mp4", "command": "ffmpeg -i demo.mp4 -ss 1 -to 3 demo-cut.mp4"}
+{"id": "bm-0005", "request": "shrink screencast.mp4 to 48 pixels wide and keep the aspect ratio, save it as screencast-small.mp4", "command": "ffmpeg -i screencast.mp4 -vf scale=48:-2 screencast-small.mp4"}
+{"id": "bm-0006", "request": "with ffmpeg grab a single frame at the 2 second mark of lecture.mp4 and save it as poster.png", "command": "ffmpeg -ss 2 -i lecture.mp4 -frames:v 1 poster.png"}
+{"id": "bm-0007", "request": "i need one png for every second of timelapse.mp4, put them in the frames folder named shot-001.png, shot-002.png and so on", "command": "ffmpeg -i timelapse.mp4 -vf fps=1 frames/shot-%03d.png"}
+{"id": "bm-0009", "request": "what video codec does recording.mkv use?", "command": "ffprobe -v error -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 recording.mkv"}
+{"id": "bm-0010", "request": "convert logo.png to a jpg with imagemagick", "command": "magick logo.png logo.jpg"}
+{"id": "bm-0011", "request": "half size copy of banner.png -> banner-half.png", "command": "magick banner.png -resize 50% banner-half.png"}
+{"id": "bm-0012", "request": "resize poster.jpg to exactly 40x40 even if that squashes it, save as poster-square.jpg", "command": "magick poster.jpg -resize '40x40!' poster-square.jpg"}
+{"id": "bm-0013", "request": "Please scale cover.jpg down so it fits inside a 40x40 box without distorting it, and save that as cover-fit.jpg.", "command": "magick cover.jpg -resize 40x40 cover-fit.jpg"}
+{"id": "bm-0014", "request": "imagemagick: make a jpg of every png in icons/ next to the png, keep the pngs", "command": "magick mogrify -format jpg icons/*.png"}
+{"id": "bm-0015", "request": "I want to crop a piece of 30x20 from screenshot.png, it starts 50 px from left and 30 px from top. Save to crop.png please", "command": "magick screenshot.png -crop 30x20+50+30 +repage crop.png"}
+{"id": "bm-0016", "request": "what are the width and height of 'hero image.png'? use magick identify and print just those two numbers", "command": "magick identify -format '%w %h\\n' 'hero image.png'"}
+{"id": "bm-0019", "request": "cwebp sunset.jpg at quality 80, output sunset.webp", "command": "cwebp -q 80 sunset.jpg -o sunset.webp"}
+{"id": "bm-0020", "request": "diagram.png to webp, lossless", "command": "cwebp -lossless diagram.png -o diagram.webp"}
+{"id": "bm-0021", "request": "turn sticker.webp back into a png", "command": "dwebp sticker.webp -o sticker.png"}
+{"id": "bm-0022", "request": "gif2webp: convert spinner.gif to an animated webp called spinner.webp", "command": "gif2webp spinner.gif -o spinner.webp"}
+{"id": "bm-0024", "request": "webpinfo: show me the chunk details of hero.webp, I need its width and height and whether it is lossy or lossless", "command": "webpinfo hero.webp"}
+{"id": "bm-0025", "request": "can webpmux pull frame 2 out of loader.webp into frame2.webp", "command": "webpmux -get frame 2 loader.webp -o frame2.webp"}
+{"id": "bm-0026", "request": "remove the exif from shot.webp, result goes in shot-clean.webp, keep the orginal", "command": "webpmux -strip exif shot.webp -o shot-clean.webp"}
+{"id": "bm-0027", "request": "run pngquant on mockup.png, the default output name is fine and the original stays", "command": "pngquant mockup.png"}
+{"id": "bm-0028", "request": "compress sprite.png in place with pngquant, overwrite the original file", "command": "pngquant --force --ext .png sprite.png"}
+{"id": "bm-0029", "request": "Reduce tiles.png to a 16 color palette and write it to tiles-16.png.", "command": "pngquant 16 --output tiles-16.png tiles.png"}
+{"id": "bm-0030", "request": "pngquant every png in assets/ with quality 60-80, keep the default -fs8 names", "command": "pngquant --quality 60-80 assets/*.png"}
+{"id": "bm-0031", "request": "pngquant the pngs in this folder, but name the outputs like x.min.png instead of x-fs8.png", "command": "pngquant --ext .min.png *.png"}
+{"id": "bm-0032", "request": "I need palette version of ui-bg.png, name it ui-bg-small.png. Please use the slowest speed setting for best quality and no dithering.", "command": "pngquant --speed 1 --nofs --output ui-bg-small.png ui-bg.png"}
+{"id": "bm-0033", "request": "optimise loading.gif with gifsicle at its highest level, write loading-opt.gif", "command": "gifsicle -O3 loading.gif -o loading-opt.gif"}
+{"id": "bm-0034", "request": "resize bounce.gif to 20x15 and keep it animated, save as bounce-small.gif", "command": "gifsicle --resize 20x15 bounce.gif -o bounce-small.gif"}
+{"id": "bm-0035", "request": "how many frames does wave.gif have?", "command": "gifsicle -I wave.gif"}
+{"id": "bm-0036", "request": "with gifsicle keep only the first 3 frames of intro.gif and write them to intro-short.gif", "command": "gifsicle intro.gif '#0-2' -o intro-short.gif"}
+{"id": "bm-0037", "request": "delete the first 3 frames from outro.gif and save whats left as outro-trimmed.gif", "command": "gifsicle outro.gif --delete '#0-2' -o outro-trimmed.gif"}
+{"id": "bm-0038", "request": "pulse.gif is too fast. make every frame last 50 hundredths of a second, edit the file itself", "command": "gifsicle -b --delay 50 pulse.gif"}
+{"id": "bm-0040", "request": "show the DateTimeOriginal of IMG_2041.jpg with exiftool", "command": "exiftool -DateTimeOriginal IMG_2041.jpg"}
+{"id": "bm-0041", "request": "camera model of DSC_0099.jpg, value only, no label", "command": "exiftool -s3 -Model DSC_0099.jpg"}
+{"id": "bm-0042", "request": "Remove only the GPS info from 'beach day.jpg', and don't leave a backup copy behind.", "command": "exiftool -overwrite_original -gps:all= 'beach day.jpg'"}
+{"id": "bm-0043", "request": "wipe all metadata from passport-scan.jpg", "command": "exiftool -all= passport-scan.jpg"}
+{"id": "bm-0044", "request": "Set the Artist tag to Maya Okafor on every jpg in portfolio/ with exiftool, and do not keep backup files.", "command": "exiftool -overwrite_original -Artist='Maya Okafor' portfolio/*.jpg"}
+{"id": "bm-0045", "request": "rename the jpgs in this folder after their capture time with exiftool, like 20250814_174209.jpg", "command": "exiftool '-FileName<DateTimeOriginal' -d '%Y%m%d_%H%M%S.%%e' *.jpg"}
+{"id": "bm-0046", "request": "csv of file name and ISO for every jpg under shoots/ including subfolders", "command": "exiftool -csv -r -ISO -ext jpg shoots"}
+{"id": "bm-0047", "request": "sox memo.wav to flac", "command": "sox memo.wav memo.flac"}
+{"id": "bm-0048", "request": "podcast.wav is 44.1k stereo, I need it as 16 kHz mono in podcast-16k.wav", "command": "sox podcast.wav -r 16000 -c 1 podcast-16k.wav"}
+{"id": "bm-0049", "request": "glue intro.wav and episode.wav together one after the other into full.wav", "command": "sox intro.wav episode.wav full.wav"}
+{"id": "bm-0050", "request": "use sox to mix voice.wav over music.wav so both play at the same time, output mixed.wav", "command": "sox -m voice.wav music.wav mixed.wav"}
+{"id": "bm-0051", "request": "keep only 0.5s to 1.5s of take3.wav, save as take3-clip.wav", "command": "sox take3.wav take3-clip.wav trim 0.5 1"}
+{"id": "bm-0052", "request": "soxi: total duration in seconds of all the wavs in stems/", "command": "soxi -T -D stems/*.wav"}
+{"id": "bm-0053", "request": "opusenc speech.wav to speech.opus at 24 kbps", "command": "opusenc --bitrate 24 speech.wav speech.opus"}
+{"id": "bm-0054", "request": "Please encode 'live set.wav' to an opus file beside it and tag it with the title Harbor Lights and the artist The Dunes.", "command": "opusenc --title 'Harbor Lights' --artist 'The Dunes' 'live set.wav' 'live set.opus'"}
+{"id": "bm-0055", "request": "opusenc stereo-mix.wav into stereo-mix.opus but fold it down to mono", "command": "opusenc --downmix-mono stereo-mix.wav stereo-mix.opus"}
+{"id": "bm-0056", "request": "decode chime.opus to wav", "command": "opusdec chime.opus chime.wav"}
+{"id": "bm-0057", "request": "Could you decode bell.opus into bell.wav with a sample rate of 16000 Hz?", "command": "opusdec --rate 16000 bell.opus bell.wav"}
+{"id": "bm-0058", "request": "opusinfo track07.opus, i want to see its tags", "command": "opusinfo track07.opus"}
+{"id": "bm-0059", "request": "lossless jpegoptim pass over header.jpg", "command": "jpegoptim header.jpg"}
+{"id": "bm-0060", "request": "no jpg in gallery/ should be above quality 70, recompress the ones that are", "command": "jpegoptim -m70 gallery/*.jpg"}
+{"id": "bm-0061", "request": "bring splash.jpg down to roughly half of its current file size with jpegoptim", "command": "jpegoptim --size=50% splash.jpg"}
+{"id": "bm-0062", "request": "run jpegoptim on the jpgs in photos/ and write the results into optimized/, with all metadata stripped. originals stay untouched", "command": "jpegoptim --strip-all -d optimized photos/*.jpg"}
+{"id": "bm-0063", "request": "losslessly optimize report-cover.jpg but the modification time must stay how it is", "command": "jpegoptim -p report-cover.jpg"}
+{"id": "bm-0064", "request": "dry run only: what would jpegoptim save on the jpgs here with max quality 60? dont touch the files", "command": "jpegoptim -n -m60 *.jpg"}
+{"id": "bm-0065", "request": "show me the exif summary of IMG_0007.jpg with jhead", "command": "jhead IMG_0007.jpg"}
+{"id": "bm-0066", "request": "rename all jpgs here by exif date using jhead, format YYYYMMDD-HHMMSS", "command": "jhead -n%Y%m%d-%H%M%S *.jpg"}
+{"id": "bm-0067", "request": "set the modification time of the jpgs in import/ to the moment each foto was taken", "command": "jhead -ft import/*.jpg"}
+{"id": "bm-0068", "request": "my camera clock was one hour behind. add an hour to the exif timestamps of the jpgs in trip/", "command": "jhead -ta+1:00 trip/*.jpg"}
+{"id": "bm-0070", "request": "jhead: strip everything from upload.jpg that is not needed to show the picture - exif, comment, all of it", "command": "jhead -purejpg upload.jpg"}
+{"id": "bm-0071", "request": "Please render logo.svg to logo.png using rsvg-convert.", "command": "rsvg-convert logo.svg -o logo.png"}
+{"id": "bm-0073", "request": "rsvg-convert badge.svg at 2x zoom into badge@2x.png", "command": "rsvg-convert -z 2 badge.svg -o badge@2x.png"}
+{"id": "bm-0074", "request": "render tile.svg to exactly 200x200 pixels even though it is not square, as tile-200.png", "command": "rsvg-convert -w 200 -h 200 tile.svg -o tile-200.png"}
+{"id": "bm-0075", "request": "i need chart.svg as a pdf (chart.pdf), rsvg-convert should do it", "command": "rsvg-convert -f pdf chart.svg -o chart.pdf"}
+{"id": "bm-0076", "request": "I would like sticker.svg as sticker.png, but with white background and not transparent.", "command": "rsvg-convert -b white sticker.svg -o sticker.png"}
+{"id": "bm-0077", "request": "run mediainfo on trailer.mp4 so i can see the codecs and the frame size", "command": "mediainfo trailer.mp4"}
+{"id": "bm-0078", "request": "print only WIDTHxHEIGHT for holiday.mp4, for example 1920x1080, and nothing else", "command": "mediainfo --Inform='Video;%Width%x%Height%' holiday.mp4"}
+{"id": "bm-0079", "request": "only the frame rate of dashcam.mp4, via mediainfo", "command": "mediainfo --Inform='Video;%FrameRate%' dashcam.mp4"}
+{"id": "bm-0080", "request": "mediainfo as JSON for 'ep 01.mkv', saved to ep01.json", "command": "mediainfo --Output=JSON 'ep 01.mkv' > ep01.json"}
+{"id": "bm-0081", "request": "what's the audio sample rate of narration.m4a?", "command": "mediainfo --Inform='Audio;%SamplingRate%' narration.m4a"}
+{"id": "bm-0082", "request": "mediainfo: for each mp4 in renders/ print the file name and its duration in milliseconds, one line per file", "command": "mediainfo --Inform='General;%FileName%.%FileExtension% %Duration%\\n' renders/*.mp4"}
+{"id": "bm-0084", "request": "ocr sign.png and just print the text in the terminal, dont create any file", "command": "tesseract sign.png stdout"}
+{"id": "bm-0085", "request": "Please OCR letter.png into a searchable PDF named letter.pdf.", "command": "tesseract letter.png letter pdf"}
+{"id": "bm-0086", "request": "tesseract label.png, it is one single line of text so use the single-line page segmentation mode, print to stdout", "command": "tesseract label.png stdout --psm 7"}
+{"id": "bm-0087", "request": "read the number on meter.png and print it. allow digits only, it is a single line", "command": "tesseract meter.png stdout --psm 7 -c tessedit_char_whitelist=0123456789"}
+{"id": "bm-0088", "request": "need the word boxes of page.png as TSV from tesseract, output file page.tsv", "command": "tesseract page.png page tsv"}
+{"id": "bm-0089", "request": "ps2pdf report.ps please, the default output name is fine", "command": "ps2pdf report.ps"}
+{"id": "bm-0091", "request": "ghostscript: merge part1.pdf and part2.pdf into combined.pdf, in that order", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -sOutputFile=combined.pdf part1.pdf part2.pdf"}
+{"id": "bm-0092", "request": "with gs, pull pages 2 to 3 of manual.pdf into excerpt.pdf", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dFirstPage=2 -dLastPage=3 -sOutputFile=excerpt.pdf manual.pdf"}
+{"id": "bm-0093", "request": "render only page 2 of handbook.pdf to a png at 72 dpi, call it handbook-p2.png", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=png16m -r72 -dFirstPage=2 -dLastPage=2 -sOutputFile=handbook-p2.png handbook.pdf"}
+{"id": "bm-0094", "request": "use ghostscript to dump the text of minutes.pdf to the terminal", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=txtwrite -sOutputFile=- minutes.pdf"}
+{"id": "bm-0095", "request": "figlet Deploy Done", "command": "figlet Deploy Done"}
+{"id": "bm-0096", "request": "print Build OK as a big ascii banner in the slant font", "command": "figlet -f slant 'Build OK'"}
+{"id": "bm-0097", "request": "ascii art banner of the word RELEASE, centered, width 100 columns", "command": "figlet -c -w 100 RELEASE"}
+{"id": "bm-0098", "request": "figlet the text in title.txt and save the result in banner.txt", "command": "figlet < title.txt > banner.txt"}
+{"id": "bm-0099", "request": "append a banner that says v2.4.1 in the small font to the end of CHANGELOG.md", "command": "figlet -f small v2.4.1 >> CHANGELOG.md"}
+{"id": "bm-0100", "request": "figlet 'Night Shift Backup' in the banner font without it wrapping onto a second block, give it 200 columns", "command": "figlet -f banner -w 200 'Night Shift Backup'"}
+{"id": "bt-0001", "request": "use ripgrep to list the files under src that contain TODO", "command": "rg -l TODO src"}
+{"id": "bt-0002", "request": "grep this whole folder for api_key - hidden files too pls", "command": "rg --hidden api_key"}
+{"id": "bt-0003", "request": "Search every single file here for SECRET_TOKEN with ripgrep, including dotfiles and whatever .gitignore excludes.", "command": "rg -uu SECRET_TOKEN"}
+{"id": "bt-0004", "request": "ripgrep keeps skipping my gitignored folders. find 'debugger' in the ignored files as well, but hidden files should still be left out", "command": "rg --no-ignore debugger"}
+{"id": "bt-0005", "request": "show me the lines with 'import requests', python files only", "command": "rg -t py 'import requests'"}
+{"id": "bt-0007", "request": "how many ERROR lines does each file under logs/ have?", "command": "rg -c ERROR logs"}
+{"id": "bt-0008", "request": "the old logs in archive/ are gzipped. which of them mention OOM? use ripgrep", "command": "rg -z -l OOM archive"}
+{"id": "bt-0009", "request": "ack for the whole word log in lib, not login or catalog", "command": "ack -w log lib"}
+{"id": "bt-0010", "request": "Could you search only the Ruby files for require_relative, using ack?", "command": "ack --ruby require_relative"}
+{"id": "bt-0011", "request": "which files in here does ack treat as python? list them", "command": "ack -f --python"}
+{"id": "bt-0012", "request": "print just the version numbers of the form v2.10.3 from CHANGELOG.md, one per line, nothing else", "command": "ack -o 'v\\d+\\.\\d+\\.\\d+' CHANGELOG.md"}
+{"id": "bt-0013", "request": "names of the files under notes/ that contain fixme in any mix of upper and lower case", "command": "ack -il fixme notes"}
+{"id": "bt-0014", "request": "I am looking for all files with name ending _test.go, in any subfolder. Please list them", "command": "ack -g '_test\\.go$'"}
+{"id": "bt-0015", "request": "replace the literal text price[0] with price.first in cart.js using sd", "command": "sd -F 'price[0]' 'price.first' cart.js"}
+{"id": "bt-0016", "request": "authors.txt has lines like 'Hopper, Grace'. flip them so they read 'Grace Hopper', in the file itself", "command": "sd '^(\\w+), (\\w+)$' '$2 $1' authors.txt"}
+{"id": "bt-0017", "request": "show me what replacing utf8 with utf8mb4 in db.conf would give, but dont change the file yet", "command": "sd -p utf8 utf8mb4 db.conf"}
+{"id": "bt-0018", "request": "with sd, replace only the very first TBD in schedule.txt with Friday and leave all the later ones", "command": "sd -A -n 1 TBD Friday schedule.txt"}
+{"id": "bt-0019", "request": "rename the variable id to user_id in model.py. whole word only, so idle and valid stay as they are", "command": "sd -f w id user_id model.py"}
+{"id": "bt-0020", "request": "essay.md has big gaps in it. wherever there are two or more blank lines in a row, leave exactly one blank line. edit the file", "command": "sd -A '\\n{3,}' '\\n\\n' essay.md"}
+{"id": "bt-0021", "request": "with gnu sed, replace localhost with db.internal everywhere in config.ini, in place and without leaving a backup file", "command": "gsed -i 's/localhost/db.internal/g' config.ini"}
+{"id": "bt-0022", "request": "In settings.py change only the first DEBUG to INFO. There are more further down and they have to stay.", "command": "gsed -i '0,/DEBUG/s//INFO/' settings.py"}
+{"id": "bt-0024", "request": "app.ini: insert a new line port = 8080 right below the [server] line", "command": "gsed -i '/^\\[server\\]$/a port = 8080' app.ini"}
+{"id": "bt-0025", "request": "make evry word in titles.txt start with a capital letter (edit the file)", "command": "gsed -i 's/\\b\\w/\\u&/g' titles.txt"}
+{"id": "bt-0026", "request": "print every 3rd line of samples.txt, so lines 3, 6, 9 and so on", "command": "gsed -n '0~3p' samples.txt"}
+{"id": "bt-0027", "request": "print the last line of each .log file in this folder with gsed", "command": "gsed -s -n '$p' *.log"}
+{"id": "bt-0029", "request": "with gawk, edit the tab-separated orders.tsv in place so that only the rows whose 3rd column is more than 100 stay", "command": "gawk -i inplace -F'\\t' '$3 > 100' orders.tsv"}
+{"id": "bt-0030", "request": "events.log starts each line with a unix timestamp. print the lines with that timestamp replaced by the UTC time written like 2024-03-05 14:00:00", "command": "gawk '{$1 = strftime(\"%Y-%m-%d %H:%M:%S\", $1, 1)} 1' events.log"}
+{"id": "bt-0031", "request": "gawk: print the lines of app.log that contain error, whatever the capitalisation", "command": "gawk -v IGNORECASE=1 '/error/' app.log"}
+{"id": "bt-0032", "request": "run the gawk program in summary.awk over visits.txt", "command": "gawk -f summary.awk visits.txt"}
+{"id": "bt-0033", "request": "dates.txt has dates written like 2024-03-05. print the file with every such date rewritten as 05/03/2024", "command": "gawk '{print gensub(/([0-9]{4})-([0-9]{2})-([0-9]{2})/, \"\\\\3/\\\\2/\\\\1\", \"g\")}' dates.txt"}
+{"id": "bt-0034", "request": "report.csv came from a windows machine, fix the CRLF line endings", "command": "dos2unix report.csv"}
+{"id": "bt-0036", "request": "Please make a copy of todo.txt with Windows line endings called todo-win.txt and leave todo.txt itself alone.", "command": "unix2dos -n todo.txt todo-win.txt"}
+{"id": "bt-0037", "request": "dos2unix deploy.sh but keep its modification date as it is", "command": "dos2unix -k deploy.sh"}
+{"id": "bt-0038", "request": "which of the .txt files in this folder would dos2unix convert? print just their names", "command": "dos2unix -ic *.txt"}
+{"id": "bt-0039", "request": "export.csv begins with a UTF-8 byte order mark that breaks my importer. strip the BOM, the rest of the file is fine as it is", "command": "dos2unix -r export.csv"}
+{"id": "bt-0040", "request": "bat lines 10 to 20 of main.go", "command": "bat -r 10:20 main.go"}
+{"id": "bt-0041", "request": "with bat show just the first 5 lines of Dockerfile", "command": "bat -r :5 Dockerfile"}
+{"id": "bt-0042", "request": "bat notes.txt with the line numbers in front of each line and no other decoration", "command": "bat -n notes.txt"}
+{"id": "bt-0044", "request": "bat settings.txt highlighted as json, and force the colours on because the output is being redirected", "command": "bat -l json --color=always settings.txt"}
+{"id": "bt-0045", "request": "with bat, show only the part of app.py that changed since the last commit", "command": "bat -d app.py"}
+{"id": "bt-0047", "request": "Turn report.md into a complete standalone web page, report.html, whose title is Q3 Report.", "command": "pandoc -s --metadata title='Q3 Report' report.md -o report.html"}
+{"id": "bt-0048", "request": "pandoc guide.md to a standalone guide.html that has a table of contents", "command": "pandoc -s --toc guide.md -o guide.html"}
+{"id": "bt-0049", "request": "use pandoc to convert page.html to github flavored markdown, saved as page.md", "command": "pandoc -f html -t gfm page.html -o page.md"}
+{"id": "bt-0050", "request": "i need proposal.md as a word document", "command": "pandoc proposal.md -o proposal.docx"}
+{"id": "bt-0051", "request": "what does memo.docx say? print it as plain text", "command": "pandoc -t plain memo.docx"}
+{"id": "bt-0052", "request": "pandoc: combine chapters/01-intro.md, chapters/02-setup.md and chapters/03-usage.md, in that order, into one epub called handbook.epub with the title Handbook", "command": "pandoc --metadata title=Handbook -o handbook.epub chapters/01-intro.md chapters/02-setup.md chapters/03-usage.md"}
+{"id": "bt-0053", "request": "can you lint deploy.sh for the usual shell scripting mistakes?", "command": "shellcheck deploy.sh"}
+{"id": "bt-0054", "request": "run shellcheck on all the .sh files here but show only the error severity findings, I don't care about warnings or style notes", "command": "shellcheck -S error *.sh"}
+{"id": "bt-0055", "request": "lint build.sh and print the findings gcc style, one per line as file:line:column: message", "command": "shellcheck -f gcc build.sh"}
+{"id": "bt-0057", "request": "helpers.inc has no shebang line. shellcheck it as a bash script.", "command": "shellcheck -s bash helpers.inc"}
+{"id": "bt-0058", "request": "check portable.inc with shellcheck as plain POSIX sh. it has no shebang", "command": "shellcheck -s sh portable.inc"}
+{"id": "bt-0059", "request": "compare old.conf and new.conf with colordiff", "command": "colordiff old.conf new.conf"}
+{"id": "bt-0060", "request": "show a unified diff between v1/schema.sql and v2/schema.sql, colordiff please", "command": "colordiff -u v1/schema.sql v2/schema.sql"}
+{"id": "bt-0061", "request": "tell me in colour which files differ between release-1.0 and release-1.1, subfolders included. only say which files, don't print their contents", "command": "colordiff -rq release-1.0 release-1.1"}
+{"id": "bt-0062", "request": "colordiff left.py right.py, side by side view", "command": "colordiff -y left.py right.py"}
+{"id": "bt-0063", "request": "compare draft-a.txt and draft-b.txt with colordiff, ignoring all differences in whitespace", "command": "colordiff -w draft-a.txt draft-b.txt"}
+{"id": "bt-0064", "request": "show me in colour how names-a.txt and names-b.txt differ, but treat upper and lower case letters as the same", "command": "colordiff -i names-a.txt names-b.txt"}
+{"id": "bt-0065", "request": "welcome.html as readable plain text please, just print it", "command": "html2text welcome.html"}
+{"id": "bt-0066", "request": "html2text newsletter.html into a file called newsletter.txt", "command": "html2text -o newsletter.txt newsletter.html"}
+{"id": "bt-0067", "request": "convert terms.html to text wrapped at 40 columns and print it (html2text)", "command": "html2text -width 40 terms.html"}
+{"id": "bt-0069", "request": "menu.html is in ISO-8859-1. print it as text in pure 7-bit ASCII, with the accented letters transliterated instead of dropped", "command": "html2text -ascii menu.html"}
+{"id": "bt-0070", "request": "recipe.html is UTF-8 but has no charset tag, so html2text garbles the accents. print it as text with the accents intact", "command": "html2text -utf8 recipe.html"}
+{"id": "bt-0071", "request": "check form.html for markup problems with tidy. I only want the warnings and errors, not the corrected html", "command": "tidy -e -q form.html"}
+{"id": "bt-0072", "request": "tidy up index.html in place and indent it nicely", "command": "tidy -m -i -q index.html"}
+{"id": "bt-0073", "request": "run tidy on messy.html and write the repaired page to clean.html. messy.html itself must not change", "command": "tidy -q -o clean.html messy.html"}
+{"id": "bt-0074", "request": "Is it possible to convert page.html to well-formed XHTML? Save the result as page.xhtml.", "command": "tidy -q -asxhtml -o page.xhtml page.html"}
+{"id": "bt-0075", "request": "config.xml is all on one line. pretty-print it in place with tidy, and mind that it is XML, not HTML", "command": "tidy -q -xml -i -m config.xml"}
+{"id": "bt-0076", "request": "print the cleaned-up version of snippet.html, but only what belongs inside the body, without the doctype, html and head wrapper", "command": "tidy -q --show-body-only yes snippet.html"}
+{"id": "bt-0077", "request": "format deploy.sh in place with shfmt, default style", "command": "shfmt -w deploy.sh"}
+{"id": "bt-0078", "request": "shfmt run.sh in place, indenting with 2 spaces instead of tabs", "command": "shfmt -i 2 -w run.sh"}
+{"id": "bt-0079", "request": "which shell scripts in this project are not formated the way shfmt wants? names only, change nothing", "command": "shfmt -l ."}
+{"id": "bt-0080", "request": "show me as a diff what shfmt would change in install.sh, without modifying the file", "command": "shfmt -d install.sh"}
+{"id": "bt-0081", "request": "reformat every script in scripts/ in place in Google shell style: 2-space indent, case branches indented, and a && or | that continues a command goes at the start of the next line", "command": "shfmt -i 2 -ci -bn -w scripts"}
+{"id": "bt-0083", "request": "diff handler_old.py against handler_new.py with delta", "command": "delta handler_old.py handler_new.py"}
+{"id": "bt-0084", "request": "delta before.css after.css side by side, 100 columns wide", "command": "delta -s -w 100 before.css after.css"}
+{"id": "bt-0087", "request": "show what is staged for the next commit, rendered with delta", "command": "git diff --staged | delta"}
+{"id": "bt-0088", "request": "delta routes-a.txt routes-b.txt, but keep the + and - markers at the start of the changed lines", "command": "delta --keep-plus-minus-markers routes-a.txt routes-b.txt"}
+{"id": "bt-0089", "request": "turn notes.txt into a PostScript file notes.ps with enscript", "command": "enscript -p notes.ps notes.txt"}
+{"id": "bt-0090", "request": "make listing.ps from main.c with enscript: two columns, landscape", "command": "enscript -2r -p listing.ps main.c"}
+{"id": "bt-0091", "request": "make a PostScript file flyer.ps from flyer.txt, laid out for US Letter paper", "command": "enscript -M Letter -p flyer.ps flyer.txt"}
+{"id": "bt-0092", "request": "make a PostScript file minutes.ps from minutes.txt, laid out for A4 paper", "command": "enscript -M A4 -p minutes.ps minutes.txt"}
+{"id": "bt-0093", "request": "convert letter.txt to letter.ps for printing, without the header that shows the file name, date and page number at the top of the page", "command": "enscript -B -p letter.ps letter.txt"}
+{"id": "bt-0094", "request": "i want to print backup.sh with every line numbered. write the PostScript to backup.ps", "command": "enscript -C -p backup.ps backup.sh"}
+{"id": "bt-0095", "request": "what character encoding is mystery.txt in?", "command": "uchardet mystery.txt"}
+{"id": "bt-0097", "request": "is readme_jp.txt Shift JIS or some other japanese encoding?", "command": "uchardet readme_jp.txt"}
+{"id": "bt-0098", "request": "legacy.txt is in some old Cyrillic encoding, I don't know which. detect it with uchardet and convert the text to UTF-8 as legacy.utf8.txt", "command": "iconv -f \"$(uchardet legacy.txt)\" -t UTF-8 legacy.txt > legacy.utf8.txt"}
+{"id": "bt-0099", "request": "which csv files under exports, at any depth, are not UTF-8? show each of those with its detected charset", "command": "uchardet exports/**/*.csv | grep -v ': UTF-8$'"}
+{"id": "bt-0100", "request": "notes-win.txt shows up as gibberish in my editor. what charset does uchardet think it is", "command": "uchardet notes-win.txt"}
+{"id": "bd-0001", "request": "whats the image of the web service in docker-compose.yml", "command": "yq '.services.web.image' docker-compose.yml"}
+{"id": "bd-0002", "request": "set spec.replicas to 5 in deploy/api.yaml, and don't lose the comments in it", "command": "yq -i '.spec.replicas = 5' deploy/api.yaml"}
+{"id": "bd-0003", "request": "Show me what charts/values.yaml would look like with replicaCount set to 3. Use yq, only print it, the file itself must stay as it is.", "command": "yq '.replicaCount = 3' charts/values.yaml"}
+{"id": "bd-0004", "request": "convert .github/workflows/ci.yml to json and save it as ci.json in this folder", "command": "yq -o=json '.' .github/workflows/ci.yml > ci.json"}
+{"id": "bd-0005", "request": "yq: turn settings.json into block-style YAML and write it to settings.yaml", "command": "yq -P -oy '.' settings.json > settings.yaml"}
+{"id": "bd-0006", "request": "Could you merge base.yaml and override.prod.yaml into merged.yaml with yq? The prod values should win, and nested keys that prod does not mention have to stay as they are in base.", "command": "yq eval-all '. as $item ireduce ({}; . * $item)' base.yaml override.prod.yaml > merged.yaml"}
+{"id": "bd-0007", "request": "remove the top level debug key from each .yaml file directly inside conf/. leave conf/archive alone", "command": "for f in conf/*.yaml; do yq -i 'del(.debug)' \"$f\"; done"}
+{"id": "bd-0008", "request": "sort orders.csv by the total column, biggest first (as numbers, not as text) and save that to orders_sorted.csv", "command": "mlr --csv sort -nr total orders.csv > orders_sorted.csv"}
+{"id": "bd-0009", "request": "mean and max of latency_ms for each region in latency.csv", "command": "mlr --icsv --opprint stats1 -a mean,max -f latency_ms -g region latency.csv"}
+{"id": "bd-0010", "request": "rows of tickets.csv where status is open and priority is greater than 2, still as csv with the header line", "command": "mlr --csv filter '$status == \"open\" && $priority > 2' tickets.csv"}
+{"id": "bd-0011", "request": "Using mlr, give me the rows of issues.csv whose state is closed and that have fewer than 5 votes, as JSON", "command": "mlr --icsv --ojson filter '$state == \"closed\" && $votes < 5' issues.csv"}
+{"id": "bd-0012", "request": "how many signups per country are there in signups.csv? most common country first", "command": "mlr --icsv --opprint count-distinct -f country then sort -nr count signups.csv"}
+{"id": "bd-0013", "request": "add a column named total to lines.csv holding qty times unit_price, using miller, and change the file in place", "command": "mlr -I --csv put '$total = $qty * $unit_price' lines.csv"}
+{"id": "bd-0014", "request": "mlr join: attach the name from users.csv (its key column is id) to the rows of purchases.csv (key column user_id). Purchases without a matching user are dropped. Write joined.csv", "command": "mlr --csv join -j user_id -l id -r user_id -f users.csv purchases.csv > joined.csv"}
+{"id": "bd-0015", "request": "node one-liner to print just the version from package.json", "command": "node -p \"require('./package.json').version\""}
+{"id": "bd-0017", "request": "bump the minor version in package.json (it is 2.7.9 now) but dont make a git commit or a tag for it", "command": "npm version minor --no-git-tag-version"}
+{"id": "bd-0018", "request": "run this project's build script", "command": "npm run build"}
+{"id": "bd-0019", "request": "Which .js files in src/ have a syntax error? Check them with node, but do not execute any of them.", "command": "for f in src/*.js; do node --check \"$f\" 2>/dev/null || print -r -- \"$f\"; done"}
+{"id": "bd-0021", "request": "list the columm names of 'Q3 results.csv' together with their position numbers", "command": "csvcut -n 'Q3 results.csv'"}
+{"id": "bd-0022", "request": "pull just email and signup_date (in that order, header row kept) out of members.csv and save them tab-separated as contacts.tsv", "command": "csvcut -c email,signup_date members.csv | csvformat -T > contacts.tsv"}
+{"id": "bd-0023", "request": "csvgrep books.csv for the rows whose language is exactly German, so no Low German and no Swiss German", "command": "csvgrep -c language -r '^German$' books.csv"}
+{"id": "bd-0024", "request": "from plants.csv give me the rows where the common_name column contains Fern. the notes column talks about ferns too, that must not count", "command": "csvgrep -c common_name -m Fern plants.csv"}
+{"id": "bd-0025", "request": "show athletes.csv as a table sorted by weight_kg, heaviest first", "command": "csvsort -c weight_kg -r athletes.csv | csvlook"}
+{"id": "bd-0027", "request": "Please convert stations.csv to JSON with csvjson, indented by 2 spaces, into stations.json. The zip values must stay text because the leading zeros matter.", "command": "csvjson -I -i 2 stations.csv > stations.json"}
+{"id": "bd-0028", "request": "With csvjoin, left join employees.csv to departments.csv on dept_id, so that employees without a matching department still show up.", "command": "csvjoin --left -c dept_id employees.csv departments.csv"}
+{"id": "bd-0029", "request": "I have jan.csv, feb.csv and mar.csv and want them stacked to one file q1.csv. It should get a new first column with the name month, which says jan, feb or mar for the rows from each file.", "command": "csvstack -g jan,feb,mar -n month jan.csv feb.csv mar.csv > q1.csv"}
+{"id": "bd-0030", "request": "budget.xlsx has several sheets. save the sheet called Q2 as q2.csv", "command": "in2csv --sheet Q2 budget.xlsx > q2.csv"}
+{"id": "bd-0031", "request": "print the host from the [database] table of config.toml", "command": "dasel -i toml 'database.host' < config.toml"}
+{"id": "bd-0032", "request": "turn pyproject.toml into JSON, output file pyproject.json", "command": "dasel -i toml -o json < pyproject.toml > pyproject.json"}
+{"id": "bd-0033", "request": "I want app.toml with server.port changed to 9443, written as a complete document to app.new.toml by dasel. app.toml itself stays untouched.", "command": "dasel -i toml -o toml --root 'server.port = 9443' < app.toml > app.new.toml"}
+{"id": "bd-0035", "request": "Using dasel, print as compact JSON the packages in deps.json whose license is GPL-3.0", "command": "dasel -i json -o json --compact 'packages.filter(license == \"GPL-3.0\")' < deps.json"}
+{"id": "bd-0036", "request": "how many of the plugins in manifest.toml have enabled = true? count them with dasel", "command": "dasel -i toml 'len(plugins.filter(enabled == true))' < manifest.toml"}
+{"id": "bd-0038", "request": "json array of the names of the .log files in this folder, via jo", "command": "jo -a *.log"}
+{"id": "bd-0039", "request": "Build release.json with jo. version has to be the string \"2.10\" (jo would make it a number by itself), build is the number 417.", "command": "jo -- -s version=2.10 build=417 > release.json"}
+{"id": "bd-0040", "request": "with jo, pretty-print an object that has host set to db1 and ports set to an array of the numbers 5432 and 6432", "command": "jo -p host=db1 ports=\"$(jo -a 5432 6432)\""}
+{"id": "bd-0041", "request": "jo with dotted keys: write server.json holding {\"server\":{\"host\":\"example.org\",\"tls\":{\"enabled\":true,\"port\":8443}}}", "command": "jo -d. server.host=example.org server.tls.enabled=true server.tls.port=8443 > server.json"}
+{"id": "bd-0042", "request": "make one JSON object with jo: the key message holds the text of motd.txt as a string, the key meta holds the parsed JSON from meta.json", "command": "jo message=@motd.txt meta=:meta.json"}
+{"id": "bd-0043", "request": "flatten api-response.json with gron and show only the lines that mention email", "command": "gron api-response.json | grep email"}
+{"id": "bd-0044", "request": "where inside infra.json does the value eu-west-3 sit? i need the full path to it", "command": "gron infra.json | grep eu-west-3"}
+{"id": "bd-0045", "request": "Use gron to keep only the owner part of repo.json (the top-level owner object) and turn that back into JSON.", "command": "gron repo.json | grep '^json\\.owner' | gron -u"}
+{"id": "bd-0046", "request": "edits.gron is gron output that I changed by hand. Turn it back into JSON and save that as edits.json", "command": "gron -u edits.gron > edits.json"}
+{"id": "bd-0047", "request": "events.ndjson has one JSON object per line. gron it as a stream and show only the level fields", "command": "gron -s events.ndjson | grep '\\.level = '"}
+{"id": "bd-0049", "request": "print the title of every book in catalog.xml, one per line. books only, there are magazines in there too", "command": "xml sel -t -v '//book/title' -n catalog.xml"}
+{"id": "bd-0050", "request": "what is the project's own version in pom.xml? not the parent's and not a dependency's. the file uses the maven namespace http://maven.apache.org/POM/4.0.0", "command": "xml sel -N p=http://maven.apache.org/POM/4.0.0 -t -v '/p:project/p:version' -n pom.xml"}
+{"id": "bd-0053", "request": "Pretty-print feed.min.xml with xmlstarlet, 2 spaces of indentation, into feed.xml", "command": "xml fo -s 2 feed.min.xml > feed.xml"}
+{"id": "bd-0054", "request": "use xmlstarlet to tell me which of the xml files in feeds/ are not well-formed", "command": "xml val -b feeds/*.xml"}
+{"id": "bd-0055", "request": "how long is it from 2027-01-04 until 2027-06-30, expressed in weeks and days? use datediff", "command": "datediff 2027-01-04 2027-06-30 -f '%w weeks %d days'"}
+{"id": "bd-0056", "request": "what date is 3 months after 2026-08-31? there is no 31st in that month, so clamp to its last day", "command": "dateadd 2026-08-31 3mo"}
+{"id": "bd-0057", "request": "with dateadd, which date is 45 business days after 2027-01-04", "command": "dateadd 2027-01-04 45b"}
+{"id": "bd-0058", "request": "write every weekday (no saturdays, no sundays) of February 2027 to workdays.txt, one date per line like 2027-02-01", "command": "dateseq 2027-02-01 2027-02-28 --skip ss > workdays.txt"}
+{"id": "bd-0059", "request": "2027-03-14T09:30:00 is local time in New York. What time is that in Tokyo?", "command": "dateconv --from-zone America/New_York -z Asia/Tokyo 2027-03-14T09:30:00"}
+{"id": "bd-0060", "request": "show teh lines of deploys.log that are dated on or after 2026-12-20", "command": "dategrep '>=2026-12-20' < deploys.log"}
+{"id": "bd-0061", "request": "use dategrep to pull the december 2026 lines out of backups.log, nothing from before the 1st and nothing from january", "command": "dategrep '>=2026-12-01 && <2027-01-01' < backups.log"}
+{"id": "bd-0062", "request": "round every timestamp in ticks.txt down to the quarter hour and print them", "command": "dateround /-15m < ticks.txt"}
+{"id": "bd-0063", "request": "i only need pages 2 through 4 of report.pdf, as a new file excerpt.pdf", "command": "qpdf report.pdf --pages . 2-4 -- excerpt.pdf"}
+{"id": "bd-0064", "request": "Please take the cover (page 1) off 'handout final.pdf' with qpdf and keep all the pages after it, as handout-nocover.pdf", "command": "qpdf 'handout final.pdf' --pages . 2-z -- handout-nocover.pdf"}
+{"id": "bd-0065", "request": "merge cover.pdf, body.pdf and 'appendix A.pdf' into book.pdf, in exactly that order", "command": "qpdf --empty --pages cover.pdf body.pdf 'appendix A.pdf' -- book.pdf"}
+{"id": "bd-0066", "request": "rotate only page 3 of scan.pdf by 90 degrees clockwise and save the result as scan_fixed.pdf", "command": "qpdf scan.pdf --rotate=+90:3 scan_fixed.pdf"}
+{"id": "bd-0068", "request": "encrypt contract.pdf with qpdf so that opening it needs the password k9-Walnut, 256 bit, output file contract_locked.pdf", "command": "qpdf --encrypt --user-password=k9-Walnut --owner-password=k9-Walnut --bits=256 -- contract.pdf contract_locked.pdf"}
+{"id": "bd-0069", "request": "extract the text of letter.pdf into letter.txt", "command": "pdftotext letter.pdf letter.txt"}
+{"id": "bd-0070", "request": "i want to read only the text of page 3 of manual.pdf here in the terminal, via pdftotext. do not create a file", "command": "pdftotext -f 3 -l 3 manual.pdf -"}
+{"id": "bd-0071", "request": "invoice.pdf has a table in it. dump the text to invoice.txt so that the columns stay lined up like on the page, each table row on one line", "command": "pdftotext -layout invoice.pdf invoice.txt"}
+{"id": "bd-0072", "request": "what page size does poster.pdf have, and how many pages?", "command": "pdfinfo poster.pdf"}
+{"id": "bd-0073", "request": "render just the first page of slides.pdf as a PNG at 150 dpi. the file must be called cover.png", "command": "pdftoppm -png -r 150 -f 1 -l 1 -singlefile slides.pdf cover"}
+{"id": "bd-0074", "request": "Use pdfimages to save the pictures embedded in brochure.pdf as PNG files inside img/, with the file name prefix pic", "command": "pdfimages -png brochure.pdf img/pic"}
+{"id": "bd-0075", "request": "which fonts does thesis.pdf use", "command": "pdffonts thesis.pdf"}
+{"id": "bd-0076", "request": "pdfseparate pages 2 and 3 of forms.pdf into form-2.pdf and form-3.pdf. Only those two pages.", "command": "pdfseparate -f 2 -l 3 forms.pdf form-%d.pdf"}
+{"id": "bd-0077", "request": "which page of handbook.pdf talks about probation?", "command": "pdfgrep -n probation handbook.pdf"}
+{"id": "bd-0078", "request": "for each pdf in this folder, how many lines match refund in any mix of upper and lower case? pdfgrep please", "command": "pdfgrep -ic refund *.pdf"}
+{"id": "bd-0079", "request": "which pdfs anywhere under docs/ contain the word indemnify? just the file names please", "command": "pdfgrep -rl indemnify docs"}
+{"id": "bd-0080", "request": "pdfgrep spec.pdf for timeout but only on pages 2 to 3, and show the page numbers", "command": "pdfgrep -n --page-range=2-3 timeout spec.pdf"}
+{"id": "bd-0081", "request": "find the line with the IBAN in bank-2026-12.pdf. the pdf is encrypted, password harbor7", "command": "pdfgrep --password=harbor7 IBAN bank-2026-12.pdf"}
+{"id": "bd-0082", "request": "print only the invoice numbers (INV- followed by exactly five digits) that occur in batch.pdf, and nothing else from those lines", "command": "pdfgrep -o 'INV-[0-9]{5}' batch.pdf"}
+{"id": "bd-0083", "request": "gzip every .log in logs/ with GNU parallel, 4 jobs at a time, and keep the original files", "command": "parallel -j4 gzip -k ::: logs/*.log"}
+{"id": "bd-0084", "request": "With parallel, run shasum -a 256 on every file in downloads/ and save the output to SHA256SUMS, with the lines in the same order as the files are listed", "command": "parallel -k shasum -a 256 ::: downloads/* > SHA256SUMS"}
+{"id": "bd-0085", "request": "show me the commands parallel would run to rename every .txt in notes/ to .md. don't actually run them", "command": "parallel --dry-run mv {} {.}.md ::: notes/*.txt"}
+{"id": "bd-0086", "request": "use parallel to rename each .text file in drafts/ so that it ends in .md instead", "command": "parallel mv {} {.}.md ::: drafts/*.text"}
+{"id": "bd-0087", "request": "hosts.txt has one host name per line. Run ./probe.sh once for each host, three at a time, using parallel.", "command": "parallel -j3 ./probe.sh :::: hosts.txt"}
+{"id": "bd-0088", "request": "count the lines of every .csv under data/, subfolders included, and run the counts in parallel. some of the names have spaces", "command": "find data -name '*.csv' -print0 | parallel -0 wc -l"}
+{"id": "bd-0089", "request": "benchmark `sort data/words.txt` with hyperfine, exactly 5 runs", "command": "hyperfine -r 5 'sort data/words.txt'"}
+{"id": "bd-0090", "request": "compare how fast ./slow.sh and ./fast.sh run: 2 warmup runs, then 5 timed runs of each, and put the comparison table into bench.md as markdown", "command": "hyperfine -w 2 -r 5 --export-markdown bench.md ./slow.sh ./fast.sh"}
+{"id": "bd-0091", "request": "hyperfine `grep -c ERROR app.log`, 8 runs, and export the results as JSON to grep-bench.json", "command": "hyperfine -r 8 --export-json grep-bench.json 'grep -c ERROR app.log'"}
+{"id": "bd-0092", "request": "time `gzip -c -LEVEL sample.txt` with hyperfine for the levels 1, 6 and 9, using a parameter list called level, 3 runs each, and write the results to gzip-levels.json", "command": "hyperfine -r 3 -L level 1,6,9 --export-json gzip-levels.json 'gzip -c -{level} sample.txt'"}
+{"id": "bd-0094", "request": "./flaky.sh always exits with a non-zero status. benchmark it anyway with hyperfine, 6 runs, and save the results as csv in flaky.csv", "command": "hyperfine -i -r 6 --export-csv flaky.csv ./flaky.sh"}
+{"id": "bd-0095", "request": "count the lines of code in this project, broken down by language", "command": "tokei"}
+{"id": "bd-0097", "request": "how many lines of JavaScript and CSS code are there under src/? do not count the vendor folder in there and do not count *.min.js files", "command": "tokei src -e vendor -e '*.min.js'"}
+{"id": "bd-0098", "request": "per-file statistics with tokei please, not only the totals per language", "command": "tokei -f"}
+{"id": "bd-0099", "request": "Write tokei's statistics for this project as JSON to loc.json", "command": "tokei -o json > loc.json"}
+{"id": "bd-0100", "request": "rank the languages in this repo by lines of code, biggest first", "command": "tokei -s code"}
+{"id": "bf-0001", "request": "find every .psd file anywhere under this folder", "command": "fd -e psd"}
+{"id": "bf-0002", "request": "use fd to list every directory named build in this project, including the ones inside hidden folders", "command": "fd -H -t d -g build"}
+{"id": "bf-0003", "request": "fd: find all the .json files here, and I mean all, hidden ones and the ones git ignores too", "command": "fd -u -e json"}
+{"id": "bf-0004", "request": "which yaml files in this repo are not gitignored?", "command": "fd -e yaml"}
+{"id": "bf-0005", "request": "get rid of all the .DS_Store files under here, every level", "command": "fd -H -I -t f -g .DS_Store -X rm"}
+{"id": "bf-0006", "request": "which files under assets are larger than 500 kB?", "command": "fd -t f -S +500k . assets"}
+{"id": "bf-0007", "request": "with fd, move all the .tmp files anywhere under src into the folder trash-me", "command": "fd -e tmp . src -X mv {} trash-me/"}
+{"id": "bf-0008", "request": "tree view of this folder, 2 levels deep max", "command": "tree -L 2"}
+{"id": "bf-0010", "request": "I would like to see everything here as a tree, with the dotfiles, but without node_modules and without .git", "command": "tree -a -I 'node_modules|.git'"}
+{"id": "bf-0011", "request": "tree: show only the python files under app, and hide the folders that end up empty", "command": "tree -P '*.py' --prune app"}
+{"id": "bf-0012", "request": "save a tree listing of the photos folder, with human readable file sizes, to photos-tree.txt", "command": "tree -h -o photos-tree.txt photos"}
+{"id": "bf-0013", "request": "use tree to write the layout of the config folder as JSON into layout.json", "command": "tree -J config > layout.json"}
+{"id": "bf-0014", "request": "eza, one name per line, biggest file first", "command": "eza -1 -s size -r ."}
+{"id": "bf-0016", "request": "only the folders in here, no files", "command": "eza -D ."}
+{"id": "bf-0017", "request": "list just the files in downloads, no folders, with eza", "command": "eza -f downloads"}
+{"id": "bf-0018", "request": "Could you give me a tree view of project with eza, two levels at most?", "command": "eza -T -L 2 project"}
+{"id": "bf-0019", "request": "eza: long listing of reports with the sizes as exact byte counts and the dates in ISO style (YYYY-MM-DD)", "command": "eza -l -B --time-style=long-iso reports"}
+{"id": "bf-0020", "request": "what date is it 45 days after 2026-11-20", "command": "gdate -d '2026-11-20 + 45 days' +%F"}
+{"id": "bf-0021", "request": "use gdate to convert the unix timestamp 1750000000 into an ISO 8601 timestamp in UTC", "command": "gdate -u -d @1750000000 --iso-8601=seconds"}
+{"id": "bf-0022", "request": "sort versions.txt in proper version order, so that v1.10.0 comes after v1.9.3", "command": "gsort -V versions.txt"}
+{"id": "bf-0023", "request": "print usage.txt with the byte counts in the first column shown as human readable sizes like 1.0M or 5.0G (1024-based)", "command": "gnumfmt --to=iec --field=1 < usage.txt"}
+{"id": "bf-0024", "request": "split access.log into 1000-line pieces called part_00, part_01, ...", "command": "gsplit -l 1000 -d access.log part_"}
+{"id": "bf-0025", "request": "gsplit dump.sql into 4 chunks of roughly equal size without cutting any line in half. name them chunk-00 to chunk-03", "command": "gsplit -n l/4 -d dump.sql chunk-"}
+{"id": "bf-0026", "request": "use gstat to print the octal permissions followed by the name, for each file in bin", "command": "gstat -c '%a %n' bin/*"}
+{"id": "bf-0027", "request": "copy config/nginx/sites/blog.conf into staging so that it keeps its whole path under staging", "command": "gcp --parents config/nginx/sites/blog.conf staging/"}
+{"id": "bf-0028", "request": "history.log backwards, last line first", "command": "gtac history.log"}
+{"id": "bf-0029", "request": "change the extention of all the .jpeg files in this folder to .jpg", "command": "rename 's/\\.jpeg$/.jpg/' *.jpeg"}
+{"id": "bf-0030", "request": "using rename, show me what would happen if the spaces in the .mp3 names here were replaced with underscores. don't actually rename anything yet", "command": "rename -n -S ' ' _ *.mp3"}
+{"id": "bf-0031", "request": "replace every space with an underscore in the names of the .flac files here", "command": "rename -S ' ' _ *.flac"}
+{"id": "bf-0032", "request": "with rename, number the png files in this folder in alphabetical order as shot-001.png, shot-002.png, and so on", "command": "rename -N 001 -X -e '$_ = \"shot-$N\"' *.png"}
+{"id": "bf-0033", "request": "please put 2026- in front of the name of each pdf inside invoices", "command": "rename 's|([^/]+)$|2026-$1|' invoices/*.pdf"}
+{"id": "bf-0034", "request": "strip the .bak off the end of the file names in conf.d", "command": "rename -x conf.d/*.bak"}
+{"id": "bf-0036", "request": "every .docx here should get _draft added at the end of its name, before the extension", "command": "rename -X -a _draft *.docx"}
+{"id": "bf-0037", "request": "make a 7z archive called site.7z from the public folder", "command": "7zz a site.7z public"}
+{"id": "bf-0038", "request": "extract backup.7z into the restore folder", "command": "7zz x backup.7z -orestore"}
+{"id": "bf-0040", "request": "7zz: zip the docs folder into docs.zip, password tiger9", "command": "7zz a -tzip -ptiger9 docs.zip docs"}
+{"id": "bf-0041", "request": "i need only config/app.yaml from bundle.7z, keep its folder", "command": "7zz x bundle.7z config/app.yaml"}
+{"id": "bf-0042", "request": "with 7zz, extract only the csv files from export.7z into csv-out, flat, without their folders", "command": "7zz e export.7z -ocsv-out '*.csv' -r"}
+{"id": "bf-0043", "request": "7z up the project folder as project.7z but leave out node_modules and any .log files", "command": "7zz a project.7z project '-xr!node_modules' '-xr!*.log'"}
+{"id": "bf-0044", "request": "compress dump.sql with zstd", "command": "zstd dump.sql"}
+{"id": "bf-0045", "request": "zstd events.ndjson at level 19 and get rid of the original when done", "command": "zstd -19 --rm events.ndjson"}
+{"id": "bf-0047", "request": "show me whats in notes.txt.zst without unpacking it to disk", "command": "zstdcat notes.txt.zst"}
+{"id": "bf-0048", "request": "zstd raw.img into backups/raw-2026.zst and leave raw.img alone", "command": "zstd raw.img -o backups/raw-2026.zst"}
+{"id": "bf-0049", "request": "using zstd, how many bytes will corpus.txt.zst be once it is decompressed? exact number please", "command": "zstd -lv corpus.txt.zst"}
+{"id": "bf-0050", "request": "copy ubuntu.img to backup.img and show a progress bar while it copies", "command": "pv ubuntu.img > backup.img"}
+{"id": "bf-0051", "request": "gunzip big.sql.gz into big.sql with a progress bar, and keep the .gz", "command": "pv big.sql.gz | gunzip > big.sql"}
+{"id": "bf-0053", "request": "pv: gzip big.csv to big.csv.gz and print the progress as plain numeric percentages instead of a bar", "command": "pv -n big.csv | gzip > big.csv.gz"}
+{"id": "bf-0054", "request": "copy feed.bin to slow.bin through pv, capped at 200 KiB per second, and no progress output at all", "command": "pv -q -L 200k feed.bin > slow.bin"}
+{"id": "bf-0055", "request": "use pv to copy only the first 1 MiB of disk.raw into head.raw", "command": "pv -S -s 1M disk.raw > head.raw"}
+{"id": "bf-0056", "request": "run detox on the files in downloads to clean up their names", "command": "detox downloads/*"}
+{"id": "bf-0057", "request": "make every file and folder name under 'Old Music' shell-friendly, all the way down and the top folder too. no spaces or brackets", "command": "detox -r 'Old Music'"}
+{"id": "bf-0058", "request": "dry run only: what would detox rename in inbox?", "command": "detox -n inbox/*"}
+{"id": "bf-0059", "request": "the files in saved have url-encoded names like My%20Report%282%29.pdf. decode and tidy them with detox", "command": "detox -s uncgi saved/*"}
+{"id": "bf-0060", "request": "detox the files in 'to send' and print each rename as it happens", "command": "detox -v 'to send'/*"}
+{"id": "bf-0061", "request": "some files here have names with spaces, ampersands and parentheses. clean up just the .csv ones", "command": "detox *.csv"}
+{"id": "bf-0062", "request": "are there duplicate files under photos? look in the subfolders too", "command": "jdupes -r photos"}
+{"id": "bf-0063", "request": "jdupes: delete the duplicate files directly inside downloads, keeping one of each, without asking me anything. don't go into subfolders", "command": "jdupes -dN downloads"}
+{"id": "bf-0064", "request": "remove the duplicate files everywhere under archive, subfolders included. keep one copy of each, and dont prompt", "command": "jdupes -rdN archive"}
+{"id": "bf-0065", "request": "use jdupes to replace the duplicate files under library (recursively) with hard links so they stop wasting space", "command": "jdupes -rL library"}
+{"id": "bf-0066", "request": "jdupes summary only: how many duplicate files are there under media, all levels, and how much space do they take", "command": "jdupes -rm media"}
+{"id": "bf-0067", "request": "jdupes: delete anything in incoming that is a duplicate of a file in master. never delete from master, and no prompts", "command": "jdupes -dNO master incoming"}
+{"id": "bf-0068", "request": "gtar: make release.tar.gz from the app folder, but exclude the .git directory and any .log files", "command": "gtar -czf release.tar.gz --exclude=.git --exclude='*.log' app"}
+{"id": "bf-0069", "request": "unpack vendor.tar.gz into third_party, but drop the top-level folder from the paths", "command": "gtar -xzf vendor.tar.gz -C third_party --strip-components=1"}
+{"id": "bf-0070", "request": "use gtar to remove config/secrets.env from bundle.tar, in place", "command": "gtar --delete -f bundle.tar config/secrets.env"}
+{"id": "bf-0071", "request": "gtar: archive src as myapp-1.4.tar, but the paths inside should start with myapp-1.4/ instead of src/", "command": "gtar -cf myapp-1.4.tar --transform 's,^src,myapp-1.4,' src"}
+{"id": "bf-0072", "request": "extract only the .conf files from etc-backup.tar into restored", "command": "gtar -xf etc-backup.tar -C restored --wildcards '*.conf'"}
+{"id": "bf-0073", "request": "with gtar, put only the files under data that were modified after 2026-06-01 into recent.tar", "command": "gtar -cf recent.tar --newer-mtime='2026-06-01' data"}
+{"id": "bf-0074", "request": "tar and gzip the old-reports folder into old-reports.tar.gz, removing the original files as they go into the archive", "command": "gtar -czf old-reports.tar.gz --remove-files old-reports"}
+{"id": "bf-0075", "request": "extract messy.tar into a new folder named after the archive, so its files don't spill into this one", "command": "gtar -xf messy.tar --one-top-level"}
+{"id": "bf-0076", "request": "xz access.log but keep the original file", "command": "xz -k access.log"}
+{"id": "bf-0077", "request": "compress trace.out with xz, i dont need the uncompressed file after", "command": "xz trace.out"}
+{"id": "bf-0078", "request": "decompress firmware.bin.xz but keep the compressed file too", "command": "unxz -k firmware.bin.xz"}
+{"id": "bf-0079", "request": "use xz to tell me the exact uncompressed size of data.tar.xz in bytes", "command": "xz --robot --list data.tar.xz"}
+{"id": "bf-0080", "request": "how many lines in app.log.xz contain ERROR in capitals? don't leave a decompressed copy lying around", "command": "xzcat app.log.xz | grep -c ERROR"}
+{"id": "bf-0081", "request": "xz notes.md into archive/notes.md.xz and leave notes.md where it is", "command": "xz -c notes.md > archive/notes.md.xz"}
+{"id": "bf-0083", "request": "unpack video.raw.lz4 back to video.raw", "command": "lz4 -d video.raw.lz4 video.raw"}
+{"id": "bf-0084", "request": "lz4 every .json file in cache into its own .lz4 and delete the originals", "command": "lz4 -m --rm cache/*.json"}
+{"id": "bf-0085", "request": "compress index.bin with lz4 at its highest compression level. the original stays", "command": "lz4 --best index.bin index.bin.lz4"}
+{"id": "bf-0086", "request": "print the first 3 lines of events.log.lz4", "command": "lz4cat events.log.lz4 | head -3"}
+{"id": "bf-0087", "request": "the report.csv.lz4 in this folder is stale. compress report.csv again with lz4 and overwrite it", "command": "lz4 -f report.csv report.csv.lz4"}
+{"id": "bf-0088", "request": "pigz big.tsv using 4 threads, no need to keep the uncompressed file", "command": "pigz -p 4 big.tsv"}
+{"id": "bf-0089", "request": "schema.sql -> schema.sql.gz with pigz, and the .sql must stay", "command": "pigz -k schema.sql"}
+{"id": "bf-0090", "request": "I want matrix.mtx back out of matrix.mtx.gz without losing the .gz", "command": "pigz -dk matrix.mtx.gz"}
+{"id": "bf-0091", "request": "pigz every file under exports, subfolders too", "command": "pigz -r exports"}
+{"id": "bf-0092", "request": "tar up the dataset folder and gzip it on all cores into dataset.tar.gz", "command": "tar -cf - dataset | pigz > dataset.tar.gz"}
+{"id": "bf-0093", "request": "use pigz to make a single-file zip of ledger.csv, and keep the csv", "command": "pigz -K -k ledger.csv"}
+{"id": "bf-0095", "request": "unar pics.zip straight into this folder, no containing folder", "command": "unar -D pics.zip"}
+{"id": "bf-0096", "request": "unar single.zip and make sure it lands in its own containing folder, even though there's only one file inside", "command": "unar -d single.zip"}
+{"id": "bf-0097", "request": "what's inside mystery.tar.bz2? just list it, don't extract anything", "command": "lsar mystery.tar.bz2"}
+{"id": "bf-0098", "request": "use lsar to write the listing of pack.zip as JSON to pack.json", "command": "lsar -j pack.zip > pack.json"}
+{"id": "bf-0099", "request": "extract locked.zip here, the password is opensesame", "command": "unar -p opensesame locked.zip"}
+{"id": "bf-0100", "request": "unpack patch.zip into this folder with no wrapper folder, and overwrite the files that already exist", "command": "unar -f -D patch.zip"}
+{"id": "bm-0001-p1", "request": "ffmpeg audio of interview.mp4 to interview.m4a, copy it dont re-encode", "command": "ffmpeg -i interview.mp4 -vn -c:a copy interview.m4a"}
+{"id": "bm-0001-p2", "request": "Could ffmpeg extract the audio track from interview.mp4 into interview.m4a for me, without re-encoding it?", "command": "ffmpeg -i interview.mp4 -vn -c:a copy interview.m4a"}
+{"id": "bm-0002-p1", "request": "audio only from 'town hall.mov', mp3 with the same name", "command": "ffmpeg -i 'town hall.mov' -vn 'town hall.mp3'"}
+{"id": "bm-0002-p2", "request": "I'd like an mp3 holding only the sound of 'town hall.mov', named the same as the video, please.", "command": "ffmpeg -i 'town hall.mov' -vn 'town hall.mp3'"}
+{"id": "bm-0003-p1", "request": "promo.mp4 without audio, video stream untouched, out to promo-silent.mp4", "command": "ffmpeg -i promo.mp4 -an -c:v copy promo-silent.mp4"}
+{"id": "bm-0003-p2", "request": "I need a copy of promo.mp4 called promo-silent.mp4 that has no audio, could you strip it while keeping the video stream exactly as it is?", "command": "ffmpeg -i promo.mp4 -an -c:v copy promo-silent.mp4"}
+{"id": "bm-0004-p1", "request": "cut demo.mp4 with ffmpeg, second 1 through second 3, into demo-cut.mp4", "command": "ffmpeg -i demo.mp4 -ss 1 -to 3 demo-cut.mp4"}
+{"id": "bm-0004-p2", "request": "Could you use ffmpeg to take the part of demo.mp4 that runs from second 1 to second 3 and save it as demo-cut.mp4?", "command": "ffmpeg -i demo.mp4 -ss 1 -to 3 demo-cut.mp4"}
+{"id": "bm-0005-p1", "request": "screencast.mp4 scaled to 48 pixels wide, same aspect ratio, as screencast-small.mp4", "command": "ffmpeg -i screencast.mp4 -vf scale=48:-2 screencast-small.mp4"}
+{"id": "bm-0005-p2", "request": "Can you make screencast.mp4 smaller, 48 pixels wide with the aspect ratio kept, and store the result as screencast-small.mp4?", "command": "ffmpeg -i screencast.mp4 -vf scale=48:-2 screencast-small.mp4"}
+{"id": "bm-0006-p1", "request": "ffmpeg one frame from lecture.mp4 at 2 seconds in, save poster.png", "command": "ffmpeg -ss 2 -i lecture.mp4 -frames:v 1 poster.png"}
+{"id": "bm-0006-p2", "request": "I want a single frame from the 2 second mark of lecture.mp4 saved as poster.png, can you do that with ffmpeg?", "command": "ffmpeg -ss 2 -i lecture.mp4 -frames:v 1 poster.png"}
+{"id": "bm-0007-p1", "request": "timelapse.mp4 to pngs, one per second, in the frames folder as shot-001.png, shot-002.png etc", "command": "ffmpeg -i timelapse.mp4 -vf fps=1 frames/shot-%03d.png"}
+{"id": "bm-0007-p2", "request": "For timelapse.mp4 I need a png for each second, placed in the frames folder and named shot-001.png, shot-002.png and so on.", "command": "ffmpeg -i timelapse.mp4 -vf fps=1 frames/shot-%03d.png"}
+{"id": "bm-0009-p1", "request": "video codec of recording.mkv", "command": "ffprobe -v error -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 recording.mkv"}
+{"id": "bm-0009-p2", "request": "Which codec is the video in recording.mkv encoded with? I'd like to know.", "command": "ffprobe -v error -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 recording.mkv"}
+{"id": "bm-0010-p1", "request": "imagemagick logo.png to jpg", "command": "magick logo.png logo.jpg"}
+{"id": "bm-0010-p2", "request": "Would you make a jpg out of logo.png using imagemagick?", "command": "magick logo.png logo.jpg"}
+{"id": "bm-0011-p1", "request": "make banner-half.png, a copy of banner.png at half the size", "command": "magick banner.png -resize 50% banner-half.png"}
+{"id": "bm-0011-p2", "request": "I'd like a copy of banner.png that is half as big, saved as banner-half.png please.", "command": "magick banner.png -resize 50% banner-half.png"}
+{"id": "bm-0012-p1", "request": "poster.jpg to exactly 40x40, squashing is ok, write poster-square.jpg", "command": "magick poster.jpg -resize '40x40!' poster-square.jpg"}
+{"id": "bm-0012-p2", "request": "Can you force poster.jpg to exactly 40x40, even though that will squash it, and save the result as poster-square.jpg?", "command": "magick poster.jpg -resize '40x40!' poster-square.jpg"}
+{"id": "bm-0013-p1", "request": "shrink cover.jpg to fit within a 40x40 box, no distortion, save cover-fit.jpg", "command": "magick cover.jpg -resize 40x40 cover-fit.jpg"}
+{"id": "bm-0013-p2", "request": "I need cover.jpg scaled down until it fits in a 40x40 box, without distorting it, and the result saved as cover-fit.jpg.", "command": "magick cover.jpg -resize 40x40 cover-fit.jpg"}
+{"id": "bm-0014-p1", "request": "imagemagick, every png in icons/ also as a jpg beside it, pngs stay", "command": "magick mogrify -format jpg icons/*.png"}
+{"id": "bm-0014-p2", "request": "With imagemagick, I want a jpg created for each png in icons/, right next to the png, and the pngs kept as they are.", "command": "magick mogrify -format jpg icons/*.png"}
+{"id": "bm-0015-p1", "request": "crop screenshot.png to a 30x20 piece starting 50 px from left and 30 px from top, save crop.png", "command": "magick screenshot.png -crop 30x20+50+30 +repage crop.png"}
+{"id": "bm-0015-p2", "request": "Please cut a 30x20 region out of screenshot.png, beginning 50 px from the left and 30 px from the top, and save it as crop.png.", "command": "magick screenshot.png -crop 30x20+50+30 +repage crop.png"}
+{"id": "bm-0016-p1", "request": "magick identify 'hero image.png', print only width and height, just the two numbers", "command": "magick identify -format '%w %h\\n' 'hero image.png'"}
+{"id": "bm-0016-p2", "request": "I want to know the width and height of 'hero image.png'. Have magick identify print only those two numbers.", "command": "magick identify -format '%w %h\\n' 'hero image.png'"}
+{"id": "bm-0019-p1", "request": "sunset.jpg to sunset.webp with cwebp, quality 80", "command": "cwebp -q 80 sunset.jpg -o sunset.webp"}
+{"id": "bm-0019-p2", "request": "Please run cwebp on sunset.jpg with quality 80 and write the output to sunset.webp.", "command": "cwebp -q 80 sunset.jpg -o sunset.webp"}
+{"id": "bm-0020-p1", "request": "lossless webp of diagram.png", "command": "cwebp -lossless diagram.png -o diagram.webp"}
+{"id": "bm-0020-p2", "request": "I need diagram.png converted to webp, and it has to be lossless, please.", "command": "cwebp -lossless diagram.png -o diagram.webp"}
+{"id": "bm-0021-p1", "request": "sticker.webp to png again", "command": "dwebp sticker.webp -o sticker.png"}
+{"id": "bm-0021-p2", "request": "Is there a way to get sticker.webp converted back to a png?", "command": "dwebp sticker.webp -o sticker.png"}
+{"id": "bm-0022-p1", "request": "gif2webp spinner.gif into animated webp spinner.webp", "command": "gif2webp spinner.gif -o spinner.webp"}
+{"id": "bm-0022-p2", "request": "Please use gif2webp to turn spinner.gif into an animated webp named spinner.webp.", "command": "gif2webp spinner.gif -o spinner.webp"}
+{"id": "bm-0024-p1", "request": "webpinfo chunk details for hero.webp, want width, height and if its lossy or lossless", "command": "webpinfo hero.webp"}
+{"id": "bm-0024-p2", "request": "Let webpinfo show the chunk details of hero.webp please. I'm after its width and height, and whether it is lossy or lossless.", "command": "webpinfo hero.webp"}
+{"id": "bm-0025-p1", "request": "webpmux get frame 2 of loader.webp into frame2.webp", "command": "webpmux -get frame 2 loader.webp -o frame2.webp"}
+{"id": "bm-0025-p2", "request": "Is it possible to extract frame 2 from loader.webp with webpmux and save it as frame2.webp?", "command": "webpmux -get frame 2 loader.webp -o frame2.webp"}
+{"id": "bm-0026-p1", "request": "strip exif from shot.webp into shot-clean.webp, original stays", "command": "webpmux -strip exif shot.webp -o shot-clean.webp"}
+{"id": "bm-0026-p2", "request": "I'd like a copy of shot.webp without the exif, saved as shot-clean.webp, and the original should be kept.", "command": "webpmux -strip exif shot.webp -o shot-clean.webp"}
+{"id": "bm-0027-p1", "request": "pngquant mockup.png, default output name, leave the original", "command": "pngquant mockup.png"}
+{"id": "bm-0027-p2", "request": "Run pngquant on mockup.png for me. I'm happy with the default output name, and the original should stay.", "command": "pngquant mockup.png"}
+{"id": "bm-0028-p1", "request": "pngquant sprite.png in place, overwriting the original", "command": "pngquant --force --ext .png sprite.png"}
+{"id": "bm-0028-p2", "request": "Please use pngquant to compress sprite.png in place, so that the original file gets overwritten.", "command": "pngquant --force --ext .png sprite.png"}
+{"id": "bm-0029-p1", "request": "tiles.png down to a 16 color palette, out to tiles-16.png", "command": "pngquant 16 --output tiles-16.png tiles.png"}
+{"id": "bm-0029-p2", "request": "Can you cut tiles.png down to a palette of 16 colors and save the result as tiles-16.png?", "command": "pngquant 16 --output tiles-16.png tiles.png"}
+{"id": "bm-0030-p1", "request": "pngquant quality 60-80 on all pngs in assets/, default -fs8 names", "command": "pngquant --quality 60-80 assets/*.png"}
+{"id": "bm-0030-p2", "request": "I'd like pngquant run with quality 60-80 over every png in assets/, leaving the outputs with the default -fs8 names.", "command": "pngquant --quality 60-80 assets/*.png"}
+{"id": "bm-0031-p1", "request": "pngquant pngs in this folder, outputs named x.min.png not x-fs8.png", "command": "pngquant --ext .min.png *.png"}
+{"id": "bm-0031-p2", "request": "Please run pngquant on the pngs in this folder, but I want the outputs named like x.min.png rather than x-fs8.png.", "command": "pngquant --ext .min.png *.png"}
+{"id": "bm-0032-p1", "request": "palette version of ui-bg.png as ui-bg-small.png, slowest speed setting for best quality, no dithering", "command": "pngquant --speed 1 --nofs --output ui-bg-small.png ui-bg.png"}
+{"id": "bm-0032-p2", "request": "What I need is a palette version of ui-bg.png called ui-bg-small.png. Use the slowest speed setting so the quality is best, and turn dithering off.", "command": "pngquant --speed 1 --nofs --output ui-bg-small.png ui-bg.png"}
+{"id": "bm-0033-p1", "request": "gifsicle loading.gif at highest optimisation level, out to loading-opt.gif", "command": "gifsicle -O3 loading.gif -o loading-opt.gif"}
+{"id": "bm-0033-p2", "request": "I'd like loading.gif optimised using the highest level gifsicle has, with the result written to loading-opt.gif.", "command": "gifsicle -O3 loading.gif -o loading-opt.gif"}
+{"id": "bm-0034-p1", "request": "bounce.gif to 20x15, still animated, as bounce-small.gif", "command": "gifsicle --resize 20x15 bounce.gif -o bounce-small.gif"}
+{"id": "bm-0034-p2", "request": "I'd like bounce.gif resized to 20x15 with the animation kept, saved as bounce-small.gif please.", "command": "gifsicle --resize 20x15 bounce.gif -o bounce-small.gif"}
+{"id": "bm-0035-p1", "request": "frame count of wave.gif", "command": "gifsicle -I wave.gif"}
+{"id": "bm-0035-p2", "request": "Can you tell me the number of frames in wave.gif?", "command": "gifsicle -I wave.gif"}
+{"id": "bm-0036-p1", "request": "gifsicle first 3 frames of intro.gif only, into intro-short.gif", "command": "gifsicle intro.gif '#0-2' -o intro-short.gif"}
+{"id": "bm-0036-p2", "request": "Using gifsicle, please write just the first 3 frames of intro.gif to intro-short.gif.", "command": "gifsicle intro.gif '#0-2' -o intro-short.gif"}
+{"id": "bm-0037-p1", "request": "drop the first 3 frames of outro.gif, rest goes to outro-trimmed.gif", "command": "gifsicle outro.gif --delete '#0-2' -o outro-trimmed.gif"}
+{"id": "bm-0037-p2", "request": "The first 3 frames of outro.gif need to go. Save what remains as outro-trimmed.gif, please.", "command": "gifsicle outro.gif --delete '#0-2' -o outro-trimmed.gif"}
+{"id": "bm-0038-p1", "request": "pulse.gif too fast, set each frame to 50 hundredths of a second, change the file itself", "command": "gifsicle -b --delay 50 pulse.gif"}
+{"id": "bm-0038-p2", "request": "pulse.gif plays too quickly. I want every frame to last 50 hundredths of a second, with the change made to the file itself.", "command": "gifsicle -b --delay 50 pulse.gif"}
+{"id": "bm-0040-p1", "request": "exiftool DateTimeOriginal of IMG_2041.jpg", "command": "exiftool -DateTimeOriginal IMG_2041.jpg"}
+{"id": "bm-0040-p2", "request": "What is the DateTimeOriginal of IMG_2041.jpg? Please show it using exiftool.", "command": "exiftool -DateTimeOriginal IMG_2041.jpg"}
+{"id": "bm-0041-p1", "request": "DSC_0099.jpg camera model, just the value without a label", "command": "exiftool -s3 -Model DSC_0099.jpg"}
+{"id": "bm-0041-p2", "request": "Which camera model took DSC_0099.jpg? Print only the value, with no label in front.", "command": "exiftool -s3 -Model DSC_0099.jpg"}
+{"id": "bm-0042-p1", "request": "strip only the GPS info from 'beach day.jpg', no backup copy left behind", "command": "exiftool -overwrite_original -gps:all= 'beach day.jpg'"}
+{"id": "bm-0042-p2", "request": "Please take the GPS info, and only that, out of 'beach day.jpg' without leaving a backup copy behind.", "command": "exiftool -overwrite_original -gps:all= 'beach day.jpg'"}
+{"id": "bm-0043-p1", "request": "passport-scan.jpg, remove all metadata", "command": "exiftool -all= passport-scan.jpg"}
+{"id": "bm-0043-p2", "request": "Please clear every bit of metadata out of passport-scan.jpg.", "command": "exiftool -all= passport-scan.jpg"}
+{"id": "bm-0044-p1", "request": "exiftool Artist tag = Maya Okafor for every jpg in portfolio/, no backup files", "command": "exiftool -overwrite_original -Artist='Maya Okafor' portfolio/*.jpg"}
+{"id": "bm-0044-p2", "request": "With exiftool, please set the Artist tag to Maya Okafor on all the jpg files in portfolio/, and keep no backup files.", "command": "exiftool -overwrite_original -Artist='Maya Okafor' portfolio/*.jpg"}
+{"id": "bm-0045-p1", "request": "exiftool rename jpgs in this folder to their capture time, like 20250814_174209.jpg", "command": "exiftool '-FileName<DateTimeOriginal' -d '%Y%m%d_%H%M%S.%%e' *.jpg"}
+{"id": "bm-0045-p2", "request": "Can exiftool rename the jpgs in this folder so each is named after its capture time, in the style of 20250814_174209.jpg?", "command": "exiftool '-FileName<DateTimeOriginal' -d '%Y%m%d_%H%M%S.%%e' *.jpg"}
+{"id": "bm-0046-p1", "request": "file name and ISO as csv, every jpg under shoots/ and its subfolders", "command": "exiftool -csv -r -ISO -ext jpg shoots"}
+{"id": "bm-0046-p2", "request": "I need a csv listing the file name and ISO of every jpg under shoots/, subfolders included.", "command": "exiftool -csv -r -ISO -ext jpg shoots"}
+{"id": "bm-0047-p1", "request": "memo.wav to flac with sox", "command": "sox memo.wav memo.flac"}
+{"id": "bm-0047-p2", "request": "I want memo.wav converted to flac, using sox.", "command": "sox memo.wav memo.flac"}
+{"id": "bm-0048-p1", "request": "podcast.wav (44.1k stereo) to 16 kHz mono, out podcast-16k.wav", "command": "sox podcast.wav -r 16000 -c 1 podcast-16k.wav"}
+{"id": "bm-0048-p2", "request": "My podcast.wav is 44.1k stereo. What I need is a 16 kHz mono version of it called podcast-16k.wav.", "command": "sox podcast.wav -r 16000 -c 1 podcast-16k.wav"}
+{"id": "bm-0049-p1", "request": "join intro.wav then episode.wav end to end into full.wav", "command": "sox intro.wav episode.wav full.wav"}
+{"id": "bm-0049-p2", "request": "Please put intro.wav and episode.wav together, one after the other, and save the result as full.wav.", "command": "sox intro.wav episode.wav full.wav"}
+{"id": "bm-0050-p1", "request": "sox mix voice.wav over music.wav, both playing at once, into mixed.wav", "command": "sox -m voice.wav music.wav mixed.wav"}
+{"id": "bm-0050-p2", "request": "Please use sox to lay voice.wav over music.wav so that the two play at the same time, and write it to mixed.wav.", "command": "sox -m voice.wav music.wav mixed.wav"}
+{"id": "bm-0051-p1", "request": "take3.wav only from 0.5s to 1.5s, save take3-clip.wav", "command": "sox take3.wav take3-clip.wav trim 0.5 1"}
+{"id": "bm-0051-p2", "request": "I just want the part of take3.wav between 0.5s and 1.5s, could you save that as take3-clip.wav?", "command": "sox take3.wav take3-clip.wav trim 0.5 1"}
+{"id": "bm-0052-p1", "request": "soxi total seconds of all wavs in stems/ combined", "command": "soxi -T -D stems/*.wav"}
+{"id": "bm-0052-p2", "request": "How long are all the wavs in stems/ together? Have soxi give the total duration in seconds.", "command": "soxi -T -D stems/*.wav"}
+{"id": "bm-0053-p1", "request": "speech.wav to speech.opus with opusenc, 24 kbps", "command": "opusenc --bitrate 24 speech.wav speech.opus"}
+{"id": "bm-0053-p2", "request": "Please encode speech.wav to speech.opus using opusenc at 24 kbps.", "command": "opusenc --bitrate 24 speech.wav speech.opus"}
+{"id": "bm-0054-p1", "request": "'live set.wav' to an opus file next to it, title Harbor Lights, artist The Dunes", "command": "opusenc --title 'Harbor Lights' --artist 'The Dunes' 'live set.wav' 'live set.opus'"}
+{"id": "bm-0054-p2", "request": "I'd like an opus file made from 'live set.wav' right beside it, tagged with the title Harbor Lights and the artist The Dunes.", "command": "opusenc --title 'Harbor Lights' --artist 'The Dunes' 'live set.wav' 'live set.opus'"}
+{"id": "bm-0055-p1", "request": "opusenc stereo-mix.wav to stereo-mix.opus, folded down to mono", "command": "opusenc --downmix-mono stereo-mix.wav stereo-mix.opus"}
+{"id": "bm-0055-p2", "request": "Encode stereo-mix.wav into stereo-mix.opus with opusenc please, but fold it down to mono while you do.", "command": "opusenc --downmix-mono stereo-mix.wav stereo-mix.opus"}
+{"id": "bm-0056-p1", "request": "chime.opus to wav, decode it", "command": "opusdec chime.opus chime.wav"}
+{"id": "bm-0056-p2", "request": "I'd like chime.opus decoded to a wav, please.", "command": "opusdec chime.opus chime.wav"}
+{"id": "bm-0057-p1", "request": "bell.opus decoded to bell.wav at 16000 Hz sample rate", "command": "opusdec --rate 16000 bell.opus bell.wav"}
+{"id": "bm-0057-p2", "request": "I'd like bell.opus decoded into bell.wav, and the sample rate should be 16000 Hz.", "command": "opusdec --rate 16000 bell.opus bell.wav"}
+{"id": "bm-0058-p1", "request": "opusinfo for track07.opus, need the tags", "command": "opusinfo track07.opus"}
+{"id": "bm-0058-p2", "request": "Would you run opusinfo on track07.opus? I'd like to look at its tags.", "command": "opusinfo track07.opus"}
+{"id": "bm-0059-p1", "request": "jpegoptim header.jpg, lossless pass", "command": "jpegoptim header.jpg"}
+{"id": "bm-0059-p2", "request": "Please do a lossless pass with jpegoptim on header.jpg.", "command": "jpegoptim header.jpg"}
+{"id": "bm-0060-p1", "request": "recompress any jpg in gallery/ thats above quality 70, none should be higher", "command": "jpegoptim -m70 gallery/*.jpg"}
+{"id": "bm-0060-p2", "request": "None of the jpgs in gallery/ should be above quality 70. Please recompress the ones that currently are.", "command": "jpegoptim -m70 gallery/*.jpg"}
+{"id": "bm-0061-p1", "request": "jpegoptim splash.jpg to about half its current file size", "command": "jpegoptim --size=50% splash.jpg"}
+{"id": "bm-0061-p2", "request": "Can jpegoptim get splash.jpg down to roughly half the file size it has now?", "command": "jpegoptim --size=50% splash.jpg"}
+{"id": "bm-0062-p1", "request": "jpegoptim photos/ jpgs into optimized/, all metadata stripped, originals untouched", "command": "jpegoptim --strip-all -d optimized photos/*.jpg"}
+{"id": "bm-0062-p2", "request": "Please run jpegoptim over the jpgs in photos/, strip all metadata, and put the results in optimized/ while leaving the originals untouched.", "command": "jpegoptim --strip-all -d optimized photos/*.jpg"}
+{"id": "bm-0063-p1", "request": "lossless optimize report-cover.jpg, modification time has to stay as it is", "command": "jpegoptim -p report-cover.jpg"}
+{"id": "bm-0063-p2", "request": "I want report-cover.jpg losslessly optimized, but its modification time must stay exactly how it is now.", "command": "jpegoptim -p report-cover.jpg"}
+{"id": "bm-0064-p1", "request": "jpegoptim dry run only on the jpgs here, max quality 60, what would it save, files not touched", "command": "jpegoptim -n -m60 *.jpg"}
+{"id": "bm-0064-p2", "request": "What would jpegoptim save on the jpgs here at max quality 60? This is a dry run only, so please don't touch the files.", "command": "jpegoptim -n -m60 *.jpg"}
+{"id": "bm-0065-p1", "request": "jhead exif summary for IMG_0007.jpg", "command": "jhead IMG_0007.jpg"}
+{"id": "bm-0065-p2", "request": "I'd like to see the exif summary of IMG_0007.jpg, shown by jhead.", "command": "jhead IMG_0007.jpg"}
+{"id": "bm-0066-p1", "request": "jhead rename all jpgs here by exif date, YYYYMMDD-HHMMSS format", "command": "jhead -n%Y%m%d-%H%M%S *.jpg"}
+{"id": "bm-0066-p2", "request": "Please have jhead rename all the jpgs here to their exif date, in the format YYYYMMDD-HHMMSS.", "command": "jhead -n%Y%m%d-%H%M%S *.jpg"}
+{"id": "bm-0067-p1", "request": "jpgs in import/: set modification time to when each photo was taken", "command": "jhead -ft import/*.jpg"}
+{"id": "bm-0067-p2", "request": "For every jpg in import/, I want the modification time to match the moment that photo was taken.", "command": "jhead -ft import/*.jpg"}
+{"id": "bm-0068-p1", "request": "camera clock was one hour behind, add an hour to the exif timestamps of the jpgs in trip/", "command": "jhead -ta+1:00 trip/*.jpg"}
+{"id": "bm-0068-p2", "request": "The clock in my camera was running one hour behind. Please move the exif timestamps of the jpgs in trip/ forward by an hour.", "command": "jhead -ta+1:00 trip/*.jpg"}
+{"id": "bm-0070-p1", "request": "jhead upload.jpg, strip all thats not needed to show the picture: exif, comment, everything", "command": "jhead -purejpg upload.jpg"}
+{"id": "bm-0070-p2", "request": "With jhead, please remove everything from upload.jpg that isn't needed to show the picture. That means exif, comment, all of it.", "command": "jhead -purejpg upload.jpg"}
+{"id": "bm-0071-p1", "request": "rsvg-convert logo.svg to logo.png", "command": "rsvg-convert logo.svg -o logo.png"}
+{"id": "bm-0071-p2", "request": "I'd like logo.svg rendered into logo.png with rsvg-convert.", "command": "rsvg-convert logo.svg -o logo.png"}
+{"id": "bm-0073-p1", "request": "badge.svg to badge@2x.png with rsvg-convert, 2x zoom", "command": "rsvg-convert -z 2 badge.svg -o badge@2x.png"}
+{"id": "bm-0073-p2", "request": "Please use rsvg-convert to render badge.svg at 2x zoom and save it as badge@2x.png.", "command": "rsvg-convert -z 2 badge.svg -o badge@2x.png"}
+{"id": "bm-0074-p1", "request": "tile.svg rendered at exactly 200x200 pixels even tho its not square, out tile-200.png", "command": "rsvg-convert -w 200 -h 200 tile.svg -o tile-200.png"}
+{"id": "bm-0074-p2", "request": "I want tile.svg rendered as tile-200.png at exactly 200x200 pixels, even though it is not square.", "command": "rsvg-convert -w 200 -h 200 tile.svg -o tile-200.png"}
+{"id": "bm-0075-p1", "request": "chart.svg to pdf chart.pdf, rsvg-convert should manage it", "command": "rsvg-convert -f pdf chart.svg -o chart.pdf"}
+{"id": "bm-0075-p2", "request": "Turn chart.svg into a pdf named chart.pdf, please. I think rsvg-convert should be able to do it.", "command": "rsvg-convert -f pdf chart.svg -o chart.pdf"}
+{"id": "bm-0076-p1", "request": "sticker.svg to sticker.png, white background, not transparent", "command": "rsvg-convert -b white sticker.svg -o sticker.png"}
+{"id": "bm-0076-p2", "request": "Can you give me sticker.svg as sticker.png with a white background in place of a transparent one?", "command": "rsvg-convert -b white sticker.svg -o sticker.png"}
+{"id": "bm-0077-p1", "request": "mediainfo trailer.mp4, want the codecs and frame size", "command": "mediainfo trailer.mp4"}
+{"id": "bm-0077-p2", "request": "Please run mediainfo on trailer.mp4. I'd like to see which codecs it uses and the frame size.", "command": "mediainfo trailer.mp4"}
+{"id": "bm-0078-p1", "request": "holiday.mp4 as WIDTHxHEIGHT only, e.g. 1920x1080, nothing else printed", "command": "mediainfo --Inform='Video;%Width%x%Height%' holiday.mp4"}
+{"id": "bm-0078-p2", "request": "For holiday.mp4, print just WIDTHxHEIGHT, in the style of 1920x1080, and nothing else please.", "command": "mediainfo --Inform='Video;%Width%x%Height%' holiday.mp4"}
+{"id": "bm-0079-p1", "request": "mediainfo dashcam.mp4 frame rate, only that", "command": "mediainfo --Inform='Video;%FrameRate%' dashcam.mp4"}
+{"id": "bm-0079-p2", "request": "What is the frame rate of dashcam.mp4? Have mediainfo print that and nothing more.", "command": "mediainfo --Inform='Video;%FrameRate%' dashcam.mp4"}
+{"id": "bm-0080-p1", "request": "'ep 01.mkv' mediainfo in JSON, save to ep01.json", "command": "mediainfo --Output=JSON 'ep 01.mkv' > ep01.json"}
+{"id": "bm-0080-p2", "request": "I'd like mediainfo to output JSON for 'ep 01.mkv', and that saved in ep01.json.", "command": "mediainfo --Output=JSON 'ep 01.mkv' > ep01.json"}
+{"id": "bm-0081-p1", "request": "narration.m4a audio sample rate", "command": "mediainfo --Inform='Audio;%SamplingRate%' narration.m4a"}
+{"id": "bm-0081-p2", "request": "Which sample rate does the audio in narration.m4a have?", "command": "mediainfo --Inform='Audio;%SamplingRate%' narration.m4a"}
+{"id": "bm-0082-p1", "request": "mediainfo file name and duration in milliseconds for each mp4 in renders/, one line per file", "command": "mediainfo --Inform='General;%FileName%.%FileExtension% %Duration%\\n' renders/*.mp4"}
+{"id": "bm-0082-p2", "request": "With mediainfo, print for every mp4 in renders/ its file name and its duration in milliseconds, one line per file, please.", "command": "mediainfo --Inform='General;%FileName%.%FileExtension% %Duration%\\n' renders/*.mp4"}
+{"id": "bm-0084-p1", "request": "ocr sign.png, print the text to the terminal only, no file created", "command": "tesseract sign.png stdout"}
+{"id": "bm-0084-p2", "request": "I want sign.png run through OCR and the text simply printed in the terminal, without any file being created.", "command": "tesseract sign.png stdout"}
+{"id": "bm-0085-p1", "request": "ocr letter.png to a searchable PDF, letter.pdf", "command": "tesseract letter.png letter pdf"}
+{"id": "bm-0085-p2", "request": "Can you run OCR on letter.png and give me a searchable PDF called letter.pdf?", "command": "tesseract letter.png letter pdf"}
+{"id": "bm-0086-p1", "request": "tesseract label.png to stdout, its one single line of text so single-line page segmentation mode", "command": "tesseract label.png stdout --psm 7"}
+{"id": "bm-0086-p2", "request": "Please run tesseract on label.png and print to stdout. It holds one single line of text, so use the single-line page segmentation mode.", "command": "tesseract label.png stdout --psm 7"}
+{"id": "bm-0087-p1", "request": "print the number shown on meter.png, single line, digits only allowed", "command": "tesseract meter.png stdout --psm 7 -c tessedit_char_whitelist=0123456789"}
+{"id": "bm-0087-p2", "request": "What number does meter.png show? Read it and print it. It is a single line, and only digits should be allowed.", "command": "tesseract meter.png stdout --psm 7 -c tessedit_char_whitelist=0123456789"}
+{"id": "bm-0088-p1", "request": "tesseract word boxes of page.png as TSV, output page.tsv", "command": "tesseract page.png page tsv"}
+{"id": "bm-0088-p2", "request": "I need tesseract to give me the word boxes of page.png as TSV, with page.tsv as the output file.", "command": "tesseract page.png page tsv"}
+{"id": "bm-0089-p1", "request": "ps2pdf report.ps, default output name", "command": "ps2pdf report.ps"}
+{"id": "bm-0089-p2", "request": "Would you run ps2pdf on report.ps? The default output name is fine for me.", "command": "ps2pdf report.ps"}
+{"id": "bm-0091-p1", "request": "ghostscript part1.pdf then part2.pdf merged into combined.pdf, in that order", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -sOutputFile=combined.pdf part1.pdf part2.pdf"}
+{"id": "bm-0091-p2", "request": "Using ghostscript, please merge part1.pdf and part2.pdf, in that order, into combined.pdf.", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -sOutputFile=combined.pdf part1.pdf part2.pdf"}
+{"id": "bm-0092-p1", "request": "gs pages 2 to 3 of manual.pdf out to excerpt.pdf", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dFirstPage=2 -dLastPage=3 -sOutputFile=excerpt.pdf manual.pdf"}
+{"id": "bm-0092-p2", "request": "I'd like pages 2 to 3 of manual.pdf extracted with gs and saved as excerpt.pdf.", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dFirstPage=2 -dLastPage=3 -sOutputFile=excerpt.pdf manual.pdf"}
+{"id": "bm-0093-p1", "request": "page 2 only of handbook.pdf as a png at 72 dpi, named handbook-p2.png", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=png16m -r72 -dFirstPage=2 -dLastPage=2 -sOutputFile=handbook-p2.png handbook.pdf"}
+{"id": "bm-0093-p2", "request": "Please render just page 2 of handbook.pdf to a png at 72 dpi and call it handbook-p2.png.", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=png16m -r72 -dFirstPage=2 -dLastPage=2 -sOutputFile=handbook-p2.png handbook.pdf"}
+{"id": "bm-0094-p1", "request": "ghostscript text of minutes.pdf, dump it to the terminal", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=txtwrite -sOutputFile=- minutes.pdf"}
+{"id": "bm-0094-p2", "request": "I want ghostscript to print the text of minutes.pdf out to the terminal.", "command": "gs -q -dNOPAUSE -dBATCH -sDEVICE=txtwrite -sOutputFile=- minutes.pdf"}
+{"id": "bm-0095-p1", "request": "Deploy Done in figlet", "command": "figlet Deploy Done"}
+{"id": "bm-0095-p2", "request": "Please run figlet with the text Deploy Done.", "command": "figlet Deploy Done"}
+{"id": "bm-0096-p1", "request": "big ascii banner saying Build OK, slant font", "command": "figlet -f slant 'Build OK'"}
+{"id": "bm-0096-p2", "request": "I'd like Build OK printed as a large ascii banner using the slant font.", "command": "figlet -f slant 'Build OK'"}
+{"id": "bm-0097-p1", "request": "RELEASE as an ascii art banner, centered, 100 columns wide", "command": "figlet -c -w 100 RELEASE"}
+{"id": "bm-0097-p2", "request": "Make an ascii art banner of the word RELEASE that is centered, with a width of 100 columns, please.", "command": "figlet -c -w 100 RELEASE"}
+{"id": "bm-0098-p1", "request": "figlet whats in title.txt, result saved to banner.txt", "command": "figlet < title.txt > banner.txt"}
+{"id": "bm-0098-p2", "request": "Take the text inside title.txt, run figlet on it, and save the result in banner.txt please.", "command": "figlet < title.txt > banner.txt"}
+{"id": "bm-0099-p1", "request": "banner saying v2.4.1 in the small font, appended to the end of CHANGELOG.md", "command": "figlet -f small v2.4.1 >> CHANGELOG.md"}
+{"id": "bm-0099-p2", "request": "Please add a banner that says v2.4.1, in the small font, to the end of CHANGELOG.md.", "command": "figlet -f small v2.4.1 >> CHANGELOG.md"}
+{"id": "bm-0100-p1", "request": "figlet 'Night Shift Backup', banner font, 200 columns so it doesnt wrap onto a second block", "command": "figlet -f banner -w 200 'Night Shift Backup'"}
+{"id": "bm-0100-p2", "request": "I'd like 'Night Shift Backup' from figlet in the banner font. Give it 200 columns so it does not wrap onto a second block.", "command": "figlet -f banner -w 200 'Night Shift Backup'"}
+{"id": "bt-0001-p1", "request": "ripgrep, just the file names under src with TODO in them", "command": "rg -l TODO src"}
+{"id": "bt-0001-p2", "request": "Could you use ripgrep to tell me which files under src contain TODO? I only need the list of files.", "command": "rg -l TODO src"}
+{"id": "bt-0002-p1", "request": "find api_key anywhere in this folder incl hidden files", "command": "rg --hidden api_key"}
+{"id": "bt-0002-p2", "request": "Can you search everything in this folder for api_key? Hidden files need to be searched as well.", "command": "rg --hidden api_key"}
+{"id": "bt-0003-p1", "request": "ripgrep for SECRET_TOKEN in all files here, dotfiles and stuff excluded by .gitignore too", "command": "rg -uu SECRET_TOKEN"}
+{"id": "bt-0003-p2", "request": "I want ripgrep to look for SECRET_TOKEN in absolutely every file here. That means dotfiles too, and also the files that .gitignore leaves out.", "command": "rg -uu SECRET_TOKEN"}
+{"id": "bt-0004-p1", "request": "ripgrep for 'debugger', include the gitignored files too but still skip hidden ones", "command": "rg --no-ignore debugger"}
+{"id": "bt-0004-p2", "request": "My gitignored folders keep getting skipped by ripgrep. Can you search for 'debugger' so the ignored files are covered too, while hidden files are still left out?", "command": "rg --no-ignore debugger"}
+{"id": "bt-0005-p1", "request": "lines containing 'import requests' in python files only", "command": "rg -t py 'import requests'"}
+{"id": "bt-0005-p2", "request": "Which lines have 'import requests' in them? Please look only in the python files.", "command": "rg -t py 'import requests'"}
+{"id": "bt-0007-p1", "request": "count of ERROR lines per file under logs/", "command": "rg -c ERROR logs"}
+{"id": "bt-0007-p2", "request": "For each file under logs/, could you tell me the number of lines that contain ERROR?", "command": "rg -c ERROR logs"}
+{"id": "bt-0008-p1", "request": "ripgrep the gzipped old logs in archive/ and list which ones mention OOM", "command": "rg -z -l OOM archive"}
+{"id": "bt-0008-p2", "request": "I have old gzipped logs sitting in archive/. Can ripgrep tell me which of those files mention OOM?", "command": "rg -z -l OOM archive"}
+{"id": "bt-0009-p1", "request": "ack lib for log as a whole word only (no login, no catalog)", "command": "ack -w log lib"}
+{"id": "bt-0009-p2", "request": "Please use ack to search lib for log as a word on its own, so that login or catalog don't match.", "command": "ack -w log lib"}
+{"id": "bt-0010-p1", "request": "ack for require_relative, ruby files only", "command": "ack --ruby require_relative"}
+{"id": "bt-0010-p2", "request": "I want ack to look for require_relative, but only in the Ruby files and nothing else.", "command": "ack --ruby require_relative"}
+{"id": "bt-0011-p1", "request": "list the files ack counts as python in here", "command": "ack -f --python"}
+{"id": "bt-0011-p2", "request": "I'm curious which files in here ack considers to be python. Could you print the list?", "command": "ack -f --python"}
+{"id": "bt-0012-p1", "request": "pull only the version numbers like v2.10.3 out of CHANGELOG.md, one per line, nothing else", "command": "ack -o 'v\\d+\\.\\d+\\.\\d+' CHANGELOG.md"}
+{"id": "bt-0012-p2", "request": "CHANGELOG.md has version numbers that look like v2.10.3. Could you print only those, each on its own line, with nothing else around them?", "command": "ack -o 'v\\d+\\.\\d+\\.\\d+' CHANGELOG.md"}
+{"id": "bt-0013-p1", "request": "which files under notes/ have fixme in them, any upper/lower case mix, names only", "command": "ack -il fixme notes"}
+{"id": "bt-0013-p2", "request": "Could you list the names of the files under notes/ containing fixme? It can be written in upper case, lower case or a mix of the two.", "command": "ack -il fixme notes"}
+{"id": "bt-0014-p1", "request": "list every file whose name ends in _test.go, subfolders included", "command": "ack -g '_test\\.go$'"}
+{"id": "bt-0014-p2", "request": "Can you show me a list of all the files, in whatever subfolder they are, with a name that ends with _test.go?", "command": "ack -g '_test\\.go$'"}
+{"id": "bt-0015-p1", "request": "sd: in cart.js swap the literal text price[0] for price.first", "command": "sd -F 'price[0]' 'price.first' cart.js"}
+{"id": "bt-0015-p2", "request": "Could you use sd on cart.js so that price[0], taken as literal text, becomes price.first?", "command": "sd -F 'price[0]' 'price.first' cart.js"}
+{"id": "bt-0016-p1", "request": "turn lines like 'Hopper, Grace' into 'Grace Hopper' in authors.txt, edit the file itself", "command": "sd '^(\\w+), (\\w+)$' '$2 $1' authors.txt"}
+{"id": "bt-0016-p2", "request": "The lines in authors.txt look like 'Hopper, Grace'. I'd like them switched around to read 'Grace Hopper', and the change should be made in the file itself.", "command": "sd '^(\\w+), (\\w+)$' '$2 $1' authors.txt"}
+{"id": "bt-0017-p1", "request": "preview of db.conf with utf8 replaced by utf8mb4, no changes to the file yet", "command": "sd -p utf8 utf8mb4 db.conf"}
+{"id": "bt-0017-p2", "request": "I want to see what db.conf would look like with utf8 replaced by utf8mb4. Just show me the result for now and leave the file unchanged.", "command": "sd -p utf8 utf8mb4 db.conf"}
+{"id": "bt-0018-p1", "request": "sd: first TBD in schedule.txt becomes Friday, later ones untouched", "command": "sd -A -n 1 TBD Friday schedule.txt"}
+{"id": "bt-0018-p2", "request": "Can you use sd to change just the very first TBD in schedule.txt to Friday? Every TBD after it should stay as it is.", "command": "sd -A -n 1 TBD Friday schedule.txt"}
+{"id": "bt-0019-p1", "request": "model.py: variable id becomes user_id, whole word only, idle and valid must not change", "command": "sd -f w id user_id model.py"}
+{"id": "bt-0019-p2", "request": "In model.py I need the variable id renamed to user_id. Please match it only as a whole word so that idle and valid are left as they are.", "command": "sd -f w id user_id model.py"}
+{"id": "bt-0020-p1", "request": "squeeze runs of two or more blank lines in essay.md down to exactly one, edit the file", "command": "sd -A '\\n{3,}' '\\n\\n' essay.md"}
+{"id": "bt-0020-p2", "request": "There are big gaps in essay.md. Could you edit the file so that any run of two or more blank lines in a row becomes exactly one blank line?", "command": "sd -A '\\n{3,}' '\\n\\n' essay.md"}
+{"id": "bt-0021-p1", "request": "gnu sed: every localhost in config.ini to db.internal, in place, no backup file", "command": "gsed -i 's/localhost/db.internal/g' config.ini"}
+{"id": "bt-0021-p2", "request": "Using gnu sed, could you change localhost to db.internal wherever it appears in config.ini? Do it in place, and don't leave a backup file behind.", "command": "gsed -i 's/localhost/db.internal/g' config.ini"}
+{"id": "bt-0022-p1", "request": "settings.py - first DEBUG to INFO only, the ones further down stay", "command": "gsed -i '0,/DEBUG/s//INFO/' settings.py"}
+{"id": "bt-0022-p2", "request": "Could you turn just the first DEBUG in settings.py into INFO? The other occurrences of DEBUG further down in the file must stay as they are.", "command": "gsed -i '0,/DEBUG/s//INFO/' settings.py"}
+{"id": "bt-0024-p1", "request": "add a line port = 8080 directly under the [server] line in app.ini", "command": "gsed -i '/^\\[server\\]$/a port = 8080' app.ini"}
+{"id": "bt-0024-p2", "request": "In app.ini, could you put a new line reading port = 8080 immediately below the [server] line?", "command": "gsed -i '/^\\[server\\]$/a port = 8080' app.ini"}
+{"id": "bt-0025-p1", "request": "capitalise the first letter of each word in titles.txt, edit the file", "command": "gsed -i 's/\\b\\w/\\u&/g' titles.txt"}
+{"id": "bt-0025-p2", "request": "I'd like every word in titles.txt to begin with a capital letter. Please make the change in the file itself.", "command": "gsed -i 's/\\b\\w/\\u&/g' titles.txt"}
+{"id": "bt-0026-p1", "request": "samples.txt, show only lines 3, 6, 9 etc, i.e. every 3rd line", "command": "gsed -n '0~3p' samples.txt"}
+{"id": "bt-0026-p2", "request": "Could you print each 3rd line of samples.txt for me? That would be lines 3, 6, 9 and so forth.", "command": "gsed -n '0~3p' samples.txt"}
+{"id": "bt-0027-p1", "request": "gsed, last line of every .log file in this folder", "command": "gsed -s -n '$p' *.log"}
+{"id": "bt-0027-p2", "request": "For each .log file in this folder, can you use gsed to print its final line?", "command": "gsed -s -n '$p' *.log"}
+{"id": "bt-0029-p1", "request": "gawk, in place: keep only rows of tab-separated orders.tsv where the 3rd column is more than 100", "command": "gawk -i inplace -F'\\t' '$3 > 100' orders.tsv"}
+{"id": "bt-0029-p2", "request": "orders.tsv is tab-separated. Could you use gawk to edit it in place so the only rows that remain are those with a 3rd column greater than 100?", "command": "gawk -i inplace -F'\\t' '$3 > 100' orders.tsv"}
+{"id": "bt-0030-p1", "request": "print events.log with the unix timestamp at the start of each line turned into UTC time like 2024-03-05 14:00:00", "command": "gawk '{$1 = strftime(\"%Y-%m-%d %H:%M:%S\", $1, 1)} 1' events.log"}
+{"id": "bt-0030-p2", "request": "Every line of events.log begins with a unix timestamp. Can you print the lines with that timestamp swapped for the UTC time, in the form 2024-03-05 14:00:00?", "command": "gawk '{$1 = strftime(\"%Y-%m-%d %H:%M:%S\", $1, 1)} 1' events.log"}
+{"id": "bt-0031-p1", "request": "gawk, lines of app.log with error in them, any capitalisation", "command": "gawk -v IGNORECASE=1 '/error/' app.log"}
+{"id": "bt-0031-p2", "request": "Can you use gawk to print the lines in app.log containing error, no matter how it is capitalised?", "command": "gawk -v IGNORECASE=1 '/error/' app.log"}
+{"id": "bt-0032-p1", "request": "gawk: run summary.awk on visits.txt", "command": "gawk -f summary.awk visits.txt"}
+{"id": "bt-0032-p2", "request": "There's a gawk program in summary.awk. Could you run it with visits.txt as its input?", "command": "gawk -f summary.awk visits.txt"}
+{"id": "bt-0033-p1", "request": "print dates.txt with dates like 2024-03-05 rewriten as 05/03/2024, every one of them", "command": "gawk '{print gensub(/([0-9]{4})-([0-9]{2})-([0-9]{2})/, \"\\\\3/\\\\2/\\\\1\", \"g\")}' dates.txt"}
+{"id": "bt-0033-p2", "request": "The dates in dates.txt are written like 2024-03-05. Could you print the file so that each of those dates appears as 05/03/2024 instead?", "command": "gawk '{print gensub(/([0-9]{4})-([0-9]{2})-([0-9]{2})/, \"\\\\3/\\\\2/\\\\1\", \"g\")}' dates.txt"}
+{"id": "bt-0034-p1", "request": "fix the CRLF line endings in report.csv, it came from a windows machine", "command": "dos2unix report.csv"}
+{"id": "bt-0034-p2", "request": "report.csv was made on a windows machine, so it has CRLF line endings. Could you fix those?", "command": "dos2unix report.csv"}
+{"id": "bt-0036-p1", "request": "copy todo.txt to todo-win.txt with Windows line endings, dont touch todo.txt itself", "command": "unix2dos -n todo.txt todo-win.txt"}
+{"id": "bt-0036-p2", "request": "I need a copy of todo.txt that has Windows line endings, named todo-win.txt. Can you make it without changing todo.txt itself?", "command": "unix2dos -n todo.txt todo-win.txt"}
+{"id": "bt-0037-p1", "request": "dos2unix deploy.sh, modification date must stay as it is", "command": "dos2unix -k deploy.sh"}
+{"id": "bt-0037-p2", "request": "Could you run dos2unix on deploy.sh in a way that keeps the file's modification date as it is now?", "command": "dos2unix -k deploy.sh"}
+{"id": "bt-0038-p1", "request": "names only: the .txt files in this folder that dos2unix would convert", "command": "dos2unix -ic *.txt"}
+{"id": "bt-0038-p2", "request": "Of the .txt files in this folder, which ones would dos2unix convert? Please print only the names of those files.", "command": "dos2unix -ic *.txt"}
+{"id": "bt-0039-p1", "request": "strip the UTF-8 byte order mark from the start of export.csv, it breaks my importer. leave the rest of the file as it is", "command": "dos2unix -r export.csv"}
+{"id": "bt-0039-p2", "request": "My importer breaks on export.csv because the file begins with a UTF-8 byte order mark. Could you remove the BOM and leave everything else in the file as it is?", "command": "dos2unix -r export.csv"}
+{"id": "bt-0040-p1", "request": "main.go lines 10 to 20 in bat", "command": "bat -r 10:20 main.go"}
+{"id": "bt-0040-p2", "request": "Can you bat main.go for me, but only lines 10 to 20?", "command": "bat -r 10:20 main.go"}
+{"id": "bt-0041-p1", "request": "bat, first 5 lines of Dockerfile only", "command": "bat -r :5 Dockerfile"}
+{"id": "bt-0041-p2", "request": "Could you use bat to show me only the first 5 lines of Dockerfile?", "command": "bat -r :5 Dockerfile"}
+{"id": "bt-0042-p1", "request": "bat notes.txt, line numbers in front of each line, no other decoration", "command": "bat -n notes.txt"}
+{"id": "bt-0042-p2", "request": "I'd like to bat notes.txt so each line has its line number in front, with no other decoration at all.", "command": "bat -n notes.txt"}
+{"id": "bt-0044-p1", "request": "bat settings.txt highlighted as json, force colours on since the output is being redirected", "command": "bat -l json --color=always settings.txt"}
+{"id": "bt-0044-p2", "request": "Please bat settings.txt with json highlighting. The output is being redirected, so the colours have to be forced on.", "command": "bat -l json --color=always settings.txt"}
+{"id": "bt-0045-p1", "request": "bat: only the part of app.py changed since the last commit", "command": "bat -d app.py"}
+{"id": "bt-0045-p2", "request": "Using bat, can you show me just the part of app.py that has changed since the last commit?", "command": "bat -d app.py"}
+{"id": "bt-0047-p1", "request": "make report.html from report.md, a complete standalone web page with the title Q3 Report", "command": "pandoc -s --metadata title='Q3 Report' report.md -o report.html"}
+{"id": "bt-0047-p2", "request": "I'd like report.md turned into report.html. It should be a complete standalone web page, and its title should be Q3 Report.", "command": "pandoc -s --metadata title='Q3 Report' report.md -o report.html"}
+{"id": "bt-0048-p1", "request": "pandoc: guide.md into a standalone guide.html with a table of contents", "command": "pandoc -s --toc guide.md -o guide.html"}
+{"id": "bt-0048-p2", "request": "Can you use pandoc to turn guide.md into guide.html? It should be standalone and include a table of contents.", "command": "pandoc -s --toc guide.md -o guide.html"}
+{"id": "bt-0049-p1", "request": "pandoc page.html into github flavored markdown, save as page.md", "command": "pandoc -f html -t gfm page.html -o page.md"}
+{"id": "bt-0049-p2", "request": "With pandoc, could you convert page.html into github flavored markdown and save the result as page.md?", "command": "pandoc -f html -t gfm page.html -o page.md"}
+{"id": "bt-0050-p1", "request": "make a word document out of proposal.md", "command": "pandoc proposal.md -o proposal.docx"}
+{"id": "bt-0050-p2", "request": "Would you mind converting proposal.md into a Word document for me?", "command": "pandoc proposal.md -o proposal.docx"}
+{"id": "bt-0051-p1", "request": "print the contents of memo.docx as plain text", "command": "pandoc -t plain memo.docx"}
+{"id": "bt-0051-p2", "request": "I'd like to read what's in memo.docx. Could you print what it says as plain text?", "command": "pandoc -t plain memo.docx"}
+{"id": "bt-0052-p1", "request": "pandoc, one epub handbook.epub titled Handbook from chapters/01-intro.md then chapters/02-setup.md then chapters/03-usage.md", "command": "pandoc --metadata title=Handbook -o handbook.epub chapters/01-intro.md chapters/02-setup.md chapters/03-usage.md"}
+{"id": "bt-0052-p2", "request": "Could you use pandoc to join chapters/01-intro.md, chapters/02-setup.md and chapters/03-usage.md, keeping that order, into a single epub named handbook.epub? Its title should be Handbook.", "command": "pandoc --metadata title=Handbook -o handbook.epub chapters/01-intro.md chapters/02-setup.md chapters/03-usage.md"}
+{"id": "bt-0053-p1", "request": "lint deploy.sh for the usual shell script mistakes", "command": "shellcheck deploy.sh"}
+{"id": "bt-0053-p2", "request": "I'd like deploy.sh linted so I can see whether it has any of the usual shell scripting mistakes.", "command": "shellcheck deploy.sh"}
+{"id": "bt-0054-p1", "request": "shellcheck every .sh file here, error severity findings only, no warnings or style notes", "command": "shellcheck -S error *.sh"}
+{"id": "bt-0054-p2", "request": "Please run shellcheck over all of the .sh files here. I'm not interested in warnings or style notes, so show just the findings of error severity.", "command": "shellcheck -S error *.sh"}
+{"id": "bt-0055-p1", "request": "lint build.sh, findings in gcc style, one per line like file:line:column: message", "command": "shellcheck -f gcc build.sh"}
+{"id": "bt-0055-p2", "request": "Could you lint build.sh and print what it finds in gcc style? That means one finding per line, written as file:line:column: message.", "command": "shellcheck -f gcc build.sh"}
+{"id": "bt-0057-p1", "request": "shellcheck helpers.inc as a bash script, it has no shebang line", "command": "shellcheck -s bash helpers.inc"}
+{"id": "bt-0057-p2", "request": "Since helpers.inc doesn't have a shebang line, could you shellcheck it treating it as a bash script?", "command": "shellcheck -s bash helpers.inc"}
+{"id": "bt-0058-p1", "request": "shellcheck portable.inc as plain POSIX sh, theres no shebang in it", "command": "shellcheck -s sh portable.inc"}
+{"id": "bt-0058-p2", "request": "portable.inc has no shebang. Could you check it with shellcheck, treating it as plain POSIX sh?", "command": "shellcheck -s sh portable.inc"}
+{"id": "bt-0059-p1", "request": "colordiff old.conf against new.conf", "command": "colordiff old.conf new.conf"}
+{"id": "bt-0059-p2", "request": "Could you use colordiff to show me how old.conf and new.conf compare?", "command": "colordiff old.conf new.conf"}
+{"id": "bt-0060-p1", "request": "colordiff v1/schema.sql vs v2/schema.sql as a unified diff", "command": "colordiff -u v1/schema.sql v2/schema.sql"}
+{"id": "bt-0060-p2", "request": "Please use colordiff to give me a unified diff of v1/schema.sql and v2/schema.sql.", "command": "colordiff -u v1/schema.sql v2/schema.sql"}
+{"id": "bt-0061-p1", "request": "in colour, which files differ between release-1.0 and release-1.1 incl subfolders, only which files, not their contents", "command": "colordiff -rq release-1.0 release-1.1"}
+{"id": "bt-0061-p2", "request": "Which files are different between release-1.0 and release-1.1, including the ones in subfolders? I'd like it in colour, and I only need to know which files, so don't print their contents.", "command": "colordiff -rq release-1.0 release-1.1"}
+{"id": "bt-0062-p1", "request": "side by side colordiff of left.py and right.py", "command": "colordiff -y left.py right.py"}
+{"id": "bt-0062-p2", "request": "Can you run colordiff on left.py and right.py and show the two in a side by side view?", "command": "colordiff -y left.py right.py"}
+{"id": "bt-0063-p1", "request": "colordiff draft-a.txt and draft-b.txt, ignore all whitespace differences", "command": "colordiff -w draft-a.txt draft-b.txt"}
+{"id": "bt-0063-p2", "request": "I'd like a colordiff comparison of draft-a.txt and draft-b.txt in which all differences in whitespace are ignored.", "command": "colordiff -w draft-a.txt draft-b.txt"}
+{"id": "bt-0064-p1", "request": "differences between names-a.txt and names-b.txt in colour, upper and lower case letters count as the same", "command": "colordiff -i names-a.txt names-b.txt"}
+{"id": "bt-0064-p2", "request": "How do names-a.txt and names-b.txt differ? Show me in colour, and treat upper case and lower case letters as being the same.", "command": "colordiff -i names-a.txt names-b.txt"}
+{"id": "bt-0065-p1", "request": "print welcome.html as readable plain text", "command": "html2text welcome.html"}
+{"id": "bt-0065-p2", "request": "Could you just print welcome.html for me in the form of readable plain text?", "command": "html2text welcome.html"}
+{"id": "bt-0066-p1", "request": "html2text: newsletter.html into a file named newsletter.txt", "command": "html2text -o newsletter.txt newsletter.html"}
+{"id": "bt-0066-p2", "request": "Please run html2text on newsletter.html and put the result into a file called newsletter.txt.", "command": "html2text -o newsletter.txt newsletter.html"}
+{"id": "bt-0067-p1", "request": "html2text terms.html, text wrapped at 40 columns, print it", "command": "html2text -width 40 terms.html"}
+{"id": "bt-0067-p2", "request": "Using html2text, could you convert terms.html to text that is wrapped at 40 columns and print the result?", "command": "html2text -width 40 terms.html"}
+{"id": "bt-0069-p1", "request": "print menu.html (it's ISO-8859-1) as pure 7-bit ASCII text, accented letters transliterated, not dropped", "command": "html2text -ascii menu.html"}
+{"id": "bt-0069-p2", "request": "The file menu.html is in ISO-8859-1. Could you print it as text that is pure 7-bit ASCII, where the accented letters are transliterated instead of being dropped?", "command": "html2text -ascii menu.html"}
+{"id": "bt-0070-p1", "request": "html2text garbles the accents in recipe.html, its UTF-8 with no charset tag. print it as text with accents intact", "command": "html2text -utf8 recipe.html"}
+{"id": "bt-0070-p2", "request": "recipe.html is UTF-8, but it has no charset tag, and so html2text garbles the accents. Can you print it as text so that the accents come out intact?", "command": "html2text -utf8 recipe.html"}
+{"id": "bt-0071-p1", "request": "tidy: check form.html for markup problems, warnings and errors only, not the corrected html", "command": "tidy -e -q form.html"}
+{"id": "bt-0071-p2", "request": "Could you check form.html for markup problems using tidy? I don't want the corrected html, only the warnings and errors.", "command": "tidy -e -q form.html"}
+{"id": "bt-0072-p1", "request": "index.html needs a tidy up, in place, nicely indented", "command": "tidy -m -i -q index.html"}
+{"id": "bt-0072-p2", "request": "Could you tidy up index.html for me? Do it in place and give it nice indentation.", "command": "tidy -m -i -q index.html"}
+{"id": "bt-0073-p1", "request": "tidy messy.html, repaired page goes to clean.html, messy.html itself stays unchanged", "command": "tidy -q -o clean.html messy.html"}
+{"id": "bt-0073-p2", "request": "Please run tidy on messy.html and write the repaired page out to clean.html. The file messy.html itself must not be changed.", "command": "tidy -q -o clean.html messy.html"}
+{"id": "bt-0074-p1", "request": "convert page.html to well-formed XHTML and save it as page.xhtml", "command": "tidy -q -asxhtml -o page.xhtml page.html"}
+{"id": "bt-0074-p2", "request": "I'd like page.html converted to well-formed XHTML, with the result saved as page.xhtml. Can that be done?", "command": "tidy -q -asxhtml -o page.xhtml page.html"}
+{"id": "bt-0075-p1", "request": "tidy: pretty-print config.xml in place, it's all on one line, and it is XML not HTML", "command": "tidy -q -xml -i -m config.xml"}
+{"id": "bt-0075-p2", "request": "Everything in config.xml is on one line. Could you use tidy to pretty-print it in place? Keep in mind that it is XML and not HTML.", "command": "tidy -q -xml -i -m config.xml"}
+{"id": "bt-0076-p1", "request": "cleaned-up snippet.html printed, body contents only, no doctype, html or head wrapper", "command": "tidy -q --show-body-only yes snippet.html"}
+{"id": "bt-0076-p2", "request": "Could you print snippet.html in its cleaned-up form? I only want what belongs inside the body, so leave off the doctype, html and head wrapper.", "command": "tidy -q --show-body-only yes snippet.html"}
+{"id": "bt-0077-p1", "request": "shfmt deploy.sh in place, default style", "command": "shfmt -w deploy.sh"}
+{"id": "bt-0077-p2", "request": "Could you use shfmt to format deploy.sh in place? The default style is fine.", "command": "shfmt -w deploy.sh"}
+{"id": "bt-0078-p1", "request": "run.sh: shfmt in place with 2 spaces for indentation, not tabs", "command": "shfmt -i 2 -w run.sh"}
+{"id": "bt-0078-p2", "request": "Please format run.sh in place with shfmt, and have it indent with 2 spaces and not tabs.", "command": "shfmt -i 2 -w run.sh"}
+{"id": "bt-0079-p1", "request": "names only, change nothing: shell scripts in this project that arent formatted the way shfmt wants", "command": "shfmt -l ."}
+{"id": "bt-0079-p2", "request": "I'd like to know which of the shell scripts in this project aren't formatted the way shfmt wants. Just give me their names and don't change anything.", "command": "shfmt -l ."}
+{"id": "bt-0080-p1", "request": "diff of what shfmt would change in install.sh, file not modified", "command": "shfmt -d install.sh"}
+{"id": "bt-0080-p2", "request": "What would shfmt change in install.sh? Please show it to me as a diff and leave the file unmodified.", "command": "shfmt -d install.sh"}
+{"id": "bt-0081-p1", "request": "Google shell style for every script in scripts/, in place: 2-space indent, case branches indented, a && or | continuing a command goes at the start of the next line", "command": "shfmt -i 2 -ci -bn -w scripts"}
+{"id": "bt-0081-p2", "request": "Could you reformat all the scripts in scripts/ in place so they follow Google shell style? That means a 2-space indent, indented case branches, and any && or | that continues a command placed at the start of the next line.", "command": "shfmt -i 2 -ci -bn -w scripts"}
+{"id": "bt-0083-p1", "request": "delta: handler_old.py vs handler_new.py diff", "command": "delta handler_old.py handler_new.py"}
+{"id": "bt-0083-p2", "request": "Could you use delta to show me the diff of handler_old.py against handler_new.py?", "command": "delta handler_old.py handler_new.py"}
+{"id": "bt-0084-p1", "request": "side by side delta of before.css and after.css, 100 columns wide", "command": "delta -s -w 100 before.css after.css"}
+{"id": "bt-0084-p2", "request": "Please run delta on before.css and after.css, showing them side by side at a width of 100 columns.", "command": "delta -s -w 100 before.css after.css"}
+{"id": "bt-0087-p1", "request": "whats staged for the next commit, rendered with delta", "command": "git diff --staged | delta"}
+{"id": "bt-0087-p2", "request": "I'd like to see the changes that are staged for the next commit. Could you render them with delta?", "command": "git diff --staged | delta"}
+{"id": "bt-0088-p1", "request": "delta on routes-a.txt and routes-b.txt keeping the + and - markers at the start of changed lines", "command": "delta --keep-plus-minus-markers routes-a.txt routes-b.txt"}
+{"id": "bt-0088-p2", "request": "Can you run delta on routes-a.txt and routes-b.txt? I want the + and - markers kept at the start of the changed lines.", "command": "delta --keep-plus-minus-markers routes-a.txt routes-b.txt"}
+{"id": "bt-0089-p1", "request": "enscript notes.txt into a PostScript file notes.ps", "command": "enscript -p notes.ps notes.txt"}
+{"id": "bt-0089-p2", "request": "Could you use enscript to make a PostScript file called notes.ps out of notes.txt?", "command": "enscript -p notes.ps notes.txt"}
+{"id": "bt-0090-p1", "request": "enscript main.c into listing.ps, landscape with two columns", "command": "enscript -2r -p listing.ps main.c"}
+{"id": "bt-0090-p2", "request": "With enscript, please produce listing.ps from main.c. I want it in landscape with two columns.", "command": "enscript -2r -p listing.ps main.c"}
+{"id": "bt-0091-p1", "request": "flyer.txt to a PostScript file flyer.ps, laid out for US Letter paper", "command": "enscript -M Letter -p flyer.ps flyer.txt"}
+{"id": "bt-0091-p2", "request": "Could you produce a PostScript file named flyer.ps from flyer.txt? It should be laid out for US Letter paper.", "command": "enscript -M Letter -p flyer.ps flyer.txt"}
+{"id": "bt-0092-p1", "request": "PostScript file minutes.ps from minutes.txt, A4 paper layout", "command": "enscript -M A4 -p minutes.ps minutes.txt"}
+{"id": "bt-0092-p2", "request": "I need minutes.txt made into a PostScript file, minutes.ps, with the layout set for A4 paper.", "command": "enscript -M A4 -p minutes.ps minutes.txt"}
+{"id": "bt-0093-p1", "request": "letter.txt to letter.ps for printing, no header with the file name, date and page number at the top of the page", "command": "enscript -B -p letter.ps letter.txt"}
+{"id": "bt-0093-p2", "request": "I want to print letter.txt, so could you convert it to letter.ps? Please leave off the header at the top of the page that shows the file name, date and page number.", "command": "enscript -B -p letter.ps letter.txt"}
+{"id": "bt-0094-p1", "request": "write PostScript for printing backup.sh to backup.ps, every line numbered", "command": "enscript -C -p backup.ps backup.sh"}
+{"id": "bt-0094-p2", "request": "I'd like to print backup.sh and have each of its lines numbered. Could you write the PostScript for that to backup.ps?", "command": "enscript -C -p backup.ps backup.sh"}
+{"id": "bt-0095-p1", "request": "character encoding of mystery.txt?", "command": "uchardet mystery.txt"}
+{"id": "bt-0095-p2", "request": "Can you find out which character encoding mystery.txt is using?", "command": "uchardet mystery.txt"}
+{"id": "bt-0097-p1", "request": "readme_jp.txt - Shift JIS or some other japanese encoding?", "command": "uchardet readme_jp.txt"}
+{"id": "bt-0097-p2", "request": "I can't tell whether readme_jp.txt is in Shift JIS or in some other japanese encoding. Which one is it?", "command": "uchardet readme_jp.txt"}
+{"id": "bt-0098-p1", "request": "uchardet to detect the old Cyrillic encoding of legacy.txt (no idea which one), then convert the text to UTF-8 as legacy.utf8.txt", "command": "iconv -f \"$(uchardet legacy.txt)\" -t UTF-8 legacy.txt > legacy.utf8.txt"}
+{"id": "bt-0098-p2", "request": "I don't know which old Cyrillic encoding legacy.txt is in. Could you detect it with uchardet and then convert the text to UTF-8, saving it as legacy.utf8.txt?", "command": "iconv -f \"$(uchardet legacy.txt)\" -t UTF-8 legacy.txt > legacy.utf8.txt"}
+{"id": "bt-0099-p1", "request": "csv files under exports at any depth that are not UTF-8, each shown with its detected charset", "command": "uchardet exports/**/*.csv | grep -v ': UTF-8$'"}
+{"id": "bt-0099-p2", "request": "Could you look at the csv files under exports, however deep they are, and show me each one that is not UTF-8 together with its detected charset?", "command": "uchardet exports/**/*.csv | grep -v ': UTF-8$'"}
+{"id": "bt-0100-p1", "request": "what charset does uchardet think notes-win.txt is, it shows up as gibberish in my editor", "command": "uchardet notes-win.txt"}
+{"id": "bt-0100-p2", "request": "My editor displays notes-win.txt as gibberish. Could you tell me which charset uchardet thinks the file is in?", "command": "uchardet notes-win.txt"}
+{"id": "bd-0001-p1", "request": "docker-compose.yml web service image", "command": "yq '.services.web.image' docker-compose.yml"}
+{"id": "bd-0001-p2", "request": "Which image does the web service use according to docker-compose.yml?", "command": "yq '.services.web.image' docker-compose.yml"}
+{"id": "bd-0002-p1", "request": "deploy/api.yaml: spec.replicas should be 5, comments in the file must survive", "command": "yq -i '.spec.replicas = 5' deploy/api.yaml"}
+{"id": "bd-0002-p2", "request": "Could you change spec.replicas in deploy/api.yaml to 5? The comments in that file need to still be there afterwards.", "command": "yq -i '.spec.replicas = 5' deploy/api.yaml"}
+{"id": "bd-0003-p1", "request": "yq preview of charts/values.yaml with replicaCount = 3, print only, dont touch the file", "command": "yq '.replicaCount = 3' charts/values.yaml"}
+{"id": "bd-0003-p2", "request": "With yq, I'd like to see how charts/values.yaml would read if replicaCount were 3. Just print the result, the file on disk has to remain exactly as it is.", "command": "yq '.replicaCount = 3' charts/values.yaml"}
+{"id": "bd-0004-p1", "request": ".github/workflows/ci.yml as json, written to ci.json here in this folder", "command": "yq -o=json '.' .github/workflows/ci.yml > ci.json"}
+{"id": "bd-0004-p2", "request": "I need a JSON version of .github/workflows/ci.yml. Can you convert it and put the result in ci.json in the current folder?", "command": "yq -o=json '.' .github/workflows/ci.yml > ci.json"}
+{"id": "bd-0005-p1", "request": "settings.json to block-style yaml in settings.yaml, with yq", "command": "yq -P -oy '.' settings.json > settings.yaml"}
+{"id": "bd-0005-p2", "request": "Please use yq to convert settings.json to YAML in block style, and save the result as settings.yaml.", "command": "yq -P -oy '.' settings.json > settings.yaml"}
+{"id": "bd-0006-p1", "request": "yq merge base.yaml + override.prod.yaml into merged.yaml, prod values win, nested keys prod doesnt mention stay as in base", "command": "yq eval-all '. as $item ireduce ({}; . * $item)' base.yaml override.prod.yaml > merged.yaml"}
+{"id": "bd-0006-p2", "request": "I need merged.yaml, made with yq by merging base.yaml and override.prod.yaml. Where both set a value the prod one wins, and any nested key that prod says nothing about must keep its value from base.", "command": "yq eval-all '. as $item ireduce ({}; . * $item)' base.yaml override.prod.yaml > merged.yaml"}
+{"id": "bd-0007-p1", "request": "drop the top level debug key in every .yaml file directly in conf/, dont touch conf/archive", "command": "for f in conf/*.yaml; do yq -i 'del(.debug)' \"$f\"; done"}
+{"id": "bd-0007-p2", "request": "Each .yaml file that sits directly inside conf/ has a debug key at the top level, and I want that key removed. Please leave conf/archive alone.", "command": "for f in conf/*.yaml; do yq -i 'del(.debug)' \"$f\"; done"}
+{"id": "bd-0008-p1", "request": "orders.csv sorted on the total column, numeric not text, largest first, into orders_sorted.csv", "command": "mlr --csv sort -nr total orders.csv > orders_sorted.csv"}
+{"id": "bd-0008-p2", "request": "Can you order orders.csv by its total column with the biggest value first, comparing the values as numbers rather than as text, and save the result to orders_sorted.csv?", "command": "mlr --csv sort -nr total orders.csv > orders_sorted.csv"}
+{"id": "bd-0009-p1", "request": "latency.csv: mean and max latency_ms per region", "command": "mlr --icsv --opprint stats1 -a mean,max -f latency_ms -g region latency.csv"}
+{"id": "bd-0009-p2", "request": "For every region in latency.csv, what are the mean and the max of latency_ms?", "command": "mlr --icsv --opprint stats1 -a mean,max -f latency_ms -g region latency.csv"}
+{"id": "bd-0010-p1", "request": "tickets.csv rows with status open and priority greater than 2, keep it csv with the header line", "command": "mlr --csv filter '$status == \"open\" && $priority > 2' tickets.csv"}
+{"id": "bd-0010-p2", "request": "Which rows of tickets.csv have status open and a priority greater than 2? I want them still as CSV, header line included.", "command": "mlr --csv filter '$status == \"open\" && $priority > 2' tickets.csv"}
+{"id": "bd-0011-p1", "request": "mlr: issues.csv rows with state closed and fewer than 5 votes, output as json", "command": "mlr --icsv --ojson filter '$state == \"closed\" && $votes < 5' issues.csv"}
+{"id": "bd-0011-p2", "request": "Can you use mlr to pull the rows out of issues.csv where state is closed and votes is fewer than 5, and print them as JSON?", "command": "mlr --icsv --ojson filter '$state == \"closed\" && $votes < 5' issues.csv"}
+{"id": "bd-0012-p1", "request": "signups per country in signups.csv, most common country first", "command": "mlr --icsv --opprint count-distinct -f country then sort -nr count signups.csv"}
+{"id": "bd-0012-p2", "request": "I'd like a count of the signups in signups.csv for each country, with the most common country at the top.", "command": "mlr --icsv --opprint count-distinct -f country then sort -nr count signups.csv"}
+{"id": "bd-0013-p1", "request": "miller, in place on lines.csv: new column named total = qty times unit_price", "command": "mlr -I --csv put '$total = $qty * $unit_price' lines.csv"}
+{"id": "bd-0013-p2", "request": "With miller, please give lines.csv an extra column named total that holds qty times unit_price. The file itself should be changed in place.", "command": "mlr -I --csv put '$total = $qty * $unit_price' lines.csv"}
+{"id": "bd-0014-p1", "request": "mlr join into joined.csv: rows of purchases.csv (key column user_id) get the name from users.csv (key column id), purchases with no matching user are dropped", "command": "mlr --csv join -j user_id -l id -r user_id -f users.csv purchases.csv > joined.csv"}
+{"id": "bd-0014-p2", "request": "I want an mlr join that writes joined.csv. Take the rows of purchases.csv, whose key column is user_id, and attach the name from users.csv, whose key column is id. Any purchase that has no matching user should be dropped.", "command": "mlr --csv join -j user_id -l id -r user_id -f users.csv purchases.csv > joined.csv"}
+{"id": "bd-0015-p1", "request": "just the version from package.json, as a node one-liner", "command": "node -p \"require('./package.json').version\""}
+{"id": "bd-0015-p2", "request": "Is there a node one-liner that prints the version from package.json and nothing else?", "command": "node -p \"require('./package.json').version\""}
+{"id": "bd-0017-p1", "request": "minor version bump in package.json (currently 2.7.9), no git commit and no tag", "command": "npm version minor --no-git-tag-version"}
+{"id": "bd-0017-p2", "request": "package.json is at version 2.7.9 right now. Please raise the minor version, and make sure no git commit and no tag get created for it.", "command": "npm version minor --no-git-tag-version"}
+{"id": "bd-0018-p1", "request": "build script of this project, run it", "command": "npm run build"}
+{"id": "bd-0018-p2", "request": "Can you run the build script that this project defines?", "command": "npm run build"}
+{"id": "bd-0019-p1", "request": "node syntax check of the .js files in src/, tell me which ones have a syntax error, dont execute any", "command": "for f in src/*.js; do node --check \"$f\" 2>/dev/null || print -r -- \"$f\"; done"}
+{"id": "bd-0019-p2", "request": "I want to know which of the .js files in src/ contain a syntax error. Have node check them, but none of them may actually be executed.", "command": "for f in src/*.js; do node --check \"$f\" 2>/dev/null || print -r -- \"$f\"; done"}
+{"id": "bd-0021-p1", "request": "column names of 'Q3 results.csv' with their position numbers", "command": "csvcut -n 'Q3 results.csv'"}
+{"id": "bd-0021-p2", "request": "What are the column names in 'Q3 results.csv'? Please list them together with the position number of each one.", "command": "csvcut -n 'Q3 results.csv'"}
+{"id": "bd-0022-p1", "request": "members.csv: only email then signup_date, keep the header row, tab-separated into contacts.tsv", "command": "csvcut -c email,signup_date members.csv | csvformat -T > contacts.tsv"}
+{"id": "bd-0022-p2", "request": "From members.csv I only need the email and signup_date columns, in that order and with the header row kept. Please save them as contacts.tsv, separated by tabs.", "command": "csvcut -c email,signup_date members.csv | csvformat -T > contacts.tsv"}
+{"id": "bd-0023-p1", "request": "csvgrep books.csv, rows with language exactly German, not Low German and not Swiss German", "command": "csvgrep -c language -r '^German$' books.csv"}
+{"id": "bd-0023-p2", "request": "Can you csvgrep books.csv for the rows where language is exactly German? Low German and Swiss German should not be included.", "command": "csvgrep -c language -r '^German$' books.csv"}
+{"id": "bd-0024-p1", "request": "plants.csv rows where the common_name column contains Fern, ferns mentioned in the notes column must not count", "command": "csvgrep -c common_name -m Fern plants.csv"}
+{"id": "bd-0024-p2", "request": "I want the rows of plants.csv that have Fern in the common_name column. Be careful, the notes column mentions ferns as well, and those must not count as a match.", "command": "csvgrep -c common_name -m Fern plants.csv"}
+{"id": "bd-0025-p1", "request": "athletes.csv as a table, sorted by weight_kg with the heaviest first", "command": "csvsort -c weight_kg -r athletes.csv | csvlook"}
+{"id": "bd-0025-p2", "request": "Could you display athletes.csv as a table, ordered by weight_kg so the heaviest comes first?", "command": "csvsort -c weight_kg -r athletes.csv | csvlook"}
+{"id": "bd-0027-p1", "request": "csvjson stations.csv into stations.json, indented by 2 spaces, zip values stay text becuase the leading zeros matter", "command": "csvjson -I -i 2 stations.csv > stations.json"}
+{"id": "bd-0027-p2", "request": "Use csvjson to turn stations.csv into JSON with an indent of 2 spaces and write it to stations.json. The leading zeros of the zip values matter, so those values have to stay text.", "command": "csvjson -I -i 2 stations.csv > stations.json"}
+{"id": "bd-0028-p1", "request": "csvjoin left join of employees.csv to departments.csv on dept_id, employees with no matching department still show up", "command": "csvjoin --left -c dept_id employees.csv departments.csv"}
+{"id": "bd-0028-p2", "request": "Can you do a left join with csvjoin, employees.csv to departments.csv on dept_id? Employees that have no matching department should still appear in the result.", "command": "csvjoin --left -c dept_id employees.csv departments.csv"}
+{"id": "bd-0029-p1", "request": "stack jan.csv, feb.csv and mar.csv into one file q1.csv, with a new first column named month that says jan, feb or mar for the rows from each file", "command": "csvstack -g jan,feb,mar -n month jan.csv feb.csv mar.csv > q1.csv"}
+{"id": "bd-0029-p2", "request": "Please stack jan.csv, feb.csv and mar.csv into a single file, q1.csv. Add a new first column with the name month, and for each row it should say jan, feb or mar depending on which file the row came from.", "command": "csvstack -g jan,feb,mar -n month jan.csv feb.csv mar.csv > q1.csv"}
+{"id": "bd-0030-p1", "request": "the Q2 sheet of budget.xlsx (it has several sheets) saved as q2.csv", "command": "in2csv --sheet Q2 budget.xlsx > q2.csv"}
+{"id": "bd-0030-p2", "request": "There are several sheets in budget.xlsx. Could you take the one called Q2 and save it as q2.csv?", "command": "in2csv --sheet Q2 budget.xlsx > q2.csv"}
+{"id": "bd-0031-p1", "request": "config.toml, host from the [database] table", "command": "dasel -i toml 'database.host' < config.toml"}
+{"id": "bd-0031-p2", "request": "What is the host in the [database] table of config.toml? Please print it.", "command": "dasel -i toml 'database.host' < config.toml"}
+{"id": "bd-0032-p1", "request": "pyproject.toml to json, output file pyproject.json", "command": "dasel -i toml -o json < pyproject.toml > pyproject.json"}
+{"id": "bd-0032-p2", "request": "Can you convert pyproject.toml into JSON for me? The output file should be pyproject.json.", "command": "dasel -i toml -o json < pyproject.toml > pyproject.json"}
+{"id": "bd-0033-p1", "request": "dasel: app.toml with server.port set to 9443, written as a complete document to app.new.toml, app.toml itself not touched", "command": "dasel -i toml -o toml --root 'server.port = 9443' < app.toml > app.new.toml"}
+{"id": "bd-0033-p2", "request": "Have dasel write app.new.toml as a complete document: it should be app.toml with server.port changed to 9443. The original app.toml must stay untouched.", "command": "dasel -i toml -o toml --root 'server.port = 9443' < app.toml > app.new.toml"}
+{"id": "bd-0035-p1", "request": "dasel, compact json of the packages in deps.json with license GPL-3.0", "command": "dasel -i json -o json --compact 'packages.filter(license == \"GPL-3.0\")' < deps.json"}
+{"id": "bd-0035-p2", "request": "Which packages in deps.json have GPL-3.0 as their license? Please print them as compact JSON, using dasel.", "command": "dasel -i json -o json --compact 'packages.filter(license == \"GPL-3.0\")' < deps.json"}
+{"id": "bd-0036-p1", "request": "dasel count of the plugins in manifest.toml with enabled = true", "command": "dasel -i toml 'len(plugins.filter(enabled == true))' < manifest.toml"}
+{"id": "bd-0036-p2", "request": "I'd like dasel to count the plugins in manifest.toml that have enabled = true. How many are there?", "command": "dasel -i toml 'len(plugins.filter(enabled == true))' < manifest.toml"}
+{"id": "bd-0038-p1", "request": "jo: names of the .log files in this folder as a json array", "command": "jo -a *.log"}
+{"id": "bd-0038-p2", "request": "Can jo give me a JSON array holding the names of the .log files that are in this folder?", "command": "jo -a *.log"}
+{"id": "bd-0039-p1", "request": "jo, write release.json: version must be the string \"2.10\" (jo by itself would make it a number), build is the number 417", "command": "jo -- -s version=2.10 build=417 > release.json"}
+{"id": "bd-0039-p2", "request": "I need release.json built with jo. The build field is the number 417. The version field has to be the string \"2.10\", which needs care because jo would turn it into a number by itself.", "command": "jo -- -s version=2.10 build=417 > release.json"}
+{"id": "bd-0040-p1", "request": "jo pretty-printed object, host set to db1, ports set to an array of the numbers 5432 and 6432", "command": "jo -p host=db1 ports=\"$(jo -a 5432 6432)\""}
+{"id": "bd-0040-p2", "request": "Could you use jo to pretty-print an object where host is db1 and ports is an array of the numbers 5432 and 6432?", "command": "jo -p host=db1 ports=\"$(jo -a 5432 6432)\""}
+{"id": "bd-0041-p1", "request": "server.json from jo using dotted keys, content {\"server\":{\"host\":\"example.org\",\"tls\":{\"enabled\":true,\"port\":8443}}}", "command": "jo -d. server.host=example.org server.tls.enabled=true server.tls.port=8443 > server.json"}
+{"id": "bd-0041-p2", "request": "Using jo and its dotted keys, please write server.json so that it holds {\"server\":{\"host\":\"example.org\",\"tls\":{\"enabled\":true,\"port\":8443}}}", "command": "jo -d. server.host=example.org server.tls.enabled=true server.tls.port=8443 > server.json"}
+{"id": "bd-0042-p1", "request": "jo, one json object: key message = text of motd.txt as a string, key meta = the parsed JSON from meta.json", "command": "jo message=@motd.txt meta=:meta.json"}
+{"id": "bd-0042-p2", "request": "With jo I want to build one JSON object. Its message key should hold the text of motd.txt as a string, and its meta key should hold the JSON parsed from meta.json.", "command": "jo message=@motd.txt meta=:meta.json"}
+{"id": "bd-0043-p1", "request": "gron api-response.json to flatten it, only the lines that mention email", "command": "gron api-response.json | grep email"}
+{"id": "bd-0043-p2", "request": "Could you flatten api-response.json using gron and then show me just the lines that mention email?", "command": "gron api-response.json | grep email"}
+{"id": "bd-0044-p1", "request": "full path to the value eu-west-3 inside infra.json", "command": "gron infra.json | grep eu-west-3"}
+{"id": "bd-0044-p2", "request": "Somewhere in infra.json there is the value eu-west-3. Can you tell me where it sits? I need the full path to it.", "command": "gron infra.json | grep eu-west-3"}
+{"id": "bd-0045-p1", "request": "gron repo.json, keep only the top-level owner object, then back to json", "command": "gron repo.json | grep '^json\\.owner' | gron -u"}
+{"id": "bd-0045-p2", "request": "From repo.json I only want the owner part, meaning the top-level owner object. Please use gron to keep just that and convert it back into JSON.", "command": "gron repo.json | grep '^json\\.owner' | gron -u"}
+{"id": "bd-0046-p1", "request": "edits.gron (gron output i changed by hand) back into json, saved as edits.json", "command": "gron -u edits.gron > edits.json"}
+{"id": "bd-0046-p2", "request": "I took some gron output and changed it by hand, it is in edits.gron. Can you convert it back to JSON and save the result as edits.json?", "command": "gron -u edits.gron > edits.json"}
+{"id": "bd-0047-p1", "request": "gron events.ndjson as a stream (one JSON object per line in there), only the level fields", "command": "gron -s events.ndjson | grep '\\.level = '"}
+{"id": "bd-0047-p2", "request": "events.ndjson contains one JSON object on each line. Please gron it as a stream, and show me only the level fields.", "command": "gron -s events.ndjson | grep '\\.level = '"}
+{"id": "bd-0049-p1", "request": "catalog.xml: title of every book, one per line, only books, not the magazines that are in there too", "command": "xml sel -t -v '//book/title' -n catalog.xml"}
+{"id": "bd-0049-p2", "request": "Can you print the titles of all the books in catalog.xml, one per line? There are also magazines in that file, and I only want the books.", "command": "xml sel -t -v '//book/title' -n catalog.xml"}
+{"id": "bd-0050-p1", "request": "the project's own version from pom.xml, not the parent's, not a dependency's. file uses the maven namespace http://maven.apache.org/POM/4.0.0", "command": "xml sel -N p=http://maven.apache.org/POM/4.0.0 -t -v '/p:project/p:version' -n pom.xml"}
+{"id": "bd-0050-p2", "request": "pom.xml uses the maven namespace http://maven.apache.org/POM/4.0.0. Could you print the version of the project itself from it? I do not mean the parent's version or a dependency's.", "command": "xml sel -N p=http://maven.apache.org/POM/4.0.0 -t -v '/p:project/p:version' -n pom.xml"}
+{"id": "bd-0053-p1", "request": "xmlstarlet: feed.min.xml pretty-printed with 2 spaces of indentation, into feed.xml", "command": "xml fo -s 2 feed.min.xml > feed.xml"}
+{"id": "bd-0053-p2", "request": "Can xmlstarlet pretty-print feed.min.xml for me? I want an indentation of 2 spaces and the output in feed.xml.", "command": "xml fo -s 2 feed.min.xml > feed.xml"}
+{"id": "bd-0054-p1", "request": "xmlstarlet, which xml files in feeds/ are not well-formed", "command": "xml val -b feeds/*.xml"}
+{"id": "bd-0054-p2", "request": "Some of the xml files in feeds/ may not be well-formed. Please find out with xmlstarlet which ones those are.", "command": "xml val -b feeds/*.xml"}
+{"id": "bd-0055-p1", "request": "datediff from 2027-01-04 until 2027-06-30 in weeks and days", "command": "datediff 2027-01-04 2027-06-30 -f '%w weeks %d days'"}
+{"id": "bd-0055-p2", "request": "Please use datediff to work out how much time lies between 2027-01-04 and 2027-06-30. I want it expressed in weeks and days.", "command": "datediff 2027-01-04 2027-06-30 -f '%w weeks %d days'"}
+{"id": "bd-0056-p1", "request": "date 3 months after 2026-08-31, that month has no 31st so clamp to the last day of it", "command": "dateadd 2026-08-31 3mo"}
+{"id": "bd-0056-p2", "request": "If I add 3 months to 2026-08-31, which date do I land on? The month it falls in has no 31st, so it should be clamped to that month's last day.", "command": "dateadd 2026-08-31 3mo"}
+{"id": "bd-0057-p1", "request": "dateadd: 45 business days after 2027-01-04", "command": "dateadd 2027-01-04 45b"}
+{"id": "bd-0057-p2", "request": "Could you use dateadd to tell me the date that comes 45 business days after 2027-01-04?", "command": "dateadd 2027-01-04 45b"}
+{"id": "bd-0058-p1", "request": "all weekdays of February 2027 into workdays.txt, no saturdays and no sundays, one date per line like 2027-02-01", "command": "dateseq 2027-02-01 2027-02-28 --skip ss > workdays.txt"}
+{"id": "bd-0058-p2", "request": "I need workdays.txt to list each weekday in February 2027, which means leaving out the saturdays and the sundays. Put one date on each line, written like 2027-02-01.", "command": "dateseq 2027-02-01 2027-02-28 --skip ss > workdays.txt"}
+{"id": "bd-0059-p1", "request": "2027-03-14T09:30:00 New York local time, what time is it in Tokyo then", "command": "dateconv --from-zone America/New_York -z Asia/Tokyo 2027-03-14T09:30:00"}
+{"id": "bd-0059-p2", "request": "Say it is 2027-03-14T09:30:00 local time in New York. Could you convert that to the time in Tokyo?", "command": "dateconv --from-zone America/New_York -z Asia/Tokyo 2027-03-14T09:30:00"}
+{"id": "bd-0060-p1", "request": "deploys.log lines dated on or after 2026-12-20", "command": "dategrep '>=2026-12-20' < deploys.log"}
+{"id": "bd-0060-p2", "request": "Which lines in deploys.log carry a date of 2026-12-20 or later? Please show them.", "command": "dategrep '>=2026-12-20' < deploys.log"}
+{"id": "bd-0061-p1", "request": "dategrep backups.log for the december 2026 lines, nothing before the 1st, nothing from january", "command": "dategrep '>=2026-12-01 && <2027-01-01' < backups.log"}
+{"id": "bd-0061-p2", "request": "From backups.log I want only the lines from december 2026, so nothing dated before the 1st and nothing from january either. Please do it with dategrep.", "command": "dategrep '>=2026-12-01 && <2027-01-01' < backups.log"}
+{"id": "bd-0062-p1", "request": "ticks.txt timestamps rounded down to the quarter hour, print them", "command": "dateround /-15m < ticks.txt"}
+{"id": "bd-0062-p2", "request": "Could you print every timestamp from ticks.txt, each one rounded down to the quarter hour?", "command": "dateround /-15m < ticks.txt"}
+{"id": "bd-0063-p1", "request": "pages 2 through 4 of report.pdf as a new file excerpt.pdf", "command": "qpdf report.pdf --pages . 2-4 -- excerpt.pdf"}
+{"id": "bd-0063-p2", "request": "Can you make a new file excerpt.pdf that holds just pages 2 through 4 of report.pdf? Those are the only pages I need.", "command": "qpdf report.pdf --pages . 2-4 -- excerpt.pdf"}
+{"id": "bd-0064-p1", "request": "qpdf: drop the cover (page 1) from 'handout final.pdf', keep all pages after it, result is handout-nocover.pdf", "command": "qpdf 'handout final.pdf' --pages . 2-z -- handout-nocover.pdf"}
+{"id": "bd-0064-p2", "request": "With qpdf, I want 'handout final.pdf' without its cover, which is page 1. All of the pages after it should be kept, and the result should go to handout-nocover.pdf.", "command": "qpdf 'handout final.pdf' --pages . 2-z -- handout-nocover.pdf"}
+{"id": "bd-0065-p1", "request": "cover.pdf, body.pdf and 'appendix A.pdf' joined into book.pdf, exactly in that order", "command": "qpdf --empty --pages cover.pdf body.pdf 'appendix A.pdf' -- book.pdf"}
+{"id": "bd-0065-p2", "request": "Could you combine cover.pdf, body.pdf and 'appendix A.pdf' into one file called book.pdf? The order has to be exactly the one I just gave.", "command": "qpdf --empty --pages cover.pdf body.pdf 'appendix A.pdf' -- book.pdf"}
+{"id": "bd-0066-p1", "request": "scan.pdf, page 3 only rotated 90 degrees clockwise, saved as scan_fixed.pdf", "command": "qpdf scan.pdf --rotate=+90:3 scan_fixed.pdf"}
+{"id": "bd-0066-p2", "request": "Page 3 of scan.pdf needs turning by 90 degrees clockwise, and no other page should be rotated. Please save the result as scan_fixed.pdf.", "command": "qpdf scan.pdf --rotate=+90:3 scan_fixed.pdf"}
+{"id": "bd-0068-p1", "request": "qpdf encrypt contract.pdf, 256 bit, password k9-Walnut needed to open it, output file contract_locked.pdf", "command": "qpdf --encrypt --user-password=k9-Walnut --owner-password=k9-Walnut --bits=256 -- contract.pdf contract_locked.pdf"}
+{"id": "bd-0068-p2", "request": "Please use qpdf to encrypt contract.pdf with 256 bit encryption, so that nobody can open it without the password k9-Walnut. The output file is contract_locked.pdf.", "command": "qpdf --encrypt --user-password=k9-Walnut --owner-password=k9-Walnut --bits=256 -- contract.pdf contract_locked.pdf"}
+{"id": "bd-0069-p1", "request": "text of letter.pdf into letter.txt", "command": "pdftotext letter.pdf letter.txt"}
+{"id": "bd-0069-p2", "request": "Could you pull the text out of letter.pdf and put it in letter.txt?", "command": "pdftotext letter.pdf letter.txt"}
+{"id": "bd-0070-p1", "request": "pdftotext, just the text of page 3 of manual.pdf shown here in the terminal, no file created", "command": "pdftotext -f 3 -l 3 manual.pdf -"}
+{"id": "bd-0070-p2", "request": "Using pdftotext, can I read the text of page 3 of manual.pdf, and only that page, right here in the terminal? Please do not create a file.", "command": "pdftotext -f 3 -l 3 manual.pdf -"}
+{"id": "bd-0071-p1", "request": "text of invoice.pdf to invoice.txt, it has a table so keep the columns lined up like on the page, each table row on one line", "command": "pdftotext -layout invoice.pdf invoice.txt"}
+{"id": "bd-0071-p2", "request": "There is a table in invoice.pdf. Please dump the text into invoice.txt in a way that keeps the columns lined up as they are on the page, with every table row on one line.", "command": "pdftotext -layout invoice.pdf invoice.txt"}
+{"id": "bd-0072-p1", "request": "poster.pdf page size and number of pages", "command": "pdfinfo poster.pdf"}
+{"id": "bd-0072-p2", "request": "Could you tell me the page size of poster.pdf and also how many pages it has?", "command": "pdfinfo poster.pdf"}
+{"id": "bd-0073-p1", "request": "first page of slides.pdf only, rendered as a png at 150 dpi, file must be called cover.png", "command": "pdftoppm -png -r 150 -f 1 -l 1 -singlefile slides.pdf cover"}
+{"id": "bd-0073-p2", "request": "I need a PNG of just the first page of slides.pdf, rendered at 150 dpi. The resulting file has to be called cover.png.", "command": "pdftoppm -png -r 150 -f 1 -l 1 -singlefile slides.pdf cover"}
+{"id": "bd-0074-p1", "request": "pdfimages: the pictures embedded in brochure.pdf saved as PNG files inside img/ with file name prefix pic", "command": "pdfimages -png brochure.pdf img/pic"}
+{"id": "bd-0074-p2", "request": "Can you run pdfimages on brochure.pdf so the pictures embedded in it are saved as PNG files inside img/? Their file names should start with the prefix pic.", "command": "pdfimages -png brochure.pdf img/pic"}
+{"id": "bd-0075-p1", "request": "fonts used by thesis.pdf", "command": "pdffonts thesis.pdf"}
+{"id": "bd-0075-p2", "request": "I'd like to know which fonts are used in thesis.pdf.", "command": "pdffonts thesis.pdf"}
+{"id": "bd-0076-p1", "request": "pdfseparate forms.pdf, only pages 2 and 3, into form-2.pdf and form-3.pdf", "command": "pdfseparate -f 2 -l 3 forms.pdf form-%d.pdf"}
+{"id": "bd-0076-p2", "request": "Could you use pdfseparate to split pages 2 and 3 out of forms.pdf, as form-2.pdf and form-3.pdf? I want just those two pages and no others.", "command": "pdfseparate -f 2 -l 3 forms.pdf form-%d.pdf"}
+{"id": "bd-0077-p1", "request": "handbook.pdf, page that talks about probation", "command": "pdfgrep -n probation handbook.pdf"}
+{"id": "bd-0077-p2", "request": "I'm looking for the part of handbook.pdf that talks about probation. Which page is it on?", "command": "pdfgrep -n probation handbook.pdf"}
+{"id": "bd-0078-p1", "request": "pdfgrep: per pdf in this folder, number of lines matching refund, any mix of upper and lower case", "command": "pdfgrep -ic refund *.pdf"}
+{"id": "bd-0078-p2", "request": "Please use pdfgrep to tell me, for each pdf in this folder, how many lines match refund. It should match whatever mix of upper and lower case it is written in.", "command": "pdfgrep -ic refund *.pdf"}
+{"id": "bd-0079-p1", "request": "file names only: pdfs anywhere under docs/ that contain the word indemnify", "command": "pdfgrep -rl indemnify docs"}
+{"id": "bd-0079-p2", "request": "I'm trying to find the pdfs that contain the word indemnify, anywhere under docs/. Please give me just the file names.", "command": "pdfgrep -rl indemnify docs"}
+{"id": "bd-0080-p1", "request": "pdfgrep timeout in spec.pdf, pages 2 to 3 only, with the page numbers shown", "command": "pdfgrep -n --page-range=2-3 timeout spec.pdf"}
+{"id": "bd-0080-p2", "request": "Can you pdfgrep spec.pdf for timeout, limited to pages 2 to 3, and have it show the page numbers too?", "command": "pdfgrep -n --page-range=2-3 timeout spec.pdf"}
+{"id": "bd-0081-p1", "request": "line with the IBAN in bank-2026-12.pdf, pdf is encrypted and the password is harbor7", "command": "pdfgrep --password=harbor7 IBAN bank-2026-12.pdf"}
+{"id": "bd-0081-p2", "request": "bank-2026-12.pdf is an encrypted pdf whose password is harbor7. Could you find the line in it that has the IBAN?", "command": "pdfgrep --password=harbor7 IBAN bank-2026-12.pdf"}
+{"id": "bd-0082-p1", "request": "batch.pdf: only the invoice numbers in it (INV- followed by exactly five digits), nothing else from those lines", "command": "pdfgrep -o 'INV-[0-9]{5}' batch.pdf"}
+{"id": "bd-0082-p2", "request": "Which invoice numbers occur in batch.pdf? An invoice number is INV- followed by exactly five digits. Print only the numbers themselves, without anything else from the lines they are on.", "command": "pdfgrep -o 'INV-[0-9]{5}' batch.pdf"}
+{"id": "bd-0083-p1", "request": "GNU parallel, 4 jobs at a time: gzip every .log in logs/, original files kept", "command": "parallel -j4 gzip -k ::: logs/*.log"}
+{"id": "bd-0083-p2", "request": "I'd like every .log in logs/ gzipped using GNU parallel, running 4 jobs at a time. The original files should be kept.", "command": "parallel -j4 gzip -k ::: logs/*.log"}
+{"id": "bd-0084-p1", "request": "parallel shasum -a 256 over every file in downloads/, output saved to SHA256SUMS, lines in the same order as the files are listed", "command": "parallel -k shasum -a 256 ::: downloads/* > SHA256SUMS"}
+{"id": "bd-0084-p2", "request": "Could you use parallel to run shasum -a 256 on each file in downloads/ and save what it prints to SHA256SUMS? The lines have to come in the same order that the files are listed in.", "command": "parallel -k shasum -a 256 ::: downloads/* > SHA256SUMS"}
+{"id": "bd-0085-p1", "request": "parallel rename of every .txt in notes/ to .md, just show the commands it would run, dont actually run them", "command": "parallel --dry-run mv {} {.}.md ::: notes/*.txt"}
+{"id": "bd-0085-p2", "request": "If I used parallel to rename every .txt in notes/ to .md, which commands would it run? Only show them to me, do not actually run them.", "command": "parallel --dry-run mv {} {.}.md ::: notes/*.txt"}
+{"id": "bd-0086-p1", "request": "parallel: each .text file in drafts/ renamed to end in .md instead", "command": "parallel mv {} {.}.md ::: drafts/*.text"}
+{"id": "bd-0086-p2", "request": "Every .text file in drafts/ should end in .md instead. Could you do that rename with parallel?", "command": "parallel mv {} {.}.md ::: drafts/*.text"}
+{"id": "bd-0087-p1", "request": "parallel, three at a time: ./probe.sh once per host, hosts.txt has one host name per line", "command": "parallel -j3 ./probe.sh :::: hosts.txt"}
+{"id": "bd-0087-p2", "request": "There is one host name on each line of hosts.txt. Using parallel, please run ./probe.sh once for every host, with three running at a time.", "command": "parallel -j3 ./probe.sh :::: hosts.txt"}
+{"id": "bd-0088-p1", "request": "line counts of every .csv under data/ including subfolders, the counts run in parallel, some names have spaces", "command": "find data -name '*.csv' -print0 | parallel -0 wc -l"}
+{"id": "bd-0088-p2", "request": "I want the number of lines in each .csv under data/, with subfolders included. Please run the counts in parallel, and note that some of the names have spaces in them.", "command": "find data -name '*.csv' -print0 | parallel -0 wc -l"}
+{"id": "bd-0089-p1", "request": "hyperfine benchmark of `sort data/words.txt`, exactly 5 runs", "command": "hyperfine -r 5 'sort data/words.txt'"}
+{"id": "bd-0089-p2", "request": "Could you use hyperfine to benchmark `sort data/words.txt`? It should do exactly 5 runs.", "command": "hyperfine -r 5 'sort data/words.txt'"}
+{"id": "bd-0090-p1", "request": "speed comparison of ./slow.sh and ./fast.sh, 2 warmup runs then 5 timed runs of each, comparison table as markdown into bench.md", "command": "hyperfine -w 2 -r 5 --export-markdown bench.md ./slow.sh ./fast.sh"}
+{"id": "bd-0090-p2", "request": "I'd like to compare how fast ./slow.sh and ./fast.sh run. Do 2 warmup runs first and then 5 timed runs of each, and write the comparison table as markdown into bench.md.", "command": "hyperfine -w 2 -r 5 --export-markdown bench.md ./slow.sh ./fast.sh"}
+{"id": "bd-0091-p1", "request": "8 hyperfine runs of `grep -c ERROR app.log`, results exported as json to grep-bench.json", "command": "hyperfine -r 8 --export-json grep-bench.json 'grep -c ERROR app.log'"}
+{"id": "bd-0091-p2", "request": "Please benchmark `grep -c ERROR app.log` with hyperfine using 8 runs, and have it export the results as JSON to grep-bench.json.", "command": "hyperfine -r 8 --export-json grep-bench.json 'grep -c ERROR app.log'"}
+{"id": "bd-0092-p1", "request": "hyperfine `gzip -c -LEVEL sample.txt` for levels 1, 6 and 9 via a parameter list called level, 3 runs each, results written to gzip-levels.json", "command": "hyperfine -r 3 -L level 1,6,9 --export-json gzip-levels.json 'gzip -c -{level} sample.txt'"}
+{"id": "bd-0092-p2", "request": "Can you use hyperfine to time `gzip -c -LEVEL sample.txt` at the levels 1, 6 and 9? Use a parameter list called level for that, do 3 runs each, and write the results to gzip-levels.json.", "command": "hyperfine -r 3 -L level 1,6,9 --export-json gzip-levels.json 'gzip -c -{level} sample.txt'"}
+{"id": "bd-0094-p1", "request": "hyperfine ./flaky.sh anyway even though it always exits with a non-zero status, 6 runs, results as csv in flaky.csv", "command": "hyperfine -i -r 6 --export-csv flaky.csv ./flaky.sh"}
+{"id": "bd-0094-p2", "request": "The script ./flaky.sh exits with a non-zero status every time. I still want it benchmarked with hyperfine, 6 runs, with the results saved as csv in flaky.csv.", "command": "hyperfine -i -r 6 --export-csv flaky.csv ./flaky.sh"}
+{"id": "bd-0095-p1", "request": "lines of code in this project, per language", "command": "tokei"}
+{"id": "bd-0095-p2", "request": "How many lines of code does this project have? I'd like the count broken down by language.", "command": "tokei"}
+{"id": "bd-0097-p1", "request": "lines of JavaScript and CSS code under src/, not counting the vendor folder in there and not counting *.min.js files", "command": "tokei src -e vendor -e '*.min.js'"}
+{"id": "bd-0097-p2", "request": "I'd like to know how much JavaScript and CSS code there is under src/, in lines. The vendor folder inside it should not be counted, and neither should *.min.js files.", "command": "tokei src -e vendor -e '*.min.js'"}
+{"id": "bd-0098-p1", "request": "tokei with per-file statistics, not just the totals per language", "command": "tokei -f"}
+{"id": "bd-0098-p2", "request": "Could tokei give me statistics for each file, rather than only the totals per language?", "command": "tokei -f"}
+{"id": "bd-0099-p1", "request": "tokei's statistics for this project as json, written to loc.json", "command": "tokei -o json > loc.json"}
+{"id": "bd-0099-p2", "request": "Can you have tokei produce its statistics for this project as JSON and write them to loc.json?", "command": "tokei -o json > loc.json"}
+{"id": "bd-0100-p1", "request": "languages in this repo ranked by lines of code, biggest first", "command": "tokei -s code"}
+{"id": "bd-0100-p2", "request": "Which languages in this repo have the most lines of code? Please rank them with the biggest first.", "command": "tokei -s code"}
+{"id": "bf-0001-p1", "request": "all .psd files under here, any depth", "command": "fd -e psd"}
+{"id": "bf-0001-p2", "request": "Where are the .psd files? I need every one of them, however deep under this folder they sit.", "command": "fd -e psd"}
+{"id": "bf-0002-p1", "request": "fd: every dir named build in this project, hidden folders included", "command": "fd -H -t d -g build"}
+{"id": "bf-0002-p2", "request": "With fd, could you show me all the directories called build in this project? The ones sitting inside hidden folders count too.", "command": "fd -H -t d -g build"}
+{"id": "bf-0003-p1", "request": "every .json file here via fd, including hidden and git-ignored ones", "command": "fd -u -e json"}
+{"id": "bf-0003-p2", "request": "I need fd to turn up all of the .json files here, truly all of them: the hidden ones and also the ones git ignores.", "command": "fd -u -e json"}
+{"id": "bf-0004-p1", "request": "yaml files in this repo that arent gitignored", "command": "fd -e yaml"}
+{"id": "bf-0004-p2", "request": "Can you show me the yaml files in this repo, leaving out any that are gitignored?", "command": "fd -e yaml"}
+{"id": "bf-0005-p1", "request": "delete every .DS_Store under here, all levels", "command": "fd -H -I -t f -g .DS_Store -X rm"}
+{"id": "bf-0005-p2", "request": "Please remove all of the .DS_Store files below this folder, at every level.", "command": "fd -H -I -t f -g .DS_Store -X rm"}
+{"id": "bf-0006-p1", "request": "files under assets bigger than 500 kB", "command": "fd -t f -S +500k . assets"}
+{"id": "bf-0006-p2", "request": "I'm wondering what's under assets that is larger than 500 kB. Can you list those files?", "command": "fd -t f -S +500k . assets"}
+{"id": "bf-0007-p1", "request": "fd: all .tmp files anywhere under src go into trash-me", "command": "fd -e tmp . src -X mv {} trash-me/"}
+{"id": "bf-0007-p2", "request": "Could you use fd to take every .tmp file, wherever it is under src, and move it into the trash-me folder?", "command": "fd -e tmp . src -X mv {} trash-me/"}
+{"id": "bf-0008-p1", "request": "this folder as a tree, max 2 levels deep", "command": "tree -L 2"}
+{"id": "bf-0008-p2", "request": "Can I get a tree view of this folder that goes no deeper than 2 levels?", "command": "tree -L 2"}
+{"id": "bf-0010-p1", "request": "tree of everything here incl dotfiles, minus node_modules and .git", "command": "tree -a -I 'node_modules|.git'"}
+{"id": "bf-0010-p2", "request": "Show me all of this as a tree, please. Dotfiles should be in it, but leave node_modules and .git out.", "command": "tree -a -I 'node_modules|.git'"}
+{"id": "bf-0011-p1", "request": "tree of app with just the python files, hide folders that end up empty", "command": "tree -P '*.py' --prune app"}
+{"id": "bf-0011-p2", "request": "Using tree, can you show me app with only its python files, and hide any folder that ends up empty because of that?", "command": "tree -P '*.py' --prune app"}
+{"id": "bf-0012-p1", "request": "tree listing of the photos folder with human readable file sizes, saved to photos-tree.txt", "command": "tree -h -o photos-tree.txt photos"}
+{"id": "bf-0012-p2", "request": "Could you write a tree listing of the photos folder into photos-tree.txt? I want the file sizes in it to be human readable.", "command": "tree -h -o photos-tree.txt photos"}
+{"id": "bf-0013-p1", "request": "tree: config folder layout as JSON into layout.json", "command": "tree -J config > layout.json"}
+{"id": "bf-0013-p2", "request": "Please use tree to dump the layout of the config folder, in JSON form, into layout.json.", "command": "tree -J config > layout.json"}
+{"id": "bf-0014-p1", "request": "eza listing, one name per line, biggest file at the top", "command": "eza -1 -s size -r ."}
+{"id": "bf-0014-p2", "request": "With eza, give me one name per line and put the biggest file first, please.", "command": "eza -1 -s size -r ."}
+{"id": "bf-0016-p1", "request": "just the folders here, not the files", "command": "eza -D ."}
+{"id": "bf-0016-p2", "request": "What folders are in here? I don't want to see any files, only the folders.", "command": "eza -D ."}
+{"id": "bf-0017-p1", "request": "eza: only the files in downloads, no folders", "command": "eza -f downloads"}
+{"id": "bf-0017-p2", "request": "Using eza, could you list what's in downloads but only the files, leaving the folders out?", "command": "eza -f downloads"}
+{"id": "bf-0018-p1", "request": "eza tree view of project, two levels at most", "command": "eza -T -L 2 project"}
+{"id": "bf-0018-p2", "request": "I'd like eza to show project as a tree, going no deeper than two levels.", "command": "eza -T -L 2 project"}
+{"id": "bf-0019-p1", "request": "eza long listing of reports, sizes as exact byte counts, dates ISO style (YYYY-MM-DD)", "command": "eza -l -B --time-style=long-iso reports"}
+{"id": "bf-0019-p2", "request": "Could eza give me a long listing of reports where the sizes are exact byte counts and the dates are in ISO style (YYYY-MM-DD)?", "command": "eza -l -B --time-style=long-iso reports"}
+{"id": "bf-0020-p1", "request": "date 45 days after 2026-11-20", "command": "gdate -d '2026-11-20 + 45 days' +%F"}
+{"id": "bf-0020-p2", "request": "If I start at 2026-11-20 and add 45 days, what date do I land on?", "command": "gdate -d '2026-11-20 + 45 days' +%F"}
+{"id": "bf-0021-p1", "request": "gdate: unix timestamp 1750000000 as an ISO 8601 timestamp in UTC", "command": "gdate -u -d @1750000000 --iso-8601=seconds"}
+{"id": "bf-0021-p2", "request": "Could you have gdate turn the unix timestamp 1750000000 into an ISO 8601 timestamp, in UTC?", "command": "gdate -u -d @1750000000 --iso-8601=seconds"}
+{"id": "bf-0022-p1", "request": "versions.txt sorted in real version order, v1.10.0 after v1.9.3", "command": "gsort -V versions.txt"}
+{"id": "bf-0022-p2", "request": "Please sort versions.txt the way versions are really ordered, meaning v1.10.0 has to land after v1.9.3.", "command": "gsort -V versions.txt"}
+{"id": "bf-0023-p1", "request": "show usage.txt with the first column's byte counts as human readable sizes like 1.0M or 5.0G (1024-based)", "command": "gnumfmt --to=iec --field=1 < usage.txt"}
+{"id": "bf-0023-p2", "request": "Can you print usage.txt so that the byte counts in its first column come out as human readable sizes, such as 1.0M or 5.0G (1024-based)?", "command": "gnumfmt --to=iec --field=1 < usage.txt"}
+{"id": "bf-0024-p1", "request": "access.log into 1000-line pieces named part_00, part_01, ...", "command": "gsplit -l 1000 -d access.log part_"}
+{"id": "bf-0024-p2", "request": "I want access.log broken up into pieces of 1000 lines each, with the pieces called part_00, part_01, ... and so on.", "command": "gsplit -l 1000 -d access.log part_"}
+{"id": "bf-0025-p1", "request": "gsplit: dump.sql into 4 roughly equal chunks, no line cut in half, named chunk-00 to chunk-03", "command": "gsplit -n l/4 -d dump.sql chunk-"}
+{"id": "bf-0025-p2", "request": "With gsplit, please break dump.sql into 4 chunks that are about the same size, never cutting a line in half, and name them chunk-00 to chunk-03.", "command": "gsplit -n l/4 -d dump.sql chunk-"}
+{"id": "bf-0026-p1", "request": "gstat: octal permissions then the name for each file in bin", "command": "gstat -c '%a %n' bin/*"}
+{"id": "bf-0026-p2", "request": "Could gstat show me, for each file in bin, its octal permissions followed by its name?", "command": "gstat -c '%a %n' bin/*"}
+{"id": "bf-0027-p1", "request": "copy config/nginx/sites/blog.conf into staging, keeping its whole path under staging", "command": "gcp --parents config/nginx/sites/blog.conf staging/"}
+{"id": "bf-0027-p2", "request": "I need config/nginx/sites/blog.conf copied into staging in a way that keeps its whole path underneath staging. Can you do that?", "command": "gcp --parents config/nginx/sites/blog.conf staging/"}
+{"id": "bf-0028-p1", "request": "print history.log in reverse, last line first", "command": "gtac history.log"}
+{"id": "bf-0028-p2", "request": "Can you show me history.log backwards, so the last line comes out first?", "command": "gtac history.log"}
+{"id": "bf-0029-p1", "request": "all .jpeg files in this folder should have the extension .jpg instead", "command": "rename 's/\\.jpeg$/.jpg/' *.jpeg"}
+{"id": "bf-0029-p2", "request": "Could you change the extension on every .jpeg file in this folder so that it is .jpg?", "command": "rename 's/\\.jpeg$/.jpg/' *.jpeg"}
+{"id": "bf-0030-p1", "request": "rename dry run: spaces to underscores in the .mp3 names here, dont actually rename anything yet", "command": "rename -n -S ' ' _ *.mp3"}
+{"id": "bf-0030-p2", "request": "With rename, I'd like to see what would happen if the spaces in the .mp3 names here got replaced with underscores. Please only show it and don't actually rename anything yet.", "command": "rename -n -S ' ' _ *.mp3"}
+{"id": "bf-0031-p1", "request": "spaces to underscores in the names of the .flac files here", "command": "rename -S ' ' _ *.flac"}
+{"id": "bf-0031-p2", "request": "The .flac files here have spaces in their names. Could you replace every space with an underscore?", "command": "rename -S ' ' _ *.flac"}
+{"id": "bf-0032-p1", "request": "rename: number the png files in this folder alphabetically as shot-001.png, shot-002.png, etc", "command": "rename -N 001 -X -e '$_ = \"shot-$N\"' *.png"}
+{"id": "bf-0032-p2", "request": "Could you use rename to number the png files in this folder, going in alphabetical order, so they become shot-001.png, shot-002.png, and so on?", "command": "rename -N 001 -X -e '$_ = \"shot-$N\"' *.png"}
+{"id": "bf-0033-p1", "request": "prefix the name of each pdf inside invoices with 2026-", "command": "rename 's|([^/]+)$|2026-$1|' invoices/*.pdf"}
+{"id": "bf-0033-p2", "request": "Each pdf inside invoices should have 2026- in front of its name. Can you do that for me?", "command": "rename 's|([^/]+)$|2026-$1|' invoices/*.pdf"}
+{"id": "bf-0034-p1", "request": "drop the .bak from the end of the file names in conf.d", "command": "rename -x conf.d/*.bak"}
+{"id": "bf-0034-p2", "request": "The file names in conf.d end in .bak. Please strip that .bak off the end of them.", "command": "rename -x conf.d/*.bak"}
+{"id": "bf-0036-p1", "request": "add _draft to the end of each .docx name here, before the extension", "command": "rename -X -a _draft *.docx"}
+{"id": "bf-0036-p2", "request": "Could you add _draft at the end of the name of every .docx here, so that it sits before the extension?", "command": "rename -X -a _draft *.docx"}
+{"id": "bf-0037-p1", "request": "public folder into a 7z archive called site.7z", "command": "7zz a site.7z public"}
+{"id": "bf-0037-p2", "request": "Please create a 7z archive named site.7z out of the public folder.", "command": "7zz a site.7z public"}
+{"id": "bf-0038-p1", "request": "backup.7z extracted into the restore folder", "command": "7zz x backup.7z -orestore"}
+{"id": "bf-0038-p2", "request": "Could you extract backup.7z so that its contents go into the restore folder?", "command": "7zz x backup.7z -orestore"}
+{"id": "bf-0040-p1", "request": "docs folder zipped into docs.zip with 7zz, password tiger9", "command": "7zz a -tzip -ptiger9 docs.zip docs"}
+{"id": "bf-0040-p2", "request": "Using 7zz, could you zip the docs folder into docs.zip and protect it with the password tiger9?", "command": "7zz a -tzip -ptiger9 docs.zip docs"}
+{"id": "bf-0041-p1", "request": "only config/app.yaml out of bundle.7z, folder kept", "command": "7zz x bundle.7z config/app.yaml"}
+{"id": "bf-0041-p2", "request": "From bundle.7z I need just config/app.yaml and nothing else. Please keep its folder when you pull it out.", "command": "7zz x bundle.7z config/app.yaml"}
+{"id": "bf-0042-p1", "request": "7zz: only the csv files out of export.7z into csv-out, flat, no folders", "command": "7zz e export.7z -ocsv-out '*.csv' -r"}
+{"id": "bf-0042-p2", "request": "Could 7zz extract only the csv files from export.7z into csv-out? I want them flat, without the folders they were in.", "command": "7zz e export.7z -ocsv-out '*.csv' -r"}
+{"id": "bf-0043-p1", "request": "project folder into project.7z as a 7z, skipping node_modules and any .log files", "command": "7zz a project.7z project '-xr!node_modules' '-xr!*.log'"}
+{"id": "bf-0043-p2", "request": "I'd like the project folder packed up as a 7z named project.7z, but node_modules and any .log files should be left out.", "command": "7zz a project.7z project '-xr!node_modules' '-xr!*.log'"}
+{"id": "bf-0044-p1", "request": "zstd compress dump.sql", "command": "zstd dump.sql"}
+{"id": "bf-0044-p2", "request": "Could you compress dump.sql using zstd for me?", "command": "zstd dump.sql"}
+{"id": "bf-0045-p1", "request": "events.ndjson through zstd, level 19, remove the original after", "command": "zstd -19 --rm events.ndjson"}
+{"id": "bf-0045-p2", "request": "Please zstd events.ndjson at level 19, and once that's done get rid of the original.", "command": "zstd -19 --rm events.ndjson"}
+{"id": "bf-0047-p1", "request": "contents of notes.txt.zst, dont unpack it to disk", "command": "zstdcat notes.txt.zst"}
+{"id": "bf-0047-p2", "request": "I'd like to see what is in notes.txt.zst, but without unpacking it to disk. Can you show me?", "command": "zstdcat notes.txt.zst"}
+{"id": "bf-0048-p1", "request": "raw.img zstd'd into backups/raw-2026.zst, raw.img left alone", "command": "zstd raw.img -o backups/raw-2026.zst"}
+{"id": "bf-0048-p2", "request": "Could you zstd raw.img so the result goes to backups/raw-2026.zst, and leave raw.img itself alone?", "command": "zstd raw.img -o backups/raw-2026.zst"}
+{"id": "bf-0049-p1", "request": "zstd: exact number of bytes corpus.txt.zst will be once decompressed", "command": "zstd -lv corpus.txt.zst"}
+{"id": "bf-0049-p2", "request": "With zstd, can you tell me how many bytes corpus.txt.zst is going to be once it is decompressed? I need the exact number.", "command": "zstd -lv corpus.txt.zst"}
+{"id": "bf-0050-p1", "request": "ubuntu.img copied to backup.img, progress bar while copying", "command": "pv ubuntu.img > backup.img"}
+{"id": "bf-0050-p2", "request": "Please copy ubuntu.img to backup.img, and I'd like to watch a progress bar while it copies.", "command": "pv ubuntu.img > backup.img"}
+{"id": "bf-0051-p1", "request": "big.sql.gz gunzipped into big.sql with a progress bar, .gz kept", "command": "pv big.sql.gz | gunzip > big.sql"}
+{"id": "bf-0051-p2", "request": "Could you gunzip big.sql.gz into big.sql and show a progress bar as it goes? The .gz needs to stay.", "command": "pv big.sql.gz | gunzip > big.sql"}
+{"id": "bf-0053-p1", "request": "pv: big.csv gzipped to big.csv.gz, progress as plain numeric percentages, not a bar", "command": "pv -n big.csv | gzip > big.csv.gz"}
+{"id": "bf-0053-p2", "request": "Using pv, please gzip big.csv to big.csv.gz, and have the progress printed as plain numeric percentages instead of a bar.", "command": "pv -n big.csv | gzip > big.csv.gz"}
+{"id": "bf-0054-p1", "request": "feed.bin to slow.bin through pv, limit 200 KiB per second, no progress output at all", "command": "pv -q -L 200k feed.bin > slow.bin"}
+{"id": "bf-0054-p2", "request": "Could you copy feed.bin to slow.bin through pv with the rate capped at 200 KiB per second? I don't want any progress output at all.", "command": "pv -q -L 200k feed.bin > slow.bin"}
+{"id": "bf-0055-p1", "request": "pv: only the first 1 MiB of disk.raw copied into head.raw", "command": "pv -S -s 1M disk.raw > head.raw"}
+{"id": "bf-0055-p2", "request": "With pv, can you copy just the first 1 MiB of disk.raw into head.raw and nothing beyond that?", "command": "pv -S -s 1M disk.raw > head.raw"}
+{"id": "bf-0056-p1", "request": "detox the names of the files in downloads", "command": "detox downloads/*"}
+{"id": "bf-0056-p2", "request": "Could you run detox over the files in downloads so that their names get cleaned up?", "command": "detox downloads/*"}
+{"id": "bf-0057-p1", "request": "shell-friendly names for every file and folder under 'Old Music', all the way down, top folder too. no spaces or brackets", "command": "detox -r 'Old Music'"}
+{"id": "bf-0057-p2", "request": "Every file name and folder name under 'Old Music' should be made shell-friendly, all the way down and including the top folder itself, so there are no spaces or brackets left.", "command": "detox -r 'Old Music'"}
+{"id": "bf-0058-p1", "request": "detox dry run on inbox, what would it rename", "command": "detox -n inbox/*"}
+{"id": "bf-0058-p2", "request": "What would detox rename in inbox? I only want a dry run, so nothing should change.", "command": "detox -n inbox/*"}
+{"id": "bf-0059-p1", "request": "files in saved have url-encoded names like My%20Report%282%29.pdf, decode and tidy them with detox", "command": "detox -s uncgi saved/*"}
+{"id": "bf-0059-p2", "request": "The names of the files in saved are url-encoded, for example My%20Report%282%29.pdf. Could you use detox to decode them and tidy them up?", "command": "detox -s uncgi saved/*"}
+{"id": "bf-0060-p1", "request": "detox on the files in 'to send', printing each rename as it happens", "command": "detox -v 'to send'/*"}
+{"id": "bf-0060-p2", "request": "Please detox the files in 'to send', and print each rename as it happens so I can follow along.", "command": "detox -v 'to send'/*"}
+{"id": "bf-0061-p1", "request": "clean up the names of just the .csv files here, some have spaces, ampersands and parentheses", "command": "detox *.csv"}
+{"id": "bf-0061-p2", "request": "There are files here whose names contain spaces, ampersands and parentheses. Could you clean those names up, but only for the .csv ones?", "command": "detox *.csv"}
+{"id": "bf-0062-p1", "request": "any duplicate files under photos, subfolders too", "command": "jdupes -r photos"}
+{"id": "bf-0062-p2", "request": "I'd like to know whether photos has duplicate files in it. Please check the subfolders as well.", "command": "jdupes -r photos"}
+{"id": "bf-0063-p1", "request": "jdupes: remove duplicate files directly inside downloads, keep one of each, no questions asked, dont go into subfolders", "command": "jdupes -dN downloads"}
+{"id": "bf-0063-p2", "request": "With jdupes, please delete the duplicate files that sit directly inside downloads, keeping one of each and not asking me anything. It should not go into subfolders.", "command": "jdupes -dN downloads"}
+{"id": "bf-0064-p1", "request": "delete duplicate files everywhere under archive incl subfolders, keep one copy of each, no prompts", "command": "jdupes -rdN archive"}
+{"id": "bf-0064-p2", "request": "Could you remove the duplicate files everywhere under archive, including in the subfolders? One copy of each should be kept, and I don't want to be prompted.", "command": "jdupes -rdN archive"}
+{"id": "bf-0065-p1", "request": "jdupes: turn the duplicate files under library (recursively) into hard links so they stop wasting space", "command": "jdupes -rL library"}
+{"id": "bf-0065-p2", "request": "Can jdupes replace the duplicate files under library, recursively, with hard links? I want them to stop wasting space.", "command": "jdupes -rL library"}
+{"id": "bf-0066-p1", "request": "jdupes, summary only: number of duplicate files under media at all levels and the space they take", "command": "jdupes -rm media"}
+{"id": "bf-0066-p2", "request": "I only want a summary from jdupes: how many duplicate files exist under media, at all levels, and how much space do they take up?", "command": "jdupes -rm media"}
+{"id": "bf-0067-p1", "request": "jdupes: anything in incoming that duplicates a file in master gets deleted. never delete from master. no prompts", "command": "jdupes -dNO master incoming"}
+{"id": "bf-0067-p2", "request": "Using jdupes, please delete whatever in incoming is a duplicate of a file in master. It must never delete from master, and there should be no prompts.", "command": "jdupes -dNO master incoming"}
+{"id": "bf-0068-p1", "request": "gtar: app folder into release.tar.gz, excluding the .git directory and any .log files", "command": "gtar -czf release.tar.gz --exclude=.git --exclude='*.log' app"}
+{"id": "bf-0068-p2", "request": "Could you use gtar to make release.tar.gz from the app folder, while excluding the .git directory and any .log files?", "command": "gtar -czf release.tar.gz --exclude=.git --exclude='*.log' app"}
+{"id": "bf-0069-p1", "request": "vendor.tar.gz unpacked into third_party, top-level folder dropped from the paths", "command": "gtar -xzf vendor.tar.gz -C third_party --strip-components=1"}
+{"id": "bf-0069-p2", "request": "Please unpack vendor.tar.gz into third_party, but I don't want the top-level folder in the paths, so drop it.", "command": "gtar -xzf vendor.tar.gz -C third_party --strip-components=1"}
+{"id": "bf-0070-p1", "request": "gtar: take config/secrets.env out of bundle.tar, in place", "command": "gtar --delete -f bundle.tar config/secrets.env"}
+{"id": "bf-0070-p2", "request": "Could gtar remove config/secrets.env from bundle.tar? It should be done in place.", "command": "gtar --delete -f bundle.tar config/secrets.env"}
+{"id": "bf-0071-p1", "request": "gtar: src archived as myapp-1.4.tar, paths inside starting with myapp-1.4/ not src/", "command": "gtar -cf myapp-1.4.tar --transform 's,^src,myapp-1.4,' src"}
+{"id": "bf-0071-p2", "request": "With gtar, please archive src as myapp-1.4.tar. The paths inside it should start with myapp-1.4/ instead of src/.", "command": "gtar -cf myapp-1.4.tar --transform 's,^src,myapp-1.4,' src"}
+{"id": "bf-0072-p1", "request": "only the .conf files out of etc-backup.tar, into restored", "command": "gtar -xf etc-backup.tar -C restored --wildcards '*.conf'"}
+{"id": "bf-0072-p2", "request": "From etc-backup.tar I want just the .conf files extracted, and they should go into restored.", "command": "gtar -xf etc-backup.tar -C restored --wildcards '*.conf'"}
+{"id": "bf-0073-p1", "request": "gtar: recent.tar with only the files under data modified after 2026-06-01", "command": "gtar -cf recent.tar --newer-mtime='2026-06-01' data"}
+{"id": "bf-0073-p2", "request": "Could you use gtar to build recent.tar containing only those files under data that were modified after 2026-06-01?", "command": "gtar -cf recent.tar --newer-mtime='2026-06-01' data"}
+{"id": "bf-0074-p1", "request": "old-reports folder tarred and gzipped into old-reports.tar.gz, original files removed as they go into the archive", "command": "gtar -czf old-reports.tar.gz --remove-files old-reports"}
+{"id": "bf-0074-p2", "request": "Please tar and gzip the old-reports folder into old-reports.tar.gz, and remove the original files as they go into the archive.", "command": "gtar -czf old-reports.tar.gz --remove-files old-reports"}
+{"id": "bf-0075-p1", "request": "messy.tar extracted into a new folder named after the archive so its files dont spill into this one", "command": "gtar -xf messy.tar --one-top-level"}
+{"id": "bf-0075-p2", "request": "Could you extract messy.tar into a new folder that is named after the archive? I don't want its files spilling into this folder.", "command": "gtar -xf messy.tar --one-top-level"}
+{"id": "bf-0076-p1", "request": "access.log through xz, original file kept", "command": "xz -k access.log"}
+{"id": "bf-0076-p2", "request": "Please xz access.log, and make sure the original file is kept.", "command": "xz -k access.log"}
+{"id": "bf-0077-p1", "request": "xz compress trace.out, uncompressed file not needed after", "command": "xz trace.out"}
+{"id": "bf-0077-p2", "request": "Could you compress trace.out with xz? I won't need the uncompressed file afterwards.", "command": "xz trace.out"}
+{"id": "bf-0078-p1", "request": "firmware.bin.xz decompressed, compressed file kept too", "command": "unxz -k firmware.bin.xz"}
+{"id": "bf-0078-p2", "request": "I'd like firmware.bin.xz decompressed, and the compressed file should stay around as well.", "command": "unxz -k firmware.bin.xz"}
+{"id": "bf-0079-p1", "request": "xz: exact uncompressed size of data.tar.xz in bytes", "command": "xz --robot --list data.tar.xz"}
+{"id": "bf-0079-p2", "request": "Can xz tell me exactly how big data.tar.xz is when uncompressed, in bytes?", "command": "xz --robot --list data.tar.xz"}
+{"id": "bf-0080-p1", "request": "count of lines in app.log.xz containing ERROR in capitals, no decompressed copy left lying around", "command": "xzcat app.log.xz | grep -c ERROR"}
+{"id": "bf-0080-p2", "request": "I need the number of lines in app.log.xz that contain ERROR in capitals. Please don't leave a decompressed copy lying around.", "command": "xzcat app.log.xz | grep -c ERROR"}
+{"id": "bf-0081-p1", "request": "notes.md xz'd into archive/notes.md.xz, notes.md stays where it is", "command": "xz -c notes.md > archive/notes.md.xz"}
+{"id": "bf-0081-p2", "request": "Could you xz notes.md so that the result is archive/notes.md.xz, leaving notes.md where it is?", "command": "xz -c notes.md > archive/notes.md.xz"}
+{"id": "bf-0083-p1", "request": "video.raw.lz4 unpacked back to video.raw", "command": "lz4 -d video.raw.lz4 video.raw"}
+{"id": "bf-0083-p2", "request": "Please unpack video.raw.lz4 so that I get video.raw back.", "command": "lz4 -d video.raw.lz4 video.raw"}
+{"id": "bf-0084-p1", "request": "each .json file in cache lz4'd into its own .lz4, originals deleted", "command": "lz4 -m --rm cache/*.json"}
+{"id": "bf-0084-p2", "request": "Could you lz4 every .json file in cache, each into its own .lz4, and then delete the originals?", "command": "lz4 -m --rm cache/*.json"}
+{"id": "bf-0085-p1", "request": "index.bin with lz4 at the highest compression level, original stays", "command": "lz4 --best index.bin index.bin.lz4"}
+{"id": "bf-0085-p2", "request": "Please compress index.bin with lz4 using its highest compression level. The original should stay.", "command": "lz4 --best index.bin index.bin.lz4"}
+{"id": "bf-0086-p1", "request": "first 3 lines of events.log.lz4", "command": "lz4cat events.log.lz4 | head -3"}
+{"id": "bf-0086-p2", "request": "Can you show me the first 3 lines of events.log.lz4?", "command": "lz4cat events.log.lz4 | head -3"}
+{"id": "bf-0087-p1", "request": "report.csv.lz4 here is stale, compress report.csv with lz4 again and overwrite it", "command": "lz4 -f report.csv report.csv.lz4"}
+{"id": "bf-0087-p2", "request": "The report.csv.lz4 in this folder is out of date. Could you compress report.csv with lz4 again and overwrite the stale one?", "command": "lz4 -f report.csv report.csv.lz4"}
+{"id": "bf-0088-p1", "request": "big.tsv through pigz on 4 threads, dont need the uncompressed file kept", "command": "pigz -p 4 big.tsv"}
+{"id": "bf-0088-p2", "request": "Could you pigz big.tsv using 4 threads? There's no need to keep the uncompressed file.", "command": "pigz -p 4 big.tsv"}
+{"id": "bf-0089-p1", "request": "pigz schema.sql into schema.sql.gz, the .sql must stay", "command": "pigz -k schema.sql"}
+{"id": "bf-0089-p2", "request": "With pigz, I'd like schema.sql turned into schema.sql.gz, and the .sql has to stay.", "command": "pigz -k schema.sql"}
+{"id": "bf-0090-p1", "request": "matrix.mtx back out of matrix.mtx.gz, .gz not lost", "command": "pigz -dk matrix.mtx.gz"}
+{"id": "bf-0090-p2", "request": "Could you get matrix.mtx back out of matrix.mtx.gz for me? I don't want to lose the .gz in the process.", "command": "pigz -dk matrix.mtx.gz"}
+{"id": "bf-0091-p1", "request": "every file under exports through pigz, subfolders too", "command": "pigz -r exports"}
+{"id": "bf-0091-p2", "request": "Please pigz every file under exports, including the ones in subfolders.", "command": "pigz -r exports"}
+{"id": "bf-0092-p1", "request": "dataset folder tarred and gzipped on all cores into dataset.tar.gz", "command": "tar -cf - dataset | pigz > dataset.tar.gz"}
+{"id": "bf-0092-p2", "request": "I'd like the dataset folder tarred up and gzipped into dataset.tar.gz, with the gzip step using all cores.", "command": "tar -cf - dataset | pigz > dataset.tar.gz"}
+{"id": "bf-0093-p1", "request": "pigz: single-file zip of ledger.csv, csv kept", "command": "pigz -K -k ledger.csv"}
+{"id": "bf-0093-p2", "request": "Could pigz make a single-file zip of ledger.csv for me, while keeping the csv?", "command": "pigz -K -k ledger.csv"}
+{"id": "bf-0095-p1", "request": "pics.zip via unar straight into this folder, no containing folder", "command": "unar -D pics.zip"}
+{"id": "bf-0095-p2", "request": "Please unar pics.zip so everything lands straight in this folder, with no containing folder around it.", "command": "unar -D pics.zip"}
+{"id": "bf-0096-p1", "request": "unar single.zip, it must land in its own containing folder even though theres only one file inside", "command": "unar -d single.zip"}
+{"id": "bf-0096-p2", "request": "Could you unar single.zip and make sure it lands in its own containing folder? That should happen even though there is only one file inside.", "command": "unar -d single.zip"}
+{"id": "bf-0097-p1", "request": "list whats inside mystery.tar.bz2, dont extract anything", "command": "lsar mystery.tar.bz2"}
+{"id": "bf-0097-p2", "request": "I'm curious what mystery.tar.bz2 has inside. Please just list it and don't extract anything.", "command": "lsar mystery.tar.bz2"}
+{"id": "bf-0098-p1", "request": "lsar: listing of pack.zip as JSON into pack.json", "command": "lsar -j pack.zip > pack.json"}
+{"id": "bf-0098-p2", "request": "Could you have lsar write the listing of pack.zip, as JSON, to pack.json?", "command": "lsar -j pack.zip > pack.json"}
+{"id": "bf-0099-p1", "request": "locked.zip extracted here, password opensesame", "command": "unar -p opensesame locked.zip"}
+{"id": "bf-0099-p2", "request": "Please extract locked.zip here. Its password is opensesame.", "command": "unar -p opensesame locked.zip"}
+{"id": "bf-0100-p1", "request": "patch.zip unpacked into this folder, no wrapper folder, overwriting files that already exist", "command": "unar -f -D patch.zip"}
+{"id": "bf-0100-p2", "request": "Could you unpack patch.zip into this folder without a wrapper folder, and overwrite the files that already exist?", "command": "unar -f -D patch.zip"}
