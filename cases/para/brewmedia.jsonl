@@ -1,0 +1,200 @@
+{"id": "bm-0001-p1", "of": "bm-0001", "request": "ffmpeg audio of interview.mp4 to interview.m4a, copy it dont re-encode"}
+{"id": "bm-0001-p2", "of": "bm-0001", "request": "Could ffmpeg extract the audio track from interview.mp4 into interview.m4a for me, without re-encoding it?"}
+{"id": "bm-0002-p1", "of": "bm-0002", "request": "audio only from 'town hall.mov', mp3 with the same name"}
+{"id": "bm-0002-p2", "of": "bm-0002", "request": "I'd like an mp3 holding only the sound of 'town hall.mov', named the same as the video, please."}
+{"id": "bm-0003-p1", "of": "bm-0003", "request": "promo.mp4 without audio, video stream untouched, out to promo-silent.mp4"}
+{"id": "bm-0003-p2", "of": "bm-0003", "request": "I need a copy of promo.mp4 called promo-silent.mp4 that has no audio, could you strip it while keeping the video stream exactly as it is?"}
+{"id": "bm-0004-p1", "of": "bm-0004", "request": "cut demo.mp4 with ffmpeg, second 1 through second 3, into demo-cut.mp4"}
+{"id": "bm-0004-p2", "of": "bm-0004", "request": "Could you use ffmpeg to take the part of demo.mp4 that runs from second 1 to second 3 and save it as demo-cut.mp4?"}
+{"id": "bm-0005-p1", "of": "bm-0005", "request": "screencast.mp4 scaled to 48 pixels wide, same aspect ratio, as screencast-small.mp4"}
+{"id": "bm-0005-p2", "of": "bm-0005", "request": "Can you make screencast.mp4 smaller, 48 pixels wide with the aspect ratio kept, and store the result as screencast-small.mp4?"}
+{"id": "bm-0006-p1", "of": "bm-0006", "request": "ffmpeg one frame from lecture.mp4 at 2 seconds in, save poster.png"}
+{"id": "bm-0006-p2", "of": "bm-0006", "request": "I want a single frame from the 2 second mark of lecture.mp4 saved as poster.png, can you do that with ffmpeg?"}
+{"id": "bm-0007-p1", "of": "bm-0007", "request": "timelapse.mp4 to pngs, one per second, in the frames folder as shot-001.png, shot-002.png etc"}
+{"id": "bm-0007-p2", "of": "bm-0007", "request": "For timelapse.mp4 I need a png for each second, placed in the frames folder and named shot-001.png, shot-002.png and so on."}
+{"id": "bm-0008-p1", "of": "bm-0008", "request": "ffprobe 'voice memo.m4a' duration in seconds only, nothing else printed"}
+{"id": "bm-0008-p2", "of": "bm-0008", "request": "How long is 'voice memo.m4a'? Use ffprobe and output just the duration in seconds, with nothing else around it."}
+{"id": "bm-0009-p1", "of": "bm-0009", "request": "video codec of recording.mkv"}
+{"id": "bm-0009-p2", "of": "bm-0009", "request": "Which codec is the video in recording.mkv encoded with? I'd like to know."}
+{"id": "bm-0010-p1", "of": "bm-0010", "request": "imagemagick logo.png to jpg"}
+{"id": "bm-0010-p2", "of": "bm-0010", "request": "Would you make a jpg out of logo.png using imagemagick?"}
+{"id": "bm-0011-p1", "of": "bm-0011", "request": "make banner-half.png, a copy of banner.png at half the size"}
+{"id": "bm-0011-p2", "of": "bm-0011", "request": "I'd like a copy of banner.png that is half as big, saved as banner-half.png please."}
+{"id": "bm-0012-p1", "of": "bm-0012", "request": "poster.jpg to exactly 40x40, squashing is ok, write poster-square.jpg"}
+{"id": "bm-0012-p2", "of": "bm-0012", "request": "Can you force poster.jpg to exactly 40x40, even though that will squash it, and save the result as poster-square.jpg?"}
+{"id": "bm-0013-p1", "of": "bm-0013", "request": "shrink cover.jpg to fit within a 40x40 box, no distortion, save cover-fit.jpg"}
+{"id": "bm-0013-p2", "of": "bm-0013", "request": "I need cover.jpg scaled down until it fits in a 40x40 box, without distorting it, and the result saved as cover-fit.jpg."}
+{"id": "bm-0014-p1", "of": "bm-0014", "request": "imagemagick, every png in icons/ also as a jpg beside it, pngs stay"}
+{"id": "bm-0014-p2", "of": "bm-0014", "request": "With imagemagick, I want a jpg created for each png in icons/, right next to the png, and the pngs kept as they are."}
+{"id": "bm-0015-p1", "of": "bm-0015", "request": "crop screenshot.png to a 30x20 piece starting 50 px from left and 30 px from top, save crop.png"}
+{"id": "bm-0015-p2", "of": "bm-0015", "request": "Please cut a 30x20 region out of screenshot.png, beginning 50 px from the left and 30 px from the top, and save it as crop.png."}
+{"id": "bm-0016-p1", "of": "bm-0016", "request": "magick identify 'hero image.png', print only width and height, just the two numbers"}
+{"id": "bm-0016-p2", "of": "bm-0016", "request": "I want to know the width and height of 'hero image.png'. Have magick identify print only those two numbers."}
+{"id": "bm-0017-p1", "of": "bm-0017", "request": "left.png then right.png joined side by side into wide.png"}
+{"id": "bm-0017-p2", "of": "bm-0017", "request": "I'd like left.png and right.png put next to each other horizontally, with the left one first, and saved as wide.png."}
+{"id": "bm-0018-p1", "of": "bm-0018", "request": "magick header.png above footer.png stacked, result in page.png"}
+{"id": "bm-0018-p2", "of": "bm-0018", "request": "Can you use magick to put header.png on top of footer.png in one image and save it as page.png?"}
+{"id": "bm-0019-p1", "of": "bm-0019", "request": "sunset.jpg to sunset.webp with cwebp, quality 80"}
+{"id": "bm-0019-p2", "of": "bm-0019", "request": "Please run cwebp on sunset.jpg with quality 80 and write the output to sunset.webp."}
+{"id": "bm-0020-p1", "of": "bm-0020", "request": "lossless webp of diagram.png"}
+{"id": "bm-0020-p2", "of": "bm-0020", "request": "I need diagram.png converted to webp, and it has to be lossless, please."}
+{"id": "bm-0021-p1", "of": "bm-0021", "request": "sticker.webp to png again"}
+{"id": "bm-0021-p2", "of": "bm-0021", "request": "Is there a way to get sticker.webp converted back to a png?"}
+{"id": "bm-0022-p1", "of": "bm-0022", "request": "gif2webp spinner.gif into animated webp spinner.webp"}
+{"id": "bm-0022-p2", "of": "bm-0022", "request": "Please use gif2webp to turn spinner.gif into an animated webp named spinner.webp."}
+{"id": "bm-0023-p1", "of": "bm-0023", "request": "img2webp f1.png f2.png f3.png in that order into anim.webp, 200 ms a frame, loop forever"}
+{"id": "bm-0023-p2", "of": "bm-0023", "request": "I want img2webp to make anim.webp from f1.png, f2.png and f3.png, in that order, showing each frame for 200 ms and looping forever."}
+{"id": "bm-0024-p1", "of": "bm-0024", "request": "webpinfo chunk details for hero.webp, want width, height and if its lossy or lossless"}
+{"id": "bm-0024-p2", "of": "bm-0024", "request": "Let webpinfo show the chunk details of hero.webp please. I'm after its width and height, and whether it is lossy or lossless."}
+{"id": "bm-0025-p1", "of": "bm-0025", "request": "webpmux get frame 2 of loader.webp into frame2.webp"}
+{"id": "bm-0025-p2", "of": "bm-0025", "request": "Is it possible to extract frame 2 from loader.webp with webpmux and save it as frame2.webp?"}
+{"id": "bm-0026-p1", "of": "bm-0026", "request": "strip exif from shot.webp into shot-clean.webp, original stays"}
+{"id": "bm-0026-p2", "of": "bm-0026", "request": "I'd like a copy of shot.webp without the exif, saved as shot-clean.webp, and the original should be kept."}
+{"id": "bm-0027-p1", "of": "bm-0027", "request": "pngquant mockup.png, default output name, leave the original"}
+{"id": "bm-0027-p2", "of": "bm-0027", "request": "Run pngquant on mockup.png for me. I'm happy with the default output name, and the original should stay."}
+{"id": "bm-0028-p1", "of": "bm-0028", "request": "pngquant sprite.png in place, overwriting the original"}
+{"id": "bm-0028-p2", "of": "bm-0028", "request": "Please use pngquant to compress sprite.png in place, so that the original file gets overwritten."}
+{"id": "bm-0029-p1", "of": "bm-0029", "request": "tiles.png down to a 16 color palette, out to tiles-16.png"}
+{"id": "bm-0029-p2", "of": "bm-0029", "request": "Can you cut tiles.png down to a palette of 16 colors and save the result as tiles-16.png?"}
+{"id": "bm-0030-p1", "of": "bm-0030", "request": "pngquant quality 60-80 on all pngs in assets/, default -fs8 names"}
+{"id": "bm-0030-p2", "of": "bm-0030", "request": "I'd like pngquant run with quality 60-80 over every png in assets/, leaving the outputs with the default -fs8 names."}
+{"id": "bm-0031-p1", "of": "bm-0031", "request": "pngquant pngs in this folder, outputs named x.min.png not x-fs8.png"}
+{"id": "bm-0031-p2", "of": "bm-0031", "request": "Please run pngquant on the pngs in this folder, but I want the outputs named like x.min.png rather than x-fs8.png."}
+{"id": "bm-0032-p1", "of": "bm-0032", "request": "palette version of ui-bg.png as ui-bg-small.png, slowest speed setting for best quality, no dithering"}
+{"id": "bm-0032-p2", "of": "bm-0032", "request": "What I need is a palette version of ui-bg.png called ui-bg-small.png. Use the slowest speed setting so the quality is best, and turn dithering off."}
+{"id": "bm-0033-p1", "of": "bm-0033", "request": "gifsicle loading.gif at highest optimisation level, out to loading-opt.gif"}
+{"id": "bm-0033-p2", "of": "bm-0033", "request": "I'd like loading.gif optimised using the highest level gifsicle has, with the result written to loading-opt.gif."}
+{"id": "bm-0034-p1", "of": "bm-0034", "request": "bounce.gif to 20x15, still animated, as bounce-small.gif"}
+{"id": "bm-0034-p2", "of": "bm-0034", "request": "I'd like bounce.gif resized to 20x15 with the animation kept, saved as bounce-small.gif please."}
+{"id": "bm-0035-p1", "of": "bm-0035", "request": "frame count of wave.gif"}
+{"id": "bm-0035-p2", "of": "bm-0035", "request": "Can you tell me the number of frames in wave.gif?"}
+{"id": "bm-0036-p1", "of": "bm-0036", "request": "gifsicle first 3 frames of intro.gif only, into intro-short.gif"}
+{"id": "bm-0036-p2", "of": "bm-0036", "request": "Using gifsicle, please write just the first 3 frames of intro.gif to intro-short.gif."}
+{"id": "bm-0037-p1", "of": "bm-0037", "request": "drop the first 3 frames of outro.gif, rest goes to outro-trimmed.gif"}
+{"id": "bm-0037-p2", "of": "bm-0037", "request": "The first 3 frames of outro.gif need to go. Save what remains as outro-trimmed.gif, please."}
+{"id": "bm-0038-p1", "of": "bm-0038", "request": "pulse.gif too fast, set each frame to 50 hundredths of a second, change the file itself"}
+{"id": "bm-0038-p2", "of": "bm-0038", "request": "pulse.gif plays too quickly. I want every frame to last 50 hundredths of a second, with the change made to the file itself."}
+{"id": "bm-0039-p1", "of": "bm-0039", "request": "gifdiff banner-v1.gif banner-v2.gif, which frame differs"}
+{"id": "bm-0039-p2", "of": "bm-0039", "request": "Which frame is different between banner-v1.gif and banner-v2.gif? Please find out with gifdiff."}
+{"id": "bm-0040-p1", "of": "bm-0040", "request": "exiftool DateTimeOriginal of IMG_2041.jpg"}
+{"id": "bm-0040-p2", "of": "bm-0040", "request": "What is the DateTimeOriginal of IMG_2041.jpg? Please show it using exiftool."}
+{"id": "bm-0041-p1", "of": "bm-0041", "request": "DSC_0099.jpg camera model, just the value without a label"}
+{"id": "bm-0041-p2", "of": "bm-0041", "request": "Which camera model took DSC_0099.jpg? Print only the value, with no label in front."}
+{"id": "bm-0042-p1", "of": "bm-0042", "request": "strip only the GPS info from 'beach day.jpg', no backup copy left behind"}
+{"id": "bm-0042-p2", "of": "bm-0042", "request": "Please take the GPS info, and only that, out of 'beach day.jpg' without leaving a backup copy behind."}
+{"id": "bm-0043-p1", "of": "bm-0043", "request": "passport-scan.jpg, remove all metadata"}
+{"id": "bm-0043-p2", "of": "bm-0043", "request": "Please clear every bit of metadata out of passport-scan.jpg."}
+{"id": "bm-0044-p1", "of": "bm-0044", "request": "exiftool Artist tag = Maya Okafor for every jpg in portfolio/, no backup files"}
+{"id": "bm-0044-p2", "of": "bm-0044", "request": "With exiftool, please set the Artist tag to Maya Okafor on all the jpg files in portfolio/, and keep no backup files."}
+{"id": "bm-0045-p1", "of": "bm-0045", "request": "exiftool rename jpgs in this folder to their capture time, like 20250814_174209.jpg"}
+{"id": "bm-0045-p2", "of": "bm-0045", "request": "Can exiftool rename the jpgs in this folder so each is named after its capture time, in the style of 20250814_174209.jpg?"}
+{"id": "bm-0046-p1", "of": "bm-0046", "request": "file name and ISO as csv, every jpg under shoots/ and its subfolders"}
+{"id": "bm-0046-p2", "of": "bm-0046", "request": "I need a csv listing the file name and ISO of every jpg under shoots/, subfolders included."}
+{"id": "bm-0047-p1", "of": "bm-0047", "request": "memo.wav to flac with sox"}
+{"id": "bm-0047-p2", "of": "bm-0047", "request": "I want memo.wav converted to flac, using sox."}
+{"id": "bm-0048-p1", "of": "bm-0048", "request": "podcast.wav (44.1k stereo) to 16 kHz mono, out podcast-16k.wav"}
+{"id": "bm-0048-p2", "of": "bm-0048", "request": "My podcast.wav is 44.1k stereo. What I need is a 16 kHz mono version of it called podcast-16k.wav."}
+{"id": "bm-0049-p1", "of": "bm-0049", "request": "join intro.wav then episode.wav end to end into full.wav"}
+{"id": "bm-0049-p2", "of": "bm-0049", "request": "Please put intro.wav and episode.wav together, one after the other, and save the result as full.wav."}
+{"id": "bm-0050-p1", "of": "bm-0050", "request": "sox mix voice.wav over music.wav, both playing at once, into mixed.wav"}
+{"id": "bm-0050-p2", "of": "bm-0050", "request": "Please use sox to lay voice.wav over music.wav so that the two play at the same time, and write it to mixed.wav."}
+{"id": "bm-0051-p1", "of": "bm-0051", "request": "take3.wav only from 0.5s to 1.5s, save take3-clip.wav"}
+{"id": "bm-0051-p2", "of": "bm-0051", "request": "I just want the part of take3.wav between 0.5s and 1.5s, could you save that as take3-clip.wav?"}
+{"id": "bm-0052-p1", "of": "bm-0052", "request": "soxi total seconds of all wavs in stems/ combined"}
+{"id": "bm-0052-p2", "of": "bm-0052", "request": "How long are all the wavs in stems/ together? Have soxi give the total duration in seconds."}
+{"id": "bm-0053-p1", "of": "bm-0053", "request": "speech.wav to speech.opus with opusenc, 24 kbps"}
+{"id": "bm-0053-p2", "of": "bm-0053", "request": "Please encode speech.wav to speech.opus using opusenc at 24 kbps."}
+{"id": "bm-0054-p1", "of": "bm-0054", "request": "'live set.wav' to an opus file next to it, title Harbor Lights, artist The Dunes"}
+{"id": "bm-0054-p2", "of": "bm-0054", "request": "I'd like an opus file made from 'live set.wav' right beside it, tagged with the title Harbor Lights and the artist The Dunes."}
+{"id": "bm-0055-p1", "of": "bm-0055", "request": "opusenc stereo-mix.wav to stereo-mix.opus, folded down to mono"}
+{"id": "bm-0055-p2", "of": "bm-0055", "request": "Encode stereo-mix.wav into stereo-mix.opus with opusenc please, but fold it down to mono while you do."}
+{"id": "bm-0056-p1", "of": "bm-0056", "request": "chime.opus to wav, decode it"}
+{"id": "bm-0056-p2", "of": "bm-0056", "request": "I'd like chime.opus decoded to a wav, please."}
+{"id": "bm-0057-p1", "of": "bm-0057", "request": "bell.opus decoded to bell.wav at 16000 Hz sample rate"}
+{"id": "bm-0057-p2", "of": "bm-0057", "request": "I'd like bell.opus decoded into bell.wav, and the sample rate should be 16000 Hz."}
+{"id": "bm-0058-p1", "of": "bm-0058", "request": "opusinfo for track07.opus, need the tags"}
+{"id": "bm-0058-p2", "of": "bm-0058", "request": "Would you run opusinfo on track07.opus? I'd like to look at its tags."}
+{"id": "bm-0059-p1", "of": "bm-0059", "request": "jpegoptim header.jpg, lossless pass"}
+{"id": "bm-0059-p2", "of": "bm-0059", "request": "Please do a lossless pass with jpegoptim on header.jpg."}
+{"id": "bm-0060-p1", "of": "bm-0060", "request": "recompress any jpg in gallery/ thats above quality 70, none should be higher"}
+{"id": "bm-0060-p2", "of": "bm-0060", "request": "None of the jpgs in gallery/ should be above quality 70. Please recompress the ones that currently are."}
+{"id": "bm-0061-p1", "of": "bm-0061", "request": "jpegoptim splash.jpg to about half its current file size"}
+{"id": "bm-0061-p2", "of": "bm-0061", "request": "Can jpegoptim get splash.jpg down to roughly half the file size it has now?"}
+{"id": "bm-0062-p1", "of": "bm-0062", "request": "jpegoptim photos/ jpgs into optimized/, all metadata stripped, originals untouched"}
+{"id": "bm-0062-p2", "of": "bm-0062", "request": "Please run jpegoptim over the jpgs in photos/, strip all metadata, and put the results in optimized/ while leaving the originals untouched."}
+{"id": "bm-0063-p1", "of": "bm-0063", "request": "lossless optimize report-cover.jpg, modification time has to stay as it is"}
+{"id": "bm-0063-p2", "of": "bm-0063", "request": "I want report-cover.jpg losslessly optimized, but its modification time must stay exactly how it is now."}
+{"id": "bm-0064-p1", "of": "bm-0064", "request": "jpegoptim dry run only on the jpgs here, max quality 60, what would it save, files not touched"}
+{"id": "bm-0064-p2", "of": "bm-0064", "request": "What would jpegoptim save on the jpgs here at max quality 60? This is a dry run only, so please don't touch the files."}
+{"id": "bm-0065-p1", "of": "bm-0065", "request": "jhead exif summary for IMG_0007.jpg"}
+{"id": "bm-0065-p2", "of": "bm-0065", "request": "I'd like to see the exif summary of IMG_0007.jpg, shown by jhead."}
+{"id": "bm-0066-p1", "of": "bm-0066", "request": "jhead rename all jpgs here by exif date, YYYYMMDD-HHMMSS format"}
+{"id": "bm-0066-p2", "of": "bm-0066", "request": "Please have jhead rename all the jpgs here to their exif date, in the format YYYYMMDD-HHMMSS."}
+{"id": "bm-0067-p1", "of": "bm-0067", "request": "jpgs in import/: set modification time to when each photo was taken"}
+{"id": "bm-0067-p2", "of": "bm-0067", "request": "For every jpg in import/, I want the modification time to match the moment that photo was taken."}
+{"id": "bm-0068-p1", "of": "bm-0068", "request": "camera clock was one hour behind, add an hour to the exif timestamps of the jpgs in trip/"}
+{"id": "bm-0068-p2", "of": "bm-0068", "request": "The clock in my camera was running one hour behind. Please move the exif timestamps of the jpgs in trip/ forward by an hour."}
+{"id": "bm-0069-p1", "of": "bm-0069", "request": "jhead set exif time of 'scan 01.jpg' to 2024-03-09 10:15:00"}
+{"id": "bm-0069-p2", "of": "bm-0069", "request": "Using jhead, I want the exif time of 'scan 01.jpg' changed so that it reads 2024-03-09 10:15:00."}
+{"id": "bm-0070-p1", "of": "bm-0070", "request": "jhead upload.jpg, strip all thats not needed to show the picture: exif, comment, everything"}
+{"id": "bm-0070-p2", "of": "bm-0070", "request": "With jhead, please remove everything from upload.jpg that isn't needed to show the picture. That means exif, comment, all of it."}
+{"id": "bm-0071-p1", "of": "bm-0071", "request": "rsvg-convert logo.svg to logo.png"}
+{"id": "bm-0071-p2", "of": "bm-0071", "request": "I'd like logo.svg rendered into logo.png with rsvg-convert."}
+{"id": "bm-0072-p1", "of": "bm-0072", "request": "png of icon.svg, 256 px wide, same proportions, called icon-256.png"}
+{"id": "bm-0072-p2", "of": "bm-0072", "request": "Make me a png from icon.svg that is 256 px wide with the same proportions, and name it icon-256.png please."}
+{"id": "bm-0073-p1", "of": "bm-0073", "request": "badge.svg to badge@2x.png with rsvg-convert, 2x zoom"}
+{"id": "bm-0073-p2", "of": "bm-0073", "request": "Please use rsvg-convert to render badge.svg at 2x zoom and save it as badge@2x.png."}
+{"id": "bm-0074-p1", "of": "bm-0074", "request": "tile.svg rendered at exactly 200x200 pixels even tho its not square, out tile-200.png"}
+{"id": "bm-0074-p2", "of": "bm-0074", "request": "I want tile.svg rendered as tile-200.png at exactly 200x200 pixels, even though it is not square."}
+{"id": "bm-0075-p1", "of": "bm-0075", "request": "chart.svg to pdf chart.pdf, rsvg-convert should manage it"}
+{"id": "bm-0075-p2", "of": "bm-0075", "request": "Turn chart.svg into a pdf named chart.pdf, please. I think rsvg-convert should be able to do it."}
+{"id": "bm-0076-p1", "of": "bm-0076", "request": "sticker.svg to sticker.png, white background, not transparent"}
+{"id": "bm-0076-p2", "of": "bm-0076", "request": "Can you give me sticker.svg as sticker.png with a white background in place of a transparent one?"}
+{"id": "bm-0077-p1", "of": "bm-0077", "request": "mediainfo trailer.mp4, want the codecs and frame size"}
+{"id": "bm-0077-p2", "of": "bm-0077", "request": "Please run mediainfo on trailer.mp4. I'd like to see which codecs it uses and the frame size."}
+{"id": "bm-0078-p1", "of": "bm-0078", "request": "holiday.mp4 as WIDTHxHEIGHT only, e.g. 1920x1080, nothing else printed"}
+{"id": "bm-0078-p2", "of": "bm-0078", "request": "For holiday.mp4, print just WIDTHxHEIGHT, in the style of 1920x1080, and nothing else please."}
+{"id": "bm-0079-p1", "of": "bm-0079", "request": "mediainfo dashcam.mp4 frame rate, only that"}
+{"id": "bm-0079-p2", "of": "bm-0079", "request": "What is the frame rate of dashcam.mp4? Have mediainfo print that and nothing more."}
+{"id": "bm-0080-p1", "of": "bm-0080", "request": "'ep 01.mkv' mediainfo in JSON, save to ep01.json"}
+{"id": "bm-0080-p2", "of": "bm-0080", "request": "I'd like mediainfo to output JSON for 'ep 01.mkv', and that saved in ep01.json."}
+{"id": "bm-0081-p1", "of": "bm-0081", "request": "narration.m4a audio sample rate"}
+{"id": "bm-0081-p2", "of": "bm-0081", "request": "Which sample rate does the audio in narration.m4a have?"}
+{"id": "bm-0082-p1", "of": "bm-0082", "request": "mediainfo file name and duration in milliseconds for each mp4 in renders/, one line per file"}
+{"id": "bm-0082-p2", "of": "bm-0082", "request": "With mediainfo, print for every mp4 in renders/ its file name and its duration in milliseconds, one line per file, please."}
+{"id": "bm-0083-p1", "of": "bm-0083", "request": "tesseract receipt.png, text into receipt.txt"}
+{"id": "bm-0083-p2", "of": "bm-0083", "request": "Please run tesseract on receipt.png so that the text ends up in receipt.txt."}
+{"id": "bm-0084-p1", "of": "bm-0084", "request": "ocr sign.png, print the text to the terminal only, no file created"}
+{"id": "bm-0084-p2", "of": "bm-0084", "request": "I want sign.png run through OCR and the text simply printed in the terminal, without any file being created."}
+{"id": "bm-0085-p1", "of": "bm-0085", "request": "ocr letter.png to a searchable PDF, letter.pdf"}
+{"id": "bm-0085-p2", "of": "bm-0085", "request": "Can you run OCR on letter.png and give me a searchable PDF called letter.pdf?"}
+{"id": "bm-0086-p1", "of": "bm-0086", "request": "tesseract label.png to stdout, its one single line of text so single-line page segmentation mode"}
+{"id": "bm-0086-p2", "of": "bm-0086", "request": "Please run tesseract on label.png and print to stdout. It holds one single line of text, so use the single-line page segmentation mode."}
+{"id": "bm-0087-p1", "of": "bm-0087", "request": "print the number shown on meter.png, single line, digits only allowed"}
+{"id": "bm-0087-p2", "of": "bm-0087", "request": "What number does meter.png show? Read it and print it. It is a single line, and only digits should be allowed."}
+{"id": "bm-0088-p1", "of": "bm-0088", "request": "tesseract word boxes of page.png as TSV, output page.tsv"}
+{"id": "bm-0088-p2", "of": "bm-0088", "request": "I need tesseract to give me the word boxes of page.png as TSV, with page.tsv as the output file."}
+{"id": "bm-0089-p1", "of": "bm-0089", "request": "ps2pdf report.ps, default output name"}
+{"id": "bm-0089-p2", "of": "bm-0089", "request": "Would you run ps2pdf on report.ps? The default output name is fine for me."}
+{"id": "bm-0090-p1", "of": "bm-0090", "request": "flyer.ps to flyer.pdf, has to be PDF version 1.4 for the print shop"}
+{"id": "bm-0090-p2", "of": "bm-0090", "request": "I need flyer.ps converted to flyer.pdf, and the print shop requires PDF version 1.4."}
+{"id": "bm-0091-p1", "of": "bm-0091", "request": "ghostscript part1.pdf then part2.pdf merged into combined.pdf, in that order"}
+{"id": "bm-0091-p2", "of": "bm-0091", "request": "Using ghostscript, please merge part1.pdf and part2.pdf, in that order, into combined.pdf."}
+{"id": "bm-0092-p1", "of": "bm-0092", "request": "gs pages 2 to 3 of manual.pdf out to excerpt.pdf"}
+{"id": "bm-0092-p2", "of": "bm-0092", "request": "I'd like pages 2 to 3 of manual.pdf extracted with gs and saved as excerpt.pdf."}
+{"id": "bm-0093-p1", "of": "bm-0093", "request": "page 2 only of handbook.pdf as a png at 72 dpi, named handbook-p2.png"}
+{"id": "bm-0093-p2", "of": "bm-0093", "request": "Please render just page 2 of handbook.pdf to a png at 72 dpi and call it handbook-p2.png."}
+{"id": "bm-0094-p1", "of": "bm-0094", "request": "ghostscript text of minutes.pdf, dump it to the terminal"}
+{"id": "bm-0094-p2", "of": "bm-0094", "request": "I want ghostscript to print the text of minutes.pdf out to the terminal."}
+{"id": "bm-0095-p1", "of": "bm-0095", "request": "Deploy Done in figlet"}
+{"id": "bm-0095-p2", "of": "bm-0095", "request": "Please run figlet with the text Deploy Done."}
+{"id": "bm-0096-p1", "of": "bm-0096", "request": "big ascii banner saying Build OK, slant font"}
+{"id": "bm-0096-p2", "of": "bm-0096", "request": "I'd like Build OK printed as a large ascii banner using the slant font."}
+{"id": "bm-0097-p1", "of": "bm-0097", "request": "RELEASE as an ascii art banner, centered, 100 columns wide"}
+{"id": "bm-0097-p2", "of": "bm-0097", "request": "Make an ascii art banner of the word RELEASE that is centered, with a width of 100 columns, please."}
+{"id": "bm-0098-p1", "of": "bm-0098", "request": "figlet whats in title.txt, result saved to banner.txt"}
+{"id": "bm-0098-p2", "of": "bm-0098", "request": "Take the text inside title.txt, run figlet on it, and save the result in banner.txt please."}
+{"id": "bm-0099-p1", "of": "bm-0099", "request": "banner saying v2.4.1 in the small font, appended to the end of CHANGELOG.md"}
+{"id": "bm-0099-p2", "of": "bm-0099", "request": "Please add a banner that says v2.4.1, in the small font, to the end of CHANGELOG.md."}
+{"id": "bm-0100-p1", "of": "bm-0100", "request": "figlet 'Night Shift Backup', banner font, 200 columns so it doesnt wrap onto a second block"}
+{"id": "bm-0100-p2", "of": "bm-0100", "request": "I'd like 'Night Shift Backup' from figlet in the banner font. Give it 200 columns so it does not wrap onto a second block."}

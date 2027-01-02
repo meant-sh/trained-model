@@ -1,0 +1,200 @@
+{"id": "bf-0001-p1", "of": "bf-0001", "request": "all .psd files under here, any depth"}
+{"id": "bf-0001-p2", "of": "bf-0001", "request": "Where are the .psd files? I need every one of them, however deep under this folder they sit."}
+{"id": "bf-0002-p1", "of": "bf-0002", "request": "fd: every dir named build in this project, hidden folders included"}
+{"id": "bf-0002-p2", "of": "bf-0002", "request": "With fd, could you show me all the directories called build in this project? The ones sitting inside hidden folders count too."}
+{"id": "bf-0003-p1", "of": "bf-0003", "request": "every .json file here via fd, including hidden and git-ignored ones"}
+{"id": "bf-0003-p2", "of": "bf-0003", "request": "I need fd to turn up all of the .json files here, truly all of them: the hidden ones and also the ones git ignores."}
+{"id": "bf-0004-p1", "of": "bf-0004", "request": "yaml files in this repo that arent gitignored"}
+{"id": "bf-0004-p2", "of": "bf-0004", "request": "Can you show me the yaml files in this repo, leaving out any that are gitignored?"}
+{"id": "bf-0005-p1", "of": "bf-0005", "request": "delete every .DS_Store under here, all levels"}
+{"id": "bf-0005-p2", "of": "bf-0005", "request": "Please remove all of the .DS_Store files below this folder, at every level."}
+{"id": "bf-0006-p1", "of": "bf-0006", "request": "files under assets bigger than 500 kB"}
+{"id": "bf-0006-p2", "of": "bf-0006", "request": "I'm wondering what's under assets that is larger than 500 kB. Can you list those files?"}
+{"id": "bf-0007-p1", "of": "bf-0007", "request": "fd: all .tmp files anywhere under src go into trash-me"}
+{"id": "bf-0007-p2", "of": "bf-0007", "request": "Could you use fd to take every .tmp file, wherever it is under src, and move it into the trash-me folder?"}
+{"id": "bf-0008-p1", "of": "bf-0008", "request": "this folder as a tree, max 2 levels deep"}
+{"id": "bf-0008-p2", "of": "bf-0008", "request": "Can I get a tree view of this folder that goes no deeper than 2 levels?"}
+{"id": "bf-0009-p1", "of": "bf-0009", "request": "src folder as a tree, dirs only"}
+{"id": "bf-0009-p2", "of": "bf-0009", "request": "I'd like a tree of the src folder that shows only the directories, please."}
+{"id": "bf-0010-p1", "of": "bf-0010", "request": "tree of everything here incl dotfiles, minus node_modules and .git"}
+{"id": "bf-0010-p2", "of": "bf-0010", "request": "Show me all of this as a tree, please. Dotfiles should be in it, but leave node_modules and .git out."}
+{"id": "bf-0011-p1", "of": "bf-0011", "request": "tree of app with just the python files, hide folders that end up empty"}
+{"id": "bf-0011-p2", "of": "bf-0011", "request": "Using tree, can you show me app with only its python files, and hide any folder that ends up empty because of that?"}
+{"id": "bf-0012-p1", "of": "bf-0012", "request": "tree listing of the photos folder with human readable file sizes, saved to photos-tree.txt"}
+{"id": "bf-0012-p2", "of": "bf-0012", "request": "Could you write a tree listing of the photos folder into photos-tree.txt? I want the file sizes in it to be human readable."}
+{"id": "bf-0013-p1", "of": "bf-0013", "request": "tree: config folder layout as JSON into layout.json"}
+{"id": "bf-0013-p2", "of": "bf-0013", "request": "Please use tree to dump the layout of the config folder, in JSON form, into layout.json."}
+{"id": "bf-0014-p1", "of": "bf-0014", "request": "eza listing, one name per line, biggest file at the top"}
+{"id": "bf-0014-p2", "of": "bf-0014", "request": "With eza, give me one name per line and put the biggest file first, please."}
+{"id": "bf-0015-p1", "of": "bf-0015", "request": "eza long listing here, hidden files too, sorted by modification time, newest at the bottom"}
+{"id": "bf-0015-p2", "of": "bf-0015", "request": "Can I have a long listing of this folder from eza that includes the hidden files and is sorted by modification time, so the newest ends up at the bottom?"}
+{"id": "bf-0016-p1", "of": "bf-0016", "request": "just the folders here, not the files"}
+{"id": "bf-0016-p2", "of": "bf-0016", "request": "What folders are in here? I don't want to see any files, only the folders."}
+{"id": "bf-0017-p1", "of": "bf-0017", "request": "eza: only the files in downloads, no folders"}
+{"id": "bf-0017-p2", "of": "bf-0017", "request": "Using eza, could you list what's in downloads but only the files, leaving the folders out?"}
+{"id": "bf-0018-p1", "of": "bf-0018", "request": "eza tree view of project, two levels at most"}
+{"id": "bf-0018-p2", "of": "bf-0018", "request": "I'd like eza to show project as a tree, going no deeper than two levels."}
+{"id": "bf-0019-p1", "of": "bf-0019", "request": "eza long listing of reports, sizes as exact byte counts, dates ISO style (YYYY-MM-DD)"}
+{"id": "bf-0019-p2", "of": "bf-0019", "request": "Could eza give me a long listing of reports where the sizes are exact byte counts and the dates are in ISO style (YYYY-MM-DD)?"}
+{"id": "bf-0020-p1", "of": "bf-0020", "request": "date 45 days after 2026-11-20"}
+{"id": "bf-0020-p2", "of": "bf-0020", "request": "If I start at 2026-11-20 and add 45 days, what date do I land on?"}
+{"id": "bf-0021-p1", "of": "bf-0021", "request": "gdate: unix timestamp 1750000000 as an ISO 8601 timestamp in UTC"}
+{"id": "bf-0021-p2", "of": "bf-0021", "request": "Could you have gdate turn the unix timestamp 1750000000 into an ISO 8601 timestamp, in UTC?"}
+{"id": "bf-0022-p1", "of": "bf-0022", "request": "versions.txt sorted in real version order, v1.10.0 after v1.9.3"}
+{"id": "bf-0022-p2", "of": "bf-0022", "request": "Please sort versions.txt the way versions are really ordered, meaning v1.10.0 has to land after v1.9.3."}
+{"id": "bf-0023-p1", "of": "bf-0023", "request": "show usage.txt with the first column's byte counts as human readable sizes like 1.0M or 5.0G (1024-based)"}
+{"id": "bf-0023-p2", "of": "bf-0023", "request": "Can you print usage.txt so that the byte counts in its first column come out as human readable sizes, such as 1.0M or 5.0G (1024-based)?"}
+{"id": "bf-0024-p1", "of": "bf-0024", "request": "access.log into 1000-line pieces named part_00, part_01, ..."}
+{"id": "bf-0024-p2", "of": "bf-0024", "request": "I want access.log broken up into pieces of 1000 lines each, with the pieces called part_00, part_01, ... and so on."}
+{"id": "bf-0025-p1", "of": "bf-0025", "request": "gsplit: dump.sql into 4 roughly equal chunks, no line cut in half, named chunk-00 to chunk-03"}
+{"id": "bf-0025-p2", "of": "bf-0025", "request": "With gsplit, please break dump.sql into 4 chunks that are about the same size, never cutting a line in half, and name them chunk-00 to chunk-03."}
+{"id": "bf-0026-p1", "of": "bf-0026", "request": "gstat: octal permissions then the name for each file in bin"}
+{"id": "bf-0026-p2", "of": "bf-0026", "request": "Could gstat show me, for each file in bin, its octal permissions followed by its name?"}
+{"id": "bf-0027-p1", "of": "bf-0027", "request": "copy config/nginx/sites/blog.conf into staging, keeping its whole path under staging"}
+{"id": "bf-0027-p2", "of": "bf-0027", "request": "I need config/nginx/sites/blog.conf copied into staging in a way that keeps its whole path underneath staging. Can you do that?"}
+{"id": "bf-0028-p1", "of": "bf-0028", "request": "print history.log in reverse, last line first"}
+{"id": "bf-0028-p2", "of": "bf-0028", "request": "Can you show me history.log backwards, so the last line comes out first?"}
+{"id": "bf-0029-p1", "of": "bf-0029", "request": "all .jpeg files in this folder should have the extension .jpg instead"}
+{"id": "bf-0029-p2", "of": "bf-0029", "request": "Could you change the extension on every .jpeg file in this folder so that it is .jpg?"}
+{"id": "bf-0030-p1", "of": "bf-0030", "request": "rename dry run: spaces to underscores in the .mp3 names here, dont actually rename anything yet"}
+{"id": "bf-0030-p2", "of": "bf-0030", "request": "With rename, I'd like to see what would happen if the spaces in the .mp3 names here got replaced with underscores. Please only show it and don't actually rename anything yet."}
+{"id": "bf-0031-p1", "of": "bf-0031", "request": "spaces to underscores in the names of the .flac files here"}
+{"id": "bf-0031-p2", "of": "bf-0031", "request": "The .flac files here have spaces in their names. Could you replace every space with an underscore?"}
+{"id": "bf-0032-p1", "of": "bf-0032", "request": "rename: number the png files in this folder alphabetically as shot-001.png, shot-002.png, etc"}
+{"id": "bf-0032-p2", "of": "bf-0032", "request": "Could you use rename to number the png files in this folder, going in alphabetical order, so they become shot-001.png, shot-002.png, and so on?"}
+{"id": "bf-0033-p1", "of": "bf-0033", "request": "prefix the name of each pdf inside invoices with 2026-"}
+{"id": "bf-0033-p2", "of": "bf-0033", "request": "Each pdf inside invoices should have 2026- in front of its name. Can you do that for me?"}
+{"id": "bf-0034-p1", "of": "bf-0034", "request": "drop the .bak from the end of the file names in conf.d"}
+{"id": "bf-0034-p2", "of": "bf-0034", "request": "The file names in conf.d end in .bak. Please strip that .bak off the end of them."}
+{"id": "bf-0035-p1", "of": "bf-0035", "request": "rename tool: txt files here have dates as DD-MM-YYYY in their names, like report_31-12-2025.txt, switch those to YYYY-MM-DD"}
+{"id": "bf-0035-p2", "of": "bf-0035", "request": "Using the rename tool: the names of the txt files here contain dates written DD-MM-YYYY, for example report_31-12-2025.txt. Could you switch those dates to YYYY-MM-DD?"}
+{"id": "bf-0036-p1", "of": "bf-0036", "request": "add _draft to the end of each .docx name here, before the extension"}
+{"id": "bf-0036-p2", "of": "bf-0036", "request": "Could you add _draft at the end of the name of every .docx here, so that it sits before the extension?"}
+{"id": "bf-0037-p1", "of": "bf-0037", "request": "public folder into a 7z archive called site.7z"}
+{"id": "bf-0037-p2", "of": "bf-0037", "request": "Please create a 7z archive named site.7z out of the public folder."}
+{"id": "bf-0038-p1", "of": "bf-0038", "request": "backup.7z extracted into the restore folder"}
+{"id": "bf-0038-p2", "of": "bf-0038", "request": "Could you extract backup.7z so that its contents go into the restore folder?"}
+{"id": "bf-0039-p1", "of": "bf-0039", "request": "7zz: keys folder into secrets.7z, password hunter2, file names encrypted too"}
+{"id": "bf-0039-p2", "of": "bf-0039", "request": "Please have 7zz pack the keys folder into secrets.7z with hunter2 as the password, and make it encrypt the file names as well."}
+{"id": "bf-0040-p1", "of": "bf-0040", "request": "docs folder zipped into docs.zip with 7zz, password tiger9"}
+{"id": "bf-0040-p2", "of": "bf-0040", "request": "Using 7zz, could you zip the docs folder into docs.zip and protect it with the password tiger9?"}
+{"id": "bf-0041-p1", "of": "bf-0041", "request": "only config/app.yaml out of bundle.7z, folder kept"}
+{"id": "bf-0041-p2", "of": "bf-0041", "request": "From bundle.7z I need just config/app.yaml and nothing else. Please keep its folder when you pull it out."}
+{"id": "bf-0042-p1", "of": "bf-0042", "request": "7zz: only the csv files out of export.7z into csv-out, flat, no folders"}
+{"id": "bf-0042-p2", "of": "bf-0042", "request": "Could 7zz extract only the csv files from export.7z into csv-out? I want them flat, without the folders they were in."}
+{"id": "bf-0043-p1", "of": "bf-0043", "request": "project folder into project.7z as a 7z, skipping node_modules and any .log files"}
+{"id": "bf-0043-p2", "of": "bf-0043", "request": "I'd like the project folder packed up as a 7z named project.7z, but node_modules and any .log files should be left out."}
+{"id": "bf-0044-p1", "of": "bf-0044", "request": "zstd compress dump.sql"}
+{"id": "bf-0044-p2", "of": "bf-0044", "request": "Could you compress dump.sql using zstd for me?"}
+{"id": "bf-0045-p1", "of": "bf-0045", "request": "events.ndjson through zstd, level 19, remove the original after"}
+{"id": "bf-0045-p2", "of": "bf-0045", "request": "Please zstd events.ndjson at level 19, and once that's done get rid of the original."}
+{"id": "bf-0046-p1", "of": "bf-0046", "request": "metrics.csv.zst needs decompressing"}
+{"id": "bf-0046-p2", "of": "bf-0046", "request": "Can you decompress metrics.csv.zst for me, please?"}
+{"id": "bf-0047-p1", "of": "bf-0047", "request": "contents of notes.txt.zst, dont unpack it to disk"}
+{"id": "bf-0047-p2", "of": "bf-0047", "request": "I'd like to see what is in notes.txt.zst, but without unpacking it to disk. Can you show me?"}
+{"id": "bf-0048-p1", "of": "bf-0048", "request": "raw.img zstd'd into backups/raw-2026.zst, raw.img left alone"}
+{"id": "bf-0048-p2", "of": "bf-0048", "request": "Could you zstd raw.img so the result goes to backups/raw-2026.zst, and leave raw.img itself alone?"}
+{"id": "bf-0049-p1", "of": "bf-0049", "request": "zstd: exact number of bytes corpus.txt.zst will be once decompressed"}
+{"id": "bf-0049-p2", "of": "bf-0049", "request": "With zstd, can you tell me how many bytes corpus.txt.zst is going to be once it is decompressed? I need the exact number."}
+{"id": "bf-0050-p1", "of": "bf-0050", "request": "ubuntu.img copied to backup.img, progress bar while copying"}
+{"id": "bf-0050-p2", "of": "bf-0050", "request": "Please copy ubuntu.img to backup.img, and I'd like to watch a progress bar while it copies."}
+{"id": "bf-0051-p1", "of": "bf-0051", "request": "big.sql.gz gunzipped into big.sql with a progress bar, .gz kept"}
+{"id": "bf-0051-p2", "of": "bf-0051", "request": "Could you gunzip big.sql.gz into big.sql and show a progress bar as it goes? The .gz needs to stay."}
+{"id": "bf-0052-p1", "of": "bf-0052", "request": "seed.sql into the sqlite database app.db, with a progress bar"}
+{"id": "bf-0052-p2", "of": "bf-0052", "request": "I want seed.sql loaded into the sqlite database app.db, and I'd like a progress bar while that happens."}
+{"id": "bf-0053-p1", "of": "bf-0053", "request": "pv: big.csv gzipped to big.csv.gz, progress as plain numeric percentages, not a bar"}
+{"id": "bf-0053-p2", "of": "bf-0053", "request": "Using pv, please gzip big.csv to big.csv.gz, and have the progress printed as plain numeric percentages instead of a bar."}
+{"id": "bf-0054-p1", "of": "bf-0054", "request": "feed.bin to slow.bin through pv, limit 200 KiB per second, no progress output at all"}
+{"id": "bf-0054-p2", "of": "bf-0054", "request": "Could you copy feed.bin to slow.bin through pv with the rate capped at 200 KiB per second? I don't want any progress output at all."}
+{"id": "bf-0055-p1", "of": "bf-0055", "request": "pv: only the first 1 MiB of disk.raw copied into head.raw"}
+{"id": "bf-0055-p2", "of": "bf-0055", "request": "With pv, can you copy just the first 1 MiB of disk.raw into head.raw and nothing beyond that?"}
+{"id": "bf-0056-p1", "of": "bf-0056", "request": "detox the names of the files in downloads"}
+{"id": "bf-0056-p2", "of": "bf-0056", "request": "Could you run detox over the files in downloads so that their names get cleaned up?"}
+{"id": "bf-0057-p1", "of": "bf-0057", "request": "shell-friendly names for every file and folder under 'Old Music', all the way down, top folder too. no spaces or brackets"}
+{"id": "bf-0057-p2", "of": "bf-0057", "request": "Every file name and folder name under 'Old Music' should be made shell-friendly, all the way down and including the top folder itself, so there are no spaces or brackets left."}
+{"id": "bf-0058-p1", "of": "bf-0058", "request": "detox dry run on inbox, what would it rename"}
+{"id": "bf-0058-p2", "of": "bf-0058", "request": "What would detox rename in inbox? I only want a dry run, so nothing should change."}
+{"id": "bf-0059-p1", "of": "bf-0059", "request": "files in saved have url-encoded names like My%20Report%282%29.pdf, decode and tidy them with detox"}
+{"id": "bf-0059-p2", "of": "bf-0059", "request": "The names of the files in saved are url-encoded, for example My%20Report%282%29.pdf. Could you use detox to decode them and tidy them up?"}
+{"id": "bf-0060-p1", "of": "bf-0060", "request": "detox on the files in 'to send', printing each rename as it happens"}
+{"id": "bf-0060-p2", "of": "bf-0060", "request": "Please detox the files in 'to send', and print each rename as it happens so I can follow along."}
+{"id": "bf-0061-p1", "of": "bf-0061", "request": "clean up the names of just the .csv files here, some have spaces, ampersands and parentheses"}
+{"id": "bf-0061-p2", "of": "bf-0061", "request": "There are files here whose names contain spaces, ampersands and parentheses. Could you clean those names up, but only for the .csv ones?"}
+{"id": "bf-0062-p1", "of": "bf-0062", "request": "any duplicate files under photos, subfolders too"}
+{"id": "bf-0062-p2", "of": "bf-0062", "request": "I'd like to know whether photos has duplicate files in it. Please check the subfolders as well."}
+{"id": "bf-0063-p1", "of": "bf-0063", "request": "jdupes: remove duplicate files directly inside downloads, keep one of each, no questions asked, dont go into subfolders"}
+{"id": "bf-0063-p2", "of": "bf-0063", "request": "With jdupes, please delete the duplicate files that sit directly inside downloads, keeping one of each and not asking me anything. It should not go into subfolders."}
+{"id": "bf-0064-p1", "of": "bf-0064", "request": "delete duplicate files everywhere under archive incl subfolders, keep one copy of each, no prompts"}
+{"id": "bf-0064-p2", "of": "bf-0064", "request": "Could you remove the duplicate files everywhere under archive, including in the subfolders? One copy of each should be kept, and I don't want to be prompted."}
+{"id": "bf-0065-p1", "of": "bf-0065", "request": "jdupes: turn the duplicate files under library (recursively) into hard links so they stop wasting space"}
+{"id": "bf-0065-p2", "of": "bf-0065", "request": "Can jdupes replace the duplicate files under library, recursively, with hard links? I want them to stop wasting space."}
+{"id": "bf-0066-p1", "of": "bf-0066", "request": "jdupes, summary only: number of duplicate files under media at all levels and the space they take"}
+{"id": "bf-0066-p2", "of": "bf-0066", "request": "I only want a summary from jdupes: how many duplicate files exist under media, at all levels, and how much space do they take up?"}
+{"id": "bf-0067-p1", "of": "bf-0067", "request": "jdupes: anything in incoming that duplicates a file in master gets deleted. never delete from master. no prompts"}
+{"id": "bf-0067-p2", "of": "bf-0067", "request": "Using jdupes, please delete whatever in incoming is a duplicate of a file in master. It must never delete from master, and there should be no prompts."}
+{"id": "bf-0068-p1", "of": "bf-0068", "request": "gtar: app folder into release.tar.gz, excluding the .git directory and any .log files"}
+{"id": "bf-0068-p2", "of": "bf-0068", "request": "Could you use gtar to make release.tar.gz from the app folder, while excluding the .git directory and any .log files?"}
+{"id": "bf-0069-p1", "of": "bf-0069", "request": "vendor.tar.gz unpacked into third_party, top-level folder dropped from the paths"}
+{"id": "bf-0069-p2", "of": "bf-0069", "request": "Please unpack vendor.tar.gz into third_party, but I don't want the top-level folder in the paths, so drop it."}
+{"id": "bf-0070-p1", "of": "bf-0070", "request": "gtar: take config/secrets.env out of bundle.tar, in place"}
+{"id": "bf-0070-p2", "of": "bf-0070", "request": "Could gtar remove config/secrets.env from bundle.tar? It should be done in place."}
+{"id": "bf-0071-p1", "of": "bf-0071", "request": "gtar: src archived as myapp-1.4.tar, paths inside starting with myapp-1.4/ not src/"}
+{"id": "bf-0071-p2", "of": "bf-0071", "request": "With gtar, please archive src as myapp-1.4.tar. The paths inside it should start with myapp-1.4/ instead of src/."}
+{"id": "bf-0072-p1", "of": "bf-0072", "request": "only the .conf files out of etc-backup.tar, into restored"}
+{"id": "bf-0072-p2", "of": "bf-0072", "request": "From etc-backup.tar I want just the .conf files extracted, and they should go into restored."}
+{"id": "bf-0073-p1", "of": "bf-0073", "request": "gtar: recent.tar with only the files under data modified after 2026-06-01"}
+{"id": "bf-0073-p2", "of": "bf-0073", "request": "Could you use gtar to build recent.tar containing only those files under data that were modified after 2026-06-01?"}
+{"id": "bf-0074-p1", "of": "bf-0074", "request": "old-reports folder tarred and gzipped into old-reports.tar.gz, original files removed as they go into the archive"}
+{"id": "bf-0074-p2", "of": "bf-0074", "request": "Please tar and gzip the old-reports folder into old-reports.tar.gz, and remove the original files as they go into the archive."}
+{"id": "bf-0075-p1", "of": "bf-0075", "request": "messy.tar extracted into a new folder named after the archive so its files dont spill into this one"}
+{"id": "bf-0075-p2", "of": "bf-0075", "request": "Could you extract messy.tar into a new folder that is named after the archive? I don't want its files spilling into this folder."}
+{"id": "bf-0076-p1", "of": "bf-0076", "request": "access.log through xz, original file kept"}
+{"id": "bf-0076-p2", "of": "bf-0076", "request": "Please xz access.log, and make sure the original file is kept."}
+{"id": "bf-0077-p1", "of": "bf-0077", "request": "xz compress trace.out, uncompressed file not needed after"}
+{"id": "bf-0077-p2", "of": "bf-0077", "request": "Could you compress trace.out with xz? I won't need the uncompressed file afterwards."}
+{"id": "bf-0078-p1", "of": "bf-0078", "request": "firmware.bin.xz decompressed, compressed file kept too"}
+{"id": "bf-0078-p2", "of": "bf-0078", "request": "I'd like firmware.bin.xz decompressed, and the compressed file should stay around as well."}
+{"id": "bf-0079-p1", "of": "bf-0079", "request": "xz: exact uncompressed size of data.tar.xz in bytes"}
+{"id": "bf-0079-p2", "of": "bf-0079", "request": "Can xz tell me exactly how big data.tar.xz is when uncompressed, in bytes?"}
+{"id": "bf-0080-p1", "of": "bf-0080", "request": "count of lines in app.log.xz containing ERROR in capitals, no decompressed copy left lying around"}
+{"id": "bf-0080-p2", "of": "bf-0080", "request": "I need the number of lines in app.log.xz that contain ERROR in capitals. Please don't leave a decompressed copy lying around."}
+{"id": "bf-0081-p1", "of": "bf-0081", "request": "notes.md xz'd into archive/notes.md.xz, notes.md stays where it is"}
+{"id": "bf-0081-p2", "of": "bf-0081", "request": "Could you xz notes.md so that the result is archive/notes.md.xz, leaving notes.md where it is?"}
+{"id": "bf-0082-p1", "of": "bf-0082", "request": "lz4 compress snapshot.db"}
+{"id": "bf-0082-p2", "of": "bf-0082", "request": "Could you compress snapshot.db using lz4, please?"}
+{"id": "bf-0083-p1", "of": "bf-0083", "request": "video.raw.lz4 unpacked back to video.raw"}
+{"id": "bf-0083-p2", "of": "bf-0083", "request": "Please unpack video.raw.lz4 so that I get video.raw back."}
+{"id": "bf-0084-p1", "of": "bf-0084", "request": "each .json file in cache lz4'd into its own .lz4, originals deleted"}
+{"id": "bf-0084-p2", "of": "bf-0084", "request": "Could you lz4 every .json file in cache, each into its own .lz4, and then delete the originals?"}
+{"id": "bf-0085-p1", "of": "bf-0085", "request": "index.bin with lz4 at the highest compression level, original stays"}
+{"id": "bf-0085-p2", "of": "bf-0085", "request": "Please compress index.bin with lz4 using its highest compression level. The original should stay."}
+{"id": "bf-0086-p1", "of": "bf-0086", "request": "first 3 lines of events.log.lz4"}
+{"id": "bf-0086-p2", "of": "bf-0086", "request": "Can you show me the first 3 lines of events.log.lz4?"}
+{"id": "bf-0087-p1", "of": "bf-0087", "request": "report.csv.lz4 here is stale, compress report.csv with lz4 again and overwrite it"}
+{"id": "bf-0087-p2", "of": "bf-0087", "request": "The report.csv.lz4 in this folder is out of date. Could you compress report.csv with lz4 again and overwrite the stale one?"}
+{"id": "bf-0088-p1", "of": "bf-0088", "request": "big.tsv through pigz on 4 threads, dont need the uncompressed file kept"}
+{"id": "bf-0088-p2", "of": "bf-0088", "request": "Could you pigz big.tsv using 4 threads? There's no need to keep the uncompressed file."}
+{"id": "bf-0089-p1", "of": "bf-0089", "request": "pigz schema.sql into schema.sql.gz, the .sql must stay"}
+{"id": "bf-0089-p2", "of": "bf-0089", "request": "With pigz, I'd like schema.sql turned into schema.sql.gz, and the .sql has to stay."}
+{"id": "bf-0090-p1", "of": "bf-0090", "request": "matrix.mtx back out of matrix.mtx.gz, .gz not lost"}
+{"id": "bf-0090-p2", "of": "bf-0090", "request": "Could you get matrix.mtx back out of matrix.mtx.gz for me? I don't want to lose the .gz in the process."}
+{"id": "bf-0091-p1", "of": "bf-0091", "request": "every file under exports through pigz, subfolders too"}
+{"id": "bf-0091-p2", "of": "bf-0091", "request": "Please pigz every file under exports, including the ones in subfolders."}
+{"id": "bf-0092-p1", "of": "bf-0092", "request": "dataset folder tarred and gzipped on all cores into dataset.tar.gz"}
+{"id": "bf-0092-p2", "of": "bf-0092", "request": "I'd like the dataset folder tarred up and gzipped into dataset.tar.gz, with the gzip step using all cores."}
+{"id": "bf-0093-p1", "of": "bf-0093", "request": "pigz: single-file zip of ledger.csv, csv kept"}
+{"id": "bf-0093-p2", "of": "bf-0093", "request": "Could pigz make a single-file zip of ledger.csv for me, while keeping the csv?"}
+{"id": "bf-0094-p1", "of": "bf-0094", "request": "contents of archive.zip into the out folder"}
+{"id": "bf-0094-p2", "of": "bf-0094", "request": "Could you put what's in archive.zip into the out folder?"}
+{"id": "bf-0095-p1", "of": "bf-0095", "request": "pics.zip via unar straight into this folder, no containing folder"}
+{"id": "bf-0095-p2", "of": "bf-0095", "request": "Please unar pics.zip so everything lands straight in this folder, with no containing folder around it."}
+{"id": "bf-0096-p1", "of": "bf-0096", "request": "unar single.zip, it must land in its own containing folder even though theres only one file inside"}
+{"id": "bf-0096-p2", "of": "bf-0096", "request": "Could you unar single.zip and make sure it lands in its own containing folder? That should happen even though there is only one file inside."}
+{"id": "bf-0097-p1", "of": "bf-0097", "request": "list whats inside mystery.tar.bz2, dont extract anything"}
+{"id": "bf-0097-p2", "of": "bf-0097", "request": "I'm curious what mystery.tar.bz2 has inside. Please just list it and don't extract anything."}
+{"id": "bf-0098-p1", "of": "bf-0098", "request": "lsar: listing of pack.zip as JSON into pack.json"}
+{"id": "bf-0098-p2", "of": "bf-0098", "request": "Could you have lsar write the listing of pack.zip, as JSON, to pack.json?"}
+{"id": "bf-0099-p1", "of": "bf-0099", "request": "locked.zip extracted here, password opensesame"}
+{"id": "bf-0099-p2", "of": "bf-0099", "request": "Please extract locked.zip here. Its password is opensesame."}
+{"id": "bf-0100-p1", "of": "bf-0100", "request": "patch.zip unpacked into this folder, no wrapper folder, overwriting files that already exist"}
+{"id": "bf-0100-p2", "of": "bf-0100", "request": "Could you unpack patch.zip into this folder without a wrapper folder, and overwrite the files that already exist?"}

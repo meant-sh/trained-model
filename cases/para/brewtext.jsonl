@@ -1,0 +1,200 @@
+{"id": "bt-0001-p1", "of": "bt-0001", "request": "ripgrep, just the file names under src with TODO in them"}
+{"id": "bt-0001-p2", "of": "bt-0001", "request": "Could you use ripgrep to tell me which files under src contain TODO? I only need the list of files."}
+{"id": "bt-0002-p1", "of": "bt-0002", "request": "find api_key anywhere in this folder incl hidden files"}
+{"id": "bt-0002-p2", "of": "bt-0002", "request": "Can you search everything in this folder for api_key? Hidden files need to be searched as well."}
+{"id": "bt-0003-p1", "of": "bt-0003", "request": "ripgrep for SECRET_TOKEN in all files here, dotfiles and stuff excluded by .gitignore too"}
+{"id": "bt-0003-p2", "of": "bt-0003", "request": "I want ripgrep to look for SECRET_TOKEN in absolutely every file here. That means dotfiles too, and also the files that .gitignore leaves out."}
+{"id": "bt-0004-p1", "of": "bt-0004", "request": "ripgrep for 'debugger', include the gitignored files too but still skip hidden ones"}
+{"id": "bt-0004-p2", "of": "bt-0004", "request": "My gitignored folders keep getting skipped by ripgrep. Can you search for 'debugger' so the ignored files are covered too, while hidden files are still left out?"}
+{"id": "bt-0005-p1", "of": "bt-0005", "request": "lines containing 'import requests' in python files only"}
+{"id": "bt-0005-p2", "of": "bt-0005", "request": "Which lines have 'import requests' in them? Please look only in the python files."}
+{"id": "bt-0006-p1", "of": "bt-0006", "request": "find fetch( calls, skip the javascript files"}
+{"id": "bt-0006-p2", "of": "bt-0006", "request": "I'd like to see every place fetch( is called, except in the javascript files. Can you show me those?"}
+{"id": "bt-0007-p1", "of": "bt-0007", "request": "count of ERROR lines per file under logs/"}
+{"id": "bt-0007-p2", "of": "bt-0007", "request": "For each file under logs/, could you tell me the number of lines that contain ERROR?"}
+{"id": "bt-0008-p1", "of": "bt-0008", "request": "ripgrep the gzipped old logs in archive/ and list which ones mention OOM"}
+{"id": "bt-0008-p2", "of": "bt-0008", "request": "I have old gzipped logs sitting in archive/. Can ripgrep tell me which of those files mention OOM?"}
+{"id": "bt-0009-p1", "of": "bt-0009", "request": "ack lib for log as a whole word only (no login, no catalog)"}
+{"id": "bt-0009-p2", "of": "bt-0009", "request": "Please use ack to search lib for log as a word on its own, so that login or catalog don't match."}
+{"id": "bt-0010-p1", "of": "bt-0010", "request": "ack for require_relative, ruby files only"}
+{"id": "bt-0010-p2", "of": "bt-0010", "request": "I want ack to look for require_relative, but only in the Ruby files and nothing else."}
+{"id": "bt-0011-p1", "of": "bt-0011", "request": "list the files ack counts as python in here"}
+{"id": "bt-0011-p2", "of": "bt-0011", "request": "I'm curious which files in here ack considers to be python. Could you print the list?"}
+{"id": "bt-0012-p1", "of": "bt-0012", "request": "pull only the version numbers like v2.10.3 out of CHANGELOG.md, one per line, nothing else"}
+{"id": "bt-0012-p2", "of": "bt-0012", "request": "CHANGELOG.md has version numbers that look like v2.10.3. Could you print only those, each on its own line, with nothing else around them?"}
+{"id": "bt-0013-p1", "of": "bt-0013", "request": "which files under notes/ have fixme in them, any upper/lower case mix, names only"}
+{"id": "bt-0013-p2", "of": "bt-0013", "request": "Could you list the names of the files under notes/ containing fixme? It can be written in upper case, lower case or a mix of the two."}
+{"id": "bt-0014-p1", "of": "bt-0014", "request": "list every file whose name ends in _test.go, subfolders included"}
+{"id": "bt-0014-p2", "of": "bt-0014", "request": "Can you show me a list of all the files, in whatever subfolder they are, with a name that ends with _test.go?"}
+{"id": "bt-0015-p1", "of": "bt-0015", "request": "sd: in cart.js swap the literal text price[0] for price.first"}
+{"id": "bt-0015-p2", "of": "bt-0015", "request": "Could you use sd on cart.js so that price[0], taken as literal text, becomes price.first?"}
+{"id": "bt-0016-p1", "of": "bt-0016", "request": "turn lines like 'Hopper, Grace' into 'Grace Hopper' in authors.txt, edit the file itself"}
+{"id": "bt-0016-p2", "of": "bt-0016", "request": "The lines in authors.txt look like 'Hopper, Grace'. I'd like them switched around to read 'Grace Hopper', and the change should be made in the file itself."}
+{"id": "bt-0017-p1", "of": "bt-0017", "request": "preview of db.conf with utf8 replaced by utf8mb4, no changes to the file yet"}
+{"id": "bt-0017-p2", "of": "bt-0017", "request": "I want to see what db.conf would look like with utf8 replaced by utf8mb4. Just show me the result for now and leave the file unchanged."}
+{"id": "bt-0018-p1", "of": "bt-0018", "request": "sd: first TBD in schedule.txt becomes Friday, later ones untouched"}
+{"id": "bt-0018-p2", "of": "bt-0018", "request": "Can you use sd to change just the very first TBD in schedule.txt to Friday? Every TBD after it should stay as it is."}
+{"id": "bt-0019-p1", "of": "bt-0019", "request": "model.py: variable id becomes user_id, whole word only, idle and valid must not change"}
+{"id": "bt-0019-p2", "of": "bt-0019", "request": "In model.py I need the variable id renamed to user_id. Please match it only as a whole word so that idle and valid are left as they are."}
+{"id": "bt-0020-p1", "of": "bt-0020", "request": "squeeze runs of two or more blank lines in essay.md down to exactly one, edit the file"}
+{"id": "bt-0020-p2", "of": "bt-0020", "request": "There are big gaps in essay.md. Could you edit the file so that any run of two or more blank lines in a row becomes exactly one blank line?"}
+{"id": "bt-0021-p1", "of": "bt-0021", "request": "gnu sed: every localhost in config.ini to db.internal, in place, no backup file"}
+{"id": "bt-0021-p2", "of": "bt-0021", "request": "Using gnu sed, could you change localhost to db.internal wherever it appears in config.ini? Do it in place, and don't leave a backup file behind."}
+{"id": "bt-0022-p1", "of": "bt-0022", "request": "settings.py - first DEBUG to INFO only, the ones further down stay"}
+{"id": "bt-0022-p2", "of": "bt-0022", "request": "Could you turn just the first DEBUG in settings.py into INFO? The other occurrences of DEBUG further down in the file must stay as they are."}
+{"id": "bt-0023-p1", "of": "bt-0023", "request": "gsed drop line 3 of hosts.txt in place, orignal kept as hosts.txt.bak"}
+{"id": "bt-0023-p2", "of": "bt-0023", "request": "With gsed, please remove line 3 from hosts.txt in place, and keep a copy of the original as hosts.txt.bak."}
+{"id": "bt-0024-p1", "of": "bt-0024", "request": "add a line port = 8080 directly under the [server] line in app.ini"}
+{"id": "bt-0024-p2", "of": "bt-0024", "request": "In app.ini, could you put a new line reading port = 8080 immediately below the [server] line?"}
+{"id": "bt-0025-p1", "of": "bt-0025", "request": "capitalise the first letter of each word in titles.txt, edit the file"}
+{"id": "bt-0025-p2", "of": "bt-0025", "request": "I'd like every word in titles.txt to begin with a capital letter. Please make the change in the file itself."}
+{"id": "bt-0026-p1", "of": "bt-0026", "request": "samples.txt, show only lines 3, 6, 9 etc, i.e. every 3rd line"}
+{"id": "bt-0026-p2", "of": "bt-0026", "request": "Could you print each 3rd line of samples.txt for me? That would be lines 3, 6, 9 and so forth."}
+{"id": "bt-0027-p1", "of": "bt-0027", "request": "gsed, last line of every .log file in this folder"}
+{"id": "bt-0027-p2", "of": "bt-0027", "request": "For each .log file in this folder, can you use gsed to print its final line?"}
+{"id": "bt-0028-p1", "of": "bt-0028", "request": "gawk: only the 2nd column (the name) of people.csv, names are quoted and have commas inside"}
+{"id": "bt-0028-p2", "of": "bt-0028", "request": "The names in people.csv are quoted and contain commas. Using gawk, could you print just the name column, which is the 2nd one?"}
+{"id": "bt-0029-p1", "of": "bt-0029", "request": "gawk, in place: keep only rows of tab-separated orders.tsv where the 3rd column is more than 100"}
+{"id": "bt-0029-p2", "of": "bt-0029", "request": "orders.tsv is tab-separated. Could you use gawk to edit it in place so the only rows that remain are those with a 3rd column greater than 100?"}
+{"id": "bt-0030-p1", "of": "bt-0030", "request": "print events.log with the unix timestamp at the start of each line turned into UTC time like 2024-03-05 14:00:00"}
+{"id": "bt-0030-p2", "of": "bt-0030", "request": "Every line of events.log begins with a unix timestamp. Can you print the lines with that timestamp swapped for the UTC time, in the form 2024-03-05 14:00:00?"}
+{"id": "bt-0031-p1", "of": "bt-0031", "request": "gawk, lines of app.log with error in them, any capitalisation"}
+{"id": "bt-0031-p2", "of": "bt-0031", "request": "Can you use gawk to print the lines in app.log containing error, no matter how it is capitalised?"}
+{"id": "bt-0032-p1", "of": "bt-0032", "request": "gawk: run summary.awk on visits.txt"}
+{"id": "bt-0032-p2", "of": "bt-0032", "request": "There's a gawk program in summary.awk. Could you run it with visits.txt as its input?"}
+{"id": "bt-0033-p1", "of": "bt-0033", "request": "print dates.txt with dates like 2024-03-05 rewriten as 05/03/2024, every one of them"}
+{"id": "bt-0033-p2", "of": "bt-0033", "request": "The dates in dates.txt are written like 2024-03-05. Could you print the file so that each of those dates appears as 05/03/2024 instead?"}
+{"id": "bt-0034-p1", "of": "bt-0034", "request": "fix the CRLF line endings in report.csv, it came from a windows machine"}
+{"id": "bt-0034-p2", "of": "bt-0034", "request": "report.csv was made on a windows machine, so it has CRLF line endings. Could you fix those?"}
+{"id": "bt-0035-p1", "of": "bt-0035", "request": "legacy.txt has classic Mac line endings (bare CR at the end of each line), turn it into a normal unix text file"}
+{"id": "bt-0035-p2", "of": "bt-0035", "request": "Each line of legacy.txt still ends with a bare CR, the classic Mac line ending. Could you make it a normal unix text file?"}
+{"id": "bt-0036-p1", "of": "bt-0036", "request": "copy todo.txt to todo-win.txt with Windows line endings, dont touch todo.txt itself"}
+{"id": "bt-0036-p2", "of": "bt-0036", "request": "I need a copy of todo.txt that has Windows line endings, named todo-win.txt. Can you make it without changing todo.txt itself?"}
+{"id": "bt-0037-p1", "of": "bt-0037", "request": "dos2unix deploy.sh, modification date must stay as it is"}
+{"id": "bt-0037-p2", "of": "bt-0037", "request": "Could you run dos2unix on deploy.sh in a way that keeps the file's modification date as it is now?"}
+{"id": "bt-0038-p1", "of": "bt-0038", "request": "names only: the .txt files in this folder that dos2unix would convert"}
+{"id": "bt-0038-p2", "of": "bt-0038", "request": "Of the .txt files in this folder, which ones would dos2unix convert? Please print only the names of those files."}
+{"id": "bt-0039-p1", "of": "bt-0039", "request": "strip the UTF-8 byte order mark from the start of export.csv, it breaks my importer. leave the rest of the file as it is"}
+{"id": "bt-0039-p2", "of": "bt-0039", "request": "My importer breaks on export.csv because the file begins with a UTF-8 byte order mark. Could you remove the BOM and leave everything else in the file as it is?"}
+{"id": "bt-0040-p1", "of": "bt-0040", "request": "main.go lines 10 to 20 in bat"}
+{"id": "bt-0040-p2", "of": "bt-0040", "request": "Can you bat main.go for me, but only lines 10 to 20?"}
+{"id": "bt-0041-p1", "of": "bt-0041", "request": "bat, first 5 lines of Dockerfile only"}
+{"id": "bt-0041-p2", "of": "bt-0041", "request": "Could you use bat to show me only the first 5 lines of Dockerfile?"}
+{"id": "bt-0042-p1", "of": "bt-0042", "request": "bat notes.txt, line numbers in front of each line, no other decoration"}
+{"id": "bt-0042-p2", "of": "bt-0042", "request": "I'd like to bat notes.txt so each line has its line number in front, with no other decoration at all."}
+{"id": "bt-0043-p1", "of": "bt-0043", "request": "print rules.mk with the invisible characters showing so I can tell tabs from spaces, it fails with 'missing separator'"}
+{"id": "bt-0043-p2", "of": "bt-0043", "request": "I keep getting 'missing separator' from rules.mk. Can you print the file in a way that makes the invisible characters show up, so I can tell the tabs from the spaces?"}
+{"id": "bt-0044-p1", "of": "bt-0044", "request": "bat settings.txt highlighted as json, force colours on since the output is being redirected"}
+{"id": "bt-0044-p2", "of": "bt-0044", "request": "Please bat settings.txt with json highlighting. The output is being redirected, so the colours have to be forced on."}
+{"id": "bt-0045-p1", "of": "bt-0045", "request": "bat: only the part of app.py changed since the last commit"}
+{"id": "bt-0045-p2", "of": "bt-0045", "request": "Using bat, can you show me just the part of app.py that has changed since the last commit?"}
+{"id": "bt-0046-p1", "of": "bt-0046", "request": "notes.md to html please"}
+{"id": "bt-0046-p2", "of": "bt-0046", "request": "Could you turn notes.md into html for me?"}
+{"id": "bt-0047-p1", "of": "bt-0047", "request": "make report.html from report.md, a complete standalone web page with the title Q3 Report"}
+{"id": "bt-0047-p2", "of": "bt-0047", "request": "I'd like report.md turned into report.html. It should be a complete standalone web page, and its title should be Q3 Report."}
+{"id": "bt-0048-p1", "of": "bt-0048", "request": "pandoc: guide.md into a standalone guide.html with a table of contents"}
+{"id": "bt-0048-p2", "of": "bt-0048", "request": "Can you use pandoc to turn guide.md into guide.html? It should be standalone and include a table of contents."}
+{"id": "bt-0049-p1", "of": "bt-0049", "request": "pandoc page.html into github flavored markdown, save as page.md"}
+{"id": "bt-0049-p2", "of": "bt-0049", "request": "With pandoc, could you convert page.html into github flavored markdown and save the result as page.md?"}
+{"id": "bt-0050-p1", "of": "bt-0050", "request": "make a word document out of proposal.md"}
+{"id": "bt-0050-p2", "of": "bt-0050", "request": "Would you mind converting proposal.md into a Word document for me?"}
+{"id": "bt-0051-p1", "of": "bt-0051", "request": "print the contents of memo.docx as plain text"}
+{"id": "bt-0051-p2", "of": "bt-0051", "request": "I'd like to read what's in memo.docx. Could you print what it says as plain text?"}
+{"id": "bt-0052-p1", "of": "bt-0052", "request": "pandoc, one epub handbook.epub titled Handbook from chapters/01-intro.md then chapters/02-setup.md then chapters/03-usage.md"}
+{"id": "bt-0052-p2", "of": "bt-0052", "request": "Could you use pandoc to join chapters/01-intro.md, chapters/02-setup.md and chapters/03-usage.md, keeping that order, into a single epub named handbook.epub? Its title should be Handbook."}
+{"id": "bt-0053-p1", "of": "bt-0053", "request": "lint deploy.sh for the usual shell script mistakes"}
+{"id": "bt-0053-p2", "of": "bt-0053", "request": "I'd like deploy.sh linted so I can see whether it has any of the usual shell scripting mistakes."}
+{"id": "bt-0054-p1", "of": "bt-0054", "request": "shellcheck every .sh file here, error severity findings only, no warnings or style notes"}
+{"id": "bt-0054-p2", "of": "bt-0054", "request": "Please run shellcheck over all of the .sh files here. I'm not interested in warnings or style notes, so show just the findings of error severity."}
+{"id": "bt-0055-p1", "of": "bt-0055", "request": "lint build.sh, findings in gcc style, one per line like file:line:column: message"}
+{"id": "bt-0055-p2", "of": "bt-0055", "request": "Could you lint build.sh and print what it finds in gcc style? That means one finding per line, written as file:line:column: message."}
+{"id": "bt-0056-p1", "of": "bt-0056", "request": "check run.sh for problems, but no SC2086 findings in the report"}
+{"id": "bt-0056-p2", "of": "bt-0056", "request": "Can you check run.sh for problems? I'd like the SC2086 findings left out of the report, though."}
+{"id": "bt-0057-p1", "of": "bt-0057", "request": "shellcheck helpers.inc as a bash script, it has no shebang line"}
+{"id": "bt-0057-p2", "of": "bt-0057", "request": "Since helpers.inc doesn't have a shebang line, could you shellcheck it treating it as a bash script?"}
+{"id": "bt-0058-p1", "of": "bt-0058", "request": "shellcheck portable.inc as plain POSIX sh, theres no shebang in it"}
+{"id": "bt-0058-p2", "of": "bt-0058", "request": "portable.inc has no shebang. Could you check it with shellcheck, treating it as plain POSIX sh?"}
+{"id": "bt-0059-p1", "of": "bt-0059", "request": "colordiff old.conf against new.conf"}
+{"id": "bt-0059-p2", "of": "bt-0059", "request": "Could you use colordiff to show me how old.conf and new.conf compare?"}
+{"id": "bt-0060-p1", "of": "bt-0060", "request": "colordiff v1/schema.sql vs v2/schema.sql as a unified diff"}
+{"id": "bt-0060-p2", "of": "bt-0060", "request": "Please use colordiff to give me a unified diff of v1/schema.sql and v2/schema.sql."}
+{"id": "bt-0061-p1", "of": "bt-0061", "request": "in colour, which files differ between release-1.0 and release-1.1 incl subfolders, only which files, not their contents"}
+{"id": "bt-0061-p2", "of": "bt-0061", "request": "Which files are different between release-1.0 and release-1.1, including the ones in subfolders? I'd like it in colour, and I only need to know which files, so don't print their contents."}
+{"id": "bt-0062-p1", "of": "bt-0062", "request": "side by side colordiff of left.py and right.py"}
+{"id": "bt-0062-p2", "of": "bt-0062", "request": "Can you run colordiff on left.py and right.py and show the two in a side by side view?"}
+{"id": "bt-0063-p1", "of": "bt-0063", "request": "colordiff draft-a.txt and draft-b.txt, ignore all whitespace differences"}
+{"id": "bt-0063-p2", "of": "bt-0063", "request": "I'd like a colordiff comparison of draft-a.txt and draft-b.txt in which all differences in whitespace are ignored."}
+{"id": "bt-0064-p1", "of": "bt-0064", "request": "differences between names-a.txt and names-b.txt in colour, upper and lower case letters count as the same"}
+{"id": "bt-0064-p2", "of": "bt-0064", "request": "How do names-a.txt and names-b.txt differ? Show me in colour, and treat upper case and lower case letters as being the same."}
+{"id": "bt-0065-p1", "of": "bt-0065", "request": "print welcome.html as readable plain text"}
+{"id": "bt-0065-p2", "of": "bt-0065", "request": "Could you just print welcome.html for me in the form of readable plain text?"}
+{"id": "bt-0066-p1", "of": "bt-0066", "request": "html2text: newsletter.html into a file named newsletter.txt"}
+{"id": "bt-0066-p2", "of": "bt-0066", "request": "Please run html2text on newsletter.html and put the result into a file called newsletter.txt."}
+{"id": "bt-0067-p1", "of": "bt-0067", "request": "html2text terms.html, text wrapped at 40 columns, print it"}
+{"id": "bt-0067-p2", "of": "bt-0067", "request": "Using html2text, could you convert terms.html to text that is wrapped at 40 columns and print the result?"}
+{"id": "bt-0068-p1", "of": "bt-0068", "request": "article.html as text, each link gets a number in brackets, link addresses listed at the end"}
+{"id": "bt-0068-p2", "of": "bt-0068", "request": "Can I have article.html as text? Every link should get a number in brackets, with the addresses of the links listed at the end."}
+{"id": "bt-0069-p1", "of": "bt-0069", "request": "print menu.html (it's ISO-8859-1) as pure 7-bit ASCII text, accented letters transliterated, not dropped"}
+{"id": "bt-0069-p2", "of": "bt-0069", "request": "The file menu.html is in ISO-8859-1. Could you print it as text that is pure 7-bit ASCII, where the accented letters are transliterated instead of being dropped?"}
+{"id": "bt-0070-p1", "of": "bt-0070", "request": "html2text garbles the accents in recipe.html, its UTF-8 with no charset tag. print it as text with accents intact"}
+{"id": "bt-0070-p2", "of": "bt-0070", "request": "recipe.html is UTF-8, but it has no charset tag, and so html2text garbles the accents. Can you print it as text so that the accents come out intact?"}
+{"id": "bt-0071-p1", "of": "bt-0071", "request": "tidy: check form.html for markup problems, warnings and errors only, not the corrected html"}
+{"id": "bt-0071-p2", "of": "bt-0071", "request": "Could you check form.html for markup problems using tidy? I don't want the corrected html, only the warnings and errors."}
+{"id": "bt-0072-p1", "of": "bt-0072", "request": "index.html needs a tidy up, in place, nicely indented"}
+{"id": "bt-0072-p2", "of": "bt-0072", "request": "Could you tidy up index.html for me? Do it in place and give it nice indentation."}
+{"id": "bt-0073-p1", "of": "bt-0073", "request": "tidy messy.html, repaired page goes to clean.html, messy.html itself stays unchanged"}
+{"id": "bt-0073-p2", "of": "bt-0073", "request": "Please run tidy on messy.html and write the repaired page out to clean.html. The file messy.html itself must not be changed."}
+{"id": "bt-0074-p1", "of": "bt-0074", "request": "convert page.html to well-formed XHTML and save it as page.xhtml"}
+{"id": "bt-0074-p2", "of": "bt-0074", "request": "I'd like page.html converted to well-formed XHTML, with the result saved as page.xhtml. Can that be done?"}
+{"id": "bt-0075-p1", "of": "bt-0075", "request": "tidy: pretty-print config.xml in place, it's all on one line, and it is XML not HTML"}
+{"id": "bt-0075-p2", "of": "bt-0075", "request": "Everything in config.xml is on one line. Could you use tidy to pretty-print it in place? Keep in mind that it is XML and not HTML."}
+{"id": "bt-0076-p1", "of": "bt-0076", "request": "cleaned-up snippet.html printed, body contents only, no doctype, html or head wrapper"}
+{"id": "bt-0076-p2", "of": "bt-0076", "request": "Could you print snippet.html in its cleaned-up form? I only want what belongs inside the body, so leave off the doctype, html and head wrapper."}
+{"id": "bt-0077-p1", "of": "bt-0077", "request": "shfmt deploy.sh in place, default style"}
+{"id": "bt-0077-p2", "of": "bt-0077", "request": "Could you use shfmt to format deploy.sh in place? The default style is fine."}
+{"id": "bt-0078-p1", "of": "bt-0078", "request": "run.sh: shfmt in place with 2 spaces for indentation, not tabs"}
+{"id": "bt-0078-p2", "of": "bt-0078", "request": "Please format run.sh in place with shfmt, and have it indent with 2 spaces and not tabs."}
+{"id": "bt-0079-p1", "of": "bt-0079", "request": "names only, change nothing: shell scripts in this project that arent formatted the way shfmt wants"}
+{"id": "bt-0079-p2", "of": "bt-0079", "request": "I'd like to know which of the shell scripts in this project aren't formatted the way shfmt wants. Just give me their names and don't change anything."}
+{"id": "bt-0080-p1", "of": "bt-0080", "request": "diff of what shfmt would change in install.sh, file not modified"}
+{"id": "bt-0080-p2", "of": "bt-0080", "request": "What would shfmt change in install.sh? Please show it to me as a diff and leave the file unmodified."}
+{"id": "bt-0081-p1", "of": "bt-0081", "request": "Google shell style for every script in scripts/, in place: 2-space indent, case branches indented, a && or | continuing a command goes at the start of the next line"}
+{"id": "bt-0081-p2", "of": "bt-0081", "request": "Could you reformat all the scripts in scripts/ in place so they follow Google shell style? That means a 2-space indent, indented case branches, and any && or | that continues a command placed at the start of the next line."}
+{"id": "bt-0082-p1", "of": "bt-0082", "request": "shfmt: minified setup.sh saved as setup.min.sh"}
+{"id": "bt-0082-p2", "of": "bt-0082", "request": "Can you use shfmt to minify setup.sh, and save what comes out as setup.min.sh?"}
+{"id": "bt-0083-p1", "of": "bt-0083", "request": "delta: handler_old.py vs handler_new.py diff"}
+{"id": "bt-0083-p2", "of": "bt-0083", "request": "Could you use delta to show me the diff of handler_old.py against handler_new.py?"}
+{"id": "bt-0084-p1", "of": "bt-0084", "request": "side by side delta of before.css and after.css, 100 columns wide"}
+{"id": "bt-0084-p2", "of": "bt-0084", "request": "Please run delta on before.css and after.css, showing them side by side at a width of 100 columns."}
+{"id": "bt-0085-p1", "of": "bt-0085", "request": "delta v1.txt v2.txt differences with line numbers shown"}
+{"id": "bt-0085-p2", "of": "bt-0085", "request": "Could you show me how v1.txt and v2.txt differ using delta, and have the line numbers displayed too?"}
+{"id": "bt-0086-p1", "of": "bt-0086", "request": "my unstaged changes, piped through delta"}
+{"id": "bt-0086-p2", "of": "bt-0086", "request": "Could you take my unstaged changes and pipe them through delta so I can look at them?"}
+{"id": "bt-0087-p1", "of": "bt-0087", "request": "whats staged for the next commit, rendered with delta"}
+{"id": "bt-0087-p2", "of": "bt-0087", "request": "I'd like to see the changes that are staged for the next commit. Could you render them with delta?"}
+{"id": "bt-0088-p1", "of": "bt-0088", "request": "delta on routes-a.txt and routes-b.txt keeping the + and - markers at the start of changed lines"}
+{"id": "bt-0088-p2", "of": "bt-0088", "request": "Can you run delta on routes-a.txt and routes-b.txt? I want the + and - markers kept at the start of the changed lines."}
+{"id": "bt-0089-p1", "of": "bt-0089", "request": "enscript notes.txt into a PostScript file notes.ps"}
+{"id": "bt-0089-p2", "of": "bt-0089", "request": "Could you use enscript to make a PostScript file called notes.ps out of notes.txt?"}
+{"id": "bt-0090-p1", "of": "bt-0090", "request": "enscript main.c into listing.ps, landscape with two columns"}
+{"id": "bt-0090-p2", "of": "bt-0090", "request": "With enscript, please produce listing.ps from main.c. I want it in landscape with two columns."}
+{"id": "bt-0091-p1", "of": "bt-0091", "request": "flyer.txt to a PostScript file flyer.ps, laid out for US Letter paper"}
+{"id": "bt-0091-p2", "of": "bt-0091", "request": "Could you produce a PostScript file named flyer.ps from flyer.txt? It should be laid out for US Letter paper."}
+{"id": "bt-0092-p1", "of": "bt-0092", "request": "PostScript file minutes.ps from minutes.txt, A4 paper layout"}
+{"id": "bt-0092-p2", "of": "bt-0092", "request": "I need minutes.txt made into a PostScript file, minutes.ps, with the layout set for A4 paper."}
+{"id": "bt-0093-p1", "of": "bt-0093", "request": "letter.txt to letter.ps for printing, no header with the file name, date and page number at the top of the page"}
+{"id": "bt-0093-p2", "of": "bt-0093", "request": "I want to print letter.txt, so could you convert it to letter.ps? Please leave off the header at the top of the page that shows the file name, date and page number."}
+{"id": "bt-0094-p1", "of": "bt-0094", "request": "write PostScript for printing backup.sh to backup.ps, every line numbered"}
+{"id": "bt-0094-p2", "of": "bt-0094", "request": "I'd like to print backup.sh and have each of its lines numbered. Could you write the PostScript for that to backup.ps?"}
+{"id": "bt-0095-p1", "of": "bt-0095", "request": "character encoding of mystery.txt?"}
+{"id": "bt-0095-p2", "of": "bt-0095", "request": "Can you find out which character encoding mystery.txt is using?"}
+{"id": "bt-0096-p1", "of": "bt-0096", "request": "uchardet the three .srt files in subs/, I want to see each ones charset"}
+{"id": "bt-0096-p2", "of": "bt-0096", "request": "There are three .srt files in subs/. Could you run uchardet on them so I can see which charset each of them has?"}
+{"id": "bt-0097-p1", "of": "bt-0097", "request": "readme_jp.txt - Shift JIS or some other japanese encoding?"}
+{"id": "bt-0097-p2", "of": "bt-0097", "request": "I can't tell whether readme_jp.txt is in Shift JIS or in some other japanese encoding. Which one is it?"}
+{"id": "bt-0098-p1", "of": "bt-0098", "request": "uchardet to detect the old Cyrillic encoding of legacy.txt (no idea which one), then convert the text to UTF-8 as legacy.utf8.txt"}
+{"id": "bt-0098-p2", "of": "bt-0098", "request": "I don't know which old Cyrillic encoding legacy.txt is in. Could you detect it with uchardet and then convert the text to UTF-8, saving it as legacy.utf8.txt?"}
+{"id": "bt-0099-p1", "of": "bt-0099", "request": "csv files under exports at any depth that are not UTF-8, each shown with its detected charset"}
+{"id": "bt-0099-p2", "of": "bt-0099", "request": "Could you look at the csv files under exports, however deep they are, and show me each one that is not UTF-8 together with its detected charset?"}
+{"id": "bt-0100-p1", "of": "bt-0100", "request": "what charset does uchardet think notes-win.txt is, it shows up as gibberish in my editor"}
+{"id": "bt-0100-p2", "of": "bt-0100", "request": "My editor displays notes-win.txt as gibberish. Could you tell me which charset uchardet thinks the file is in?"}

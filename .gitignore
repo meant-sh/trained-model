@@ -21,3 +21,6 @@ data/snapshot-input-v7.jsonl
 
 .DS_Store
 data/snapshot-input-v9.jsonl
+
+# Rebuilt by tools/build_v10.py pairs
+data/snapshot-input-v10.jsonl

@@ -1,0 +1,200 @@
+{"id": "bd-0001-p1", "of": "bd-0001", "request": "docker-compose.yml web service image"}
+{"id": "bd-0001-p2", "of": "bd-0001", "request": "Which image does the web service use according to docker-compose.yml?"}
+{"id": "bd-0002-p1", "of": "bd-0002", "request": "deploy/api.yaml: spec.replicas should be 5, comments in the file must survive"}
+{"id": "bd-0002-p2", "of": "bd-0002", "request": "Could you change spec.replicas in deploy/api.yaml to 5? The comments in that file need to still be there afterwards."}
+{"id": "bd-0003-p1", "of": "bd-0003", "request": "yq preview of charts/values.yaml with replicaCount = 3, print only, dont touch the file"}
+{"id": "bd-0003-p2", "of": "bd-0003", "request": "With yq, I'd like to see how charts/values.yaml would read if replicaCount were 3. Just print the result, the file on disk has to remain exactly as it is."}
+{"id": "bd-0004-p1", "of": "bd-0004", "request": ".github/workflows/ci.yml as json, written to ci.json here in this folder"}
+{"id": "bd-0004-p2", "of": "bd-0004", "request": "I need a JSON version of .github/workflows/ci.yml. Can you convert it and put the result in ci.json in the current folder?"}
+{"id": "bd-0005-p1", "of": "bd-0005", "request": "settings.json to block-style yaml in settings.yaml, with yq"}
+{"id": "bd-0005-p2", "of": "bd-0005", "request": "Please use yq to convert settings.json to YAML in block style, and save the result as settings.yaml."}
+{"id": "bd-0006-p1", "of": "bd-0006", "request": "yq merge base.yaml + override.prod.yaml into merged.yaml, prod values win, nested keys prod doesnt mention stay as in base"}
+{"id": "bd-0006-p2", "of": "bd-0006", "request": "I need merged.yaml, made with yq by merging base.yaml and override.prod.yaml. Where both set a value the prod one wins, and any nested key that prod says nothing about must keep its value from base."}
+{"id": "bd-0007-p1", "of": "bd-0007", "request": "drop the top level debug key in every .yaml file directly in conf/, dont touch conf/archive"}
+{"id": "bd-0007-p2", "of": "bd-0007", "request": "Each .yaml file that sits directly inside conf/ has a debug key at the top level, and I want that key removed. Please leave conf/archive alone."}
+{"id": "bd-0008-p1", "of": "bd-0008", "request": "orders.csv sorted on the total column, numeric not text, largest first, into orders_sorted.csv"}
+{"id": "bd-0008-p2", "of": "bd-0008", "request": "Can you order orders.csv by its total column with the biggest value first, comparing the values as numbers rather than as text, and save the result to orders_sorted.csv?"}
+{"id": "bd-0009-p1", "of": "bd-0009", "request": "latency.csv: mean and max latency_ms per region"}
+{"id": "bd-0009-p2", "of": "bd-0009", "request": "For every region in latency.csv, what are the mean and the max of latency_ms?"}
+{"id": "bd-0010-p1", "of": "bd-0010", "request": "tickets.csv rows with status open and priority greater than 2, keep it csv with the header line"}
+{"id": "bd-0010-p2", "of": "bd-0010", "request": "Which rows of tickets.csv have status open and a priority greater than 2? I want them still as CSV, header line included."}
+{"id": "bd-0011-p1", "of": "bd-0011", "request": "mlr: issues.csv rows with state closed and fewer than 5 votes, output as json"}
+{"id": "bd-0011-p2", "of": "bd-0011", "request": "Can you use mlr to pull the rows out of issues.csv where state is closed and votes is fewer than 5, and print them as JSON?"}
+{"id": "bd-0012-p1", "of": "bd-0012", "request": "signups per country in signups.csv, most common country first"}
+{"id": "bd-0012-p2", "of": "bd-0012", "request": "I'd like a count of the signups in signups.csv for each country, with the most common country at the top."}
+{"id": "bd-0013-p1", "of": "bd-0013", "request": "miller, in place on lines.csv: new column named total = qty times unit_price"}
+{"id": "bd-0013-p2", "of": "bd-0013", "request": "With miller, please give lines.csv an extra column named total that holds qty times unit_price. The file itself should be changed in place."}
+{"id": "bd-0014-p1", "of": "bd-0014", "request": "mlr join into joined.csv: rows of purchases.csv (key column user_id) get the name from users.csv (key column id), purchases with no matching user are dropped"}
+{"id": "bd-0014-p2", "of": "bd-0014", "request": "I want an mlr join that writes joined.csv. Take the rows of purchases.csv, whose key column is user_id, and attach the name from users.csv, whose key column is id. Any purchase that has no matching user should be dropped."}
+{"id": "bd-0015-p1", "of": "bd-0015", "request": "just the version from package.json, as a node one-liner"}
+{"id": "bd-0015-p2", "of": "bd-0015", "request": "Is there a node one-liner that prints the version from package.json and nothing else?"}
+{"id": "bd-0016-p1", "of": "bd-0016", "request": "npm: add a lint script to package.json that runs eslint src --max-warnings 0"}
+{"id": "bd-0016-p2", "of": "bd-0016", "request": "I need package.json to have a script called lint, added with npm. What it should run is: eslint src --max-warnings 0"}
+{"id": "bd-0017-p1", "of": "bd-0017", "request": "minor version bump in package.json (currently 2.7.9), no git commit and no tag"}
+{"id": "bd-0017-p2", "of": "bd-0017", "request": "package.json is at version 2.7.9 right now. Please raise the minor version, and make sure no git commit and no tag get created for it."}
+{"id": "bd-0018-p1", "of": "bd-0018", "request": "build script of this project, run it"}
+{"id": "bd-0018-p2", "of": "bd-0018", "request": "Can you run the build script that this project defines?"}
+{"id": "bd-0019-p1", "of": "bd-0019", "request": "node syntax check of the .js files in src/, tell me which ones have a syntax error, dont execute any"}
+{"id": "bd-0019-p2", "of": "bd-0019", "request": "I want to know which of the .js files in src/ contain a syntax error. Have node check them, but none of them may actually be executed."}
+{"id": "bd-0020-p1", "of": "bd-0020", "request": "npx the locally installed mkslug (its in this project's node_modules) on the text 'Hello Big World 2027'"}
+{"id": "bd-0020-p2", "of": "bd-0020", "request": "This project has the mkslug tool installed locally in its node_modules. Could you run it through npx, giving it the text 'Hello Big World 2027'?"}
+{"id": "bd-0021-p1", "of": "bd-0021", "request": "column names of 'Q3 results.csv' with their position numbers"}
+{"id": "bd-0021-p2", "of": "bd-0021", "request": "What are the column names in 'Q3 results.csv'? Please list them together with the position number of each one."}
+{"id": "bd-0022-p1", "of": "bd-0022", "request": "members.csv: only email then signup_date, keep the header row, tab-separated into contacts.tsv"}
+{"id": "bd-0022-p2", "of": "bd-0022", "request": "From members.csv I only need the email and signup_date columns, in that order and with the header row kept. Please save them as contacts.tsv, separated by tabs."}
+{"id": "bd-0023-p1", "of": "bd-0023", "request": "csvgrep books.csv, rows with language exactly German, not Low German and not Swiss German"}
+{"id": "bd-0023-p2", "of": "bd-0023", "request": "Can you csvgrep books.csv for the rows where language is exactly German? Low German and Swiss German should not be included."}
+{"id": "bd-0024-p1", "of": "bd-0024", "request": "plants.csv rows where the common_name column contains Fern, ferns mentioned in the notes column must not count"}
+{"id": "bd-0024-p2", "of": "bd-0024", "request": "I want the rows of plants.csv that have Fern in the common_name column. Be careful, the notes column mentions ferns as well, and those must not count as a match."}
+{"id": "bd-0025-p1", "of": "bd-0025", "request": "athletes.csv as a table, sorted by weight_kg with the heaviest first"}
+{"id": "bd-0025-p2", "of": "bd-0025", "request": "Could you display athletes.csv as a table, ordered by weight_kg so the heaviest comes first?"}
+{"id": "bd-0026-p1", "of": "bd-0026", "request": "number of records in feedback.csv without the header, note some comments have line breaks inside the quotes"}
+{"id": "bd-0026-p2", "of": "bd-0026", "request": "I need the record count of feedback.csv, leaving the header out. Watch out: a few of the comments contain line breaks inside their quotes."}
+{"id": "bd-0027-p1", "of": "bd-0027", "request": "csvjson stations.csv into stations.json, indented by 2 spaces, zip values stay text becuase the leading zeros matter"}
+{"id": "bd-0027-p2", "of": "bd-0027", "request": "Use csvjson to turn stations.csv into JSON with an indent of 2 spaces and write it to stations.json. The leading zeros of the zip values matter, so those values have to stay text."}
+{"id": "bd-0028-p1", "of": "bd-0028", "request": "csvjoin left join of employees.csv to departments.csv on dept_id, employees with no matching department still show up"}
+{"id": "bd-0028-p2", "of": "bd-0028", "request": "Can you do a left join with csvjoin, employees.csv to departments.csv on dept_id? Employees that have no matching department should still appear in the result."}
+{"id": "bd-0029-p1", "of": "bd-0029", "request": "stack jan.csv, feb.csv and mar.csv into one file q1.csv, with a new first column named month that says jan, feb or mar for the rows from each file"}
+{"id": "bd-0029-p2", "of": "bd-0029", "request": "Please stack jan.csv, feb.csv and mar.csv into a single file, q1.csv. Add a new first column with the name month, and for each row it should say jan, feb or mar depending on which file the row came from."}
+{"id": "bd-0030-p1", "of": "bd-0030", "request": "the Q2 sheet of budget.xlsx (it has several sheets) saved as q2.csv"}
+{"id": "bd-0030-p2", "of": "bd-0030", "request": "There are several sheets in budget.xlsx. Could you take the one called Q2 and save it as q2.csv?"}
+{"id": "bd-0031-p1", "of": "bd-0031", "request": "config.toml, host from the [database] table"}
+{"id": "bd-0031-p2", "of": "bd-0031", "request": "What is the host in the [database] table of config.toml? Please print it."}
+{"id": "bd-0032-p1", "of": "bd-0032", "request": "pyproject.toml to json, output file pyproject.json"}
+{"id": "bd-0032-p2", "of": "bd-0032", "request": "Can you convert pyproject.toml into JSON for me? The output file should be pyproject.json."}
+{"id": "bd-0033-p1", "of": "bd-0033", "request": "dasel: app.toml with server.port set to 9443, written as a complete document to app.new.toml, app.toml itself not touched"}
+{"id": "bd-0033-p2", "of": "bd-0033", "request": "Have dasel write app.new.toml as a complete document: it should be app.toml with server.port changed to 9443. The original app.toml must stay untouched."}
+{"id": "bd-0034-p1", "of": "bd-0034", "request": "pipeline.yaml to toml, save as pipeline.toml"}
+{"id": "bd-0034-p2", "of": "bd-0034", "request": "Could you give me pipeline.yaml in TOML form? It should be saved as pipeline.toml."}
+{"id": "bd-0035-p1", "of": "bd-0035", "request": "dasel, compact json of the packages in deps.json with license GPL-3.0"}
+{"id": "bd-0035-p2", "of": "bd-0035", "request": "Which packages in deps.json have GPL-3.0 as their license? Please print them as compact JSON, using dasel."}
+{"id": "bd-0036-p1", "of": "bd-0036", "request": "dasel count of the plugins in manifest.toml with enabled = true"}
+{"id": "bd-0036-p2", "of": "bd-0036", "request": "I'd like dasel to count the plugins in manifest.toml that have enabled = true. How many are there?"}
+{"id": "bd-0037-p1", "of": "bd-0037", "request": "user.json via jo: name Ada Lovelace, age 36, admin true"}
+{"id": "bd-0037-p2", "of": "bd-0037", "request": "Please create user.json with jo. It should have the name Ada Lovelace, the age 36, and admin set to true."}
+{"id": "bd-0038-p1", "of": "bd-0038", "request": "jo: names of the .log files in this folder as a json array"}
+{"id": "bd-0038-p2", "of": "bd-0038", "request": "Can jo give me a JSON array holding the names of the .log files that are in this folder?"}
+{"id": "bd-0039-p1", "of": "bd-0039", "request": "jo, write release.json: version must be the string \"2.10\" (jo by itself would make it a number), build is the number 417"}
+{"id": "bd-0039-p2", "of": "bd-0039", "request": "I need release.json built with jo. The build field is the number 417. The version field has to be the string \"2.10\", which needs care because jo would turn it into a number by itself."}
+{"id": "bd-0040-p1", "of": "bd-0040", "request": "jo pretty-printed object, host set to db1, ports set to an array of the numbers 5432 and 6432"}
+{"id": "bd-0040-p2", "of": "bd-0040", "request": "Could you use jo to pretty-print an object where host is db1 and ports is an array of the numbers 5432 and 6432?"}
+{"id": "bd-0041-p1", "of": "bd-0041", "request": "server.json from jo using dotted keys, content {\"server\":{\"host\":\"example.org\",\"tls\":{\"enabled\":true,\"port\":8443}}}"}
+{"id": "bd-0041-p2", "of": "bd-0041", "request": "Using jo and its dotted keys, please write server.json so that it holds {\"server\":{\"host\":\"example.org\",\"tls\":{\"enabled\":true,\"port\":8443}}}"}
+{"id": "bd-0042-p1", "of": "bd-0042", "request": "jo, one json object: key message = text of motd.txt as a string, key meta = the parsed JSON from meta.json"}
+{"id": "bd-0042-p2", "of": "bd-0042", "request": "With jo I want to build one JSON object. Its message key should hold the text of motd.txt as a string, and its meta key should hold the JSON parsed from meta.json."}
+{"id": "bd-0043-p1", "of": "bd-0043", "request": "gron api-response.json to flatten it, only the lines that mention email"}
+{"id": "bd-0043-p2", "of": "bd-0043", "request": "Could you flatten api-response.json using gron and then show me just the lines that mention email?"}
+{"id": "bd-0044-p1", "of": "bd-0044", "request": "full path to the value eu-west-3 inside infra.json"}
+{"id": "bd-0044-p2", "of": "bd-0044", "request": "Somewhere in infra.json there is the value eu-west-3. Can you tell me where it sits? I need the full path to it."}
+{"id": "bd-0045-p1", "of": "bd-0045", "request": "gron repo.json, keep only the top-level owner object, then back to json"}
+{"id": "bd-0045-p2", "of": "bd-0045", "request": "From repo.json I only want the owner part, meaning the top-level owner object. Please use gron to keep just that and convert it back into JSON."}
+{"id": "bd-0046-p1", "of": "bd-0046", "request": "edits.gron (gron output i changed by hand) back into json, saved as edits.json"}
+{"id": "bd-0046-p2", "of": "bd-0046", "request": "I took some gron output and changed it by hand, it is in edits.gron. Can you convert it back to JSON and save the result as edits.json?"}
+{"id": "bd-0047-p1", "of": "bd-0047", "request": "gron events.ndjson as a stream (one JSON object per line in there), only the level fields"}
+{"id": "bd-0047-p2", "of": "bd-0047", "request": "events.ndjson contains one JSON object on each line. Please gron it as a stream, and show me only the level fields."}
+{"id": "bd-0048-p1", "of": "bd-0048", "request": "fields that differ between settings.staging.json and settings.prod.json, key order is different in the two files so a plain diff is useless"}
+{"id": "bd-0048-p2", "of": "bd-0048", "request": "I want to know which fields are different in settings.staging.json compared to settings.prod.json. A plain diff is useless here, because the two files have their keys in a different order."}
+{"id": "bd-0049-p1", "of": "bd-0049", "request": "catalog.xml: title of every book, one per line, only books, not the magazines that are in there too"}
+{"id": "bd-0049-p2", "of": "bd-0049", "request": "Can you print the titles of all the books in catalog.xml, one per line? There are also magazines in that file, and I only want the books."}
+{"id": "bd-0050-p1", "of": "bd-0050", "request": "the project's own version from pom.xml, not the parent's, not a dependency's. file uses the maven namespace http://maven.apache.org/POM/4.0.0"}
+{"id": "bd-0050-p2", "of": "bd-0050", "request": "pom.xml uses the maven namespace http://maven.apache.org/POM/4.0.0. Could you print the version of the project itself from it? I do not mean the parent's version or a dependency's."}
+{"id": "bd-0051-p1", "of": "bd-0051", "request": "xmlstarlet in place edit of settings.xml: the connection named primary gets timeout=\"45\""}
+{"id": "bd-0051-p2", "of": "bd-0051", "request": "Could you use xmlstarlet to edit settings.xml in place? The connection in it that is named primary should have timeout=\"45\"."}
+{"id": "bd-0052-p1", "of": "bd-0052", "request": "feedback.xml without any <comment> elements, saved as feedback.clean.xml, original left as it is"}
+{"id": "bd-0052-p2", "of": "bd-0052", "request": "I'd like a copy of feedback.xml that has every <comment> element removed. Save that as feedback.clean.xml and leave the original file the way it is."}
+{"id": "bd-0053-p1", "of": "bd-0053", "request": "xmlstarlet: feed.min.xml pretty-printed with 2 spaces of indentation, into feed.xml"}
+{"id": "bd-0053-p2", "of": "bd-0053", "request": "Can xmlstarlet pretty-print feed.min.xml for me? I want an indentation of 2 spaces and the output in feed.xml."}
+{"id": "bd-0054-p1", "of": "bd-0054", "request": "xmlstarlet, which xml files in feeds/ are not well-formed"}
+{"id": "bd-0054-p2", "of": "bd-0054", "request": "Some of the xml files in feeds/ may not be well-formed. Please find out with xmlstarlet which ones those are."}
+{"id": "bd-0055-p1", "of": "bd-0055", "request": "datediff from 2027-01-04 until 2027-06-30 in weeks and days"}
+{"id": "bd-0055-p2", "of": "bd-0055", "request": "Please use datediff to work out how much time lies between 2027-01-04 and 2027-06-30. I want it expressed in weeks and days."}
+{"id": "bd-0056-p1", "of": "bd-0056", "request": "date 3 months after 2026-08-31, that month has no 31st so clamp to the last day of it"}
+{"id": "bd-0056-p2", "of": "bd-0056", "request": "If I add 3 months to 2026-08-31, which date do I land on? The month it falls in has no 31st, so it should be clamped to that month's last day."}
+{"id": "bd-0057-p1", "of": "bd-0057", "request": "dateadd: 45 business days after 2027-01-04"}
+{"id": "bd-0057-p2", "of": "bd-0057", "request": "Could you use dateadd to tell me the date that comes 45 business days after 2027-01-04?"}
+{"id": "bd-0058-p1", "of": "bd-0058", "request": "all weekdays of February 2027 into workdays.txt, no saturdays and no sundays, one date per line like 2027-02-01"}
+{"id": "bd-0058-p2", "of": "bd-0058", "request": "I need workdays.txt to list each weekday in February 2027, which means leaving out the saturdays and the sundays. Put one date on each line, written like 2027-02-01."}
+{"id": "bd-0059-p1", "of": "bd-0059", "request": "2027-03-14T09:30:00 New York local time, what time is it in Tokyo then"}
+{"id": "bd-0059-p2", "of": "bd-0059", "request": "Say it is 2027-03-14T09:30:00 local time in New York. Could you convert that to the time in Tokyo?"}
+{"id": "bd-0060-p1", "of": "bd-0060", "request": "deploys.log lines dated on or after 2026-12-20"}
+{"id": "bd-0060-p2", "of": "bd-0060", "request": "Which lines in deploys.log carry a date of 2026-12-20 or later? Please show them."}
+{"id": "bd-0061-p1", "of": "bd-0061", "request": "dategrep backups.log for the december 2026 lines, nothing before the 1st, nothing from january"}
+{"id": "bd-0061-p2", "of": "bd-0061", "request": "From backups.log I want only the lines from december 2026, so nothing dated before the 1st and nothing from january either. Please do it with dategrep."}
+{"id": "bd-0062-p1", "of": "bd-0062", "request": "ticks.txt timestamps rounded down to the quarter hour, print them"}
+{"id": "bd-0062-p2", "of": "bd-0062", "request": "Could you print every timestamp from ticks.txt, each one rounded down to the quarter hour?"}
+{"id": "bd-0063-p1", "of": "bd-0063", "request": "pages 2 through 4 of report.pdf as a new file excerpt.pdf"}
+{"id": "bd-0063-p2", "of": "bd-0063", "request": "Can you make a new file excerpt.pdf that holds just pages 2 through 4 of report.pdf? Those are the only pages I need."}
+{"id": "bd-0064-p1", "of": "bd-0064", "request": "qpdf: drop the cover (page 1) from 'handout final.pdf', keep all pages after it, result is handout-nocover.pdf"}
+{"id": "bd-0064-p2", "of": "bd-0064", "request": "With qpdf, I want 'handout final.pdf' without its cover, which is page 1. All of the pages after it should be kept, and the result should go to handout-nocover.pdf."}
+{"id": "bd-0065-p1", "of": "bd-0065", "request": "cover.pdf, body.pdf and 'appendix A.pdf' joined into book.pdf, exactly in that order"}
+{"id": "bd-0065-p2", "of": "bd-0065", "request": "Could you combine cover.pdf, body.pdf and 'appendix A.pdf' into one file called book.pdf? The order has to be exactly the one I just gave."}
+{"id": "bd-0066-p1", "of": "bd-0066", "request": "scan.pdf, page 3 only rotated 90 degrees clockwise, saved as scan_fixed.pdf"}
+{"id": "bd-0066-p2", "of": "bd-0066", "request": "Page 3 of scan.pdf needs turning by 90 degrees clockwise, and no other page should be rotated. Please save the result as scan_fixed.pdf."}
+{"id": "bd-0067-p1", "of": "bd-0067", "request": "statement.pdf is password protected (password tulip42), need a copy with no password at all as statement_open.pdf"}
+{"id": "bd-0067-p2", "of": "bd-0067", "request": "The password for statement.pdf, which is password protected, is tulip42. Can you write a copy of it that has no password whatsoever, named statement_open.pdf?"}
+{"id": "bd-0068-p1", "of": "bd-0068", "request": "qpdf encrypt contract.pdf, 256 bit, password k9-Walnut needed to open it, output file contract_locked.pdf"}
+{"id": "bd-0068-p2", "of": "bd-0068", "request": "Please use qpdf to encrypt contract.pdf with 256 bit encryption, so that nobody can open it without the password k9-Walnut. The output file is contract_locked.pdf."}
+{"id": "bd-0069-p1", "of": "bd-0069", "request": "text of letter.pdf into letter.txt"}
+{"id": "bd-0069-p2", "of": "bd-0069", "request": "Could you pull the text out of letter.pdf and put it in letter.txt?"}
+{"id": "bd-0070-p1", "of": "bd-0070", "request": "pdftotext, just the text of page 3 of manual.pdf shown here in the terminal, no file created"}
+{"id": "bd-0070-p2", "of": "bd-0070", "request": "Using pdftotext, can I read the text of page 3 of manual.pdf, and only that page, right here in the terminal? Please do not create a file."}
+{"id": "bd-0071-p1", "of": "bd-0071", "request": "text of invoice.pdf to invoice.txt, it has a table so keep the columns lined up like on the page, each table row on one line"}
+{"id": "bd-0071-p2", "of": "bd-0071", "request": "There is a table in invoice.pdf. Please dump the text into invoice.txt in a way that keeps the columns lined up as they are on the page, with every table row on one line."}
+{"id": "bd-0072-p1", "of": "bd-0072", "request": "poster.pdf page size and number of pages"}
+{"id": "bd-0072-p2", "of": "bd-0072", "request": "Could you tell me the page size of poster.pdf and also how many pages it has?"}
+{"id": "bd-0073-p1", "of": "bd-0073", "request": "first page of slides.pdf only, rendered as a png at 150 dpi, file must be called cover.png"}
+{"id": "bd-0073-p2", "of": "bd-0073", "request": "I need a PNG of just the first page of slides.pdf, rendered at 150 dpi. The resulting file has to be called cover.png."}
+{"id": "bd-0074-p1", "of": "bd-0074", "request": "pdfimages: the pictures embedded in brochure.pdf saved as PNG files inside img/ with file name prefix pic"}
+{"id": "bd-0074-p2", "of": "bd-0074", "request": "Can you run pdfimages on brochure.pdf so the pictures embedded in it are saved as PNG files inside img/? Their file names should start with the prefix pic."}
+{"id": "bd-0075-p1", "of": "bd-0075", "request": "fonts used by thesis.pdf"}
+{"id": "bd-0075-p2", "of": "bd-0075", "request": "I'd like to know which fonts are used in thesis.pdf."}
+{"id": "bd-0076-p1", "of": "bd-0076", "request": "pdfseparate forms.pdf, only pages 2 and 3, into form-2.pdf and form-3.pdf"}
+{"id": "bd-0076-p2", "of": "bd-0076", "request": "Could you use pdfseparate to split pages 2 and 3 out of forms.pdf, as form-2.pdf and form-3.pdf? I want just those two pages and no others."}
+{"id": "bd-0077-p1", "of": "bd-0077", "request": "handbook.pdf, page that talks about probation"}
+{"id": "bd-0077-p2", "of": "bd-0077", "request": "I'm looking for the part of handbook.pdf that talks about probation. Which page is it on?"}
+{"id": "bd-0078-p1", "of": "bd-0078", "request": "pdfgrep: per pdf in this folder, number of lines matching refund, any mix of upper and lower case"}
+{"id": "bd-0078-p2", "of": "bd-0078", "request": "Please use pdfgrep to tell me, for each pdf in this folder, how many lines match refund. It should match whatever mix of upper and lower case it is written in."}
+{"id": "bd-0079-p1", "of": "bd-0079", "request": "file names only: pdfs anywhere under docs/ that contain the word indemnify"}
+{"id": "bd-0079-p2", "of": "bd-0079", "request": "I'm trying to find the pdfs that contain the word indemnify, anywhere under docs/. Please give me just the file names."}
+{"id": "bd-0080-p1", "of": "bd-0080", "request": "pdfgrep timeout in spec.pdf, pages 2 to 3 only, with the page numbers shown"}
+{"id": "bd-0080-p2", "of": "bd-0080", "request": "Can you pdfgrep spec.pdf for timeout, limited to pages 2 to 3, and have it show the page numbers too?"}
+{"id": "bd-0081-p1", "of": "bd-0081", "request": "line with the IBAN in bank-2026-12.pdf, pdf is encrypted and the password is harbor7"}
+{"id": "bd-0081-p2", "of": "bd-0081", "request": "bank-2026-12.pdf is an encrypted pdf whose password is harbor7. Could you find the line in it that has the IBAN?"}
+{"id": "bd-0082-p1", "of": "bd-0082", "request": "batch.pdf: only the invoice numbers in it (INV- followed by exactly five digits), nothing else from those lines"}
+{"id": "bd-0082-p2", "of": "bd-0082", "request": "Which invoice numbers occur in batch.pdf? An invoice number is INV- followed by exactly five digits. Print only the numbers themselves, without anything else from the lines they are on."}
+{"id": "bd-0083-p1", "of": "bd-0083", "request": "GNU parallel, 4 jobs at a time: gzip every .log in logs/, original files kept"}
+{"id": "bd-0083-p2", "of": "bd-0083", "request": "I'd like every .log in logs/ gzipped using GNU parallel, running 4 jobs at a time. The original files should be kept."}
+{"id": "bd-0084-p1", "of": "bd-0084", "request": "parallel shasum -a 256 over every file in downloads/, output saved to SHA256SUMS, lines in the same order as the files are listed"}
+{"id": "bd-0084-p2", "of": "bd-0084", "request": "Could you use parallel to run shasum -a 256 on each file in downloads/ and save what it prints to SHA256SUMS? The lines have to come in the same order that the files are listed in."}
+{"id": "bd-0085-p1", "of": "bd-0085", "request": "parallel rename of every .txt in notes/ to .md, just show the commands it would run, dont actually run them"}
+{"id": "bd-0085-p2", "of": "bd-0085", "request": "If I used parallel to rename every .txt in notes/ to .md, which commands would it run? Only show them to me, do not actually run them."}
+{"id": "bd-0086-p1", "of": "bd-0086", "request": "parallel: each .text file in drafts/ renamed to end in .md instead"}
+{"id": "bd-0086-p2", "of": "bd-0086", "request": "Every .text file in drafts/ should end in .md instead. Could you do that rename with parallel?"}
+{"id": "bd-0087-p1", "of": "bd-0087", "request": "parallel, three at a time: ./probe.sh once per host, hosts.txt has one host name per line"}
+{"id": "bd-0087-p2", "of": "bd-0087", "request": "There is one host name on each line of hosts.txt. Using parallel, please run ./probe.sh once for every host, with three running at a time."}
+{"id": "bd-0088-p1", "of": "bd-0088", "request": "line counts of every .csv under data/ including subfolders, the counts run in parallel, some names have spaces"}
+{"id": "bd-0088-p2", "of": "bd-0088", "request": "I want the number of lines in each .csv under data/, with subfolders included. Please run the counts in parallel, and note that some of the names have spaces in them."}
+{"id": "bd-0089-p1", "of": "bd-0089", "request": "hyperfine benchmark of `sort data/words.txt`, exactly 5 runs"}
+{"id": "bd-0089-p2", "of": "bd-0089", "request": "Could you use hyperfine to benchmark `sort data/words.txt`? It should do exactly 5 runs."}
+{"id": "bd-0090-p1", "of": "bd-0090", "request": "speed comparison of ./slow.sh and ./fast.sh, 2 warmup runs then 5 timed runs of each, comparison table as markdown into bench.md"}
+{"id": "bd-0090-p2", "of": "bd-0090", "request": "I'd like to compare how fast ./slow.sh and ./fast.sh run. Do 2 warmup runs first and then 5 timed runs of each, and write the comparison table as markdown into bench.md."}
+{"id": "bd-0091-p1", "of": "bd-0091", "request": "8 hyperfine runs of `grep -c ERROR app.log`, results exported as json to grep-bench.json"}
+{"id": "bd-0091-p2", "of": "bd-0091", "request": "Please benchmark `grep -c ERROR app.log` with hyperfine using 8 runs, and have it export the results as JSON to grep-bench.json."}
+{"id": "bd-0092-p1", "of": "bd-0092", "request": "hyperfine `gzip -c -LEVEL sample.txt` for levels 1, 6 and 9 via a parameter list called level, 3 runs each, results written to gzip-levels.json"}
+{"id": "bd-0092-p2", "of": "bd-0092", "request": "Can you use hyperfine to time `gzip -c -LEVEL sample.txt` at the levels 1, 6 and 9? Use a parameter list called level for that, do 3 runs each, and write the results to gzip-levels.json."}
+{"id": "bd-0093-p1", "of": "bd-0093", "request": "./build.sh benchmark, 4 timed runs, cache cleared with `rm -rf .cache` before every one of those runs, the clearing must not count toward the measured time"}
+{"id": "bd-0093-p2", "of": "bd-0093", "request": "I want to benchmark ./build.sh over 4 timed runs. The cache needs to be cleared with `rm -rf .cache` before each of those runs, and the time that clearing takes must not be included in what is measured."}
+{"id": "bd-0094-p1", "of": "bd-0094", "request": "hyperfine ./flaky.sh anyway even though it always exits with a non-zero status, 6 runs, results as csv in flaky.csv"}
+{"id": "bd-0094-p2", "of": "bd-0094", "request": "The script ./flaky.sh exits with a non-zero status every time. I still want it benchmarked with hyperfine, 6 runs, with the results saved as csv in flaky.csv."}
+{"id": "bd-0095-p1", "of": "bd-0095", "request": "lines of code in this project, per language"}
+{"id": "bd-0095-p2", "of": "bd-0095", "request": "How many lines of code does this project have? I'd like the count broken down by language."}
+{"id": "bd-0096-p1", "of": "bd-0096", "request": "tokei showing only Go and SQL"}
+{"id": "bd-0096-p2", "of": "bd-0096", "request": "Can you run tokei so that it shows only Go and SQL?"}
+{"id": "bd-0097-p1", "of": "bd-0097", "request": "lines of JavaScript and CSS code under src/, not counting the vendor folder in there and not counting *.min.js files"}
+{"id": "bd-0097-p2", "of": "bd-0097", "request": "I'd like to know how much JavaScript and CSS code there is under src/, in lines. The vendor folder inside it should not be counted, and neither should *.min.js files."}
+{"id": "bd-0098-p1", "of": "bd-0098", "request": "tokei with per-file statistics, not just the totals per language"}
+{"id": "bd-0098-p2", "of": "bd-0098", "request": "Could tokei give me statistics for each file, rather than only the totals per language?"}
+{"id": "bd-0099-p1", "of": "bd-0099", "request": "tokei's statistics for this project as json, written to loc.json"}
+{"id": "bd-0099-p2", "of": "bd-0099", "request": "Can you have tokei produce its statistics for this project as JSON and write them to loc.json?"}
+{"id": "bd-0100-p1", "of": "bd-0100", "request": "languages in this repo ranked by lines of code, biggest first"}
+{"id": "bd-0100-p2", "of": "bd-0100", "request": "Which languages in this repo have the most lines of code? Please rank them with the biggest first."}
