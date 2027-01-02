@@ -59,7 +59,7 @@ def run(command):
 
 
 def read_pairs(path):
-    """Read the pairs file: one JSON object per line with "request" and "command"."""
+    """Read the pairs file: one JSON object per line with "request" and "command", and "manual" if it has one."""
     with open(path, encoding="utf-8") as handle:
         return [json.loads(row) for row in handle if row.strip()]
 
@@ -79,6 +79,14 @@ def prepare(arguments):
         systems = [prompt["system"] for prompt in prompts]
     else:
         systems = [collect.production_instructions()] * len(pairs)
+
+    if any(pair.get("manual") for pair in pairs):
+        # A pair can carry an excerpt of a tool's manual page, picked by
+        # tools/manual_excerpt.py. It goes after the examples and before the
+        # folder context, which is where the second question of a test run puts it.
+        sys.path.insert(0, os.path.join(os.path.dirname(MODELS_DIR), "tools"))
+        from manual_excerpt import add_to_system
+        systems = [add_to_system(system, pair.get("manual", "")) for pair, system in zip(pairs, systems)]
 
     if arguments.context:
         # Add what the model would be told about the current folder: file
